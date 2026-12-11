@@ -1,0 +1,100 @@
+"""Writes flow/core/config.json, pins.cfg and tile_bb.v: the A3P030-sized OF130 core (64 x 12 tiles) built from the
+hardened logic tile (flow/tile, views in results/tile/macro) placed as 768 macros on a regular grid.
+
+Between the tiles run channels with standard-cell rows: they carry the tile-to-tile wires (almost all between
+neighbours, the pins of a tile face the neighbour they connect to), the global, hold and shift-enable buffer trees,
+the TCK clock tree, and the logic around the array (JTAG, CCC-GL, 152 I/O blocks), which sits in the margin strips
+next to the pins of its pads. The core pins are ordered along each edge like the pad positions they serve.
+
+Lessons from earlier tiled top levels (AK130-1000X) are applied: signals stay off the tiles on met1-met4 except for
+a thin band at the pin edges (ROUTING_OBSTRUCTIONS), top-level routing stops at met4, power reaches each tile through
+the top's met5 straps crossing the tile's met4 straps, and long wires get repeaters.
+"""
+import json
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", ".."))
+from of130 import arch as A  # noqa: E402
+
+W, H = A.A3P030
+F = A.Fabric(W, H)
+lef = open(os.path.join(HERE, "..", "..", "results", "tile", "macro", "of130_tile.lef")).read()
+TW, TH = map(float, re.search(r"SIZE\s+([\d.]+)\s+BY\s+([\d.]+)", lef).groups())
+CX, CY = 30.0, 30.0                 # channel widths
+MX, MY = 70.0, 70.0                 # margin strips (I/O block logic, pins)
+PX, PY = TW + CX, TH + CY           # tile pitch
+DIE = [0, 0, round(2 * MX + W * PX - CX, 2), round(2 * MY + H * PY - CY, 2)]
+
+
+def snap(v, g=0.46):
+    return round(round(v / g) * g, 2)
+
+
+inst = {}
+for y in range(H):
+    for x in range(W):
+        inst[f"u_fabric.t_{x}_{y}"] = {"location": [snap(MX + x * PX), snap(MY + y * PY)], "orientation": "N"}
+
+obs = []
+for v in inst.values():
+    x0, y0 = v["location"]
+    x1, y1 = x0 + TW, y0 + TH
+    obs += [["met1", x0, y0, x1, y1],
+            ["met2", x0, y0 + 1, x1, y1 - 1],          # N/S pins are met2: keep a band at those edges
+            ["met3", x0 + 1, y0 + 2, x1 - 1, y1 - 2],  # E/W pins are met3; 2 um above the met2 pins for via landings
+            ["met4", x0, y0, x1, y1]]
+
+cfg = {
+    "DESIGN_NAME": f"of130_core_{W}x{H}",
+    "VERILOG_FILES": [f"dir::../../rtl/of130_core_{W}x{H}.v", f"dir::../../rtl/of130_fabric_{W}x{H}.v"],
+    "CLOCK_PORT": "tck", "CLOCK_PERIOD": 50,
+    "FP_SIZING": "absolute", "DIE_AREA": DIE,
+    "PL_TARGET_DENSITY_PCT": 45,
+    "IO_PIN_ORDER_CFG": "dir::pins.cfg",
+    "MACROS": {"of130_tile": {
+        "gds": ["dir::../../results/tile/macro/of130_tile.gds"],
+        "lef": ["dir::../../results/tile/macro/of130_tile.lef"],
+        "lib": {"*_tt_025C_1v80": ["dir::../../results/tile/macro/of130_tile__nom_tt_025C_1v80.lib"],
+                "*_ss_100C_1v60": ["dir::../../results/tile/macro/of130_tile__nom_ss_100C_1v60.lib"],
+                "*_ff_n40C_1v95": ["dir::../../results/tile/macro/of130_tile__nom_ff_n40C_1v95.lib"]},
+        "vh": ["dir::tile_bb.v"],
+        "instances": inst}},
+    "PDN_MACRO_CONNECTIONS": [".*t_.* VPWR VGND VPWR VGND"],
+    "MAGIC_EXT_ABSTRACT_CELLS": ["of130_tile"],
+    "RT_MAX_LAYER": "met4",
+    "ROUTING_OBSTRUCTIONS": obs,
+    "ERROR_ON_MAGIC_DRC": False, "ERROR_ON_KLAYOUT_DRC": False, "ERROR_ON_LVS_ERROR": False, "ERROR_ON_XOR_ERROR": False,
+    "MAGIC_DRC_USE_GDS": False, "PRIMARY_GDSII_STREAMOUT_TOOL": "klayout",
+    "EXTRA_EXCLUDED_CELLS": ["sky130_fd_sc_hd__clkdlybuf4s*"],
+    "RSZ_CORNERS": ["max_ss_100C_1v60", "min_ff_n40C_1v95"],
+    "RUN_POST_GRT_DESIGN_REPAIR": True, "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 40, "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 30,
+    "DESIGN_REPAIR_MAX_WIRE_LENGTH": 800, "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": 800, "CTS_CLK_MAX_WIRE_LENGTH": 800,
+    "PL_RESIZER_HOLD_SLACK_MARGIN": 0.3, "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.25,
+    "GRT_ANTENNA_REPAIR_ITERS": 10, "GRT_ANTENNA_REPAIR_MARGIN": 20, "DRT_ANTENNA_REPAIR_ITERS": 3,
+    "DRT_OPT_ITERS": 40,
+    "LINTER_ERROR_ON_LATCH": False, "ERROR_ON_SYNTH_CHECKS": False,
+    "DIODE_ON_PORTS": "in",
+}
+json.dump(cfg, open(os.path.join(HERE, "config.json"), "w"), indent=1)
+
+# pins: every pad position's signals together, along the edge in the order of its tiles
+SIG = ["pad_in", "pad_out", "pad_oe", "pad_pu", "pad_pd", "pad_slow", "pad_vtrip", "pad_inp_dis"]
+esc = lambda s: s.replace("[", r"\[").replace("]", r"\]")
+side = {"S": [], "N": [], "W": [], "E": []}
+for p, (sd, k) in enumerate(F.pads):
+    side[{"B": "S", "T": "N", "L": "W", "R": "E"}[sd]] += [esc(f"{s}[{p}]") for s in SIG]
+side["W"] = ["tck", "tms", "tdi", "trst_n", "tdo"] + [esc(f"gpad[{g}]") for g in range(A.NG)] + side["W"]
+with open(os.path.join(HERE, "pins.cfg"), "w") as f:
+    for s in ("S", "N", "W", "E"):
+        f.write(f"#{s}\n" + "\n".join(side[s]) + "\n")
+
+# black box of the tile for lint and synthesis
+src = open(os.path.join(HERE, "..", "..", "rtl", "of130_tile.v")).read()
+ports = re.search(r"module of130_tile \((.*?)\);", src, re.S).group(1)
+ports = re.sub(r"//[^\n]*", "", ports)
+open(os.path.join(HERE, "tile_bb.v"), "w").write("// generated by flow/core/gen_config.py from rtl/of130_tile.v\n(* blackbox *)\nmodule of130_tile (\n`ifdef USE_POWER_PINS\n    inout VPWR,\n    inout VGND,\n`endif"
+                                                  + ports.rstrip() + "\n);\nendmodule\n")
+print("die", DIE, "mm2 %.2f" % (DIE[2] * DIE[3] * 1e-6), "tile", TW, TH, "tiles", len(inst), "obstructions", len(obs))

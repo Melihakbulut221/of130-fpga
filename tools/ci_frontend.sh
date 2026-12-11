@@ -14,6 +14,7 @@ for d in counter8:counter8 lfsr16:lfsr16 alu4:alu4 uart_tx:uart_tx seqdet:seqdet
     fi
 done
 # device: one Verilator binary of the 64 x 12 core without read-back (the hand-placed tests read back already)
+[ -s $OUT/manifest.txt ] || { echo "== front end: $fail failures, no design reached the device"; exit 1; }
 read -r _ size np nb < <(head -1 $OUT/manifest.txt)
 exe=build/sim/vl_fe/core
 verilator --binary --timing -O2 -Wno-fatal -Wno-lint -Wno-style -Wno-UNOPTFLAT -Wno-LATCH -Wno-COMBDLY -DNO_READBACK \

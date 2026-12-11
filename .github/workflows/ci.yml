@@ -18,7 +18,7 @@ jobs:
       - name: tools
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq iverilog verilator > /dev/null
+          sudo apt-get install -y -qq iverilog verilator yosys > /dev/null
           iverilog -V 2>&1 | head -1; verilator --version
       - name: generate, place, route, simulate
         run: tools/ci_sim.sh
@@ -42,7 +42,7 @@ jobs:
           json=$(printf '%s' "$b" | tr ' ,' '\n\n' | grep -v '^$' | jq -R . | jq -sc .)
           echo "blocks=$json" >> "$GITHUB_OUTPUT"; echo "blocks: $json"
   flow:
-    needs: [plan, sim]
+    needs: [plan]
     if: needs.plan.outputs.blocks != '[]'
     runs-on: ubuntu-24.04
     timeout-minutes: 350
@@ -62,6 +62,7 @@ jobs:
         run: |
           mkdir -p ~/pdk
           python3 -m of130.gen_rtl 8 6 64 12
+          if [ -f flow/${{ matrix.block }}/gen_config.py ]; then python3 flow/${{ matrix.block }}/gen_config.py; fi
           docker run --rm -v "$PWD:/work" -v "$HOME/pdk:/pdk" -w /work/flow/${{ matrix.block }} \
             ghcr.io/librelane/librelane:3.0.17 \
             librelane --pdk-root /pdk --pdk sky130A --run-tag ci config.json > flow.log 2>&1 || echo "FLOW FAILED"
@@ -101,6 +102,36 @@ jobs:
             git fetch -q origin main && git reset -q --hard origin/main
             rm -rf results/$B && mkdir -p results && cp -r /tmp/res results/$B
             git add results/$B && git commit -qm "results: $B from run ${{ github.run_id }}" || exit 0
+            git push -q origin HEAD:main && exit 0
+            sleep $((RANDOM % 20 + 5))
+          done
+  gls_core:
+    needs: [plan, flow]
+    if: always() && contains(needs.plan.outputs.blocks, 'core')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/cache/restore@v4
+        with:
+          path: ~/pdk
+          key: pdk-sky130A-librelane-3.0.17
+      - name: tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq iverilog verilator yosys > /dev/null
+      - name: core netlist simulation
+        run: |
+          mkdir -p results/core
+          tools/gls_core.sh 2>&1 | tee /tmp/gls_core.log || true
+      - name: publish
+        if: always()
+        run: |
+          git config user.name "of130-ci"; git config user.email "ci@users.noreply.github.com"
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            mkdir -p results/core && cp /tmp/gls_core.log results/core/gls.log
+            git add results/core/gls.log && git commit -qm "results: core netlist simulation from run ${{ github.run_id }}" || exit 0
             git push -q origin HEAD:main && exit 0
             sleep $((RANDOM % 20 + 5))
           done
