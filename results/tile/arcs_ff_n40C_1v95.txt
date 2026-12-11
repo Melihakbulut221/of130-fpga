@@ -1,53 +1,53 @@
 ARC pass_E
-Startpoint: e_in[8] (input port)
-Endpoint: e_out[9] (output port)
+Startpoint: e_in[11] (input port)
+Endpoint: e_out[12] (output port)
 Path Group: unconstrained
 Path Type: max
 
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
-   0.0000    0.0000 v e_in[8] (in)
-   0.1903    0.1903 v _895_/X (sky130_fd_sc_hd__buf_2)
-   0.1007    0.2911 v output57/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    0.2913 v e_out[9] (out)
-             0.2913   data arrival time
+   0.0000    0.0000 v e_in[11] (in)
+   0.1898    0.1898 v _868_/X (sky130_fd_sc_hd__buf_2)
+   0.1015    0.2913 v output38/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    0.2916 v e_out[12] (out)
+             0.2916   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC pass_W
-Startpoint: w_in[11] (input port)
-Endpoint: w_out[12] (output port)
+Startpoint: w_in[3] (input port)
+Endpoint: w_out[4] (output port)
 Path Group: unconstrained
 Path Type: max
 
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
-   0.0000    0.0000 v w_in[11] (in)
-   0.1862    0.1862 v _950_/X (sky130_fd_sc_hd__buf_2)
-   0.1007    0.2868 v output103/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    0.2872 v w_out[12] (out)
-             0.2872   data arrival time
+   0.0000    0.0000 v w_in[3] (in)
+   0.1915    0.1915 v _913_/X (sky130_fd_sc_hd__buf_2)
+   0.1000    0.2915 v output117/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    0.2918 v w_out[4] (out)
+             0.2918   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC pass_N
-Startpoint: n_in[14] (input port)
-Endpoint: n_out[15] (output port)
+Startpoint: n_in[7] (input port)
+Endpoint: n_out[8] (output port)
 Path Group: unconstrained
 Path Type: max
 
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
-   0.0000    0.0000 v n_in[14] (in)
-   0.1545    0.1545 v _923_/X (sky130_fd_sc_hd__buf_2)
-   0.0864    0.2409 v output68/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    0.2413 v n_out[15] (out)
-             0.2413   data arrival time
+   0.0000    0.0000 v n_in[7] (in)
+   0.1850    0.1850 v _886_/X (sky130_fd_sc_hd__buf_2)
+   0.0982    0.2832 v output79/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    0.2835 v n_out[8] (out)
+             0.2835   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
@@ -62,39 +62,114 @@ Path Type: max
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
    0.0000    0.0000 v s_in[17] (in)
-   0.1849    0.1849 v _941_/X (sky130_fd_sc_hd__buf_2)
-   0.0974    0.2823 v output90/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    0.2826 v s_out[18] (out)
-             0.2826   data arrival time
+   0.1833    0.1833 v _911_/X (sky130_fd_sc_hd__buf_2)
+   0.0994    0.2827 v output90/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0004    0.2830 v s_out[18] (out)
+             0.2830   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC endE_drvE
-Startpoint: e_in[6] (input port)
-Endpoint: e_out[7] (output port)
+Startpoint: e_in[22] (input port)
+Endpoint: e_out[0] (output port)
 Path Group: unconstrained
 Path Type: max
 
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
-   0.0000    0.0000 v e_in[6] (in)
-   0.1818    0.1818 v input7/X (sky130_fd_sc_hd__buf_1)
-   0.1826    0.3644 v fanout130/X (sky130_fd_sc_hd__buf_1)
-   0.1684    0.5328 v load_slew131/X (sky130_fd_sc_hd__clkbuf_2)
-   0.2617    0.7945 v _561_/X (sky130_fd_sc_hd__mux4_2)
-   0.2032    0.9977 v _564_/X (sky130_fd_sc_hd__a221o_2)
-   0.1077    1.1054 v _565_/X (sky130_fd_sc_hd__o211a_2)
-   0.0990    1.2044 v output55/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    1.2046 v e_out[7] (out)
-             1.2046   data arrival time
+   0.0000    0.0000 v e_in[22] (in)
+   0.1757    0.1757 v input5/X (sky130_fd_sc_hd__buf_1)
+   0.0944    0.2701 v fanout138/X (sky130_fd_sc_hd__buf_1)
+   0.1183    0.3884 v wire140/X (sky130_fd_sc_hd__buf_2)
+   0.1353    0.5238 v load_slew139/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1660    0.6898 v _494_/X (sky130_fd_sc_hd__mux2_1)
+   0.2034    0.8933 v _496_/X (sky130_fd_sc_hd__a211o_2)
+   0.0713    0.9646 v _501_/X (sky130_fd_sc_hd__o21a_2)
+   0.1622    1.1268 v _502_/X (sky130_fd_sc_hd__o221a_2)
+   0.0933    1.2201 v output35/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0002    1.2203 v e_out[0] (out)
+             1.2203   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC endE_drvN
-Startpoint: e_in[0] (input port)
+Startpoint: e_in[2] (input port)
+Endpoint: n_out[0] (output port)
+Path Group: unconstrained
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v e_in[2] (in)
+   0.1897    0.1897 v input6/X (sky130_fd_sc_hd__buf_1)
+   0.1545    0.3442 v fanout134/X (sky130_fd_sc_hd__buf_1)
+   0.1353    0.4795 v load_slew136/X (sky130_fd_sc_hd__clkbuf_2)
+   0.2562    0.7356 v _579_/X (sky130_fd_sc_hd__mux4_2)
+   0.1396    0.8752 v _580_/X (sky130_fd_sc_hd__a21bo_2)
+   0.0765    0.9518 v _581_/X (sky130_fd_sc_hd__a31o_2)
+   0.0892    1.0410 v _582_/X (sky130_fd_sc_hd__o211a_2)
+   0.0921    1.1331 v output62/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0004    1.1335 v n_out[0] (out)
+             1.1335   data arrival time
+-------------------------------------------------------------
+(Path is unconstrained)
+
+
+ARC endE_drvS
+Startpoint: e_in[2] (input port)
+Endpoint: s_out[1] (output port)
+Path Group: unconstrained
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v e_in[2] (in)
+   0.1897    0.1897 v input6/X (sky130_fd_sc_hd__buf_1)
+   0.1545    0.3442 v fanout134/X (sky130_fd_sc_hd__buf_1)
+   0.1353    0.4795 v load_slew136/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1224    0.6019 v load_slew135/X (sky130_fd_sc_hd__clkbuf_2)
+   0.2580    0.8599 v _629_/X (sky130_fd_sc_hd__mux4_2)
+   0.1414    1.0013 v _630_/X (sky130_fd_sc_hd__a21bo_2)
+   0.0783    1.0796 v _631_/X (sky130_fd_sc_hd__a31o_2)
+   0.0936    1.1732 v _632_/X (sky130_fd_sc_hd__o211a_2)
+   0.0946    1.2678 v output91/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0004    1.2682 v s_out[1] (out)
+             1.2682   data arrival time
+-------------------------------------------------------------
+(Path is unconstrained)
+
+
+ARC endW_drvW
+Startpoint: w_in[22] (input port)
+Endpoint: w_out[7] (output port)
+Path Group: unconstrained
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v w_in[22] (in)
+   0.1804    0.1804 v input31/X (sky130_fd_sc_hd__buf_1)
+   0.1573    0.3377 v fanout152/X (sky130_fd_sc_hd__buf_1)
+   0.1433    0.4811 v load_slew153/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1546    0.6356 v _563_/X (sky130_fd_sc_hd__mux2_1)
+   0.1175    0.7531 v _564_/X (sky130_fd_sc_hd__and2_2)
+   0.1323    0.8854 v _571_/X (sky130_fd_sc_hd__o22a_2)
+   0.1475    1.0330 v _572_/X (sky130_fd_sc_hd__o221a_2)
+   0.0888    1.1217 v output120/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    1.1220 v w_out[7] (out)
+             1.1220   data arrival time
+-------------------------------------------------------------
+(Path is unconstrained)
+
+
+ARC endW_drvN
+Startpoint: w_in[22] (input port)
 Endpoint: n_out[1] (output port)
 Path Group: unconstrained
 Path Type: max
@@ -102,92 +177,22 @@ Path Type: max
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
-   0.0000    0.0000 v e_in[0] (in)
-   0.1831    0.1831 v input4/X (sky130_fd_sc_hd__buf_1)
-   0.1776    0.3607 v fanout140/X (sky130_fd_sc_hd__buf_1)
-   0.2862    0.6469 v _622_/X (sky130_fd_sc_hd__mux4_2)
-   0.2037    0.8506 v _624_/X (sky130_fd_sc_hd__a221o_2)
-   0.0929    0.9435 v _625_/X (sky130_fd_sc_hd__o211a_2)
-   0.0926    1.0360 v output72/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    1.0364 v n_out[1] (out)
-             1.0364   data arrival time
--------------------------------------------------------------
-(Path is unconstrained)
-
-
-ARC endE_drvS
-Startpoint: e_in[6] (input port)
-Endpoint: s_out[0] (output port)
-Path Group: unconstrained
-Path Type: max
-
-    Delay      Time   Description
--------------------------------------------------------------
-   0.0000    0.0000 v input external delay
-   0.0000    0.0000 v e_in[6] (in)
-   0.1818    0.1818 v input7/X (sky130_fd_sc_hd__buf_1)
-   0.1826    0.3644 v fanout130/X (sky130_fd_sc_hd__buf_1)
-   0.1684    0.5328 v load_slew131/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1617    0.6945 v _651_/X (sky130_fd_sc_hd__mux2_1)
-   0.2005    0.8950 v _652_/X (sky130_fd_sc_hd__a211o_2)
-   0.0720    0.9670 v _654_/X (sky130_fd_sc_hd__o21a_2)
-   0.1631    1.1302 v _655_/X (sky130_fd_sc_hd__o211a_2)
-   0.0952    1.2254 v output81/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0004    1.2258 v s_out[0] (out)
-             1.2258   data arrival time
--------------------------------------------------------------
-(Path is unconstrained)
-
-
-ARC endW_drvW
-Startpoint: w_in[22] (input port)
-Endpoint: w_out[3] (output port)
-Path Group: unconstrained
-Path Type: max
-
-    Delay      Time   Description
--------------------------------------------------------------
-   0.0000    0.0000 v input external delay
    0.0000    0.0000 v w_in[22] (in)
-   0.1803    0.1803 v input31/X (sky130_fd_sc_hd__buf_1)
-   0.1528    0.3331 v fanout149/X (sky130_fd_sc_hd__buf_1)
-   0.1467    0.4798 v load_slew150/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1599    0.6397 v _591_/X (sky130_fd_sc_hd__mux2_1)
-   0.1173    0.7570 v _592_/X (sky130_fd_sc_hd__and2_2)
-   0.1247    0.8817 v _594_/X (sky130_fd_sc_hd__o22a_2)
-   0.1591    1.0409 v _595_/X (sky130_fd_sc_hd__o221a_2)
-   0.0932    1.1340 v output116/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    1.1343 v w_out[3] (out)
-             1.1343   data arrival time
--------------------------------------------------------------
-(Path is unconstrained)
-
-
-ARC endW_drvN
-Startpoint: w_in[0] (input port)
-Endpoint: n_out[3] (output port)
-Path Group: unconstrained
-Path Type: max
-
-    Delay      Time   Description
--------------------------------------------------------------
-   0.0000    0.0000 v input external delay
-   0.0000    0.0000 v w_in[0] (in)
-   0.1680    0.1680 v input30/X (sky130_fd_sc_hd__buf_1)
-   0.1285    0.2965 v fanout152/X (sky130_fd_sc_hd__buf_1)
-   0.1441    0.4405 v wire153/X (sky130_fd_sc_hd__clkbuf_2)
-   0.2695    0.7100 v _632_/X (sky130_fd_sc_hd__mux4_2)
-   0.2027    0.9127 v _634_/X (sky130_fd_sc_hd__a221o_2)
-   0.0977    1.0105 v _635_/X (sky130_fd_sc_hd__o211a_2)
-   0.0950    1.1055 v output74/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    1.1059 v n_out[3] (out)
-             1.1059   data arrival time
+   0.1804    0.1804 v input31/X (sky130_fd_sc_hd__buf_1)
+   0.1573    0.3377 v fanout152/X (sky130_fd_sc_hd__buf_1)
+   0.1433    0.4811 v load_slew153/X (sky130_fd_sc_hd__clkbuf_2)
+   0.2603    0.7414 v _589_/X (sky130_fd_sc_hd__mux4_2)
+   0.1413    0.8827 v _590_/X (sky130_fd_sc_hd__a21bo_2)
+   0.1728    1.0555 v _592_/X (sky130_fd_sc_hd__o221a_2)
+   0.0947    1.1502 v output72/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    1.1506 v n_out[1] (out)
+             1.1506   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC endW_drvS
-Startpoint: w_in[22] (input port)
+Startpoint: w_in[6] (input port)
 Endpoint: s_out[0] (output port)
 Path Group: unconstrained
 Path Type: max
@@ -195,39 +200,40 @@ Path Type: max
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
-   0.0000    0.0000 v w_in[22] (in)
-   0.1803    0.1803 v input31/X (sky130_fd_sc_hd__buf_1)
-   0.1528    0.3331 v fanout149/X (sky130_fd_sc_hd__buf_1)
-   0.1467    0.4798 v load_slew150/X (sky130_fd_sc_hd__clkbuf_2)
-   0.2643    0.7441 v _653_/X (sky130_fd_sc_hd__mux4_2)
-   0.1293    0.8735 v _654_/X (sky130_fd_sc_hd__o21a_2)
-   0.1631    1.0366 v _655_/X (sky130_fd_sc_hd__o211a_2)
-   0.0952    1.1318 v output81/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0004    1.1322 v s_out[0] (out)
-             1.1322   data arrival time
+   0.0000    0.0000 v w_in[6] (in)
+   0.1566    0.1566 v input33/X (sky130_fd_sc_hd__buf_1)
+   0.1551    0.3118 v fanout146/X (sky130_fd_sc_hd__buf_1)
+   0.1457    0.4575 v load_slew147/X (sky130_fd_sc_hd__clkbuf_2)
+   0.2563    0.7138 v _619_/X (sky130_fd_sc_hd__mux4_2)
+   0.1442    0.8580 v _620_/X (sky130_fd_sc_hd__a21bo_2)
+   0.1632    1.0212 v _622_/X (sky130_fd_sc_hd__o221a_2)
+   0.0931    1.1143 v output81/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0004    1.1147 v s_out[0] (out)
+             1.1147   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC endN_drvE
-Startpoint: n_in[18] (input port)
-Endpoint: e_out[1] (output port)
+Startpoint: n_in[2] (input port)
+Endpoint: e_out[7] (output port)
 Path Group: unconstrained
 Path Type: max
 
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
-   0.0000    0.0000 v n_in[18] (in)
-   0.1813    0.1813 v input15/X (sky130_fd_sc_hd__buf_1)
-   0.1610    0.3423 v fanout208/X (sky130_fd_sc_hd__buf_1)
-   0.1544    0.4967 v load_slew209/X (sky130_fd_sc_hd__clkbuf_2)
-   0.2575    0.7542 v _543_/X (sky130_fd_sc_hd__mux4_2)
-   0.1262    0.8804 v _544_/X (sky130_fd_sc_hd__o22a_2)
-   0.1724    1.0528 v _545_/X (sky130_fd_sc_hd__o221a_2)
-   0.0963    1.1491 v output46/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0002    1.1493 v e_out[1] (out)
-             1.1493   data arrival time
+   0.0000    0.0000 v n_in[2] (in)
+   0.1736    0.1736 v input16/X (sky130_fd_sc_hd__buf_1)
+   0.1500    0.3236 v fanout210/X (sky130_fd_sc_hd__buf_1)
+   0.1510    0.4746 v wire211/X (sky130_fd_sc_hd__buf_2)
+   0.2628    0.7374 v _529_/X (sky130_fd_sc_hd__mux4_2)
+   0.1387    0.8761 v _530_/X (sky130_fd_sc_hd__a21bo_2)
+   0.0789    0.9550 v _531_/X (sky130_fd_sc_hd__a31o_2)
+   0.0982    1.0533 v _532_/X (sky130_fd_sc_hd__o211a_2)
+   0.0943    1.1476 v output55/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0002    1.1478 v e_out[7] (out)
+             1.1478   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
@@ -242,22 +248,21 @@ Path Type: max
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
    0.0000    0.0000 v n_in[18] (in)
-   0.1813    0.1813 v input15/X (sky130_fd_sc_hd__buf_1)
-   0.1610    0.3423 v fanout208/X (sky130_fd_sc_hd__buf_1)
-   0.1789    0.5213 v _567_/X (sky130_fd_sc_hd__mux2_1)
-   0.2084    0.7297 v _568_/X (sky130_fd_sc_hd__a211o_2)
-   0.0718    0.8015 v _570_/X (sky130_fd_sc_hd__o21a_2)
-   0.1584    0.9599 v _575_/X (sky130_fd_sc_hd__o221a_2)
-   0.0914    1.0513 v output100/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    1.0516 v w_out[0] (out)
-             1.0516   data arrival time
+   0.1759    0.1759 v input15/X (sky130_fd_sc_hd__buf_1)
+   0.1656    0.3416 v fanout213/X (sky130_fd_sc_hd__buf_1)
+   0.2722    0.6138 v _539_/X (sky130_fd_sc_hd__mux4_2)
+   0.1391    0.7529 v _540_/X (sky130_fd_sc_hd__a21bo_2)
+   0.1708    0.9237 v _542_/X (sky130_fd_sc_hd__o221a_2)
+   0.0929    1.0167 v output100/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    1.0170 v w_out[0] (out)
+             1.0170   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC endN_drvN
 Startpoint: n_in[2] (input port)
-Endpoint: n_out[7] (output port)
+Endpoint: n_out[1] (output port)
 Path Group: unconstrained
 Path Type: max
 
@@ -265,246 +270,250 @@ Path Type: max
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
    0.0000    0.0000 v n_in[2] (in)
-   0.1789    0.1789 v input16/X (sky130_fd_sc_hd__buf_1)
-   0.1386    0.3175 v fanout207/X (sky130_fd_sc_hd__buf_1)
-   0.2720    0.5896 v _636_/X (sky130_fd_sc_hd__mux4_2)
-   0.1293    0.7189 v _637_/X (sky130_fd_sc_hd__and2_2)
-   0.1899    0.9088 v _645_/X (sky130_fd_sc_hd__o221a_2)
-   0.0961    1.0049 v output78/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    1.0052 v n_out[7] (out)
-             1.0052   data arrival time
+   0.1736    0.1736 v input16/X (sky130_fd_sc_hd__buf_1)
+   0.1442    0.3179 v fanout212/X (sky130_fd_sc_hd__buf_1)
+   0.2791    0.5970 v _589_/X (sky130_fd_sc_hd__mux4_2)
+   0.1413    0.7383 v _590_/X (sky130_fd_sc_hd__a21bo_2)
+   0.1728    0.9111 v _592_/X (sky130_fd_sc_hd__o221a_2)
+   0.0947    1.0058 v output72/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    1.0062 v n_out[1] (out)
+             1.0062   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC endS_drvE
-Startpoint: s_in[18] (input port)
-Endpoint: e_out[7] (output port)
+Startpoint: s_in[0] (input port)
+Endpoint: e_out[3] (output port)
 Path Group: unconstrained
 Path Type: max
 
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
-   0.0000    0.0000 v s_in[18] (in)
-   0.1915    0.1915 v input27/X (sky130_fd_sc_hd__buf_1)
-   0.1551    0.3466 v fanout195/X (sky130_fd_sc_hd__buf_1)
-   0.1455    0.4921 v load_slew196/X (sky130_fd_sc_hd__clkbuf_2)
-   0.2678    0.7600 v _561_/X (sky130_fd_sc_hd__mux4_2)
-   0.2032    0.9631 v _564_/X (sky130_fd_sc_hd__a221o_2)
-   0.1077    1.0709 v _565_/X (sky130_fd_sc_hd__o211a_2)
-   0.0990    1.1698 v output55/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    1.1701 v e_out[7] (out)
-             1.1701   data arrival time
+   0.0000    0.0000 v s_in[0] (in)
+   0.1566    0.1566 v input26/X (sky130_fd_sc_hd__buf_1)
+   0.0787    0.2353 v fanout203/X (sky130_fd_sc_hd__buf_1)
+   0.1218    0.3570 v load_slew205/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1302    0.4873 v load_slew204/X (sky130_fd_sc_hd__clkbuf_2)
+   0.2679    0.7552 v _519_/X (sky130_fd_sc_hd__mux4_2)
+   0.1463    0.9015 v _520_/X (sky130_fd_sc_hd__a21bo_2)
+   0.0759    0.9774 v _521_/X (sky130_fd_sc_hd__a31o_2)
+   0.1075    1.0849 v _522_/X (sky130_fd_sc_hd__o211a_2)
+   0.0991    1.1840 v output51/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0002    1.1843 v e_out[3] (out)
+             1.1843   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC endS_drvW
-Startpoint: s_in[18] (input port)
-Endpoint: w_out[0] (output port)
+Startpoint: s_in[6] (input port)
+Endpoint: w_out[1] (output port)
 Path Group: unconstrained
 Path Type: max
 
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
-   0.0000    0.0000 v s_in[18] (in)
-   0.1915    0.1915 v input27/X (sky130_fd_sc_hd__buf_1)
-   0.1551    0.3466 v fanout195/X (sky130_fd_sc_hd__buf_1)
-   0.1455    0.4921 v load_slew196/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1647    0.6568 v _573_/X (sky130_fd_sc_hd__mux2_1)
-   0.1580    0.8148 v _574_/X (sky130_fd_sc_hd__a31o_2)
-   0.1402    0.9550 v _575_/X (sky130_fd_sc_hd__o221a_2)
-   0.0914    1.0464 v output100/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    1.0467 v w_out[0] (out)
-             1.0467   data arrival time
+   0.0000    0.0000 v s_in[6] (in)
+   0.1761    0.1761 v input29/X (sky130_fd_sc_hd__buf_1)
+   0.1155    0.2915 v fanout192/X (sky130_fd_sc_hd__buf_1)
+   0.1149    0.4065 v load_slew194/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1181    0.5246 v load_slew193/X (sky130_fd_sc_hd__clkbuf_2)
+   0.2654    0.7899 v _543_/X (sky130_fd_sc_hd__mux4_2)
+   0.1365    0.9264 v _547_/X (sky130_fd_sc_hd__o22a_2)
+   0.1529    1.0794 v _552_/X (sky130_fd_sc_hd__o211a_2)
+   0.0906    1.1700 v output111/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    1.1702 v w_out[1] (out)
+             1.1702   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC endS_drvS
-Startpoint: s_in[2] (input port)
-Endpoint: s_out[1] (output port)
+Startpoint: s_in[6] (input port)
+Endpoint: s_out[0] (output port)
 Path Group: unconstrained
 Path Type: max
 
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
-   0.0000    0.0000 v s_in[2] (in)
-   0.1522    0.1522 v input28/X (sky130_fd_sc_hd__buf_1)
-   0.0809    0.2331 v fanout191/X (sky130_fd_sc_hd__buf_1)
-   0.1282    0.3612 v load_slew193/X (sky130_fd_sc_hd__clkbuf_2)
-   0.2714    0.6326 v _656_/X (sky130_fd_sc_hd__mux4_2)
-   0.1262    0.7588 v _657_/X (sky130_fd_sc_hd__and2_2)
-   0.1883    0.9471 v _665_/X (sky130_fd_sc_hd__o221a_2)
-   0.0960    1.0431 v output91/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0004    1.0435 v s_out[1] (out)
-             1.0435   data arrival time
+   0.0000    0.0000 v s_in[6] (in)
+   0.1761    0.1761 v input29/X (sky130_fd_sc_hd__buf_1)
+   0.1155    0.2915 v fanout192/X (sky130_fd_sc_hd__buf_1)
+   0.1149    0.4065 v load_slew194/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1181    0.5246 v load_slew193/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1523    0.6768 v _617_/X (sky130_fd_sc_hd__mux2_1)
+   0.1305    0.8073 v _618_/X (sky130_fd_sc_hd__and3b_2)
+   0.1754    0.9826 v _622_/X (sky130_fd_sc_hd__o221a_2)
+   0.0931    1.0757 v output81/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0004    1.0761 v s_out[0] (out)
+             1.0761   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC nb_f
-Startpoint: nb[0] (input port)
+Startpoint: nb[4] (input port)
 Endpoint: f_w (output port)
 Path Group: unconstrained
 Path Type: max
 
     Delay      Time   Description
 -------------------------------------------------------------
-   0.0000    0.0000 ^ input external delay
-   0.0000    0.0000 ^ nb[0] (in)
-   0.2285    0.2285 ^ input18/X (sky130_fd_sc_hd__buf_1)
-   0.1874    0.4159 ^ _435_/X (sky130_fd_sc_hd__mux4_2)
-   0.0174    0.4333 v _436_/Y (sky130_fd_sc_hd__inv_2)
-   0.1350    0.5683 v _439_/X (sky130_fd_sc_hd__o211a_2)
-   0.2074    0.7757 v _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.1076    0.8833 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    0.9657 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    1.1329 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.3396 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.5402 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2652    1.8053 v _440_/X (sky130_fd_sc_hd__and2b_2)
-   0.1276    1.9329 v _911_/X (sky130_fd_sc_hd__buf_2)
-   0.0906    2.0235 v output61/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    2.0238 v f_w (out)
-             2.0238   data arrival time
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v nb[4] (in)
+   0.1751    0.1751 v input22/X (sky130_fd_sc_hd__buf_1)
+   0.2589    0.4340 v _413_/X (sky130_fd_sc_hd__mux4_2)
+   0.1455    0.5795 v _414_/X (sky130_fd_sc_hd__a21bo_2)
+   0.0454    0.6250 ^ _415_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.1076    0.7325 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    0.8593 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.0941 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.3165 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.3963 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.5833 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2594    1.8427 v _417_/X (sky130_fd_sc_hd__and2b_2)
+   0.1233    1.9660 v _881_/X (sky130_fd_sc_hd__buf_2)
+   0.0897    2.0557 v output61/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    2.0560 v f_w (out)
+             2.0560   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC nb_cdrvE
-Startpoint: nb[0] (input port)
-Endpoint: e_out[3] (output port)
+Startpoint: nb[4] (input port)
+Endpoint: e_out[1] (output port)
 Path Group: unconstrained
 Path Type: max
 
     Delay      Time   Description
 -------------------------------------------------------------
-   0.0000    0.0000 ^ input external delay
-   0.0000    0.0000 ^ nb[0] (in)
-   0.2285    0.2285 ^ input18/X (sky130_fd_sc_hd__buf_1)
-   0.1874    0.4159 ^ _435_/X (sky130_fd_sc_hd__mux4_2)
-   0.0174    0.4333 v _436_/Y (sky130_fd_sc_hd__inv_2)
-   0.1350    0.5683 v _439_/X (sky130_fd_sc_hd__o211a_2)
-   0.2074    0.7757 v _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.1076    0.8833 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    0.9657 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    1.1329 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.3396 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.5402 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    1.7713 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1885    1.9597 v _548_/X (sky130_fd_sc_hd__mux2_1)
-   0.2039    2.1636 v _549_/X (sky130_fd_sc_hd__a211o_2)
-   0.0709    2.2346 v _551_/X (sky130_fd_sc_hd__o21a_2)
-   0.1723    2.4069 v _555_/X (sky130_fd_sc_hd__o211a_2)
-   0.0963    2.5032 v output51/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0002    2.5034 v e_out[3] (out)
-             2.5034   data arrival time
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v nb[4] (in)
+   0.1751    0.1751 v input22/X (sky130_fd_sc_hd__buf_1)
+   0.2589    0.4340 v _413_/X (sky130_fd_sc_hd__mux4_2)
+   0.1455    0.5795 v _414_/X (sky130_fd_sc_hd__a21bo_2)
+   0.0454    0.6250 ^ _415_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.1076    0.7325 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    0.8593 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.0941 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.3165 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.3963 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.5833 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    1.8196 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1785    1.9980 v _505_/X (sky130_fd_sc_hd__and3b_2)
+   0.1408    2.1388 v _506_/X (sky130_fd_sc_hd__a211o_2)
+   0.0730    2.2118 v _511_/X (sky130_fd_sc_hd__o21a_2)
+   0.1697    2.3815 v _512_/X (sky130_fd_sc_hd__o221a_2)
+   0.0952    2.4767 v output46/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0002    2.4770 v e_out[1] (out)
+             2.4770   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC nb_cdrvW
-Startpoint: nb[0] (input port)
+Startpoint: nb[4] (input port)
 Endpoint: w_out[0] (output port)
 Path Group: unconstrained
 Path Type: max
 
     Delay      Time   Description
 -------------------------------------------------------------
-   0.0000    0.0000 ^ input external delay
-   0.0000    0.0000 ^ nb[0] (in)
-   0.2285    0.2285 ^ input18/X (sky130_fd_sc_hd__buf_1)
-   0.1874    0.4159 ^ _435_/X (sky130_fd_sc_hd__mux4_2)
-   0.0174    0.4333 v _436_/Y (sky130_fd_sc_hd__inv_2)
-   0.1350    0.5683 v _439_/X (sky130_fd_sc_hd__o211a_2)
-   0.2074    0.7757 v _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.1076    0.8833 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    0.9657 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    1.1329 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.3396 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.5402 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    1.7713 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1855    1.9568 v _567_/X (sky130_fd_sc_hd__mux2_1)
-   0.2084    2.1652 v _568_/X (sky130_fd_sc_hd__a211o_2)
-   0.0718    2.2370 v _570_/X (sky130_fd_sc_hd__o21a_2)
-   0.1584    2.3954 v _575_/X (sky130_fd_sc_hd__o221a_2)
-   0.0914    2.4868 v output100/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    2.4871 v w_out[0] (out)
-             2.4871   data arrival time
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v nb[4] (in)
+   0.1751    0.1751 v input22/X (sky130_fd_sc_hd__buf_1)
+   0.2589    0.4340 v _413_/X (sky130_fd_sc_hd__mux4_2)
+   0.1455    0.5795 v _414_/X (sky130_fd_sc_hd__a21bo_2)
+   0.0454    0.6250 ^ _415_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.1076    0.7325 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    0.8593 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.0941 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.3165 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.3963 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.5833 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    1.8196 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1799    1.9994 v _535_/X (sky130_fd_sc_hd__and3b_2)
+   0.1378    2.1373 v _536_/X (sky130_fd_sc_hd__a211o_2)
+   0.0707    2.2080 v _541_/X (sky130_fd_sc_hd__o21a_2)
+   0.1614    2.3694 v _542_/X (sky130_fd_sc_hd__o221a_2)
+   0.0929    2.4623 v output100/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    2.4626 v w_out[0] (out)
+             2.4626   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC nb_cdrvN
-Startpoint: nb[0] (input port)
-Endpoint: n_out[0] (output port)
+Startpoint: nb[4] (input port)
+Endpoint: n_out[1] (output port)
 Path Group: unconstrained
 Path Type: max
 
     Delay      Time   Description
 -------------------------------------------------------------
-   0.0000    0.0000 ^ input external delay
-   0.0000    0.0000 ^ nb[0] (in)
-   0.2285    0.2285 ^ input18/X (sky130_fd_sc_hd__buf_1)
-   0.1874    0.4159 ^ _435_/X (sky130_fd_sc_hd__mux4_2)
-   0.0174    0.4333 v _436_/Y (sky130_fd_sc_hd__inv_2)
-   0.1350    0.5683 v _439_/X (sky130_fd_sc_hd__o211a_2)
-   0.2074    0.7757 v _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.1076    0.8833 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    0.9657 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    1.1329 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.3396 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.5402 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    1.7713 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1929    1.9641 v _608_/X (sky130_fd_sc_hd__mux2_1)
-   0.2022    2.1664 v _609_/X (sky130_fd_sc_hd__a211o_2)
-   0.0704    2.2368 v _611_/X (sky130_fd_sc_hd__o21a_2)
-   0.1492    2.3860 v _615_/X (sky130_fd_sc_hd__o211a_2)
-   0.0912    2.4771 v output62/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0004    2.4775 v n_out[0] (out)
-             2.4775   data arrival time
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v nb[4] (in)
+   0.1751    0.1751 v input22/X (sky130_fd_sc_hd__buf_1)
+   0.2589    0.4340 v _413_/X (sky130_fd_sc_hd__mux4_2)
+   0.1455    0.5795 v _414_/X (sky130_fd_sc_hd__a21bo_2)
+   0.0454    0.6250 ^ _415_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.1076    0.7325 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    0.8593 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.0941 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.3165 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.3963 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.5833 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    1.8196 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1796    1.9991 v _585_/X (sky130_fd_sc_hd__and3b_2)
+   0.1358    2.1349 v _586_/X (sky130_fd_sc_hd__a211o_2)
+   0.0707    2.2056 v _591_/X (sky130_fd_sc_hd__o21a_2)
+   0.1632    2.3688 v _592_/X (sky130_fd_sc_hd__o221a_2)
+   0.0947    2.4635 v output72/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    2.4638 v n_out[1] (out)
+             2.4638   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC nb_cdrvS
-Startpoint: nb[0] (input port)
+Startpoint: nb[4] (input port)
 Endpoint: s_out[0] (output port)
 Path Group: unconstrained
 Path Type: max
 
     Delay      Time   Description
 -------------------------------------------------------------
-   0.0000    0.0000 ^ input external delay
-   0.0000    0.0000 ^ nb[0] (in)
-   0.2285    0.2285 ^ input18/X (sky130_fd_sc_hd__buf_1)
-   0.1874    0.4159 ^ _435_/X (sky130_fd_sc_hd__mux4_2)
-   0.0174    0.4333 v _436_/Y (sky130_fd_sc_hd__inv_2)
-   0.1350    0.5683 v _439_/X (sky130_fd_sc_hd__o211a_2)
-   0.2074    0.7757 v _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.1076    0.8833 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    0.9657 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    1.1329 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.3396 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.5402 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    1.7713 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1657    1.9369 v _650_/X (sky130_fd_sc_hd__and3b_2)
-   0.1366    2.0735 v _652_/X (sky130_fd_sc_hd__a211o_2)
-   0.0720    2.1455 v _654_/X (sky130_fd_sc_hd__o21a_2)
-   0.1631    2.3086 v _655_/X (sky130_fd_sc_hd__o211a_2)
-   0.0952    2.4039 v output81/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0004    2.4042 v s_out[0] (out)
-             2.4042   data arrival time
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v nb[4] (in)
+   0.1751    0.1751 v input22/X (sky130_fd_sc_hd__buf_1)
+   0.2589    0.4340 v _413_/X (sky130_fd_sc_hd__mux4_2)
+   0.1455    0.5795 v _414_/X (sky130_fd_sc_hd__a21bo_2)
+   0.0454    0.6250 ^ _415_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.1076    0.7325 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    0.8593 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.0941 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.3165 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.3963 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.5833 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    1.8196 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1834    2.0030 v _615_/X (sky130_fd_sc_hd__and3b_2)
+   0.1375    2.1405 v _616_/X (sky130_fd_sc_hd__a211o_2)
+   0.0702    2.2107 v _621_/X (sky130_fd_sc_hd__o21a_2)
+   0.1530    2.3638 v _622_/X (sky130_fd_sc_hd__o221a_2)
+   0.0931    2.4568 v output81/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0004    2.4572 v s_out[0] (out)
+             2.4572   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC g_f
-Startpoint: g[5] (input port)
+Startpoint: g[1] (input port)
 Endpoint: f_w (output port)
 Path Group: unconstrained
 Path Type: max
@@ -512,60 +521,60 @@ Path Type: max
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
-   0.0000    0.0000 v g[5] (in)
-   0.1788    0.1788 v input13/X (sky130_fd_sc_hd__buf_1)
-   0.2847    0.4634 v _450_/X (sky130_fd_sc_hd__mux4_2)
-   0.0554    0.5189 ^ _451_/Y (sky130_fd_sc_hd__nand2_2)
-   0.0857    0.6046 ^ _455_/X (sky130_fd_sc_hd__a31o_2)
-   0.0772    0.6818 ^ _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.1314    0.8132 ^ _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0689    0.8821 ^ _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1200    1.0021 ^ _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.0978    1.0999 ^ _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.3414    1.4413 ^ fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2518    1.6931 ^ _440_/X (sky130_fd_sc_hd__and2b_2)
-   0.1300    1.8232 ^ _911_/X (sky130_fd_sc_hd__buf_2)
-   0.0983    1.9215 ^ output61/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    1.9217 ^ f_w (out)
-             1.9217   data arrival time
+   0.0000    0.0000 v g[1] (in)
+   0.1752    0.1752 v input9/X (sky130_fd_sc_hd__buf_1)
+   0.2894    0.4647 v _425_/X (sky130_fd_sc_hd__mux4_2)
+   0.0997    0.5644 ^ _426_/Y (sky130_fd_sc_hd__a21boi_2)
+   0.0868    0.6511 ^ _431_/X (sky130_fd_sc_hd__a221o_2)
+   0.0764    0.7275 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    0.8543 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.0890 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.3115 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.3913 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.5783 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2594    1.8376 v _417_/X (sky130_fd_sc_hd__and2b_2)
+   0.1233    1.9609 v _881_/X (sky130_fd_sc_hd__buf_2)
+   0.0897    2.0507 v output61/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    2.0509 v f_w (out)
+             2.0509   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC g_cdrvE
-Startpoint: g[5] (input port)
-Endpoint: e_out[3] (output port)
+Startpoint: g[1] (input port)
+Endpoint: e_out[1] (output port)
 Path Group: unconstrained
 Path Type: max
 
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
-   0.0000    0.0000 v g[5] (in)
-   0.1788    0.1788 v input13/X (sky130_fd_sc_hd__buf_1)
-   0.2847    0.4634 v _450_/X (sky130_fd_sc_hd__mux4_2)
-   0.0554    0.5189 ^ _451_/Y (sky130_fd_sc_hd__nand2_2)
-   0.0857    0.6046 ^ _455_/X (sky130_fd_sc_hd__a31o_2)
-   0.0772    0.6818 ^ _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.0503    0.7321 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    0.8144 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    0.9817 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.1884 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.3889 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    1.6200 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1885    1.8085 v _548_/X (sky130_fd_sc_hd__mux2_1)
-   0.2039    2.0124 v _549_/X (sky130_fd_sc_hd__a211o_2)
-   0.0709    2.0833 v _551_/X (sky130_fd_sc_hd__o21a_2)
-   0.1723    2.2557 v _555_/X (sky130_fd_sc_hd__o211a_2)
-   0.0963    2.3520 v output51/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0002    2.3522 v e_out[3] (out)
-             2.3522   data arrival time
+   0.0000    0.0000 v g[1] (in)
+   0.1752    0.1752 v input9/X (sky130_fd_sc_hd__buf_1)
+   0.2894    0.4647 v _425_/X (sky130_fd_sc_hd__mux4_2)
+   0.0997    0.5644 ^ _426_/Y (sky130_fd_sc_hd__a21boi_2)
+   0.0868    0.6511 ^ _431_/X (sky130_fd_sc_hd__a221o_2)
+   0.0764    0.7275 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    0.8543 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.0890 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.3115 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.3913 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.5783 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    1.8145 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1785    1.9930 v _505_/X (sky130_fd_sc_hd__and3b_2)
+   0.1408    2.1338 v _506_/X (sky130_fd_sc_hd__a211o_2)
+   0.0730    2.2068 v _511_/X (sky130_fd_sc_hd__o21a_2)
+   0.1697    2.3765 v _512_/X (sky130_fd_sc_hd__o221a_2)
+   0.0952    2.4717 v output46/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0002    2.4719 v e_out[1] (out)
+             2.4719   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC g_cdrvW
-Startpoint: g[5] (input port)
+Startpoint: g[1] (input port)
 Endpoint: w_out[0] (output port)
 Path Group: unconstrained
 Path Type: max
@@ -573,63 +582,63 @@ Path Type: max
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
-   0.0000    0.0000 v g[5] (in)
-   0.1788    0.1788 v input13/X (sky130_fd_sc_hd__buf_1)
-   0.2847    0.4634 v _450_/X (sky130_fd_sc_hd__mux4_2)
-   0.0554    0.5189 ^ _451_/Y (sky130_fd_sc_hd__nand2_2)
-   0.0857    0.6046 ^ _455_/X (sky130_fd_sc_hd__a31o_2)
-   0.0772    0.6818 ^ _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.0503    0.7321 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    0.8144 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    0.9817 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.1884 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.3889 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    1.6200 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1855    1.8055 v _567_/X (sky130_fd_sc_hd__mux2_1)
-   0.2084    2.0140 v _568_/X (sky130_fd_sc_hd__a211o_2)
-   0.0718    2.0858 v _570_/X (sky130_fd_sc_hd__o21a_2)
-   0.1584    2.2442 v _575_/X (sky130_fd_sc_hd__o221a_2)
-   0.0914    2.3356 v output100/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    2.3359 v w_out[0] (out)
-             2.3359   data arrival time
+   0.0000    0.0000 v g[1] (in)
+   0.1752    0.1752 v input9/X (sky130_fd_sc_hd__buf_1)
+   0.2894    0.4647 v _425_/X (sky130_fd_sc_hd__mux4_2)
+   0.0997    0.5644 ^ _426_/Y (sky130_fd_sc_hd__a21boi_2)
+   0.0868    0.6511 ^ _431_/X (sky130_fd_sc_hd__a221o_2)
+   0.0764    0.7275 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    0.8543 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.0890 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.3115 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.3913 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.5783 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    1.8145 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1799    1.9944 v _535_/X (sky130_fd_sc_hd__and3b_2)
+   0.1378    2.1322 v _536_/X (sky130_fd_sc_hd__a211o_2)
+   0.0707    2.2029 v _541_/X (sky130_fd_sc_hd__o21a_2)
+   0.1614    2.3643 v _542_/X (sky130_fd_sc_hd__o221a_2)
+   0.0929    2.4573 v output100/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    2.4575 v w_out[0] (out)
+             2.4575   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC g_cdrvN
-Startpoint: g[5] (input port)
-Endpoint: n_out[0] (output port)
+Startpoint: g[1] (input port)
+Endpoint: n_out[1] (output port)
 Path Group: unconstrained
 Path Type: max
 
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
-   0.0000    0.0000 v g[5] (in)
-   0.1788    0.1788 v input13/X (sky130_fd_sc_hd__buf_1)
-   0.2847    0.4634 v _450_/X (sky130_fd_sc_hd__mux4_2)
-   0.0554    0.5189 ^ _451_/Y (sky130_fd_sc_hd__nand2_2)
-   0.0857    0.6046 ^ _455_/X (sky130_fd_sc_hd__a31o_2)
-   0.0772    0.6818 ^ _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.0503    0.7321 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    0.8144 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    0.9817 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.1884 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.3889 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    1.6200 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1929    1.8129 v _608_/X (sky130_fd_sc_hd__mux2_1)
-   0.2022    2.0151 v _609_/X (sky130_fd_sc_hd__a211o_2)
-   0.0704    2.0856 v _611_/X (sky130_fd_sc_hd__o21a_2)
-   0.1492    2.2347 v _615_/X (sky130_fd_sc_hd__o211a_2)
-   0.0912    2.3259 v output62/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0004    2.3263 v n_out[0] (out)
-             2.3263   data arrival time
+   0.0000    0.0000 v g[1] (in)
+   0.1752    0.1752 v input9/X (sky130_fd_sc_hd__buf_1)
+   0.2894    0.4647 v _425_/X (sky130_fd_sc_hd__mux4_2)
+   0.0997    0.5644 ^ _426_/Y (sky130_fd_sc_hd__a21boi_2)
+   0.0868    0.6511 ^ _431_/X (sky130_fd_sc_hd__a221o_2)
+   0.0764    0.7275 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    0.8543 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.0890 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.3115 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.3913 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.5783 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    1.8145 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1796    1.9941 v _585_/X (sky130_fd_sc_hd__and3b_2)
+   0.1358    2.1299 v _586_/X (sky130_fd_sc_hd__a211o_2)
+   0.0707    2.2005 v _591_/X (sky130_fd_sc_hd__o21a_2)
+   0.1632    2.3637 v _592_/X (sky130_fd_sc_hd__o221a_2)
+   0.0947    2.4584 v output72/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    2.4588 v n_out[1] (out)
+             2.4588   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC g_cdrvS
-Startpoint: g[5] (input port)
+Startpoint: g[1] (input port)
 Endpoint: s_out[0] (output port)
 Path Group: unconstrained
 Path Type: max
@@ -637,31 +646,31 @@ Path Type: max
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
-   0.0000    0.0000 v g[5] (in)
-   0.1788    0.1788 v input13/X (sky130_fd_sc_hd__buf_1)
-   0.2847    0.4634 v _450_/X (sky130_fd_sc_hd__mux4_2)
-   0.0554    0.5189 ^ _451_/Y (sky130_fd_sc_hd__nand2_2)
-   0.0857    0.6046 ^ _455_/X (sky130_fd_sc_hd__a31o_2)
-   0.0772    0.6818 ^ _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.0503    0.7321 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    0.8144 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    0.9817 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.1884 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.3889 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    1.6200 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1657    1.7857 v _650_/X (sky130_fd_sc_hd__and3b_2)
-   0.1366    1.9223 v _652_/X (sky130_fd_sc_hd__a211o_2)
-   0.0720    1.9943 v _654_/X (sky130_fd_sc_hd__o21a_2)
-   0.1631    2.1574 v _655_/X (sky130_fd_sc_hd__o211a_2)
-   0.0952    2.2526 v output81/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0004    2.2530 v s_out[0] (out)
-             2.2530   data arrival time
+   0.0000    0.0000 v g[1] (in)
+   0.1752    0.1752 v input9/X (sky130_fd_sc_hd__buf_1)
+   0.2894    0.4647 v _425_/X (sky130_fd_sc_hd__mux4_2)
+   0.0997    0.5644 ^ _426_/Y (sky130_fd_sc_hd__a21boi_2)
+   0.0868    0.6511 ^ _431_/X (sky130_fd_sc_hd__a221o_2)
+   0.0764    0.7275 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    0.8543 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.0890 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.3115 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.3913 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.5783 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    1.8145 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1834    1.9979 v _615_/X (sky130_fd_sc_hd__and3b_2)
+   0.1375    2.1355 v _616_/X (sky130_fd_sc_hd__a211o_2)
+   0.0702    2.2057 v _621_/X (sky130_fd_sc_hd__o21a_2)
+   0.1530    2.3587 v _622_/X (sky130_fd_sc_hd__o221a_2)
+   0.0931    2.4518 v output81/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0004    2.4522 v s_out[0] (out)
+             2.4522   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC endE_f
-Startpoint: e_in[0] (input port)
+Startpoint: e_in[2] (input port)
 Endpoint: f_w (output port)
 Path Group: unconstrained
 Path Type: max
@@ -669,64 +678,64 @@ Path Type: max
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 ^ input external delay
-   0.0000    0.0000 ^ e_in[0] (in)
-   0.1806    0.1806 ^ input4/X (sky130_fd_sc_hd__buf_1)
-   0.2588    0.4394 ^ fanout140/X (sky130_fd_sc_hd__buf_1)
-   0.1863    0.6257 ^ wire141/X (sky130_fd_sc_hd__buf_2)
-   0.1619    0.7876 ^ _437_/X (sky130_fd_sc_hd__mux4_2)
-   0.0274    0.8150 v _438_/Y (sky130_fd_sc_hd__nand2_2)
-   0.0799    0.8949 v _439_/X (sky130_fd_sc_hd__o211a_2)
-   0.2074    1.1023 v _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.1076    1.2099 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    1.2923 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    1.4595 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.6663 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.8668 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2652    2.1319 v _440_/X (sky130_fd_sc_hd__and2b_2)
-   0.1276    2.2595 v _911_/X (sky130_fd_sc_hd__buf_2)
-   0.0906    2.3502 v output61/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    2.3504 v f_w (out)
-             2.3504   data arrival time
+   0.0000    0.0000 ^ e_in[2] (in)
+   0.1940    0.1940 ^ input6/X (sky130_fd_sc_hd__buf_1)
+   0.2060    0.4000 ^ fanout134/X (sky130_fd_sc_hd__buf_1)
+   0.1477    0.5477 ^ load_slew136/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1389    0.6867 ^ load_slew135/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1637    0.8504 ^ _412_/X (sky130_fd_sc_hd__mux4_2)
+   0.0321    0.8825 v _415_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.2071    1.0896 v _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1279    1.2175 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.4522 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.6747 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.7544 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.9415 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2594    2.2008 v _417_/X (sky130_fd_sc_hd__and2b_2)
+   0.1233    2.3241 v _881_/X (sky130_fd_sc_hd__buf_2)
+   0.0897    2.4139 v output61/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    2.4141 v f_w (out)
+             2.4141   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC endE_cdrvE
-Startpoint: e_in[0] (input port)
-Endpoint: e_out[3] (output port)
+Startpoint: e_in[2] (input port)
+Endpoint: e_out[1] (output port)
 Path Group: unconstrained
 Path Type: max
 
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 ^ input external delay
-   0.0000    0.0000 ^ e_in[0] (in)
-   0.1806    0.1806 ^ input4/X (sky130_fd_sc_hd__buf_1)
-   0.2588    0.4394 ^ fanout140/X (sky130_fd_sc_hd__buf_1)
-   0.1863    0.6257 ^ wire141/X (sky130_fd_sc_hd__buf_2)
-   0.1619    0.7876 ^ _437_/X (sky130_fd_sc_hd__mux4_2)
-   0.0274    0.8150 v _438_/Y (sky130_fd_sc_hd__nand2_2)
-   0.0799    0.8949 v _439_/X (sky130_fd_sc_hd__o211a_2)
-   0.2074    1.1023 v _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.1076    1.2099 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    1.2923 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    1.4595 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.6663 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.8668 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    2.0979 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1885    2.2864 v _548_/X (sky130_fd_sc_hd__mux2_1)
-   0.2039    2.4902 v _549_/X (sky130_fd_sc_hd__a211o_2)
-   0.0709    2.5612 v _551_/X (sky130_fd_sc_hd__o21a_2)
-   0.1723    2.7335 v _555_/X (sky130_fd_sc_hd__o211a_2)
-   0.0963    2.8298 v output51/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0002    2.8300 v e_out[3] (out)
-             2.8300   data arrival time
+   0.0000    0.0000 ^ e_in[2] (in)
+   0.1940    0.1940 ^ input6/X (sky130_fd_sc_hd__buf_1)
+   0.2060    0.4000 ^ fanout134/X (sky130_fd_sc_hd__buf_1)
+   0.1477    0.5477 ^ load_slew136/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1389    0.6867 ^ load_slew135/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1637    0.8504 ^ _412_/X (sky130_fd_sc_hd__mux4_2)
+   0.0321    0.8825 v _415_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.2071    1.0896 v _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1279    1.2175 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.4522 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.6747 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.7544 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.9415 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    2.1777 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1785    2.3562 v _505_/X (sky130_fd_sc_hd__and3b_2)
+   0.1408    2.4970 v _506_/X (sky130_fd_sc_hd__a211o_2)
+   0.0730    2.5700 v _511_/X (sky130_fd_sc_hd__o21a_2)
+   0.1697    2.7397 v _512_/X (sky130_fd_sc_hd__o221a_2)
+   0.0952    2.8349 v output46/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0002    2.8351 v e_out[1] (out)
+             2.8351   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC endE_cdrvW
-Startpoint: e_in[0] (input port)
+Startpoint: e_in[2] (input port)
 Endpoint: w_out[0] (output port)
 Path Group: unconstrained
 Path Type: max
@@ -734,67 +743,67 @@ Path Type: max
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 ^ input external delay
-   0.0000    0.0000 ^ e_in[0] (in)
-   0.1806    0.1806 ^ input4/X (sky130_fd_sc_hd__buf_1)
-   0.2588    0.4394 ^ fanout140/X (sky130_fd_sc_hd__buf_1)
-   0.1863    0.6257 ^ wire141/X (sky130_fd_sc_hd__buf_2)
-   0.1619    0.7876 ^ _437_/X (sky130_fd_sc_hd__mux4_2)
-   0.0274    0.8150 v _438_/Y (sky130_fd_sc_hd__nand2_2)
-   0.0799    0.8949 v _439_/X (sky130_fd_sc_hd__o211a_2)
-   0.2074    1.1023 v _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.1076    1.2099 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    1.2923 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    1.4595 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.6663 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.8668 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    2.0979 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1855    2.2834 v _567_/X (sky130_fd_sc_hd__mux2_1)
-   0.2084    2.4918 v _568_/X (sky130_fd_sc_hd__a211o_2)
-   0.0718    2.5636 v _570_/X (sky130_fd_sc_hd__o21a_2)
-   0.1584    2.7220 v _575_/X (sky130_fd_sc_hd__o221a_2)
-   0.0914    2.8134 v output100/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    2.8138 v w_out[0] (out)
-             2.8138   data arrival time
+   0.0000    0.0000 ^ e_in[2] (in)
+   0.1940    0.1940 ^ input6/X (sky130_fd_sc_hd__buf_1)
+   0.2060    0.4000 ^ fanout134/X (sky130_fd_sc_hd__buf_1)
+   0.1477    0.5477 ^ load_slew136/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1389    0.6867 ^ load_slew135/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1637    0.8504 ^ _412_/X (sky130_fd_sc_hd__mux4_2)
+   0.0321    0.8825 v _415_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.2071    1.0896 v _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1279    1.2175 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.4522 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.6747 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.7544 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.9415 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    2.1777 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1799    2.3576 v _535_/X (sky130_fd_sc_hd__and3b_2)
+   0.1378    2.4954 v _536_/X (sky130_fd_sc_hd__a211o_2)
+   0.0707    2.5661 v _541_/X (sky130_fd_sc_hd__o21a_2)
+   0.1614    2.7275 v _542_/X (sky130_fd_sc_hd__o221a_2)
+   0.0929    2.8205 v output100/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    2.8207 v w_out[0] (out)
+             2.8207   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC endE_cdrvN
-Startpoint: e_in[0] (input port)
-Endpoint: n_out[0] (output port)
+Startpoint: e_in[2] (input port)
+Endpoint: n_out[1] (output port)
 Path Group: unconstrained
 Path Type: max
 
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 ^ input external delay
-   0.0000    0.0000 ^ e_in[0] (in)
-   0.1806    0.1806 ^ input4/X (sky130_fd_sc_hd__buf_1)
-   0.2588    0.4394 ^ fanout140/X (sky130_fd_sc_hd__buf_1)
-   0.1863    0.6257 ^ wire141/X (sky130_fd_sc_hd__buf_2)
-   0.1619    0.7876 ^ _437_/X (sky130_fd_sc_hd__mux4_2)
-   0.0274    0.8150 v _438_/Y (sky130_fd_sc_hd__nand2_2)
-   0.0799    0.8949 v _439_/X (sky130_fd_sc_hd__o211a_2)
-   0.2074    1.1023 v _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.1076    1.2099 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    1.2923 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    1.4595 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.6663 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.8668 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    2.0979 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1929    2.2908 v _608_/X (sky130_fd_sc_hd__mux2_1)
-   0.2022    2.4930 v _609_/X (sky130_fd_sc_hd__a211o_2)
-   0.0704    2.5634 v _611_/X (sky130_fd_sc_hd__o21a_2)
-   0.1492    2.7126 v _615_/X (sky130_fd_sc_hd__o211a_2)
-   0.0912    2.8038 v output62/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0004    2.8042 v n_out[0] (out)
-             2.8042   data arrival time
+   0.0000    0.0000 ^ e_in[2] (in)
+   0.1940    0.1940 ^ input6/X (sky130_fd_sc_hd__buf_1)
+   0.2060    0.4000 ^ fanout134/X (sky130_fd_sc_hd__buf_1)
+   0.1477    0.5477 ^ load_slew136/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1389    0.6867 ^ load_slew135/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1637    0.8504 ^ _412_/X (sky130_fd_sc_hd__mux4_2)
+   0.0321    0.8825 v _415_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.2071    1.0896 v _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1279    1.2175 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.4522 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.6747 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.7544 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.9415 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    2.1777 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1796    2.3573 v _585_/X (sky130_fd_sc_hd__and3b_2)
+   0.1358    2.4931 v _586_/X (sky130_fd_sc_hd__a211o_2)
+   0.0707    2.5637 v _591_/X (sky130_fd_sc_hd__o21a_2)
+   0.1632    2.7269 v _592_/X (sky130_fd_sc_hd__o221a_2)
+   0.0947    2.8216 v output72/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    2.8220 v n_out[1] (out)
+             2.8220   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC endE_cdrvS
-Startpoint: e_in[0] (input port)
+Startpoint: e_in[2] (input port)
 Endpoint: s_out[0] (output port)
 Path Group: unconstrained
 Path Type: max
@@ -802,27 +811,27 @@ Path Type: max
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 ^ input external delay
-   0.0000    0.0000 ^ e_in[0] (in)
-   0.1806    0.1806 ^ input4/X (sky130_fd_sc_hd__buf_1)
-   0.2588    0.4394 ^ fanout140/X (sky130_fd_sc_hd__buf_1)
-   0.1863    0.6257 ^ wire141/X (sky130_fd_sc_hd__buf_2)
-   0.1619    0.7876 ^ _437_/X (sky130_fd_sc_hd__mux4_2)
-   0.0274    0.8150 v _438_/Y (sky130_fd_sc_hd__nand2_2)
-   0.0799    0.8949 v _439_/X (sky130_fd_sc_hd__o211a_2)
-   0.2074    1.1023 v _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.1076    1.2099 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    1.2923 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    1.4595 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.6663 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.8668 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    2.0979 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1657    2.2636 v _650_/X (sky130_fd_sc_hd__and3b_2)
-   0.1366    2.4001 v _652_/X (sky130_fd_sc_hd__a211o_2)
-   0.0720    2.4721 v _654_/X (sky130_fd_sc_hd__o21a_2)
-   0.1631    2.6353 v _655_/X (sky130_fd_sc_hd__o211a_2)
-   0.0952    2.7305 v output81/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0004    2.7308 v s_out[0] (out)
-             2.7308   data arrival time
+   0.0000    0.0000 ^ e_in[2] (in)
+   0.1940    0.1940 ^ input6/X (sky130_fd_sc_hd__buf_1)
+   0.2060    0.4000 ^ fanout134/X (sky130_fd_sc_hd__buf_1)
+   0.1477    0.5477 ^ load_slew136/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1389    0.6867 ^ load_slew135/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1637    0.8504 ^ _412_/X (sky130_fd_sc_hd__mux4_2)
+   0.0321    0.8825 v _415_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.2071    1.0896 v _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1279    1.2175 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.4522 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.6747 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.7544 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.9415 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    2.1777 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1834    2.3611 v _615_/X (sky130_fd_sc_hd__and3b_2)
+   0.1375    2.4986 v _616_/X (sky130_fd_sc_hd__a211o_2)
+   0.0702    2.5689 v _621_/X (sky130_fd_sc_hd__o21a_2)
+   0.1530    2.7219 v _622_/X (sky130_fd_sc_hd__o221a_2)
+   0.0931    2.8150 v output81/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0004    2.8154 v s_out[0] (out)
+             2.8154   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
@@ -837,31 +846,29 @@ Path Type: max
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
    0.0000    0.0000 v w_in[22] (in)
-   0.1803    0.1803 v input31/X (sky130_fd_sc_hd__buf_1)
-   0.1528    0.3331 v fanout149/X (sky130_fd_sc_hd__buf_1)
-   0.1467    0.4798 v load_slew150/X (sky130_fd_sc_hd__clkbuf_2)
-   0.2550    0.7348 v _448_/X (sky130_fd_sc_hd__mux4_2)
-   0.1705    0.9053 v _449_/X (sky130_fd_sc_hd__mux2_1)
-   0.0754    0.9807 ^ _454_/Y (sky130_fd_sc_hd__o21ai_2)
-   0.0631    1.0438 ^ _455_/X (sky130_fd_sc_hd__a31o_2)
-   0.0772    1.1210 ^ _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.1314    1.2524 ^ _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0689    1.3213 ^ _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1200    1.4412 ^ _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.0978    1.5391 ^ _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.3414    1.8805 ^ fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2518    2.1323 ^ _440_/X (sky130_fd_sc_hd__and2b_2)
-   0.1300    2.2623 ^ _911_/X (sky130_fd_sc_hd__buf_2)
-   0.0983    2.3606 ^ output61/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    2.3609 ^ f_w (out)
-             2.3609   data arrival time
+   0.1804    0.1804 v input31/X (sky130_fd_sc_hd__buf_1)
+   0.1573    0.3377 v fanout152/X (sky130_fd_sc_hd__buf_1)
+   0.2886    0.6263 v _429_/X (sky130_fd_sc_hd__mux4_2)
+   0.1027    0.7290 ^ _430_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.0848    0.8137 ^ _431_/X (sky130_fd_sc_hd__a221o_2)
+   0.0764    0.8901 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    1.0169 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.2516 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.4741 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.5539 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.7409 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2594    2.0002 v _417_/X (sky130_fd_sc_hd__and2b_2)
+   0.1233    2.1235 v _881_/X (sky130_fd_sc_hd__buf_2)
+   0.0897    2.2133 v output61/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    2.2135 v f_w (out)
+             2.2135   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC endW_cdrvE
 Startpoint: w_in[22] (input port)
-Endpoint: e_out[3] (output port)
+Endpoint: e_out[1] (output port)
 Path Group: unconstrained
 Path Type: max
 
@@ -869,27 +876,25 @@ Path Type: max
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
    0.0000    0.0000 v w_in[22] (in)
-   0.1803    0.1803 v input31/X (sky130_fd_sc_hd__buf_1)
-   0.1528    0.3331 v fanout149/X (sky130_fd_sc_hd__buf_1)
-   0.1467    0.4798 v load_slew150/X (sky130_fd_sc_hd__clkbuf_2)
-   0.2550    0.7348 v _448_/X (sky130_fd_sc_hd__mux4_2)
-   0.1705    0.9053 v _449_/X (sky130_fd_sc_hd__mux2_1)
-   0.0754    0.9807 ^ _454_/Y (sky130_fd_sc_hd__o21ai_2)
-   0.0631    1.0438 ^ _455_/X (sky130_fd_sc_hd__a31o_2)
-   0.0772    1.1210 ^ _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.0503    1.1713 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    1.2536 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    1.4209 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.6276 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.8281 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    2.0592 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1885    2.2477 v _548_/X (sky130_fd_sc_hd__mux2_1)
-   0.2039    2.4516 v _549_/X (sky130_fd_sc_hd__a211o_2)
-   0.0709    2.5225 v _551_/X (sky130_fd_sc_hd__o21a_2)
-   0.1723    2.6949 v _555_/X (sky130_fd_sc_hd__o211a_2)
-   0.0963    2.7911 v output51/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0002    2.7914 v e_out[3] (out)
-             2.7914   data arrival time
+   0.1804    0.1804 v input31/X (sky130_fd_sc_hd__buf_1)
+   0.1573    0.3377 v fanout152/X (sky130_fd_sc_hd__buf_1)
+   0.2886    0.6263 v _429_/X (sky130_fd_sc_hd__mux4_2)
+   0.1027    0.7290 ^ _430_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.0848    0.8137 ^ _431_/X (sky130_fd_sc_hd__a221o_2)
+   0.0764    0.8901 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    1.0169 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.2516 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.4741 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.5539 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.7409 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    1.9771 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1785    2.1556 v _505_/X (sky130_fd_sc_hd__and3b_2)
+   0.1408    2.2964 v _506_/X (sky130_fd_sc_hd__a211o_2)
+   0.0730    2.3694 v _511_/X (sky130_fd_sc_hd__o21a_2)
+   0.1697    2.5391 v _512_/X (sky130_fd_sc_hd__o221a_2)
+   0.0952    2.6343 v output46/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0002    2.6345 v e_out[1] (out)
+             2.6345   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
@@ -904,34 +909,32 @@ Path Type: max
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
    0.0000    0.0000 v w_in[22] (in)
-   0.1803    0.1803 v input31/X (sky130_fd_sc_hd__buf_1)
-   0.1528    0.3331 v fanout149/X (sky130_fd_sc_hd__buf_1)
-   0.1467    0.4798 v load_slew150/X (sky130_fd_sc_hd__clkbuf_2)
-   0.2550    0.7348 v _448_/X (sky130_fd_sc_hd__mux4_2)
-   0.1705    0.9053 v _449_/X (sky130_fd_sc_hd__mux2_1)
-   0.0754    0.9807 ^ _454_/Y (sky130_fd_sc_hd__o21ai_2)
-   0.0631    1.0438 ^ _455_/X (sky130_fd_sc_hd__a31o_2)
-   0.0772    1.1210 ^ _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.0503    1.1713 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    1.2536 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    1.4209 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.6276 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.8281 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    2.0592 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1855    2.2447 v _567_/X (sky130_fd_sc_hd__mux2_1)
-   0.2084    2.4532 v _568_/X (sky130_fd_sc_hd__a211o_2)
-   0.0718    2.5250 v _570_/X (sky130_fd_sc_hd__o21a_2)
-   0.1584    2.6833 v _575_/X (sky130_fd_sc_hd__o221a_2)
-   0.0914    2.7747 v output100/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    2.7751 v w_out[0] (out)
-             2.7751   data arrival time
+   0.1804    0.1804 v input31/X (sky130_fd_sc_hd__buf_1)
+   0.1573    0.3377 v fanout152/X (sky130_fd_sc_hd__buf_1)
+   0.2886    0.6263 v _429_/X (sky130_fd_sc_hd__mux4_2)
+   0.1027    0.7290 ^ _430_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.0848    0.8137 ^ _431_/X (sky130_fd_sc_hd__a221o_2)
+   0.0764    0.8901 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    1.0169 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.2516 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.4741 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.5539 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.7409 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    1.9771 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1799    2.1570 v _535_/X (sky130_fd_sc_hd__and3b_2)
+   0.1378    2.2948 v _536_/X (sky130_fd_sc_hd__a211o_2)
+   0.0707    2.3655 v _541_/X (sky130_fd_sc_hd__o21a_2)
+   0.1614    2.5269 v _542_/X (sky130_fd_sc_hd__o221a_2)
+   0.0929    2.6199 v output100/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    2.6202 v w_out[0] (out)
+             2.6202   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC endW_cdrvN
 Startpoint: w_in[22] (input port)
-Endpoint: n_out[0] (output port)
+Endpoint: n_out[1] (output port)
 Path Group: unconstrained
 Path Type: max
 
@@ -939,27 +942,25 @@ Path Type: max
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
    0.0000    0.0000 v w_in[22] (in)
-   0.1803    0.1803 v input31/X (sky130_fd_sc_hd__buf_1)
-   0.1528    0.3331 v fanout149/X (sky130_fd_sc_hd__buf_1)
-   0.1467    0.4798 v load_slew150/X (sky130_fd_sc_hd__clkbuf_2)
-   0.2550    0.7348 v _448_/X (sky130_fd_sc_hd__mux4_2)
-   0.1705    0.9053 v _449_/X (sky130_fd_sc_hd__mux2_1)
-   0.0754    0.9807 ^ _454_/Y (sky130_fd_sc_hd__o21ai_2)
-   0.0631    1.0438 ^ _455_/X (sky130_fd_sc_hd__a31o_2)
-   0.0772    1.1210 ^ _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.0503    1.1713 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    1.2536 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    1.4209 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.6276 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.8281 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    2.0592 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1929    2.2521 v _608_/X (sky130_fd_sc_hd__mux2_1)
-   0.2022    2.4543 v _609_/X (sky130_fd_sc_hd__a211o_2)
-   0.0704    2.5247 v _611_/X (sky130_fd_sc_hd__o21a_2)
-   0.1492    2.6739 v _615_/X (sky130_fd_sc_hd__o211a_2)
-   0.0912    2.7651 v output62/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0004    2.7655 v n_out[0] (out)
-             2.7655   data arrival time
+   0.1804    0.1804 v input31/X (sky130_fd_sc_hd__buf_1)
+   0.1573    0.3377 v fanout152/X (sky130_fd_sc_hd__buf_1)
+   0.2886    0.6263 v _429_/X (sky130_fd_sc_hd__mux4_2)
+   0.1027    0.7290 ^ _430_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.0848    0.8137 ^ _431_/X (sky130_fd_sc_hd__a221o_2)
+   0.0764    0.8901 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    1.0169 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.2516 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.4741 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.5539 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.7409 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    1.9771 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1796    2.1567 v _585_/X (sky130_fd_sc_hd__and3b_2)
+   0.1358    2.2925 v _586_/X (sky130_fd_sc_hd__a211o_2)
+   0.0707    2.3631 v _591_/X (sky130_fd_sc_hd__o21a_2)
+   0.1632    2.5263 v _592_/X (sky130_fd_sc_hd__o221a_2)
+   0.0947    2.6211 v output72/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    2.6214 v n_out[1] (out)
+             2.6214   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
@@ -974,27 +975,25 @@ Path Type: max
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
    0.0000    0.0000 v w_in[22] (in)
-   0.1803    0.1803 v input31/X (sky130_fd_sc_hd__buf_1)
-   0.1528    0.3331 v fanout149/X (sky130_fd_sc_hd__buf_1)
-   0.1467    0.4798 v load_slew150/X (sky130_fd_sc_hd__clkbuf_2)
-   0.2550    0.7348 v _448_/X (sky130_fd_sc_hd__mux4_2)
-   0.1705    0.9053 v _449_/X (sky130_fd_sc_hd__mux2_1)
-   0.0754    0.9807 ^ _454_/Y (sky130_fd_sc_hd__o21ai_2)
-   0.0631    1.0438 ^ _455_/X (sky130_fd_sc_hd__a31o_2)
-   0.0772    1.1210 ^ _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.0503    1.1713 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    1.2536 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    1.4209 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.6276 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.8281 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    2.0592 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1657    2.2249 v _650_/X (sky130_fd_sc_hd__and3b_2)
-   0.1366    2.3614 v _652_/X (sky130_fd_sc_hd__a211o_2)
-   0.0720    2.4334 v _654_/X (sky130_fd_sc_hd__o21a_2)
-   0.1631    2.5966 v _655_/X (sky130_fd_sc_hd__o211a_2)
-   0.0952    2.6918 v output81/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0004    2.6922 v s_out[0] (out)
-             2.6922   data arrival time
+   0.1804    0.1804 v input31/X (sky130_fd_sc_hd__buf_1)
+   0.1573    0.3377 v fanout152/X (sky130_fd_sc_hd__buf_1)
+   0.2886    0.6263 v _429_/X (sky130_fd_sc_hd__mux4_2)
+   0.1027    0.7290 ^ _430_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.0848    0.8137 ^ _431_/X (sky130_fd_sc_hd__a221o_2)
+   0.0764    0.8901 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    1.0169 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.2516 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.4741 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.5539 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.7409 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    1.9771 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1834    2.1605 v _615_/X (sky130_fd_sc_hd__and3b_2)
+   0.1375    2.2981 v _616_/X (sky130_fd_sc_hd__a211o_2)
+   0.0702    2.3683 v _621_/X (sky130_fd_sc_hd__o21a_2)
+   0.1530    2.5213 v _622_/X (sky130_fd_sc_hd__o221a_2)
+   0.0931    2.6144 v output81/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0004    2.6148 v s_out[0] (out)
+             2.6148   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
@@ -1009,31 +1008,30 @@ Path Type: max
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
    0.0000    0.0000 v n_in[2] (in)
-   0.1789    0.1789 v input16/X (sky130_fd_sc_hd__buf_1)
-   0.1673    0.3462 v fanout205/X (sky130_fd_sc_hd__buf_1)
-   0.1597    0.5060 v wire206/X (sky130_fd_sc_hd__buf_2)
-   0.2636    0.7695 v _448_/X (sky130_fd_sc_hd__mux4_2)
-   0.1705    0.9401 v _449_/X (sky130_fd_sc_hd__mux2_1)
-   0.0754    1.0154 ^ _454_/Y (sky130_fd_sc_hd__o21ai_2)
-   0.0631    1.0785 ^ _455_/X (sky130_fd_sc_hd__a31o_2)
-   0.0772    1.1557 ^ _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.1314    1.2872 ^ _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0689    1.3560 ^ _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1200    1.4760 ^ _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.0978    1.5738 ^ _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.3414    1.9152 ^ fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2518    2.1671 ^ _440_/X (sky130_fd_sc_hd__and2b_2)
-   0.1300    2.2971 ^ _911_/X (sky130_fd_sc_hd__buf_2)
-   0.0983    2.3954 ^ output61/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    2.3957 ^ f_w (out)
-             2.3957   data arrival time
+   0.1736    0.1736 v input16/X (sky130_fd_sc_hd__buf_1)
+   0.1500    0.3236 v fanout210/X (sky130_fd_sc_hd__buf_1)
+   0.1510    0.4746 v wire211/X (sky130_fd_sc_hd__buf_2)
+   0.2874    0.7620 v _429_/X (sky130_fd_sc_hd__mux4_2)
+   0.1027    0.8647 ^ _430_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.0848    0.9494 ^ _431_/X (sky130_fd_sc_hd__a221o_2)
+   0.0764    1.0258 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    1.1526 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.3873 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.6098 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.6896 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.8766 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2594    2.1359 v _417_/X (sky130_fd_sc_hd__and2b_2)
+   0.1233    2.2593 v _881_/X (sky130_fd_sc_hd__buf_2)
+   0.0897    2.3490 v output61/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    2.3493 v f_w (out)
+             2.3493   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC endN_cdrvE
 Startpoint: n_in[2] (input port)
-Endpoint: e_out[3] (output port)
+Endpoint: e_out[1] (output port)
 Path Group: unconstrained
 Path Type: max
 
@@ -1041,27 +1039,26 @@ Path Type: max
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
    0.0000    0.0000 v n_in[2] (in)
-   0.1789    0.1789 v input16/X (sky130_fd_sc_hd__buf_1)
-   0.1673    0.3462 v fanout205/X (sky130_fd_sc_hd__buf_1)
-   0.1597    0.5060 v wire206/X (sky130_fd_sc_hd__buf_2)
-   0.2636    0.7695 v _448_/X (sky130_fd_sc_hd__mux4_2)
-   0.1705    0.9401 v _449_/X (sky130_fd_sc_hd__mux2_1)
-   0.0754    1.0154 ^ _454_/Y (sky130_fd_sc_hd__o21ai_2)
-   0.0631    1.0785 ^ _455_/X (sky130_fd_sc_hd__a31o_2)
-   0.0772    1.1557 ^ _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.0503    1.2060 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    1.2884 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    1.4556 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.6623 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.8629 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    2.0940 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1885    2.2824 v _548_/X (sky130_fd_sc_hd__mux2_1)
-   0.2039    2.4863 v _549_/X (sky130_fd_sc_hd__a211o_2)
-   0.0709    2.5573 v _551_/X (sky130_fd_sc_hd__o21a_2)
-   0.1723    2.7296 v _555_/X (sky130_fd_sc_hd__o211a_2)
-   0.0963    2.8259 v output51/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0002    2.8261 v e_out[3] (out)
-             2.8261   data arrival time
+   0.1736    0.1736 v input16/X (sky130_fd_sc_hd__buf_1)
+   0.1500    0.3236 v fanout210/X (sky130_fd_sc_hd__buf_1)
+   0.1510    0.4746 v wire211/X (sky130_fd_sc_hd__buf_2)
+   0.2874    0.7620 v _429_/X (sky130_fd_sc_hd__mux4_2)
+   0.1027    0.8647 ^ _430_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.0848    0.9494 ^ _431_/X (sky130_fd_sc_hd__a221o_2)
+   0.0764    1.0258 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    1.1526 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.3873 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.6098 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.6896 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.8766 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    2.1128 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1785    2.2913 v _505_/X (sky130_fd_sc_hd__and3b_2)
+   0.1408    2.4321 v _506_/X (sky130_fd_sc_hd__a211o_2)
+   0.0730    2.5051 v _511_/X (sky130_fd_sc_hd__o21a_2)
+   0.1697    2.6748 v _512_/X (sky130_fd_sc_hd__o221a_2)
+   0.0952    2.7700 v output46/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0002    2.7702 v e_out[1] (out)
+             2.7702   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
@@ -1076,34 +1073,33 @@ Path Type: max
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
    0.0000    0.0000 v n_in[2] (in)
-   0.1789    0.1789 v input16/X (sky130_fd_sc_hd__buf_1)
-   0.1673    0.3462 v fanout205/X (sky130_fd_sc_hd__buf_1)
-   0.1597    0.5060 v wire206/X (sky130_fd_sc_hd__buf_2)
-   0.2636    0.7695 v _448_/X (sky130_fd_sc_hd__mux4_2)
-   0.1705    0.9401 v _449_/X (sky130_fd_sc_hd__mux2_1)
-   0.0754    1.0154 ^ _454_/Y (sky130_fd_sc_hd__o21ai_2)
-   0.0631    1.0785 ^ _455_/X (sky130_fd_sc_hd__a31o_2)
-   0.0772    1.1557 ^ _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.0503    1.2060 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    1.2884 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    1.4556 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.6623 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.8629 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    2.0940 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1855    2.2795 v _567_/X (sky130_fd_sc_hd__mux2_1)
-   0.2084    2.4879 v _568_/X (sky130_fd_sc_hd__a211o_2)
-   0.0718    2.5597 v _570_/X (sky130_fd_sc_hd__o21a_2)
-   0.1584    2.7181 v _575_/X (sky130_fd_sc_hd__o221a_2)
-   0.0914    2.8095 v output100/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    2.8098 v w_out[0] (out)
-             2.8098   data arrival time
+   0.1736    0.1736 v input16/X (sky130_fd_sc_hd__buf_1)
+   0.1500    0.3236 v fanout210/X (sky130_fd_sc_hd__buf_1)
+   0.1510    0.4746 v wire211/X (sky130_fd_sc_hd__buf_2)
+   0.2874    0.7620 v _429_/X (sky130_fd_sc_hd__mux4_2)
+   0.1027    0.8647 ^ _430_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.0848    0.9494 ^ _431_/X (sky130_fd_sc_hd__a221o_2)
+   0.0764    1.0258 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    1.1526 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.3873 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.6098 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.6896 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.8766 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    2.1128 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1799    2.2927 v _535_/X (sky130_fd_sc_hd__and3b_2)
+   0.1378    2.4305 v _536_/X (sky130_fd_sc_hd__a211o_2)
+   0.0707    2.5012 v _541_/X (sky130_fd_sc_hd__o21a_2)
+   0.1614    2.6626 v _542_/X (sky130_fd_sc_hd__o221a_2)
+   0.0929    2.7556 v output100/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    2.7559 v w_out[0] (out)
+             2.7559   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC endN_cdrvN
 Startpoint: n_in[2] (input port)
-Endpoint: n_out[0] (output port)
+Endpoint: n_out[1] (output port)
 Path Group: unconstrained
 Path Type: max
 
@@ -1111,27 +1107,26 @@ Path Type: max
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
    0.0000    0.0000 v n_in[2] (in)
-   0.1789    0.1789 v input16/X (sky130_fd_sc_hd__buf_1)
-   0.1673    0.3462 v fanout205/X (sky130_fd_sc_hd__buf_1)
-   0.1597    0.5060 v wire206/X (sky130_fd_sc_hd__buf_2)
-   0.2636    0.7695 v _448_/X (sky130_fd_sc_hd__mux4_2)
-   0.1705    0.9401 v _449_/X (sky130_fd_sc_hd__mux2_1)
-   0.0754    1.0154 ^ _454_/Y (sky130_fd_sc_hd__o21ai_2)
-   0.0631    1.0785 ^ _455_/X (sky130_fd_sc_hd__a31o_2)
-   0.0772    1.1557 ^ _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.0503    1.2060 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    1.2884 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    1.4556 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.6623 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.8629 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    2.0940 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1929    2.2868 v _608_/X (sky130_fd_sc_hd__mux2_1)
-   0.2022    2.4891 v _609_/X (sky130_fd_sc_hd__a211o_2)
-   0.0704    2.5595 v _611_/X (sky130_fd_sc_hd__o21a_2)
-   0.1492    2.7087 v _615_/X (sky130_fd_sc_hd__o211a_2)
-   0.0912    2.7998 v output62/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0004    2.8002 v n_out[0] (out)
-             2.8002   data arrival time
+   0.1736    0.1736 v input16/X (sky130_fd_sc_hd__buf_1)
+   0.1500    0.3236 v fanout210/X (sky130_fd_sc_hd__buf_1)
+   0.1510    0.4746 v wire211/X (sky130_fd_sc_hd__buf_2)
+   0.2874    0.7620 v _429_/X (sky130_fd_sc_hd__mux4_2)
+   0.1027    0.8647 ^ _430_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.0848    0.9494 ^ _431_/X (sky130_fd_sc_hd__a221o_2)
+   0.0764    1.0258 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    1.1526 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.3873 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.6098 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.6896 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.8766 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    2.1128 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1796    2.2924 v _585_/X (sky130_fd_sc_hd__and3b_2)
+   0.1358    2.4282 v _586_/X (sky130_fd_sc_hd__a211o_2)
+   0.0707    2.4989 v _591_/X (sky130_fd_sc_hd__o21a_2)
+   0.1632    2.6620 v _592_/X (sky130_fd_sc_hd__o221a_2)
+   0.0947    2.7568 v output72/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    2.7571 v n_out[1] (out)
+             2.7571   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
@@ -1146,33 +1141,32 @@ Path Type: max
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
    0.0000    0.0000 v n_in[2] (in)
-   0.1789    0.1789 v input16/X (sky130_fd_sc_hd__buf_1)
-   0.1673    0.3462 v fanout205/X (sky130_fd_sc_hd__buf_1)
-   0.1597    0.5060 v wire206/X (sky130_fd_sc_hd__buf_2)
-   0.2636    0.7695 v _448_/X (sky130_fd_sc_hd__mux4_2)
-   0.1705    0.9401 v _449_/X (sky130_fd_sc_hd__mux2_1)
-   0.0754    1.0154 ^ _454_/Y (sky130_fd_sc_hd__o21ai_2)
-   0.0631    1.0785 ^ _455_/X (sky130_fd_sc_hd__a31o_2)
-   0.0772    1.1557 ^ _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.0503    1.2060 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    1.2884 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    1.4556 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.6623 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.8629 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    2.0940 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1657    2.2596 v _650_/X (sky130_fd_sc_hd__and3b_2)
-   0.1366    2.3962 v _652_/X (sky130_fd_sc_hd__a211o_2)
-   0.0720    2.4682 v _654_/X (sky130_fd_sc_hd__o21a_2)
-   0.1631    2.6313 v _655_/X (sky130_fd_sc_hd__o211a_2)
-   0.0952    2.7266 v output81/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0004    2.7269 v s_out[0] (out)
-             2.7269   data arrival time
+   0.1736    0.1736 v input16/X (sky130_fd_sc_hd__buf_1)
+   0.1500    0.3236 v fanout210/X (sky130_fd_sc_hd__buf_1)
+   0.1510    0.4746 v wire211/X (sky130_fd_sc_hd__buf_2)
+   0.2874    0.7620 v _429_/X (sky130_fd_sc_hd__mux4_2)
+   0.1027    0.8647 ^ _430_/Y (sky130_fd_sc_hd__a21oi_2)
+   0.0848    0.9494 ^ _431_/X (sky130_fd_sc_hd__a221o_2)
+   0.0764    1.0258 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    1.1526 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.3873 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.6098 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.6896 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.8766 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    2.1128 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1834    2.2962 v _615_/X (sky130_fd_sc_hd__and3b_2)
+   0.1375    2.4338 v _616_/X (sky130_fd_sc_hd__a211o_2)
+   0.0702    2.5040 v _621_/X (sky130_fd_sc_hd__o21a_2)
+   0.1530    2.6570 v _622_/X (sky130_fd_sc_hd__o221a_2)
+   0.0931    2.7501 v output81/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0004    2.7505 v s_out[0] (out)
+             2.7505   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC endS_f
-Startpoint: s_in[2] (input port)
+Startpoint: s_in[6] (input port)
 Endpoint: f_w (output port)
 Path Group: unconstrained
 Path Type: max
@@ -1180,66 +1174,64 @@ Path Type: max
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
-   0.0000    0.0000 v s_in[2] (in)
-   0.1522    0.1522 v input28/X (sky130_fd_sc_hd__buf_1)
-   0.0809    0.2331 v fanout191/X (sky130_fd_sc_hd__buf_1)
-   0.1282    0.3612 v load_slew193/X (sky130_fd_sc_hd__clkbuf_2)
-   0.2718    0.6331 v _447_/X (sky130_fd_sc_hd__mux4_2)
-   0.1657    0.7988 v _449_/X (sky130_fd_sc_hd__mux2_1)
-   0.0754    0.8741 ^ _454_/Y (sky130_fd_sc_hd__o21ai_2)
-   0.0631    0.9372 ^ _455_/X (sky130_fd_sc_hd__a31o_2)
-   0.0772    1.0144 ^ _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.1314    1.1459 ^ _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0689    1.2147 ^ _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1200    1.3347 ^ _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.0978    1.4325 ^ _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.3414    1.7740 ^ fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2518    2.0258 ^ _440_/X (sky130_fd_sc_hd__and2b_2)
-   0.1300    2.1558 ^ _911_/X (sky130_fd_sc_hd__buf_2)
-   0.0983    2.2541 ^ output61/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    2.2544 ^ f_w (out)
-             2.2544   data arrival time
+   0.0000    0.0000 v s_in[6] (in)
+   0.1761    0.1761 v input29/X (sky130_fd_sc_hd__buf_1)
+   0.1155    0.2915 v fanout192/X (sky130_fd_sc_hd__buf_1)
+   0.1149    0.4065 v load_slew194/X (sky130_fd_sc_hd__clkbuf_2)
+   0.2733    0.6798 v _425_/X (sky130_fd_sc_hd__mux4_2)
+   0.0997    0.7795 ^ _426_/Y (sky130_fd_sc_hd__a21boi_2)
+   0.0868    0.8663 ^ _431_/X (sky130_fd_sc_hd__a221o_2)
+   0.0764    0.9426 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    1.0694 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.3042 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.5266 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.6064 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.7934 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2594    2.0528 v _417_/X (sky130_fd_sc_hd__and2b_2)
+   0.1233    2.1761 v _881_/X (sky130_fd_sc_hd__buf_2)
+   0.0897    2.2658 v output61/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    2.2661 v f_w (out)
+             2.2661   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC endS_cdrvE
-Startpoint: s_in[2] (input port)
-Endpoint: e_out[3] (output port)
+Startpoint: s_in[6] (input port)
+Endpoint: e_out[1] (output port)
 Path Group: unconstrained
 Path Type: max
 
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
-   0.0000    0.0000 v s_in[2] (in)
-   0.1522    0.1522 v input28/X (sky130_fd_sc_hd__buf_1)
-   0.0809    0.2331 v fanout191/X (sky130_fd_sc_hd__buf_1)
-   0.1282    0.3612 v load_slew193/X (sky130_fd_sc_hd__clkbuf_2)
-   0.2718    0.6331 v _447_/X (sky130_fd_sc_hd__mux4_2)
-   0.1657    0.7988 v _449_/X (sky130_fd_sc_hd__mux2_1)
-   0.0754    0.8741 ^ _454_/Y (sky130_fd_sc_hd__o21ai_2)
-   0.0631    0.9372 ^ _455_/X (sky130_fd_sc_hd__a31o_2)
-   0.0772    1.0144 ^ _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.0503    1.0647 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    1.1471 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    1.3143 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.5210 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.7216 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    1.9527 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1885    2.1411 v _548_/X (sky130_fd_sc_hd__mux2_1)
-   0.2039    2.3450 v _549_/X (sky130_fd_sc_hd__a211o_2)
-   0.0709    2.4160 v _551_/X (sky130_fd_sc_hd__o21a_2)
-   0.1723    2.5883 v _555_/X (sky130_fd_sc_hd__o211a_2)
-   0.0963    2.6846 v output51/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0002    2.6848 v e_out[3] (out)
-             2.6848   data arrival time
+   0.0000    0.0000 v s_in[6] (in)
+   0.1761    0.1761 v input29/X (sky130_fd_sc_hd__buf_1)
+   0.1155    0.2915 v fanout192/X (sky130_fd_sc_hd__buf_1)
+   0.1149    0.4065 v load_slew194/X (sky130_fd_sc_hd__clkbuf_2)
+   0.2733    0.6798 v _425_/X (sky130_fd_sc_hd__mux4_2)
+   0.0997    0.7795 ^ _426_/Y (sky130_fd_sc_hd__a21boi_2)
+   0.0868    0.8663 ^ _431_/X (sky130_fd_sc_hd__a221o_2)
+   0.0764    0.9426 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    1.0694 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.3042 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.5266 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.6064 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.7934 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    2.0296 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1785    2.2081 v _505_/X (sky130_fd_sc_hd__and3b_2)
+   0.1408    2.3489 v _506_/X (sky130_fd_sc_hd__a211o_2)
+   0.0730    2.4219 v _511_/X (sky130_fd_sc_hd__o21a_2)
+   0.1697    2.5916 v _512_/X (sky130_fd_sc_hd__o221a_2)
+   0.0952    2.6868 v output46/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0002    2.6871 v e_out[1] (out)
+             2.6871   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC endS_cdrvW
-Startpoint: s_in[2] (input port)
+Startpoint: s_in[6] (input port)
 Endpoint: w_out[0] (output port)
 Path Group: unconstrained
 Path Type: max
@@ -1247,69 +1239,67 @@ Path Type: max
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
-   0.0000    0.0000 v s_in[2] (in)
-   0.1522    0.1522 v input28/X (sky130_fd_sc_hd__buf_1)
-   0.0809    0.2331 v fanout191/X (sky130_fd_sc_hd__buf_1)
-   0.1282    0.3612 v load_slew193/X (sky130_fd_sc_hd__clkbuf_2)
-   0.2718    0.6331 v _447_/X (sky130_fd_sc_hd__mux4_2)
-   0.1657    0.7988 v _449_/X (sky130_fd_sc_hd__mux2_1)
-   0.0754    0.8741 ^ _454_/Y (sky130_fd_sc_hd__o21ai_2)
-   0.0631    0.9372 ^ _455_/X (sky130_fd_sc_hd__a31o_2)
-   0.0772    1.0144 ^ _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.0503    1.0647 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    1.1471 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    1.3143 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.5210 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.7216 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    1.9527 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1855    2.1382 v _567_/X (sky130_fd_sc_hd__mux2_1)
-   0.2084    2.3466 v _568_/X (sky130_fd_sc_hd__a211o_2)
-   0.0718    2.4184 v _570_/X (sky130_fd_sc_hd__o21a_2)
-   0.1584    2.5768 v _575_/X (sky130_fd_sc_hd__o221a_2)
-   0.0914    2.6682 v output100/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    2.6685 v w_out[0] (out)
-             2.6685   data arrival time
+   0.0000    0.0000 v s_in[6] (in)
+   0.1761    0.1761 v input29/X (sky130_fd_sc_hd__buf_1)
+   0.1155    0.2915 v fanout192/X (sky130_fd_sc_hd__buf_1)
+   0.1149    0.4065 v load_slew194/X (sky130_fd_sc_hd__clkbuf_2)
+   0.2733    0.6798 v _425_/X (sky130_fd_sc_hd__mux4_2)
+   0.0997    0.7795 ^ _426_/Y (sky130_fd_sc_hd__a21boi_2)
+   0.0868    0.8663 ^ _431_/X (sky130_fd_sc_hd__a221o_2)
+   0.0764    0.9426 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    1.0694 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.3042 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.5266 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.6064 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.7934 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    2.0296 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1799    2.2095 v _535_/X (sky130_fd_sc_hd__and3b_2)
+   0.1378    2.3474 v _536_/X (sky130_fd_sc_hd__a211o_2)
+   0.0707    2.4181 v _541_/X (sky130_fd_sc_hd__o21a_2)
+   0.1614    2.5795 v _542_/X (sky130_fd_sc_hd__o221a_2)
+   0.0929    2.6724 v output100/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    2.6727 v w_out[0] (out)
+             2.6727   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC endS_cdrvN
-Startpoint: s_in[2] (input port)
-Endpoint: n_out[0] (output port)
+Startpoint: s_in[6] (input port)
+Endpoint: n_out[1] (output port)
 Path Group: unconstrained
 Path Type: max
 
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
-   0.0000    0.0000 v s_in[2] (in)
-   0.1522    0.1522 v input28/X (sky130_fd_sc_hd__buf_1)
-   0.0809    0.2331 v fanout191/X (sky130_fd_sc_hd__buf_1)
-   0.1282    0.3612 v load_slew193/X (sky130_fd_sc_hd__clkbuf_2)
-   0.2718    0.6331 v _447_/X (sky130_fd_sc_hd__mux4_2)
-   0.1657    0.7988 v _449_/X (sky130_fd_sc_hd__mux2_1)
-   0.0754    0.8741 ^ _454_/Y (sky130_fd_sc_hd__o21ai_2)
-   0.0631    0.9372 ^ _455_/X (sky130_fd_sc_hd__a31o_2)
-   0.0772    1.0144 ^ _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.0503    1.0647 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    1.1471 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    1.3143 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.5210 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.7216 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    1.9527 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1929    2.1455 v _608_/X (sky130_fd_sc_hd__mux2_1)
-   0.2022    2.3478 v _609_/X (sky130_fd_sc_hd__a211o_2)
-   0.0704    2.4182 v _611_/X (sky130_fd_sc_hd__o21a_2)
-   0.1492    2.5674 v _615_/X (sky130_fd_sc_hd__o211a_2)
-   0.0912    2.6586 v output62/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0004    2.6589 v n_out[0] (out)
-             2.6589   data arrival time
+   0.0000    0.0000 v s_in[6] (in)
+   0.1761    0.1761 v input29/X (sky130_fd_sc_hd__buf_1)
+   0.1155    0.2915 v fanout192/X (sky130_fd_sc_hd__buf_1)
+   0.1149    0.4065 v load_slew194/X (sky130_fd_sc_hd__clkbuf_2)
+   0.2733    0.6798 v _425_/X (sky130_fd_sc_hd__mux4_2)
+   0.0997    0.7795 ^ _426_/Y (sky130_fd_sc_hd__a21boi_2)
+   0.0868    0.8663 ^ _431_/X (sky130_fd_sc_hd__a221o_2)
+   0.0764    0.9426 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    1.0694 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.3042 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.5266 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.6064 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.7934 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    2.0296 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1796    2.2092 v _585_/X (sky130_fd_sc_hd__and3b_2)
+   0.1358    2.3450 v _586_/X (sky130_fd_sc_hd__a211o_2)
+   0.0707    2.4157 v _591_/X (sky130_fd_sc_hd__o21a_2)
+   0.1632    2.5788 v _592_/X (sky130_fd_sc_hd__o221a_2)
+   0.0947    2.6736 v output72/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    2.6739 v n_out[1] (out)
+             2.6739   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC endS_cdrvS
-Startpoint: s_in[2] (input port)
+Startpoint: s_in[6] (input port)
 Endpoint: s_out[0] (output port)
 Path Group: unconstrained
 Path Type: max
@@ -1317,34 +1307,33 @@ Path Type: max
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000 v input external delay
-   0.0000    0.0000 v s_in[2] (in)
-   0.1522    0.1522 v input28/X (sky130_fd_sc_hd__buf_1)
-   0.0809    0.2331 v fanout191/X (sky130_fd_sc_hd__buf_1)
-   0.1282    0.3612 v load_slew193/X (sky130_fd_sc_hd__clkbuf_2)
-   0.2718    0.6331 v _447_/X (sky130_fd_sc_hd__mux4_2)
-   0.1657    0.7988 v _449_/X (sky130_fd_sc_hd__mux2_1)
-   0.0754    0.8741 ^ _454_/Y (sky130_fd_sc_hd__o21ai_2)
-   0.0631    0.9372 ^ _455_/X (sky130_fd_sc_hd__a31o_2)
-   0.0772    1.0144 ^ _456_/X (sky130_fd_sc_hd__o31a_2)
-   0.0503    1.0647 v _457_/X (sky130_fd_sc_hd__xor2_2)
-   0.0824    1.1471 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1673    1.3143 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.2067    1.5210 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.2005    1.7216 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2311    1.9527 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1657    2.1183 v _650_/X (sky130_fd_sc_hd__and3b_2)
-   0.1366    2.2549 v _652_/X (sky130_fd_sc_hd__a211o_2)
-   0.0720    2.3269 v _654_/X (sky130_fd_sc_hd__o21a_2)
-   0.1631    2.4900 v _655_/X (sky130_fd_sc_hd__o211a_2)
-   0.0952    2.5853 v output81/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0004    2.5856 v s_out[0] (out)
-             2.5856   data arrival time
+   0.0000    0.0000 v s_in[6] (in)
+   0.1761    0.1761 v input29/X (sky130_fd_sc_hd__buf_1)
+   0.1155    0.2915 v fanout192/X (sky130_fd_sc_hd__buf_1)
+   0.1149    0.4065 v load_slew194/X (sky130_fd_sc_hd__clkbuf_2)
+   0.2733    0.6798 v _425_/X (sky130_fd_sc_hd__mux4_2)
+   0.0997    0.7795 ^ _426_/Y (sky130_fd_sc_hd__a21boi_2)
+   0.0868    0.8663 ^ _431_/X (sky130_fd_sc_hd__a221o_2)
+   0.0764    0.9426 ^ _432_/X (sky130_fd_sc_hd__o31a_2)
+   0.1268    1.0694 ^ _433_/X (sky130_fd_sc_hd__xor2_2)
+   0.2347    1.3042 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.2225    1.5266 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0798    1.6064 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.7934 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    2.0296 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1834    2.2130 v _615_/X (sky130_fd_sc_hd__and3b_2)
+   0.1375    2.3506 v _616_/X (sky130_fd_sc_hd__a211o_2)
+   0.0702    2.4208 v _621_/X (sky130_fd_sc_hd__o21a_2)
+   0.1530    2.5738 v _622_/X (sky130_fd_sc_hd__o221a_2)
+   0.0931    2.6669 v output81/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0004    2.6673 v s_out[0] (out)
+             2.6673   data arrival time
 -------------------------------------------------------------
 (Path is unconstrained)
 
 
 ARC clk_f
-Startpoint: _787_ (falling edge-triggered flip-flop clocked by gclk')
+Startpoint: _757_ (falling edge-triggered flip-flop clocked by gclk')
 Endpoint: f_w (output port clocked by gclk)
 Path Group: gclk
 Path Type: max
@@ -1352,17 +1341,18 @@ Path Type: max
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000   clock gclk' (fall edge)
-   0.3828    0.3828   clock network delay (propagated)
-   0.0000    0.3828 v _787_/CLK_N (sky130_fd_sc_hd__dfbbn_2)
-   0.3446    0.7274 ^ _787_/Q (sky130_fd_sc_hd__dfbbn_2)
-   0.0663    0.7937 ^ _517_/Y (sky130_fd_sc_hd__nand2b_2)
-   0.0766    0.8703 ^ _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.3410    1.2113 ^ fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2518    1.4631 ^ _440_/X (sky130_fd_sc_hd__and2b_2)
-   0.1300    1.5931 ^ _911_/X (sky130_fd_sc_hd__buf_2)
-   0.0983    1.6914 ^ output61/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    1.6917 ^ f_w (out)
-             1.6917   data arrival time
+   0.3857    0.3857   clock network delay (propagated)
+   0.0000    0.3857 v _757_/CLK_N (sky130_fd_sc_hd__dfbbn_2)
+   0.3430    0.7287 ^ _757_/Q (sky130_fd_sc_hd__dfbbn_2)
+   0.0647    0.7934 ^ _653_/Y (sky130_fd_sc_hd__nand2b_2)
+   0.0861    0.8795 ^ _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0556    0.9351 ^ u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.3343    1.2694 ^ fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2406    1.5100 ^ _417_/X (sky130_fd_sc_hd__and2b_2)
+   0.1250    1.6350 ^ _881_/X (sky130_fd_sc_hd__buf_2)
+   0.0972    1.7322 ^ output61/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    1.7324 ^ f_w (out)
+             1.7324   data arrival time
 
  100.0000  100.0000   clock gclk (rise edge)
    0.0000  100.0000   clock network delay (propagated)
@@ -1371,34 +1361,35 @@ Path Type: max
            100.0000   data required time
 -------------------------------------------------------------
            100.0000   data required time
-            -1.6917   data arrival time
+            -1.7324   data arrival time
 -------------------------------------------------------------
-            98.3083   slack (MET)
+            98.2676   slack (MET)
 
 
 ARC clk_drvE
-Startpoint: _787_ (falling edge-triggered flip-flop clocked by gclk')
-Endpoint: e_out[3] (output port clocked by gclk)
+Startpoint: _757_ (falling edge-triggered flip-flop clocked by gclk')
+Endpoint: e_out[1] (output port clocked by gclk)
 Path Group: gclk
 Path Type: max
 
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000   clock gclk' (fall edge)
-   0.3828    0.3828   clock network delay (propagated)
-   0.0000    0.3828 v _787_/CLK_N (sky130_fd_sc_hd__dfbbn_2)
-   0.3757    0.7585 v _787_/Q (sky130_fd_sc_hd__dfbbn_2)
-   0.0997    0.8582 v _517_/Y (sky130_fd_sc_hd__nand2b_2)
-   0.0837    0.9419 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.1909    1.1328 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2312    1.3640 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1885    1.5525 v _548_/X (sky130_fd_sc_hd__mux2_1)
-   0.2039    1.7563 v _549_/X (sky130_fd_sc_hd__a211o_2)
-   0.0709    1.8273 v _551_/X (sky130_fd_sc_hd__o21a_2)
-   0.1723    1.9996 v _555_/X (sky130_fd_sc_hd__o211a_2)
-   0.0963    2.0959 v output51/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0002    2.0961 v e_out[3] (out)
-             2.0961   data arrival time
+   0.3857    0.3857   clock network delay (propagated)
+   0.0000    0.3857 v _757_/CLK_N (sky130_fd_sc_hd__dfbbn_2)
+   0.3745    0.7602 v _757_/Q (sky130_fd_sc_hd__dfbbn_2)
+   0.0983    0.8585 v _653_/Y (sky130_fd_sc_hd__nand2b_2)
+   0.0884    0.9468 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0692    1.0161 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.2031 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    1.4393 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1785    1.6178 v _505_/X (sky130_fd_sc_hd__and3b_2)
+   0.1408    1.7586 v _506_/X (sky130_fd_sc_hd__a211o_2)
+   0.0730    1.8316 v _511_/X (sky130_fd_sc_hd__o21a_2)
+   0.1697    2.0013 v _512_/X (sky130_fd_sc_hd__o221a_2)
+   0.0952    2.0965 v output46/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0002    2.0967 v e_out[1] (out)
+             2.0967   data arrival time
 
  100.0000  100.0000   clock gclk (rise edge)
    0.0000  100.0000   clock network delay (propagated)
@@ -1407,13 +1398,13 @@ Path Type: max
            100.0000   data required time
 -------------------------------------------------------------
            100.0000   data required time
-            -2.0961   data arrival time
+            -2.0967   data arrival time
 -------------------------------------------------------------
-            97.9039   slack (MET)
+            97.9033   slack (MET)
 
 
 ARC clk_drvW
-Startpoint: _787_ (falling edge-triggered flip-flop clocked by gclk')
+Startpoint: _757_ (falling edge-triggered flip-flop clocked by gclk')
 Endpoint: w_out[0] (output port clocked by gclk)
 Path Group: gclk
 Path Type: max
@@ -1421,20 +1412,21 @@ Path Type: max
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000   clock gclk' (fall edge)
-   0.3828    0.3828   clock network delay (propagated)
-   0.0000    0.3828 v _787_/CLK_N (sky130_fd_sc_hd__dfbbn_2)
-   0.3757    0.7585 v _787_/Q (sky130_fd_sc_hd__dfbbn_2)
-   0.0997    0.8582 v _517_/Y (sky130_fd_sc_hd__nand2b_2)
-   0.0837    0.9419 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.1909    1.1328 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2312    1.3640 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1855    1.5495 v _567_/X (sky130_fd_sc_hd__mux2_1)
-   0.2084    1.7579 v _568_/X (sky130_fd_sc_hd__a211o_2)
-   0.0718    1.8297 v _570_/X (sky130_fd_sc_hd__o21a_2)
-   0.1584    1.9881 v _575_/X (sky130_fd_sc_hd__o221a_2)
-   0.0914    2.0795 v output100/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0003    2.0798 v w_out[0] (out)
-             2.0798   data arrival time
+   0.3857    0.3857   clock network delay (propagated)
+   0.0000    0.3857 v _757_/CLK_N (sky130_fd_sc_hd__dfbbn_2)
+   0.3745    0.7602 v _757_/Q (sky130_fd_sc_hd__dfbbn_2)
+   0.0983    0.8585 v _653_/Y (sky130_fd_sc_hd__nand2b_2)
+   0.0884    0.9468 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0692    1.0161 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.2031 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    1.4393 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1799    1.6192 v _535_/X (sky130_fd_sc_hd__and3b_2)
+   0.1378    1.7570 v _536_/X (sky130_fd_sc_hd__a211o_2)
+   0.0707    1.8277 v _541_/X (sky130_fd_sc_hd__o21a_2)
+   0.1614    1.9891 v _542_/X (sky130_fd_sc_hd__o221a_2)
+   0.0929    2.0821 v output100/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    2.0823 v w_out[0] (out)
+             2.0823   data arrival time
 
  100.0000  100.0000   clock gclk (rise edge)
    0.0000  100.0000   clock network delay (propagated)
@@ -1443,34 +1435,35 @@ Path Type: max
            100.0000   data required time
 -------------------------------------------------------------
            100.0000   data required time
-            -2.0798   data arrival time
+            -2.0823   data arrival time
 -------------------------------------------------------------
-            97.9202   slack (MET)
+            97.9177   slack (MET)
 
 
 ARC clk_drvN
-Startpoint: _787_ (falling edge-triggered flip-flop clocked by gclk')
-Endpoint: n_out[0] (output port clocked by gclk)
+Startpoint: _757_ (falling edge-triggered flip-flop clocked by gclk')
+Endpoint: n_out[1] (output port clocked by gclk)
 Path Group: gclk
 Path Type: max
 
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000   clock gclk' (fall edge)
-   0.3828    0.3828   clock network delay (propagated)
-   0.0000    0.3828 v _787_/CLK_N (sky130_fd_sc_hd__dfbbn_2)
-   0.3757    0.7585 v _787_/Q (sky130_fd_sc_hd__dfbbn_2)
-   0.0997    0.8582 v _517_/Y (sky130_fd_sc_hd__nand2b_2)
-   0.0837    0.9419 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.1909    1.1328 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2312    1.3640 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1929    1.5569 v _608_/X (sky130_fd_sc_hd__mux2_1)
-   0.2022    1.7591 v _609_/X (sky130_fd_sc_hd__a211o_2)
-   0.0704    1.8295 v _611_/X (sky130_fd_sc_hd__o21a_2)
-   0.1492    1.9787 v _615_/X (sky130_fd_sc_hd__o211a_2)
-   0.0912    2.0699 v output62/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0004    2.0702 v n_out[0] (out)
-             2.0702   data arrival time
+   0.3857    0.3857   clock network delay (propagated)
+   0.0000    0.3857 v _757_/CLK_N (sky130_fd_sc_hd__dfbbn_2)
+   0.3745    0.7602 v _757_/Q (sky130_fd_sc_hd__dfbbn_2)
+   0.0983    0.8585 v _653_/Y (sky130_fd_sc_hd__nand2b_2)
+   0.0884    0.9468 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0692    1.0161 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.2031 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    1.4393 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1796    1.6189 v _585_/X (sky130_fd_sc_hd__and3b_2)
+   0.1358    1.7547 v _586_/X (sky130_fd_sc_hd__a211o_2)
+   0.0707    1.8253 v _591_/X (sky130_fd_sc_hd__o21a_2)
+   0.1632    1.9885 v _592_/X (sky130_fd_sc_hd__o221a_2)
+   0.0947    2.0832 v output72/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0003    2.0836 v n_out[1] (out)
+             2.0836   data arrival time
 
  100.0000  100.0000   clock gclk (rise edge)
    0.0000  100.0000   clock network delay (propagated)
@@ -1479,13 +1472,13 @@ Path Type: max
            100.0000   data required time
 -------------------------------------------------------------
            100.0000   data required time
-            -2.0702   data arrival time
+            -2.0836   data arrival time
 -------------------------------------------------------------
-            97.9298   slack (MET)
+            97.9164   slack (MET)
 
 
 ARC clk_drvS
-Startpoint: _787_ (falling edge-triggered flip-flop clocked by gclk')
+Startpoint: _757_ (falling edge-triggered flip-flop clocked by gclk')
 Endpoint: s_out[0] (output port clocked by gclk)
 Path Group: gclk
 Path Type: max
@@ -1493,20 +1486,21 @@ Path Type: max
     Delay      Time   Description
 -------------------------------------------------------------
    0.0000    0.0000   clock gclk' (fall edge)
-   0.3828    0.3828   clock network delay (propagated)
-   0.0000    0.3828 v _787_/CLK_N (sky130_fd_sc_hd__dfbbn_2)
-   0.3757    0.7585 v _787_/Q (sky130_fd_sc_hd__dfbbn_2)
-   0.0997    0.8582 v _517_/Y (sky130_fd_sc_hd__nand2b_2)
-   0.0837    0.9419 v _519_/X (sky130_fd_sc_hd__o311a_2)
-   0.1909    1.1328 v fanout124/X (sky130_fd_sc_hd__buf_1)
-   0.2312    1.3640 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
-   0.1657    1.5296 v _650_/X (sky130_fd_sc_hd__and3b_2)
-   0.1366    1.6662 v _652_/X (sky130_fd_sc_hd__a211o_2)
-   0.0720    1.7382 v _654_/X (sky130_fd_sc_hd__o21a_2)
-   0.1631    1.9014 v _655_/X (sky130_fd_sc_hd__o211a_2)
-   0.0952    1.9966 v output81/X (sky130_fd_sc_hd__clkbuf_2)
-   0.0004    1.9969 v s_out[0] (out)
-             1.9969   data arrival time
+   0.3857    0.3857   clock network delay (propagated)
+   0.0000    0.3857 v _757_/CLK_N (sky130_fd_sc_hd__dfbbn_2)
+   0.3745    0.7602 v _757_/Q (sky130_fd_sc_hd__dfbbn_2)
+   0.0983    0.8585 v _653_/Y (sky130_fd_sc_hd__nand2b_2)
+   0.0884    0.9468 v _655_/X (sky130_fd_sc_hd__o311a_2)
+   0.0692    1.0161 v u_frbuf/X (sky130_fd_sc_hd__buf_8)
+   0.1870    1.2031 v fanout124/X (sky130_fd_sc_hd__buf_1)
+   0.2362    1.4393 v fanout123/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1834    1.6227 v _615_/X (sky130_fd_sc_hd__and3b_2)
+   0.1375    1.7602 v _616_/X (sky130_fd_sc_hd__a211o_2)
+   0.0702    1.8305 v _621_/X (sky130_fd_sc_hd__o21a_2)
+   0.1530    1.9835 v _622_/X (sky130_fd_sc_hd__o221a_2)
+   0.0931    2.0766 v output81/X (sky130_fd_sc_hd__clkbuf_2)
+   0.0004    2.0770 v s_out[0] (out)
+             2.0770   data arrival time
 
  100.0000  100.0000   clock gclk (rise edge)
    0.0000  100.0000   clock network delay (propagated)
@@ -1515,14 +1509,14 @@ Path Type: max
            100.0000   data required time
 -------------------------------------------------------------
            100.0000   data required time
-            -1.9969   data arrival time
+            -2.0770   data arrival time
 -------------------------------------------------------------
-            98.0031   slack (MET)
+            97.9230   slack (MET)
 
 
 ARC nb_setup
 Startpoint: nb[0] (input port clocked by gclk)
-Endpoint: _787_ (falling edge-triggered flip-flop clocked by gclk')
+Endpoint: _757_ (falling edge-triggered flip-flop clocked by gclk')
 Path Group: gclk
 Path Type: max
 
@@ -1530,37 +1524,37 @@ Path Type: max
 -------------------------------------------------------------
    0.0000    0.0000   clock gclk (rise edge)
    0.0000    0.0000   clock network delay (propagated)
-   0.0000    0.0000 ^ input external delay
-   0.0000    0.0000 ^ nb[0] (in)
-   0.2285    0.2285 ^ input18/X (sky130_fd_sc_hd__buf_1)
-   0.1996    0.4281 ^ _467_/X (sky130_fd_sc_hd__mux4_2)
-   0.0150    0.4432 v _468_/Y (sky130_fd_sc_hd__inv_2)
-   0.1352    0.5783 v _471_/X (sky130_fd_sc_hd__o211a_2)
-   0.2306    0.8089 v _478_/X (sky130_fd_sc_hd__o31a_2)
-   0.2273    1.0362 ^ _479_/Y (sky130_fd_sc_hd__xnor2_4)
-   0.0427    1.0789 v _508_/Y (sky130_fd_sc_hd__nand3_2)
-   0.1558    1.2347 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1701    1.4047 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.1449    1.5496 v _516_/X (sky130_fd_sc_hd__mux2_1)
-   0.0001    1.5496 v _787_/D (sky130_fd_sc_hd__dfbbn_2)
-             1.5496   data arrival time
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v nb[0] (in)
+   0.2047    0.2047 v input18/X (sky130_fd_sc_hd__buf_1)
+   0.1813    0.3861 v _436_/X (sky130_fd_sc_hd__mux2_1)
+   0.1621    0.5482 v _437_/X (sky130_fd_sc_hd__a221o_2)
+   0.0708    0.6189 v _442_/X (sky130_fd_sc_hd__o21a_2)
+   0.2982    0.9171 v _452_/X (sky130_fd_sc_hd__mux4_2)
+   0.1487    1.0658 v _453_/X (sky130_fd_sc_hd__xor2_4)
+   0.1506    1.2164 v _476_/X (sky130_fd_sc_hd__a21o_2)
+   0.1398    1.3562 v _478_/X (sky130_fd_sc_hd__a32o_2)
+   0.1922    1.5485 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.1575    1.7060 v _485_/X (sky130_fd_sc_hd__mux2_1)
+   0.0001    1.7061 v _757_/D (sky130_fd_sc_hd__dfbbn_2)
+             1.7061   data arrival time
 
  100.0000  100.0000   clock gclk' (fall edge)
-   0.3828  100.3828   clock network delay (propagated)
-   0.0000  100.3828   clock reconvergence pessimism
-           100.3828 v _787_/CLK_N (sky130_fd_sc_hd__dfbbn_2)
-  -0.0865  100.2962   library setup time
-           100.2962   data required time
+   0.3857  100.3857   clock network delay (propagated)
+   0.0000  100.3857   clock reconvergence pessimism
+           100.3857 v _757_/CLK_N (sky130_fd_sc_hd__dfbbn_2)
+  -0.0877  100.2980   library setup time
+           100.2980   data required time
 -------------------------------------------------------------
-           100.2962   data required time
-            -1.5496   data arrival time
+           100.2980   data required time
+            -1.7061   data arrival time
 -------------------------------------------------------------
-            98.7466   slack (MET)
+            98.5919   slack (MET)
 
 
 ARC endE_setup
-Startpoint: e_in[0] (input port clocked by gclk)
-Endpoint: _787_ (falling edge-triggered flip-flop clocked by gclk')
+Startpoint: e_in[2] (input port clocked by gclk)
+Endpoint: _757_ (falling edge-triggered flip-flop clocked by gclk')
 Path Group: gclk
 Path Type: max
 
@@ -1568,39 +1562,39 @@ Path Type: max
 -------------------------------------------------------------
    0.0000    0.0000   clock gclk (rise edge)
    0.0000    0.0000   clock network delay (propagated)
-   0.0000    0.0000 ^ input external delay
-   0.0000    0.0000 ^ e_in[0] (in)
-   0.1806    0.1806 ^ input4/X (sky130_fd_sc_hd__buf_1)
-   0.2588    0.4394 ^ fanout140/X (sky130_fd_sc_hd__buf_1)
-   0.1863    0.6257 ^ wire141/X (sky130_fd_sc_hd__buf_2)
-   0.1627    0.7885 ^ _469_/X (sky130_fd_sc_hd__mux4_2)
-   0.0279    0.8164 v _470_/Y (sky130_fd_sc_hd__nand2_2)
-   0.0805    0.8969 v _471_/X (sky130_fd_sc_hd__o211a_2)
-   0.2306    1.1275 v _478_/X (sky130_fd_sc_hd__o31a_2)
-   0.2273    1.3548 ^ _479_/Y (sky130_fd_sc_hd__xnor2_4)
-   0.0427    1.3975 v _508_/Y (sky130_fd_sc_hd__nand3_2)
-   0.1558    1.5532 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1701    1.7233 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.1449    1.8681 v _516_/X (sky130_fd_sc_hd__mux2_1)
-   0.0001    1.8682 v _787_/D (sky130_fd_sc_hd__dfbbn_2)
-             1.8682   data arrival time
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v e_in[2] (in)
+   0.1897    0.1897 v input6/X (sky130_fd_sc_hd__buf_1)
+   0.1545    0.3442 v fanout134/X (sky130_fd_sc_hd__buf_1)
+   0.1353    0.4795 v load_slew136/X (sky130_fd_sc_hd__clkbuf_2)
+   0.1224    0.6019 v load_slew135/X (sky130_fd_sc_hd__clkbuf_2)
+   0.2775    0.8794 v _444_/X (sky130_fd_sc_hd__mux4_2)
+   0.1545    1.0339 v _445_/X (sky130_fd_sc_hd__mux2_1)
+   0.3022    1.3362 v _452_/X (sky130_fd_sc_hd__mux4_2)
+   0.1487    1.4849 v _453_/X (sky130_fd_sc_hd__xor2_4)
+   0.1506    1.6355 v _476_/X (sky130_fd_sc_hd__a21o_2)
+   0.1398    1.7753 v _478_/X (sky130_fd_sc_hd__a32o_2)
+   0.1922    1.9676 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.1575    2.1251 v _485_/X (sky130_fd_sc_hd__mux2_1)
+   0.0001    2.1252 v _757_/D (sky130_fd_sc_hd__dfbbn_2)
+             2.1252   data arrival time
 
  100.0000  100.0000   clock gclk' (fall edge)
-   0.3828  100.3828   clock network delay (propagated)
-   0.0000  100.3828   clock reconvergence pessimism
-           100.3828 v _787_/CLK_N (sky130_fd_sc_hd__dfbbn_2)
-  -0.0865  100.2962   library setup time
-           100.2962   data required time
+   0.3857  100.3857   clock network delay (propagated)
+   0.0000  100.3857   clock reconvergence pessimism
+           100.3857 v _757_/CLK_N (sky130_fd_sc_hd__dfbbn_2)
+  -0.0877  100.2980   library setup time
+           100.2980   data required time
 -------------------------------------------------------------
-           100.2962   data required time
-            -1.8682   data arrival time
+           100.2980   data required time
+            -2.1252   data arrival time
 -------------------------------------------------------------
-            98.4280   slack (MET)
+            98.1728   slack (MET)
 
 
 ARC endW_setup
 Startpoint: w_in[22] (input port clocked by gclk)
-Endpoint: _787_ (falling edge-triggered flip-flop clocked by gclk')
+Endpoint: _757_ (falling edge-triggered flip-flop clocked by gclk')
 Path Group: gclk
 Path Type: max
 
@@ -1610,37 +1604,35 @@ Path Type: max
    0.0000    0.0000   clock network delay (propagated)
    0.0000    0.0000 v input external delay
    0.0000    0.0000 v w_in[22] (in)
-   0.1803    0.1803 v input31/X (sky130_fd_sc_hd__buf_1)
-   0.1528    0.3331 v fanout149/X (sky130_fd_sc_hd__buf_1)
-   0.1467    0.4798 v load_slew150/X (sky130_fd_sc_hd__clkbuf_2)
-   0.2564    0.7362 v _460_/X (sky130_fd_sc_hd__mux4_2)
-   0.1610    0.8972 v _461_/X (sky130_fd_sc_hd__mux2_1)
-   0.1016    0.9987 ^ _466_/Y (sky130_fd_sc_hd__o221ai_2)
-   0.1185    1.1172 ^ _478_/X (sky130_fd_sc_hd__o31a_2)
-   0.0837    1.2009 v _479_/Y (sky130_fd_sc_hd__xnor2_4)
-   0.1493    1.3502 v _507_/X (sky130_fd_sc_hd__a21o_2)
-   0.1376    1.4877 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1701    1.6578 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.1449    1.8026 v _516_/X (sky130_fd_sc_hd__mux2_1)
-   0.0001    1.8027 v _787_/D (sky130_fd_sc_hd__dfbbn_2)
-             1.8027   data arrival time
+   0.1804    0.1804 v input31/X (sky130_fd_sc_hd__buf_1)
+   0.1499    0.3303 v fanout154/X (sky130_fd_sc_hd__buf_1)
+   0.2583    0.5886 v _447_/X (sky130_fd_sc_hd__mux4_2)
+   0.1431    0.7318 v _448_/X (sky130_fd_sc_hd__mux2_1)
+   0.3049    1.0367 v _452_/X (sky130_fd_sc_hd__mux4_2)
+   0.1487    1.1854 v _453_/X (sky130_fd_sc_hd__xor2_4)
+   0.1506    1.3360 v _476_/X (sky130_fd_sc_hd__a21o_2)
+   0.1398    1.4758 v _478_/X (sky130_fd_sc_hd__a32o_2)
+   0.1922    1.6681 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.1575    1.8256 v _485_/X (sky130_fd_sc_hd__mux2_1)
+   0.0001    1.8257 v _757_/D (sky130_fd_sc_hd__dfbbn_2)
+             1.8257   data arrival time
 
  100.0000  100.0000   clock gclk' (fall edge)
-   0.3828  100.3828   clock network delay (propagated)
-   0.0000  100.3828   clock reconvergence pessimism
-           100.3828 v _787_/CLK_N (sky130_fd_sc_hd__dfbbn_2)
-  -0.0865  100.2962   library setup time
-           100.2962   data required time
+   0.3857  100.3857   clock network delay (propagated)
+   0.0000  100.3857   clock reconvergence pessimism
+           100.3857 v _757_/CLK_N (sky130_fd_sc_hd__dfbbn_2)
+  -0.0877  100.2980   library setup time
+           100.2980   data required time
 -------------------------------------------------------------
-           100.2962   data required time
-            -1.8027   data arrival time
+           100.2980   data required time
+            -1.8257   data arrival time
 -------------------------------------------------------------
-            98.4935   slack (MET)
+            98.4723   slack (MET)
 
 
 ARC endN_setup
-Startpoint: n_in[2] (input port clocked by gclk)
-Endpoint: _787_ (falling edge-triggered flip-flop clocked by gclk')
+Startpoint: n_in[18] (input port clocked by gclk)
+Endpoint: _757_ (falling edge-triggered flip-flop clocked by gclk')
 Path Group: gclk
 Path Type: max
 
@@ -1649,38 +1641,37 @@ Path Type: max
    0.0000    0.0000   clock gclk (rise edge)
    0.0000    0.0000   clock network delay (propagated)
    0.0000    0.0000 v input external delay
-   0.0000    0.0000 v n_in[2] (in)
-   0.1789    0.1789 v input16/X (sky130_fd_sc_hd__buf_1)
-   0.1673    0.3462 v fanout205/X (sky130_fd_sc_hd__buf_1)
-   0.1597    0.5060 v wire206/X (sky130_fd_sc_hd__buf_2)
-   0.2651    0.7711 v _460_/X (sky130_fd_sc_hd__mux4_2)
-   0.1610    0.9321 v _461_/X (sky130_fd_sc_hd__mux2_1)
-   0.1016    1.0336 ^ _466_/Y (sky130_fd_sc_hd__o221ai_2)
-   0.1185    1.1521 ^ _478_/X (sky130_fd_sc_hd__o31a_2)
-   0.0837    1.2358 v _479_/Y (sky130_fd_sc_hd__xnor2_4)
-   0.1493    1.3851 v _507_/X (sky130_fd_sc_hd__a21o_2)
-   0.1376    1.5226 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1701    1.6927 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.1449    1.8375 v _516_/X (sky130_fd_sc_hd__mux2_1)
-   0.0001    1.8376 v _787_/D (sky130_fd_sc_hd__dfbbn_2)
-             1.8376   data arrival time
+   0.0000    0.0000 v n_in[18] (in)
+   0.1759    0.1759 v input15/X (sky130_fd_sc_hd__buf_1)
+   0.1656    0.3416 v fanout213/X (sky130_fd_sc_hd__buf_1)
+   0.1501    0.4917 v load_slew214/X (sky130_fd_sc_hd__clkbuf_2)
+   0.2546    0.7463 v _446_/X (sky130_fd_sc_hd__mux4_2)
+   0.1496    0.8959 v _448_/X (sky130_fd_sc_hd__mux2_1)
+   0.3049    1.2008 v _452_/X (sky130_fd_sc_hd__mux4_2)
+   0.1487    1.3495 v _453_/X (sky130_fd_sc_hd__xor2_4)
+   0.1506    1.5001 v _476_/X (sky130_fd_sc_hd__a21o_2)
+   0.1398    1.6400 v _478_/X (sky130_fd_sc_hd__a32o_2)
+   0.1922    1.8322 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.1575    1.9898 v _485_/X (sky130_fd_sc_hd__mux2_1)
+   0.0001    1.9898 v _757_/D (sky130_fd_sc_hd__dfbbn_2)
+             1.9898   data arrival time
 
  100.0000  100.0000   clock gclk' (fall edge)
-   0.3828  100.3828   clock network delay (propagated)
-   0.0000  100.3828   clock reconvergence pessimism
-           100.3828 v _787_/CLK_N (sky130_fd_sc_hd__dfbbn_2)
-  -0.0865  100.2962   library setup time
-           100.2962   data required time
+   0.3857  100.3857   clock network delay (propagated)
+   0.0000  100.3857   clock reconvergence pessimism
+           100.3857 v _757_/CLK_N (sky130_fd_sc_hd__dfbbn_2)
+  -0.0877  100.2980   library setup time
+           100.2980   data required time
 -------------------------------------------------------------
-           100.2962   data required time
-            -1.8376   data arrival time
+           100.2980   data required time
+            -1.9898   data arrival time
 -------------------------------------------------------------
-            98.4586   slack (MET)
+            98.3082   slack (MET)
 
 
 ARC endS_setup
 Startpoint: s_in[6] (input port clocked by gclk)
-Endpoint: _787_ (falling edge-triggered flip-flop clocked by gclk')
+Endpoint: _757_ (falling edge-triggered flip-flop clocked by gclk')
 Path Group: gclk
 Path Type: max
 
@@ -1690,31 +1681,30 @@ Path Type: max
    0.0000    0.0000   clock network delay (propagated)
    0.0000    0.0000 v input external delay
    0.0000    0.0000 v s_in[6] (in)
-   0.1729    0.1729 v input29/X (sky130_fd_sc_hd__buf_1)
-   0.1240    0.2970 v fanout188/X (sky130_fd_sc_hd__buf_1)
-   0.1349    0.4319 v load_slew189/X (sky130_fd_sc_hd__buf_2)
-   0.2673    0.6992 v _459_/X (sky130_fd_sc_hd__mux4_2)
-   0.1703    0.8694 v _461_/X (sky130_fd_sc_hd__mux2_1)
-   0.1016    0.9710 ^ _466_/Y (sky130_fd_sc_hd__o221ai_2)
-   0.1185    1.0895 ^ _478_/X (sky130_fd_sc_hd__o31a_2)
-   0.0837    1.1732 v _479_/Y (sky130_fd_sc_hd__xnor2_4)
-   0.1493    1.3224 v _507_/X (sky130_fd_sc_hd__a21o_2)
-   0.1376    1.4600 v _509_/X (sky130_fd_sc_hd__a31o_2)
-   0.1701    1.6300 v _515_/X (sky130_fd_sc_hd__o2bb2a_2)
-   0.1449    1.7749 v _516_/X (sky130_fd_sc_hd__mux2_1)
-   0.0001    1.7750 v _787_/D (sky130_fd_sc_hd__dfbbn_2)
-             1.7750   data arrival time
+   0.1761    0.1761 v input29/X (sky130_fd_sc_hd__buf_1)
+   0.1155    0.2915 v fanout192/X (sky130_fd_sc_hd__buf_1)
+   0.1149    0.4065 v load_slew194/X (sky130_fd_sc_hd__clkbuf_2)
+   0.2477    0.6541 v _449_/X (sky130_fd_sc_hd__mux4_2)
+   0.1483    0.8025 v _451_/X (sky130_fd_sc_hd__mux2_1)
+   0.3117    1.1142 v _452_/X (sky130_fd_sc_hd__mux4_2)
+   0.1487    1.2629 v _453_/X (sky130_fd_sc_hd__xor2_4)
+   0.1506    1.4135 v _476_/X (sky130_fd_sc_hd__a21o_2)
+   0.1398    1.5533 v _478_/X (sky130_fd_sc_hd__a32o_2)
+   0.1922    1.7456 v _484_/X (sky130_fd_sc_hd__mux2_1)
+   0.1575    1.9031 v _485_/X (sky130_fd_sc_hd__mux2_1)
+   0.0001    1.9032 v _757_/D (sky130_fd_sc_hd__dfbbn_2)
+             1.9032   data arrival time
 
  100.0000  100.0000   clock gclk' (fall edge)
-   0.3828  100.3828   clock network delay (propagated)
-   0.0000  100.3828   clock reconvergence pessimism
-           100.3828 v _787_/CLK_N (sky130_fd_sc_hd__dfbbn_2)
-  -0.0865  100.2962   library setup time
-           100.2962   data required time
+   0.3857  100.3857   clock network delay (propagated)
+   0.0000  100.3857   clock reconvergence pessimism
+           100.3857 v _757_/CLK_N (sky130_fd_sc_hd__dfbbn_2)
+  -0.0877  100.2980   library setup time
+           100.2980   data required time
 -------------------------------------------------------------
-           100.2962   data required time
-            -1.7750   data arrival time
+           100.2980   data required time
+            -1.9032   data arrival time
 -------------------------------------------------------------
-            98.5213   slack (MET)
+            98.3948   slack (MET)
 
 
