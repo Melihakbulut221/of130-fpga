@@ -1,0 +1,13 @@
+{
+ "die_um": [
+  146.185,
+  156.905
+ ],
+ "blocks": {
+  "Clock tree / buffers": {
+   "cells": 938,
+   "area_um2": 10649.0,
+   "color": "#bcbd22"
+  }
+ }
+}

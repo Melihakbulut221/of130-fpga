@@ -1,0 +1,38 @@
+
+19. Executing CHECK pass (checking for obvious problems).
+Checking module of130_tile...
+Warning: found logic loop in module of130_tile:
+    cell $ternary$/work/rtl/of130_tile.v:72$42 ($mux) source: /work/rtl/of130_tile.v:72.39-72.62
+      B[0] --> Y[0]
+    cell $ternary$/work/rtl/of130_tile.v:72$43 ($mux) source: /work/rtl/of130_tile.v:72.17-72.62
+      A[0] --> Y[0]
+    cell $and$/work/rtl/of130_tile.v:73$45 ($and) source: /work/rtl/of130_tile.v:73.16-73.28
+      A[0] --> Y[0]
+    cell $shiftx$/work/rtl/of130_tile.v:41$10 ($shiftx) source: /work/rtl/of130_tile.v:41.19-41.31
+      A[1] --> Y[0]
+    cell $xor$/work/rtl/of130_tile.v:41$11 ($xor) source: /work/rtl/of130_tile.v:41.15-41.40
+      A[0] --> Y[0]
+    cell $ternary$/work/rtl/of130_tile.v:54$18 ($mux) source: /work/rtl/of130_tile.v:54.15-54.27
+      S[0] --> Y[0]
+    cell $or$/work/rtl/of130_tile.v:70$37 ($or) source: /work/rtl/of130_tile.v:70.23-70.31
+      B[0] --> Y[0]
+    cell $and$/work/rtl/of130_tile.v:70$38 ($and) source: /work/rtl/of130_tile.v:70.15-70.32
+      B[0] --> Y[0]
+    cell $procmux$123 ($mux) source: /work/rtl/of130_tile.v:71.19-71.22|/work/rtl/of130_tile.v:71.15-71.32
+      A[0] --> Y[0]
+      B[0] --> Y[0]
+    cell $auto$proc_dlatch.cc:432:proc_dlatch$129 ($dlatch) source: /work/rtl/of130_tile.v:71.5-71.32
+      D[0] --> Q[0]
+    wire \ql source: /work/rtl/of130_tile.v:63.12-63.14
+Warning: found logic loop in module of130_tile:
+    cell $ternary$/work/rtl/of130_tile.v:72$43 ($mux) source: /work/rtl/of130_tile.v:72.17-72.62
+      B[0] --> Y[0]
+    cell $and$/work/rtl/of130_tile.v:73$45 ($and) source: /work/rtl/of130_tile.v:73.16-73.28
+      A[0] --> Y[0]
+    cell $shiftx$/work/rtl/of130_tile.v:41$10 ($shiftx) source: /work/rtl/of130_tile.v:41.19-41.31
+      A[1] --> Y[0]
+    cell $xor$/work/rtl/of130_tile.v:41$11 ($xor) source: /work/rtl/of130_tile.v:41.15-41.40
+      A[0] --> Y[0]
+    cell $ternary$/work/rtl/of130_tile.v:54$18 ($mux) source: /work/rtl/of130_tile.v:54.15-54.27
+      S[0] --> Y[0]
+Found and reported 2 problems.

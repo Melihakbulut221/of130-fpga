@@ -1,300 +1,300 @@
-ABC RESULTS:   sky130_fd_sc_hd__o21ai_2 cells:        2                         
-ABC RESULTS:   sky130_fd_sc_hd__o21ba_2 cells:        7                         
-ABC RESULTS:   sky130_fd_sc_hd__o22a_2 cells:        1                          
-ABC RESULTS:   sky130_fd_sc_hd__o311a_2 cells:        1                         
-ABC RESULTS:   sky130_fd_sc_hd__o32a_2 cells:        1                          
-ABC RESULTS:   sky130_fd_sc_hd__or2_2 cells:        1                           
-ABC RESULTS:   sky130_fd_sc_hd__or3_2 cells:        1                           
-ABC RESULTS:   sky130_fd_sc_hd__or3b_2 cells:        2                          
-ABC RESULTS:   sky130_fd_sc_hd__xnor2_2 cells:        1                         
-ABC RESULTS:   sky130_fd_sc_hd__xor2_2 cells:        2                          
-ABC RESULTS:        internal signals:      393                                  
-ABC RESULTS:           input signals:      136                                  
-ABC RESULTS:          output signals:      125                                  
-Removing temp directory.                                                        
-Removing global temp directory.                                                 
+  Class: sky130_fd_sc_hd__a21bo_2 instances:   3                                
+  Class: sky130_fd_sc_hd__and3_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__dfbbn_2 instances:   1                                
+  Class: sky130_fd_sc_hd__decap_3 instances: 1586                               
+  Class: sky130_fd_sc_hd__dlygate4sd3_1 instances: 122                          
+  Class: sky130_fd_sc_hd__or2_2 instances:   1                                  
+  Class: sky130_fd_sc_hd__nand2_2 instances:   8                                
+  Class: sky130_fd_sc_hd__mux2_1 instances: 175                                 
+  Class: sky130_fd_sc_hd__and2_2 instances:   6                                 
+  Class: sky130_fd_sc_hd__nor4_2 instances:   3                                 
+  Class: sky130_fd_sc_hd__o32a_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__o22a_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__xnor2_2 instances:   1                                
+  Class: sky130_fd_sc_hd__nand2b_2 instances:  14                               
+  Class: sky130_fd_sc_hd__diode_2 instances: 102                                
+  Class: sky130_fd_sc_hd__a311oi_2 instances:   6                               
+  Class: sky130_fd_sc_hd__a221o_2 instances:   7                                
+  Class: sky130_fd_sc_hd__a211o_2 instances:  14                                
+  Class: sky130_fd_sc_hd__or3b_2 instances:   2                                 
+  Class: sky130_fd_sc_hd__a32o_2 instances:   9                                 
+  Class: sky130_fd_sc_hd__o21a_2 instances:   4                                 
+  Class: sky130_fd_sc_hd__o311a_2 instances:   1                                
+  Class: sky130_fd_sc_hd__o21ai_2 instances:   2                                
+  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances: 255                          
+  Class: sky130_fd_sc_hd__a21oi_2 instances:   9                                
+  Class: sky130_fd_sc_hd__fill_1 instances: 279                                 
+  Class: sky130_fd_sc_hd__fill_2 instances: 175                                 
+  Class: sky130_fd_sc_hd__and4bb_2 instances:   8                               
+  Class: sky130_fd_sc_hd__nor2_2 instances:   2                                 
+Circuit contains 1042 nets.                                                     
+Contents of circuit 2:  Circuit: 'of130_tile'                                   
+Circuit of130_tile contains 3335 device instances.                              
+  Class: sky130_fd_sc_hd__clkdlybuf4s25_1 instances: 169                        
+  Class: sky130_fd_sc_hd__a31o_2 instances:  32                                 
+  Class: sky130_fd_sc_hd__a21o_2 instances:  11                                 
+  Class: sky130_fd_sc_hd__clkbuf_16 instances:   1                              
+  Class: sky130_fd_sc_hd__dfxtp_2 instances: 101                                
+  Class: sky130_fd_sc_hd__a31oi_2 instances:   2                                
+  Class: sky130_fd_sc_hd__buf_1 instances:   4                                  
+  Class: sky130_fd_sc_hd__buf_2 instances:  72                                  
+  Class: sky130_fd_sc_hd__buf_4 instances:   4                                  
+  Class: sky130_fd_sc_hd__a2bb2o_2 instances:   1                               
+  Class: sky130_fd_sc_hd__and3b_2 instances:  13                                
+  Class: sky130_fd_sc_hd__xor2_2 instances:   2                                 
+  Class: sky130_fd_sc_hd__mux4_2 instances:  38                                 
+  Class: sky130_fd_sc_hd__inv_2 instances:  28                                  
+  Class: sky130_fd_sc_hd__clkbuf_4 instances:  16                               
+  Class: sky130_fd_sc_hd__clkbuf_8 instances:  16                               
+  Class: sky130_fd_sc_hd__or3_2 instances:   1                                  
+  Class: sky130_fd_sc_hd__nand3_2 instances:   2                                
+  Class: sky130_fd_sc_hd__o21ba_2 instances:   7                                
+  Class: sky130_fd_sc_hd__dlxtp_1 instances:   1                                
+  Class: sky130_fd_sc_hd__and2b_2 instances:  15                                
+  Class: sky130_fd_sc_hd__a21boi_2 instances:   1                               
+  Class: sky130_fd_sc_hd__a21bo_2 instances:   3                                
+  Class: sky130_fd_sc_hd__and3_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__dfbbn_2 instances:   1                                
+  Class: sky130_fd_sc_hd__decap_3 instances: 1586                               
+  Class: sky130_fd_sc_hd__dlygate4sd3_1 instances: 122                          
+  Class: sky130_fd_sc_hd__or2_2 instances:   1                                  
+  Class: sky130_fd_sc_hd__nand2_2 instances:   8                                
+  Class: sky130_fd_sc_hd__mux2_1 instances: 175                                 
+  Class: sky130_fd_sc_hd__and2_2 instances:   6                                 
+  Class: sky130_fd_sc_hd__nor4_2 instances:   3                                 
+  Class: sky130_fd_sc_hd__o32a_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__o22a_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__xnor2_2 instances:   1                                
+  Class: sky130_fd_sc_hd__nand2b_2 instances:  14                               
+  Class: sky130_fd_sc_hd__diode_2 instances: 102                                
+  Class: sky130_fd_sc_hd__a311oi_2 instances:   6                               
+  Class: sky130_fd_sc_hd__a221o_2 instances:   7                                
+  Class: sky130_fd_sc_hd__a211o_2 instances:  14                                
+  Class: sky130_fd_sc_hd__or3b_2 instances:   2                                 
+  Class: sky130_fd_sc_hd__a32o_2 instances:   9                                 
+  Class: sky130_fd_sc_hd__o21a_2 instances:   4                                 
+  Class: sky130_fd_sc_hd__o311a_2 instances:   1                                
+  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances: 255                          
+  Class: sky130_fd_sc_hd__o21ai_2 instances:   2                                
+  Class: sky130_fd_sc_hd__a21oi_2 instances:   9                                
+  Class: sky130_fd_sc_hd__fill_1 instances: 279                                 
+  Class: sky130_fd_sc_hd__fill_2 instances: 175                                 
+  Class: sky130_fd_sc_hd__and4bb_2 instances:   8                               
+  Class: sky130_fd_sc_hd__nor2_2 instances:   2                                 
+Circuit contains 1042 nets.                                                     
                                                                                 
-108. Executing SETUNDEF pass (replace undef values with defined constants).     
+Circuit was modified by parallel/series device merging.                         
+New circuit summary:                                                            
                                                                                 
-109. Executing HILOMAP pass (mapping to constant drivers).                      
+Contents of circuit 1:  Circuit: 'of130_tile'                                   
+Circuit of130_tile contains 1044 device instances.                              
+  Class: sky130_fd_sc_hd__clkdlybuf4s25_1 instances: 169                        
+  Class: sky130_fd_sc_hd__a31o_2 instances:  32                                 
+  Class: sky130_fd_sc_hd__a21o_2 instances:  11                                 
+  Class: sky130_fd_sc_hd__clkbuf_16 instances:   1                              
+  Class: sky130_fd_sc_hd__dfxtp_2 instances: 101                                
+  Class: sky130_fd_sc_hd__a31oi_2 instances:   2                                
+  Class: sky130_fd_sc_hd__buf_1 instances:   4                                  
+  Class: sky130_fd_sc_hd__buf_2 instances:  72                                  
+  Class: sky130_fd_sc_hd__buf_4 instances:   4                                  
+  Class: sky130_fd_sc_hd__a2bb2o_2 instances:   1                               
+  Class: sky130_fd_sc_hd__and3b_2 instances:  13                                
+  Class: sky130_fd_sc_hd__xor2_2 instances:   2                                 
+  Class: sky130_fd_sc_hd__mux4_2 instances:  38                                 
+  Class: sky130_fd_sc_hd__inv_2 instances:  28                                  
+  Class: sky130_fd_sc_hd__clkbuf_4 instances:  16                               
+  Class: sky130_fd_sc_hd__clkbuf_8 instances:  16                               
+  Class: sky130_fd_sc_hd__or3_2 instances:   1                                  
+  Class: sky130_fd_sc_hd__nand3_2 instances:   2                                
+  Class: sky130_fd_sc_hd__o21ba_2 instances:   7                                
+  Class: sky130_fd_sc_hd__dlxtp_1 instances:   1                                
+  Class: sky130_fd_sc_hd__and2b_2 instances:  15                                
+  Class: sky130_fd_sc_hd__a21boi_2 instances:   1                               
+  Class: sky130_fd_sc_hd__a21bo_2 instances:   3                                
+  Class: sky130_fd_sc_hd__and3_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__dfbbn_2 instances:   1                                
+  Class: sky130_fd_sc_hd__decap_3 instances:   1                                
+  Class: sky130_fd_sc_hd__dlygate4sd3_1 instances: 122                          
+  Class: sky130_fd_sc_hd__or2_2 instances:   1                                  
+  Class: sky130_fd_sc_hd__nand2_2 instances:   8                                
+  Class: sky130_fd_sc_hd__mux2_1 instances: 175                                 
+  Class: sky130_fd_sc_hd__and2_2 instances:   6                                 
+  Class: sky130_fd_sc_hd__nor4_2 instances:   3                                 
+  Class: sky130_fd_sc_hd__o32a_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__o22a_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__xnor2_2 instances:   1                                
+  Class: sky130_fd_sc_hd__nand2b_2 instances:  14                               
+  Class: sky130_fd_sc_hd__diode_2 instances: 102                                
+  Class: sky130_fd_sc_hd__a311oi_2 instances:   6                               
+  Class: sky130_fd_sc_hd__a221o_2 instances:   7                                
+  Class: sky130_fd_sc_hd__a211o_2 instances:  14                                
+  Class: sky130_fd_sc_hd__or3b_2 instances:   2                                 
+  Class: sky130_fd_sc_hd__a32o_2 instances:   9                                 
+  Class: sky130_fd_sc_hd__o21a_2 instances:   4                                 
+  Class: sky130_fd_sc_hd__o311a_2 instances:   1                                
+  Class: sky130_fd_sc_hd__o21ai_2 instances:   2                                
+  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances:   1                          
+  Class: sky130_fd_sc_hd__a21oi_2 instances:   9                                
+  Class: sky130_fd_sc_hd__fill_1 instances:   1                                 
+  Class: sky130_fd_sc_hd__fill_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__and4bb_2 instances:   8                               
+  Class: sky130_fd_sc_hd__nor2_2 instances:   2                                 
+Circuit contains 1042 nets.                                                     
+Contents of circuit 2:  Circuit: 'of130_tile'                                   
+Circuit of130_tile contains 1044 device instances.                              
+  Class: sky130_fd_sc_hd__clkdlybuf4s25_1 instances: 169                        
+  Class: sky130_fd_sc_hd__a31o_2 instances:  32                                 
+  Class: sky130_fd_sc_hd__a21o_2 instances:  11                                 
+  Class: sky130_fd_sc_hd__clkbuf_16 instances:   1                              
+  Class: sky130_fd_sc_hd__dfxtp_2 instances: 101                                
+  Class: sky130_fd_sc_hd__a31oi_2 instances:   2                                
+  Class: sky130_fd_sc_hd__buf_1 instances:   4                                  
+  Class: sky130_fd_sc_hd__buf_2 instances:  72                                  
+  Class: sky130_fd_sc_hd__buf_4 instances:   4                                  
+  Class: sky130_fd_sc_hd__a2bb2o_2 instances:   1                               
+  Class: sky130_fd_sc_hd__and3b_2 instances:  13                                
+  Class: sky130_fd_sc_hd__xor2_2 instances:   2                                 
+  Class: sky130_fd_sc_hd__mux4_2 instances:  38                                 
+  Class: sky130_fd_sc_hd__inv_2 instances:  28                                  
+  Class: sky130_fd_sc_hd__clkbuf_4 instances:  16                               
+  Class: sky130_fd_sc_hd__clkbuf_8 instances:  16                               
+  Class: sky130_fd_sc_hd__or3_2 instances:   1                                  
+  Class: sky130_fd_sc_hd__nand3_2 instances:   2                                
+  Class: sky130_fd_sc_hd__o21ba_2 instances:   7                                
+  Class: sky130_fd_sc_hd__dlxtp_1 instances:   1                                
+  Class: sky130_fd_sc_hd__and2b_2 instances:  15                                
+  Class: sky130_fd_sc_hd__a21boi_2 instances:   1                               
+  Class: sky130_fd_sc_hd__a21bo_2 instances:   3                                
+  Class: sky130_fd_sc_hd__and3_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__dfbbn_2 instances:   1                                
+  Class: sky130_fd_sc_hd__decap_3 instances:   1                                
+  Class: sky130_fd_sc_hd__dlygate4sd3_1 instances: 122                          
+  Class: sky130_fd_sc_hd__or2_2 instances:   1                                  
+  Class: sky130_fd_sc_hd__nand2_2 instances:   8                                
+  Class: sky130_fd_sc_hd__mux2_1 instances: 175                                 
+  Class: sky130_fd_sc_hd__and2_2 instances:   6                                 
+  Class: sky130_fd_sc_hd__nor4_2 instances:   3                                 
+  Class: sky130_fd_sc_hd__o32a_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__o22a_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__xnor2_2 instances:   1                                
+  Class: sky130_fd_sc_hd__nand2b_2 instances:  14                               
+  Class: sky130_fd_sc_hd__diode_2 instances: 102                                
+  Class: sky130_fd_sc_hd__a311oi_2 instances:   6                               
+  Class: sky130_fd_sc_hd__a221o_2 instances:   7                                
+  Class: sky130_fd_sc_hd__a211o_2 instances:  14                                
+  Class: sky130_fd_sc_hd__or3b_2 instances:   2                                 
+  Class: sky130_fd_sc_hd__a32o_2 instances:   9                                 
+  Class: sky130_fd_sc_hd__o21a_2 instances:   4                                 
+  Class: sky130_fd_sc_hd__o311a_2 instances:   1                                
+  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances:   1                          
+  Class: sky130_fd_sc_hd__o21ai_2 instances:   2                                
+  Class: sky130_fd_sc_hd__a21oi_2 instances:   9                                
+  Class: sky130_fd_sc_hd__fill_1 instances:   1                                 
+  Class: sky130_fd_sc_hd__fill_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__and4bb_2 instances:   8                               
+  Class: sky130_fd_sc_hd__nor2_2 instances:   2                                 
+Circuit contains 1042 nets.                                                     
                                                                                 
-110. Executing SPLITNETS pass (splitting up multi-bit signals).                 
+Circuit 1 contains 1044 devices, Circuit 2 contains 1044 devices.               
+Circuit 1 contains 1042 nets,    Circuit 2 contains 1042 nets.                  
                                                                                 
-111. Executing OPT_CLEAN pass (remove unused cells and wires).                  
-Finding unused cells or wires in module \of130_tile..                           
-Removed 0 unused cells and 659 unused wires.                                    
-<suppressed ~4 debug messages>                                                  
                                                                                 
-112. Executing INSBUF pass (insert buffer cells for connected wires).           
-Add of130_tile/$auto$insbuf.cc:97:execute$3174: \e_in [1] -> \e_out [2]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3175: \e_in [3] -> \e_out [4]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3176: \e_in [4] -> \e_out [5]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3177: \e_in [5] -> \e_out [6]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3178: \e_in [7] -> \e_out [8]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3179: \e_in [8] -> \e_out [9]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3180: \e_in [9] -> \e_out [10]        
-Add of130_tile/$auto$insbuf.cc:97:execute$3181: \e_in [10] -> \e_out [11]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3182: \e_in [11] -> \e_out [12]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3183: \e_in [12] -> \e_out [13]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3184: \e_in [13] -> \e_out [14]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3185: \e_in [14] -> \e_out [15]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3186: \e_in [15] -> \e_out [16]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3187: \e_in [16] -> \e_out [17]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3188: \e_in [17] -> \e_out [18]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3189: \e_in [18] -> \e_out [19]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3190: \e_in [19] -> \e_out [20]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3191: \e_in [20] -> \e_out [21]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3192: \e_in [21] -> \e_out [22]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3193: \n_in [1] -> \n_out [2]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3194: \n_in [3] -> \n_out [4]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3195: \n_in [4] -> \n_out [5]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3196: \n_in [5] -> \n_out [6]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3197: \n_in [7] -> \n_out [8]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3198: \n_in [8] -> \n_out [9]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3199: \n_in [9] -> \n_out [10]        
-Add of130_tile/$auto$insbuf.cc:97:execute$3200: \n_in [10] -> \n_out [11]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3201: \n_in [11] -> \n_out [12]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3202: \n_in [12] -> \n_out [13]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3203: \n_in [13] -> \n_out [14]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3204: \n_in [14] -> \n_out [15]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3205: \n_in [15] -> \n_out [16]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3206: \n_in [16] -> \n_out [17]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3207: \n_in [17] -> \n_out [18]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3208: \s_in [1] -> \s_out [2]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3209: \s_in [3] -> \s_out [4]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3210: \s_in [4] -> \s_out [5]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3211: \s_in [5] -> \s_out [6]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3212: \s_in [7] -> \s_out [8]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3213: \s_in [8] -> \s_out [9]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3214: \s_in [9] -> \s_out [10]        
-Add of130_tile/$auto$insbuf.cc:97:execute$3215: \s_in [10] -> \s_out [11]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3216: \s_in [11] -> \s_out [12]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3217: \s_in [12] -> \s_out [13]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3218: \s_in [13] -> \s_out [14]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3219: \s_in [14] -> \s_out [15]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3220: \s_in [15] -> \s_out [16]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3221: \s_in [16] -> \s_out [17]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3222: \s_in [17] -> \s_out [18]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3223: \w_in [1] -> \w_out [2]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3224: \w_in [3] -> \w_out [4]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3225: \w_in [4] -> \w_out [5]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3226: \w_in [5] -> \w_out [6]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3227: \w_in [7] -> \w_out [8]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3228: \w_in [8] -> \w_out [9]         
-Add of130_tile/$auto$insbuf.cc:97:execute$3229: \w_in [9] -> \w_out [10]        
-Add of130_tile/$auto$insbuf.cc:97:execute$3230: \w_in [10] -> \w_out [11]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3231: \w_in [11] -> \w_out [12]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3232: \w_in [12] -> \w_out [13]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3233: \w_in [13] -> \w_out [14]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3234: \w_in [14] -> \w_out [15]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3235: \w_in [15] -> \w_out [16]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3236: \w_in [16] -> \w_out [17]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3237: \w_in [17] -> \w_out [18]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3238: \w_in [18] -> \w_out [19]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3239: \w_in [19] -> \w_out [20]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3240: \w_in [20] -> \w_out [21]       
-Add of130_tile/$auto$insbuf.cc:97:execute$3241: \w_in [21] -> \w_out [22]       
-                                                                                
-113. Executing CHECK pass (checking for obvious problems).                      
-Checking module of130_tile...                                                   
-Found and reported 0 problems.                                                  
-{                                                                               
-   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf,   
-clang++ 21.1.2 -fPIC -O3)",                                                     
-   "invocation": "stat -json -liberty                                           
-/work/flow/tile/runs/ci/tmp/3ea16c774e9f40e695168fab6172d0ba.lib ",             
-   "modules": {                                                                 
-      "\\of130_tile": {                                                         
-         "num_wires":         532,                                              
-         "num_wire_bits":     704,                                              
-         "num_pub_wires":     120,                                              
-         "num_pub_wire_bits": 292,                                              
-         "num_ports":         15,                                               
-         "num_port_bits":     187,                                              
-         "num_memories":      0,                                                
-         "num_memory_bits":   0,                                                
-         "num_processes":     0,                                                
-         "num_cells":         602,                                              
-         "num_submodules":       0,                                             
-         "area":              7305.756800,                                      
-         "sequential_area":    2183.344000,                                     
-         "num_cells_by_type": {                                                 
-            "sky130_fd_sc_hd__a211o_2": 14,                                     
-            "sky130_fd_sc_hd__a21bo_2": 3,                                      
-            "sky130_fd_sc_hd__a21boi_2": 1,                                     
-            "sky130_fd_sc_hd__a21o_2": 11,                                      
-            "sky130_fd_sc_hd__a21oi_2": 9,                                      
-            "sky130_fd_sc_hd__a221o_2": 7,                                      
-            "sky130_fd_sc_hd__a2bb2o_2": 1,                                     
-            "sky130_fd_sc_hd__a311oi_2": 6,                                     
-            "sky130_fd_sc_hd__a31o_2": 32,                                      
-            "sky130_fd_sc_hd__a31oi_2": 2,                                      
-            "sky130_fd_sc_hd__a32o_2": 9,                                       
-            "sky130_fd_sc_hd__and2_2": 6,                                       
-            "sky130_fd_sc_hd__and2b_2": 15,                                     
-            "sky130_fd_sc_hd__and3_2": 1,                                       
-            "sky130_fd_sc_hd__and3b_2": 13,                                     
-            "sky130_fd_sc_hd__and4bb_2": 8,                                     
-            "sky130_fd_sc_hd__buf_2": 68,                                       
-            "sky130_fd_sc_hd__dfbbn_2": 1,                                      
-            "sky130_fd_sc_hd__dfxtp_2": 101,                                    
-            "sky130_fd_sc_hd__dlxtp_1": 1,                                      
-            "sky130_fd_sc_hd__inv_2": 28,                                       
-            "sky130_fd_sc_hd__mux2_1": 175,                                     
-            "sky130_fd_sc_hd__mux4_2": 38,                                      
-            "sky130_fd_sc_hd__nand2_2": 8,                                      
-            "sky130_fd_sc_hd__nand2b_2": 14,                                    
-            "sky130_fd_sc_hd__nand3_2": 2,                                      
-            "sky130_fd_sc_hd__nor2_2": 2,                                       
-            "sky130_fd_sc_hd__nor4_2": 3,                                       
-            "sky130_fd_sc_hd__o21a_2": 4,                                       
-            "sky130_fd_sc_hd__o21ai_2": 2,                                      
-            "sky130_fd_sc_hd__o21ba_2": 7,                                      
-            "sky130_fd_sc_hd__o22a_2": 1,                                       
-            "sky130_fd_sc_hd__o311a_2": 1,                                      
-            "sky130_fd_sc_hd__o32a_2": 1,                                       
-            "sky130_fd_sc_hd__or2_2": 1,                                        
-            "sky130_fd_sc_hd__or3_2": 1,                                        
-            "sky130_fd_sc_hd__or3b_2": 2,                                       
-            "sky130_fd_sc_hd__xnor2_2": 1,                                      
-            "sky130_fd_sc_hd__xor2_2": 2                                        
-         }                                                                      
-      }                                                                         
-   },                                                                           
-      "design": {                                                               
-         "num_wires":         532,                                              
-         "num_wire_bits":     704,                                              
-         "num_pub_wires":     120,                                              
-         "num_pub_wire_bits": 292,                                              
-         "num_ports":         15,                                               
-         "num_port_bits":     187,                                              
-         "num_memories":      0,                                                
-         "num_memory_bits":   0,                                                
-         "num_processes":     0,                                                
-         "num_cells":         602,                                              
-         "num_submodules":       0,                                             
-         "area":              7305.756800,                                      
-         "sequential_area":    2183.344000,                                     
-         "num_cells_by_type": {                                                 
-            "sky130_fd_sc_hd__a211o_2": 14,                                     
-            "sky130_fd_sc_hd__a21bo_2": 3,                                      
-            "sky130_fd_sc_hd__a21boi_2": 1,                                     
-            "sky130_fd_sc_hd__a21o_2": 11,                                      
-            "sky130_fd_sc_hd__a21oi_2": 9,                                      
-            "sky130_fd_sc_hd__a221o_2": 7,                                      
-            "sky130_fd_sc_hd__a2bb2o_2": 1,                                     
-            "sky130_fd_sc_hd__a311oi_2": 6,                                     
-            "sky130_fd_sc_hd__a31o_2": 32,                                      
-            "sky130_fd_sc_hd__a31oi_2": 2,                                      
-            "sky130_fd_sc_hd__a32o_2": 9,                                       
-            "sky130_fd_sc_hd__and2_2": 6,                                       
-            "sky130_fd_sc_hd__and2b_2": 15,                                     
-            "sky130_fd_sc_hd__and3_2": 1,                                       
-            "sky130_fd_sc_hd__and3b_2": 13,                                     
-            "sky130_fd_sc_hd__and4bb_2": 8,                                     
-            "sky130_fd_sc_hd__buf_2": 68,                                       
-            "sky130_fd_sc_hd__dfbbn_2": 1,                                      
-            "sky130_fd_sc_hd__dfxtp_2": 101,                                    
-            "sky130_fd_sc_hd__dlxtp_1": 1,                                      
-            "sky130_fd_sc_hd__inv_2": 28,                                       
-            "sky130_fd_sc_hd__mux2_1": 175,                                     
-            "sky130_fd_sc_hd__mux4_2": 38,                                      
-            "sky130_fd_sc_hd__nand2_2": 8,                                      
-            "sky130_fd_sc_hd__nand2b_2": 14,                                    
-            "sky130_fd_sc_hd__nand3_2": 2,                                      
-            "sky130_fd_sc_hd__nor2_2": 2,                                       
-            "sky130_fd_sc_hd__nor4_2": 3,                                       
-            "sky130_fd_sc_hd__o21a_2": 4,                                       
-            "sky130_fd_sc_hd__o21ai_2": 2,                                      
-            "sky130_fd_sc_hd__o21ba_2": 7,                                      
-            "sky130_fd_sc_hd__o22a_2": 1,                                       
-            "sky130_fd_sc_hd__o311a_2": 1,                                      
-            "sky130_fd_sc_hd__o32a_2": 1,                                       
-            "sky130_fd_sc_hd__or2_2": 1,                                        
-            "sky130_fd_sc_hd__or3_2": 1,                                        
-            "sky130_fd_sc_hd__or3b_2": 2,                                       
-            "sky130_fd_sc_hd__xnor2_2": 1,                                      
-            "sky130_fd_sc_hd__xor2_2": 2                                        
-         }                                                                      
-      }                                                                         
-}                                                                               
-                                                                                
-114. Printing statistics.                                                       
-                                                                                
-=== of130_tile ===                                                              
-                                                                                
-        +----------Local Count, excluding submodules.                           
-        |        +-Local Area, excluding submodules.                            
-        |        |                                                              
-      532        - wires                                                        
-      704        - wire bits                                                    
-      120        - public wires                                                 
-      292        - public wire bits                                             
-       15        - ports                                                        
-      187        - port bits                                                    
-      602 7.31E+03 cells                                                        
-       14  140.134   sky130_fd_sc_hd__a211o_2                                   
-        3   30.029   sky130_fd_sc_hd__a21bo_2                                   
-        1   11.261   sky130_fd_sc_hd__a21boi_2                                  
-       11   96.342   sky130_fd_sc_hd__a21o_2                                    
-        9   78.826   sky130_fd_sc_hd__a21oi_2                                   
-        7   78.826   sky130_fd_sc_hd__a221o_2                                   
-        1   11.261   sky130_fd_sc_hd__a2bb2o_2                                  
-        6   90.086   sky130_fd_sc_hd__a311oi_2                                  
-       32  280.269   sky130_fd_sc_hd__a31o_2                                    
-        2   25.024   sky130_fd_sc_hd__a31oi_2                                   
-        9  101.347   sky130_fd_sc_hd__a32o_2                                    
-        6   45.043   sky130_fd_sc_hd__and2_2                                    
-       15  131.376   sky130_fd_sc_hd__and2b_2                                   
-        1    7.507   sky130_fd_sc_hd__and3_2                                    
-       13  130.125   sky130_fd_sc_hd__and3b_2                                   
-        8  100.096   sky130_fd_sc_hd__and4bb_2                                  
-       68  340.326   sky130_fd_sc_hd__buf_2                                     
-        1   35.034   sky130_fd_sc_hd__dfbbn_2                                   
-      101  2148.31   sky130_fd_sc_hd__dfxtp_2                                   
-        1   15.014   sky130_fd_sc_hd__dlxtp_1                                   
-       28  105.101   sky130_fd_sc_hd__inv_2                                     
-      175  1970.64   sky130_fd_sc_hd__mux2_1                                    
-       38  855.821   sky130_fd_sc_hd__mux4_2                                    
-        8   50.048   sky130_fd_sc_hd__nand2_2                                   
-       14  122.618   sky130_fd_sc_hd__nand2b_2                                  
-        2   20.019   sky130_fd_sc_hd__nand3_2                                   
-        2   12.512   sky130_fd_sc_hd__nor2_2                                    
-        3   37.536   sky130_fd_sc_hd__nor4_2                                    
-        4   35.034   sky130_fd_sc_hd__o21a_2                                    
-        2   17.517   sky130_fd_sc_hd__o21ai_2                                   
-        7   70.067   sky130_fd_sc_hd__o21ba_2                                   
-        1    10.01   sky130_fd_sc_hd__o22a_2                                    
-        1   11.261   sky130_fd_sc_hd__o311a_2                                   
-        1   11.261   sky130_fd_sc_hd__o32a_2                                    
-        1    6.256   sky130_fd_sc_hd__or2_2                                     
-        1    7.507   sky130_fd_sc_hd__or3_2                                     
-        2   17.517   sky130_fd_sc_hd__or3b_2                                    
-        1   16.266   sky130_fd_sc_hd__xnor2_2                                   
-        2   32.531   sky130_fd_sc_hd__xor2_2                                    
-                                                                                
-   Chip area for module '\of130_tile': 7305.756800                              
-     of which used for sequential elements: 2183.344000 (29.89%)                
-                                                                                
-115. Executing Verilog backend.                                                 
-Dumping module `\of130_tile'.                                                   
-                                                                                
-116. Executing JSON backend.                                                    
-[19:17:24] VERBOSE  Parsing synthesis checks…                       pyosys.py:59
-[19:17:24] VERBOSE  Parsing synthesis checks…                       pyosys.py:59
-──────────────────────────── Unmapped Cells Checker ────────────────────────────
-[19:17:24] VERBOSE  Running 'Checker.YosysUnmappedCells' at         step.py:1138
-                    'runs/ci/07-checker-yosysunmappedcells'…                    
-[19:17:24] INFO     Check for Unmapped Yosys instances clear.     checker.py:131
-────────────────────────────── Yosys Synth Checks ──────────────────────────────
-[19:17:24] VERBOSE  Running 'Checker.YosysSynthChecks' at           step.py:1138
-                    'runs/ci/08-checker-yosyssynthchecks'…                      
-[19:17:24] ERROR    2 Yosys check errors found.                   checker.py:127
-Classic - Stage 8 - Yosys Synth Checks ━━                           7/80 0:00:02
-[19:17:24] WARNING  The following warnings were generated by the     flow.py:699
+Final result:                                                                   
+Circuits match uniquely.                                                        
+.                                                                               
+Logging to file "/work/flow/tile/runs/ci/71-netgen-lvs/reports/lvs.netgen.rpt"  
+disabled                                                                        
+LVS Done.                                                                       
+────────────────────── Layout vs. Schematic Error Checker ──────────────────────
+[19:38:33] VERBOSE  Running 'Checker.LVS' at                        step.py:1138
+                    'runs/ci/72-checker-lvs'…                                   
+[19:38:33] INFO     Check for LVS errors clear.                   checker.py:131
+[19:38:33] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
+                    to 'False'- the step will be skipped.                       
+[19:38:33] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
+─────────────────────── Setup Timing Violations Checker ────────────────────────
+[19:38:33] VERBOSE  Running 'Checker.SetupViolations' at            step.py:1138
+                    'runs/ci/73-checker-setupviolations'…                       
+[19:38:33] VERBOSE  No setup violations found                     checker.py:628
+──────────────────────── Hold Timing Violations Checker ────────────────────────
+[19:38:33] VERBOSE  Running 'Checker.HoldViolations' at             step.py:1138
+                    'runs/ci/74-checker-holdviolations'…                        
+[19:38:33] VERBOSE  No hold violations found                      checker.py:628
+─────────────────────── Maximum Slew Violations Checker ────────────────────────
+[19:38:33] VERBOSE  Running 'Checker.MaxSlewViolations' at          step.py:1138
+                    'runs/ci/75-checker-maxslewviolations'…                     
+[19:38:33] WARNING  Max Slew violations found in the following    checker.py:626
+                    corners:                                                    
+                    * max_ss_100C_1v60                                          
+                    * max_tt_025C_1v80                                          
+                    * min_ss_100C_1v60                                          
+                    * min_tt_025C_1v80                                          
+                    * nom_ss_100C_1v60                                          
+                    * nom_tt_025C_1v80                                          
+[19:38:33] VERBOSE  No max slew violations found                  checker.py:628
+──────────────────── Maximum Capacitance Violations Checker ────────────────────
+[19:38:33] VERBOSE  Running 'Checker.MaxCapViolations' at           step.py:1138
+                    'runs/ci/76-checker-maxcapviolations'…                      
+[19:38:33] VERBOSE  No max cap violations found                   checker.py:628
+───────────────── Report Manufacturability (DRC, LVS, Antenna) ─────────────────
+[19:38:33] VERBOSE  Running 'Misc.ReportManufacturability' at       step.py:1138
+                    'runs/ci/77-misc-reportmanufacturability'…                  
+* Antenna
+Passed ✅
+
+* LVS
+Passed ✅
+
+* DRC
+Passed ✅
+
+[19:38:33] INFO     Saving views to                                 state.py:209
+                    '/work/flow/tile/runs/ci/final'…                            
+[19:38:33] INFO     Flow complete.                             sequential.py:413
+Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━ 80/80 0:01:46
+
+[19:38:33] WARNING  The following warnings were generated by the     flow.py:699
                     flow:                                                       
-[19:17:24] WARNING  [Checker.LintWarnings] 2 Lint warnings found.    flow.py:701
-[19:17:24] ERROR    The following error was encountered while    __main__.py:189
-                    running the flow:                                           
-                    2 Yosys check errors found.                                 
-[19:17:24] ERROR    LibreLane will now quit.                     __main__.py:190
+[19:38:33] WARNING  [Checker.LintWarnings] 2 Lint warnings found.    flow.py:701
+[19:38:33] WARNING  [Checker.YosysSynthChecks] 2 Yosys check errors  flow.py:701
+                    found.                                                      
+[19:38:33] WARNING  [OpenROAD.CheckSDCFiles] 'PNR_SDC_FILE' is not   flow.py:701
+                    defined. Using generic fallback SDC for OpenROAD            
+                    PnR steps.                                                  
+[19:38:33] WARNING  [OpenROAD.CheckSDCFiles] 'SIGNOFF_SDC_FILE' is   flow.py:701
+                    not defined. Using generic fallback SDC for                 
+                    OpenROAD PnR steps.                                         
+[19:38:33] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba            
+                    5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc            
+                    _hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line              
+                    1, library sky130_fd_sc_hd__tt_025C_1v80 already            
+                    exists. (and 23 similar warnings)                           
+[19:38:33] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0020] found  flow.py:701
+                    2 floating nets.                                            
+[19:38:33] WARNING  [OpenROAD.RepairDesignPostGRT] [EST-0026]        flow.py:701
+                    Missing route to pin _0843_/RESET_B in net                  
+                    _0000_. (and 1000 similar warnings)                         
+[19:38:33] WARNING  [Odb.PortDiodePlacement] 'GPL_CELL_PADDING' is   flow.py:701
+                    set to 0. This step may cause overlap failures.             
+[19:38:33] WARNING  [OpenROAD.DetailedRouting] [DRT-0349]            flow.py:701
+                    LEF58_ENCLOSURE with no CUTCLASS is not                     
+                    supported. Skipping for layer mcon (and 9                   
+                    similar warnings)                                           
+[19:38:33] WARNING  [Checker.WireLength] Threshold for               flow.py:701
+                    Threshold-surpassing long wires is not set. The             
+                    checker will be skipped.                                    
+[19:38:33] WARNING  [OpenROAD.IRDropReport] 'VSRC_LOC_FILES' was not flow.py:701
+                    given a value, which may make the results of IR             
+                    drop analysis inaccurate. If you are not                    
+                    integrating a top-level chip for manufacture,               
+                    you may ignore this warning, otherwise, see the             
+                    documentation for 'VSRC_LOC_FILES'.                         
+[19:38:33] WARNING  [Checker.MaxSlewViolations] Max Slew violations  flow.py:701
+                    found in the following corners:                             
+                    * max_ss_100C_1v60                                          
+                    * max_tt_025C_1v80                                          
+                    * min_ss_100C_1v60                                          
+                    * min_tt_025C_1v80                                          
+                    * nom_ss_100C_1v60                                          
+                    * nom_tt_025C_1v80                                          
