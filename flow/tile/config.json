@@ -36,5 +36,7 @@
  "VERILOG_DEFINES": [
   "OF130_SKY130"
  ],
- "RSZ_DONT_TOUCH_RX": "u_frbuf"
+ "RSZ_DONT_TOUCH_RX": "u_frbuf",
+ "PNR_SDC_FILE": "dir::tile.sdc",
+ "SIGNOFF_SDC_FILE": "dir::tile.sdc"
 }
