@@ -19,8 +19,12 @@ trademarks of their owner and are used here only to name the public document thi
 | Routing | 8-neighbour local lines, segments of span 1/2/4 and 16 (E-W) / 12 (N-S) from every tile, 6 globals |
 | Arrays | 8 x 6 (tests, 4,876-bit chain) and 64 x 12 = 768 tiles (A3P030-sized, 77,720-bit chain) |
 | Configuration | shift chain of flip-flops with read-back (SKY130 has no flash switch in the open flow) |
-| Verification | every one of the 256 functions, a 4-bit counter, a 4-bit adder (all 256 input pairs), sequential modes, a shift register spread over the 768-tile array; results in `build/sim/results.txt` of each CI run |
-| Physical | the tile is hardened with LibreLane 3.0.17 on SKY130A; the gate-level netlist is re-run on the 8 x 6 tests; numbers in `results/tile/` |
+| Verification | 47 test bitstreams, all passing in Verilator, 5 of them also in Icarus: every one of the 256 functions, a 4-bit counter, a 4-bit adder (all 256 input pairs), the sequential modes, a 7-stage shift register spread over the 768-tile array. Each load is read back through the chain. 5 mutants (one flipped config bit each: function, routing, clock select, set/clear, pad enable) are all caught |
+| Physical (tile) | LibreLane 3.0.17, SKY130A `sky130_fd_sc_hd`: 146.2 x 156.9 µm, 1,316 std cells (101 config flip-flops), Magic DRC 0, KLayout DRC 0, LVS 0, antenna 0, setup slack +3.43 ns / hold +0.107 ns over all 9 corners at a 20 ns config clock |
+| Gate level | the routed tile netlist placed 48 times as the 8 x 6 fabric (SKY130 cell models, unit delay) passes 5 of 5 sample tests |
+| Open items | 22 max-slew pins on one net at the ss 100 °C corner (0.97 ns vs the flow's 0.75 ns limit; 0 at tt and ff); 64 x 12 array not hardened yet (at this tile size the core would be about 17.6 mm²: the flip-flop configuration costs far more area than a flash switch) |
+
+![tile layout](results/tile/layout.png)
 
 See [docs/architecture.md](docs/architecture.md) for the tile, the configuration layout and what is not done yet.
 
