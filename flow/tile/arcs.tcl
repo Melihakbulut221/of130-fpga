@@ -12,7 +12,13 @@ proc mark {name} { global out; set f [open $out a]; puts $f "ARC $name"; close $
 proc arc {name from to} { global out; mark $name; sta::redirect_file_append_begin $out; report_checks -unconstrained -from $from -to $to -path_delay max -digits 4 -fields {}; sta::redirect_file_end }
 # net names hold brackets: escape them, a bare [k] is a character class in an OpenSTA pattern
 proc cfgpin {k} { set n [get_nets "cfg\\\[$k\\\]"]; if {[llength $n] != 1} { error "no net cfg\[$k\]" }; return [get_pins -of_objects $n -filter "direction == output"] }
-# 1. routing only: the cell output is held at 0 (four leaves = 0, comb mode), so no path runs through the cell
+# root driver of the cell output: walk back from the f_e port through the buffers the flow inserted
+proc drv {net} { return [get_pins -of_objects $net -filter "direction == output"] }
+proc root_of {port} { set p [drv [get_nets -of_objects [get_ports $port]]]; while {[string match *buf* [get_property [get_cells -of_objects $p] ref_name]]} { set a [get_pins -of_objects [get_cells -of_objects $p] -filter "direction == input"]; set p [drv [get_nets -of_objects $a]] }; return $p }
+set froot [root_of f_e]
+set f [open $out.root w]; puts $f "cell output driver: [get_full_name $froot] [get_property [get_cells -of_objects $froot] ref_name]"; close $f
+# 1. routing only: the cell output is held at 0 (leaves 0, comb mode, and its driver pin, since a constant does
+#    not always propagate through the restructured LUT logic), so no path runs through the cell
 set_case_analysis 0 [cfgpin 0]
 set_case_analysis 0 [cfgpin 1]
 set_case_analysis 0 [cfgpin 2]
@@ -23,6 +29,7 @@ set_case_analysis 0 [cfgpin 6]
 set_case_analysis 0 [cfgpin 7]
 set_case_analysis 0 [cfgpin 11]
 set_case_analysis 0 [cfgpin 12]
+set_case_analysis 0 $froot
 arc pass_E [get_ports {e_in[1] e_in[3] e_in[4] e_in[5] e_in[7] e_in[8] e_in[9] e_in[10] e_in[11] e_in[12] e_in[13] e_in[14] e_in[15] e_in[16] e_in[17] e_in[18] e_in[19] e_in[20] e_in[21]}] [get_ports {e_out[2] e_out[4] e_out[5] e_out[6] e_out[8] e_out[9] e_out[10] e_out[11] e_out[12] e_out[13] e_out[14] e_out[15] e_out[16] e_out[17] e_out[18] e_out[19] e_out[20] e_out[21] e_out[22]}]
 arc pass_W [get_ports {w_in[1] w_in[3] w_in[4] w_in[5] w_in[7] w_in[8] w_in[9] w_in[10] w_in[11] w_in[12] w_in[13] w_in[14] w_in[15] w_in[16] w_in[17] w_in[18] w_in[19] w_in[20] w_in[21]}] [get_ports {w_out[2] w_out[4] w_out[5] w_out[6] w_out[8] w_out[9] w_out[10] w_out[11] w_out[12] w_out[13] w_out[14] w_out[15] w_out[16] w_out[17] w_out[18] w_out[19] w_out[20] w_out[21] w_out[22]}]
 arc pass_N [get_ports {n_in[1] n_in[3] n_in[4] n_in[5] n_in[7] n_in[8] n_in[9] n_in[10] n_in[11] n_in[12] n_in[13] n_in[14] n_in[15] n_in[16] n_in[17]}] [get_ports {n_out[2] n_out[4] n_out[5] n_out[6] n_out[8] n_out[9] n_out[10] n_out[11] n_out[12] n_out[13] n_out[14] n_out[15] n_out[16] n_out[17] n_out[18]}]
@@ -40,6 +47,7 @@ arc endS_drvE [get_ports {s_in[0] s_in[2] s_in[6] s_in[18]}] [get_ports {e_out[0
 arc endS_drvW [get_ports {s_in[0] s_in[2] s_in[6] s_in[18]}] [get_ports {w_out[0] w_out[1] w_out[3] w_out[7]}]
 arc endS_drvS [get_ports {s_in[0] s_in[2] s_in[6] s_in[18]}] [get_ports {s_out[0] s_out[1] s_out[3] s_out[7]}]
 # 2. through the logic cell (comb mode): input pins to the cell output and to the segments it starts
+unset_case_analysis $froot
 unset_case_analysis [cfgpin 0]
 unset_case_analysis [cfgpin 1]
 unset_case_analysis [cfgpin 2]

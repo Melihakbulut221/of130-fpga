@@ -19,6 +19,14 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", ".."))
 from of130 import arch as A  # noqa: E402
 
+import gzip
+import shutil
+
+MAC = os.path.join(HERE, "..", "..", "results", "tile", "macro")
+if not os.path.exists(os.path.join(MAC, "of130_tile.gds")):           # stored compressed in the repository
+    with gzip.open(os.path.join(MAC, "of130_tile.gds.gz")) as a, open(os.path.join(MAC, "of130_tile.gds"), "wb") as b:
+        shutil.copyfileobj(a, b)
+
 W, H = A.A3P030
 F = A.Fabric(W, H)
 lef = open(os.path.join(HERE, "..", "..", "results", "tile", "macro", "of130_tile.lef")).read()
