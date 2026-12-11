@@ -12,8 +12,7 @@ A design is a dict:
                                 mode: comb|dff|latch|edff, clk: g, clr: None | (g, inv, set)}
 Truth-table index: x1 * 4 + x2 * 2 + x3 (pin values after the optional inversion, which these tools leave off).
 """
-import random
-from collections import deque
+import heapq
 
 from . import arch as A
 
@@ -136,7 +135,15 @@ def graph(F):
     return fan
 
 
-def route(F, cells, src, seed=0, tries=40):
+def _pos(node):
+    if node[0] in ("F", "I", "S"):
+        return node[1], node[2]
+    return None
+
+
+def route(F, cells, src, seed=0, iters=60):
+    """Negotiated-congestion routing (PathFinder): every net is routed as a tree with A*, segments may be shared
+    while the costs of shared and historically congested segments rise, until no segment carries two nets."""
     fan = graph(F)
     nets = {}
     for c in cells:
@@ -146,51 +153,74 @@ def route(F, cells, src, seed=0, tries=40):
             if n not in src:
                 raise PnrError(f"net {n} (input {k} of {c['name']}) has no driver")
             nets.setdefault(n, []).append(("I",) + tuple(c["at"]) + (k,))
-    order = sorted(nets, key=lambda n: -len(nets[n]))
-    rng = random.Random(seed)
-    for attempt in range(tries):
-        owner, sel, ok, fail = {}, {}, True, None
+    order = sorted(nets, key=lambda n: (-len(nets[n]), n))
+    occ, hist = {}, {}
+    trees = {}
+    pres = 0.5
+    for it in range(iters):
         for net in order:
-            tree = {src[net]}
-            for sink in nets[net]:
-                prev = {n: None for n in tree}
-                q = deque(tree)
+            # rip up
+            for v in trees.get(net, {}):
+                if v[0] == "S":
+                    occ[v] -= 1
+            root = src[net]
+            tree = {root: None}
+            rp = _pos(root)
+            sinks = sorted(nets[net], key=lambda t: (abs(t[1] - rp[0]) + abs(t[2] - rp[1])) if rp else 0)
+            for sink in sinks:
+                tx, ty = sink[1], sink[2]
+                h = lambda v: ((abs(v[1] - tx) + abs(v[2] - ty)) / 16.0) if v[0] in ("F", "S", "I") else 0.0
+                dist = {v: 0.0 for v in tree}
+                prev = {}
+                heap = [(h(v), 0.0, v) for v in tree]
+                heapq.heapify(heap)
+                done = set()
                 hit = False
-                while q and not hit:
-                    u = q.popleft()
-                    for v, s in fan.get(u, []):
-                        if v in prev:
-                            continue
-                        if v[0] == "I" and v != sink:
-                            continue
-                        if v[0] == "S" and owner.get(v, net) != net:
-                            continue
-                        prev[v] = (u, s)
-                        if v == sink:
-                            hit = True
-                            break
-                        q.append(v)
+                while heap:
+                    _, d, u = heapq.heappop(heap)
+                    if u in done:
+                        continue
+                    done.add(u)
+                    if u == sink:
+                        hit = True
+                        break
+                    for v, sl in fan.get(u, ()):
+                        if v[0] == "I":
+                            if v != sink:
+                                continue
+                            cost = 0.0
+                        else:
+                            o = occ.get(v, 0)
+                            cost = (1.0 + hist.get(v, 0.0)) * (1.0 + pres * o)
+                        nd = d + cost
+                        if nd < dist.get(v, 1e18):
+                            dist[v] = nd
+                            prev[v] = (u, sl)
+                            heapq.heappush(heap, (nd + h(v), nd, v))
                 if not hit:
-                    ok, fail = False, (net, sink)
-                    break
+                    raise PnrError(f"routing failed: net {net} cannot reach {sink}")
                 v = sink
                 while v not in tree:
-                    u, s = prev[v]
-                    sel[v] = s
-                    owner[v] = net
-                    tree.add(v)
+                    u, sl = prev[v]
+                    tree[v] = sl
                     v = u
-            if not ok:
-                break
-        if ok:
-            used = sum(1 for v in owner if v[0] == "S")
-            return sel, {"attempts": attempt + 1, "segments": used, "nets": len(nets)}
-        # move the failed net to the front and shuffle the rest a little
-        order.remove(fail[0])
-        rest = order[:]
-        rng.shuffle(rest)
-        order = [fail[0]] + rest
-    raise PnrError(f"routing failed: net {fail[0]} to {fail[1]}")
+            for v in tree:
+                if v[0] == "S":
+                    occ[v] = occ.get(v, 0) + 1
+            trees[net] = tree
+        over = [v for v, o in occ.items() if o > 1]
+        if not over:
+            sel = {}
+            for net, tree in trees.items():
+                for v, sl in tree.items():
+                    if sl is not None:
+                        sel[v] = sl
+            used = sum(1 for v, o in occ.items() if o > 0)
+            return sel, {"attempts": it + 1, "segments": used, "nets": len(nets)}
+        for v in over:
+            hist[v] = hist.get(v, 0.0) + 0.5 * (occ[v] - 1)
+        pres *= 1.6
+    raise PnrError(f"routing failed: {len(over)} segments still shared after {iters} iterations")
 
 
 def bitstream(F, cells, io, ccc, sel):
