@@ -15,7 +15,8 @@ proc cfgpin {k} { set n [get_nets "cfg\\\[$k\\\]"]; if {[llength $n] != 1} { err
 # root driver of the cell output: walk back from the f_e port through the buffers the flow inserted
 proc drv {net} { return [get_pins -of_objects $net -filter "direction == output"] }
 proc root_of {port} { set p [drv [get_nets $port]]; while {[string match *buf* [get_property [get_cells -of_objects $p] ref_name]]} { set a [get_pins -of_objects [get_cells -of_objects $p] -filter "direction == input"]; set p [drv [get_nets -of_objects $a]] }; return $p }
-set froot [root_of f_e]
+# the routing muxes take the unmasked cell output fr (the hold mask is applied after them): hold its driver
+set froot [drv [get_nets fr]]
 set f [open $out.root w]; puts $f "cell output driver: [get_full_name $froot] [get_property [get_cells -of_objects $froot] ref_name]"; close $f
 # 1. routing only: the cell output is held at 0 (leaves 0, comb mode, and its driver pin, since a constant does
 #    not always propagate through the restructured LUT logic), so no path runs through the cell
