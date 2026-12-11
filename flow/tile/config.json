@@ -23,7 +23,9 @@
   "min_ff_n40C_1v95"
  ],
  "EXTRA_EXCLUDED_CELLS": [
-  "sky130_fd_sc_hd__clkdlybuf4s*"
+  "sky130_fd_sc_hd__clkdlybuf4s*",
+  "sky130_fd_sc_hd__buf_1",
+  "sky130_fd_sc_hd__clkbuf_1"
  ],
  "DIE_AREA": [
   0,
