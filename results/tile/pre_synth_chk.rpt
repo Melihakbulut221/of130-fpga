@@ -2,37 +2,37 @@
 19. Executing CHECK pass (checking for obvious problems).
 Checking module of130_tile...
 Warning: found logic loop in module of130_tile:
-    cell $ternary$/work/rtl/of130_tile.v:72$42 ($mux) source: /work/rtl/of130_tile.v:72.39-72.62
+    cell $ternary$/work/rtl/of130_tile.v:74$44 ($mux) source: /work/rtl/of130_tile.v:74.39-74.62
       B[0] --> Y[0]
-    cell $ternary$/work/rtl/of130_tile.v:72$43 ($mux) source: /work/rtl/of130_tile.v:72.17-72.62
+    cell $ternary$/work/rtl/of130_tile.v:74$45 ($mux) source: /work/rtl/of130_tile.v:74.17-74.62
       A[0] --> Y[0]
-    cell $and$/work/rtl/of130_tile.v:73$45 ($and) source: /work/rtl/of130_tile.v:73.16-73.28
+    cell $and$/work/rtl/of130_tile.v:21$11 ($and) source: /work/rtl/of130_tile.v:21.14-21.28
       A[0] --> Y[0]
-    cell $shiftx$/work/rtl/of130_tile.v:41$10 ($shiftx) source: /work/rtl/of130_tile.v:41.19-41.31
+    cell $shiftx$/work/rtl/of130_tile.v:44$12 ($shiftx) source: /work/rtl/of130_tile.v:44.19-44.31
       A[1] --> Y[0]
-    cell $xor$/work/rtl/of130_tile.v:41$11 ($xor) source: /work/rtl/of130_tile.v:41.15-41.40
+    cell $xor$/work/rtl/of130_tile.v:44$13 ($xor) source: /work/rtl/of130_tile.v:44.15-44.40
       A[0] --> Y[0]
-    cell $ternary$/work/rtl/of130_tile.v:54$18 ($mux) source: /work/rtl/of130_tile.v:54.15-54.27
+    cell $ternary$/work/rtl/of130_tile.v:56$20 ($mux) source: /work/rtl/of130_tile.v:56.15-56.27
       S[0] --> Y[0]
-    cell $or$/work/rtl/of130_tile.v:70$37 ($or) source: /work/rtl/of130_tile.v:70.23-70.31
+    cell $or$/work/rtl/of130_tile.v:72$39 ($or) source: /work/rtl/of130_tile.v:72.23-72.31
       B[0] --> Y[0]
-    cell $and$/work/rtl/of130_tile.v:70$38 ($and) source: /work/rtl/of130_tile.v:70.15-70.32
+    cell $and$/work/rtl/of130_tile.v:72$40 ($and) source: /work/rtl/of130_tile.v:72.15-72.32
       B[0] --> Y[0]
-    cell $procmux$123 ($mux) source: /work/rtl/of130_tile.v:71.19-71.22|/work/rtl/of130_tile.v:71.15-71.32
+    cell $procmux$123 ($mux) source: /work/rtl/of130_tile.v:73.19-73.22|/work/rtl/of130_tile.v:73.15-73.32
       A[0] --> Y[0]
       B[0] --> Y[0]
-    cell $auto$proc_dlatch.cc:432:proc_dlatch$129 ($dlatch) source: /work/rtl/of130_tile.v:71.5-71.32
+    cell $auto$proc_dlatch.cc:432:proc_dlatch$129 ($dlatch) source: /work/rtl/of130_tile.v:73.5-73.32
       D[0] --> Q[0]
-    wire \ql source: /work/rtl/of130_tile.v:63.12-63.14
+    wire \ql source: /work/rtl/of130_tile.v:65.12-65.14
 Warning: found logic loop in module of130_tile:
-    cell $ternary$/work/rtl/of130_tile.v:72$43 ($mux) source: /work/rtl/of130_tile.v:72.17-72.62
+    cell $ternary$/work/rtl/of130_tile.v:74$45 ($mux) source: /work/rtl/of130_tile.v:74.17-74.62
       B[0] --> Y[0]
-    cell $and$/work/rtl/of130_tile.v:73$45 ($and) source: /work/rtl/of130_tile.v:73.16-73.28
+    cell $and$/work/rtl/of130_tile.v:21$11 ($and) source: /work/rtl/of130_tile.v:21.14-21.28
       A[0] --> Y[0]
-    cell $shiftx$/work/rtl/of130_tile.v:41$10 ($shiftx) source: /work/rtl/of130_tile.v:41.19-41.31
+    cell $shiftx$/work/rtl/of130_tile.v:44$12 ($shiftx) source: /work/rtl/of130_tile.v:44.19-44.31
       A[1] --> Y[0]
-    cell $xor$/work/rtl/of130_tile.v:41$11 ($xor) source: /work/rtl/of130_tile.v:41.15-41.40
+    cell $xor$/work/rtl/of130_tile.v:44$13 ($xor) source: /work/rtl/of130_tile.v:44.15-44.40
       A[0] --> Y[0]
-    cell $ternary$/work/rtl/of130_tile.v:54$18 ($mux) source: /work/rtl/of130_tile.v:54.15-54.27
+    cell $ternary$/work/rtl/of130_tile.v:56$20 ($mux) source: /work/rtl/of130_tile.v:56.15-56.27
       S[0] --> Y[0]
 Found and reported 2 problems.

@@ -1,6 +1,8 @@
-lut_00: PASS 8 steps (no readback)
-lut_42: PASS 8 steps (no readback)
-counter4: PASS 86 steps (no readback)
-adder4: PASS 256 steps (no readback)
-seqmodes: PASS 120 steps (no readback)
-== gate level: 5 of 5 tests pass
+lut_00: PASS 8 steps, idcode ok (no readback)
+lut_42: PASS 8 steps, idcode ok (no readback)
+counter4: PASS 86 steps, idcode ok (no readback)
+adder4: PASS 256 steps, idcode ok (no readback)
+seqmodes: PASS 120 steps, idcode ok (no readback)
+iomodes: PASS 64 steps, idcode ok (no readback)
+clkdiv: PASS 96 steps, idcode ok (no readback)
+== gate level: 7 of 7 tests pass
