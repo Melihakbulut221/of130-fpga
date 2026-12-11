@@ -1,3 +1,8 @@
 01-verilator-lint
 02-checker-linttimingconstructs
 03-checker-linterrors
+04-checker-lintwarnings
+05-yosys-jsonheader
+06-yosys-synthesis
+07-checker-yosysunmappedcells
+08-checker-yosyssynthchecks

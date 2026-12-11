@@ -1,86 +1,300 @@
-Unable to find image 'ghcr.io/librelane/librelane:3.0.17' locally
-3.0.17: Pulling from librelane/librelane
-69899dceef2a: Pulling fs layer
-1da1f92cc7c0: Pulling fs layer
-1da1f92cc7c0: Verifying Checksum
-1da1f92cc7c0: Download complete
-69899dceef2a: Verifying Checksum
-69899dceef2a: Download complete
-69899dceef2a: Pull complete
-1da1f92cc7c0: Pull complete
-Digest: sha256:24640bd645ae992fa22d4a3e18fde10d728763c78fb140184f9975aa6c7d3e5e
-Status: Downloaded newer image for ghcr.io/librelane/librelane:3.0.17
-Version 8afc8346a57fe1ab7934ba5a6056ea8b43078e71 not found locally, attempting 
-to download…
-Downloading common.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
-Downloading sky130_fd_io.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
-Downloading sky130_fd_pr.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
-Downloading sky130_fd_sc_hd.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
-Downloading sky130_fd_sc_hvl.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
-Downloading sky130_ml_xx_hd.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
-Downloading sky130_sram_macros.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
-[18:58:18] INFO     Loading the design configuration file has      config.py:740
-                    generated the following warnings:                           
-[18:58:18] WARNING  The configuration variable 'FP_PDN_MULTILAYER' config.py:744
-                    is deprecated. Please check the docs for the                
-                    usage on the replacement variable                           
-                    'PDN_MULTILAYER'.                                           
-[18:58:18] INFO     Starting a new run of the 'Classic' flow with    flow.py:654
-                    the tag 'ci'.                                               
-[18:58:18] INFO     Starting…                                  sequential.py:339
-──────────────────────────────── Verilator Lint ────────────────────────────────
-[18:58:18] VERBOSE  Running 'Verilator.Lint' at                     step.py:1138
-                    'runs/ci/01-verilator-lint'…                                
-[18:58:18] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/01-verilator-lint/verilator-lint.log'…             
-%Error-LATCH: /work/rtl/of130_tile.v:68:5: Latch inferred for signal            
-'of130_tile.ql' (not all control paths of combinational always assign a value)  
-                                         : ... Suggest use of always_latch for  
-intentional latches                                                             
-   68 |     always @*                                                           
-      |     ^~~~~~                                                              
-              ... For error description see                                     
-https://verilator.org/warn/LATCH?v=5.044                                        
-%Warning-UNOPTFLAT: /work/rtl/of130_tile.v:13:17: Signal unoptimizable: Circular
-combinational logic: 'f'                                                        
-   13 |     output wire f                                                       
-      |                 ^                                                       
-                    ... For warning description see                             
-https://verilator.org/warn/UNOPTFLAT?v=5.044                                    
-                    ... Use "/* verilator lint_off UNOPTFLAT */" and lint_on    
-around source to disable this message.                                          
-                    /work/rtl/of130_tile.v:13:17:      Example path: f          
-                    /work/rtl/of130_tile.v:40:17:      Example path: ASSIGNW    
-                    /work/rtl/of130_tile.v:40:17:      Example path:            
-of130_tile.isrc                                                                 
-                    /work/rtl/of130_tile.v:43:13:      Example path: ASSIGNW    
-                    /work/rtl/of130_tile.v:43:10:      Example path:            
-of130_tile.x3                                                                   
-                    /work/rtl/of130_tile.v:48:13:      Example path: ALWAYS     
-                    /work/rtl/of130_tile.v:48:10:      Example path:            
-of130_tile.l0                                                                   
-                    /work/rtl/of130_tile.v:54:10:      Example path: ASSIGNW    
-                    /work/rtl/of130_tile.v:54:10:      Example path:            
-of130_tile.fl                                                                   
-                    /work/rtl/of130_tile.v:68:5:      Example path: ALWAYS      
-                    /work/rtl/of130_tile.v:63:12:      Example path:            
-of130_tile.ql                                                                   
-                    /work/rtl/of130_tile.v:20:10:      Example path: ASSIGNW    
-                    /work/rtl/of130_tile.v:20:10:      Example path:            
-of130_tile.fr                                                                   
-                    /work/rtl/of130_tile.v:13:17:      Example path: ASSIGNW    
-                    /work/rtl/of130_tile.v:13:17:      Example path: f          
-%Error: Exiting due to 1 error(s)                                               
-────────────────────────── Lint Timing Errors Checker ──────────────────────────
-[18:58:19] VERBOSE  Running 'Checker.LintTimingConstructs' at       step.py:1138
-                    'runs/ci/02-checker-linttimingconstructs'…                  
-[18:58:19] INFO     Check for Lint Timing Errors clear.           checker.py:412
-───────────────────────────── Lint Errors Checker ──────────────────────────────
-[18:58:19] VERBOSE  Running 'Checker.LintErrors' at                 step.py:1138
-                    'runs/ci/03-checker-linterrors'…                            
-[18:58:19] ERROR    1 Lint errors found.                          checker.py:127
-Classic - Stage 3 - Lint Errors Checker ╸                           2/80 0:00:00
-[18:58:19] ERROR    The following error was encountered while    __main__.py:189
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_2 cells:        2                         
+ABC RESULTS:   sky130_fd_sc_hd__o21ba_2 cells:        7                         
+ABC RESULTS:   sky130_fd_sc_hd__o22a_2 cells:        1                          
+ABC RESULTS:   sky130_fd_sc_hd__o311a_2 cells:        1                         
+ABC RESULTS:   sky130_fd_sc_hd__o32a_2 cells:        1                          
+ABC RESULTS:   sky130_fd_sc_hd__or2_2 cells:        1                           
+ABC RESULTS:   sky130_fd_sc_hd__or3_2 cells:        1                           
+ABC RESULTS:   sky130_fd_sc_hd__or3b_2 cells:        2                          
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_2 cells:        1                         
+ABC RESULTS:   sky130_fd_sc_hd__xor2_2 cells:        2                          
+ABC RESULTS:        internal signals:      393                                  
+ABC RESULTS:           input signals:      136                                  
+ABC RESULTS:          output signals:      125                                  
+Removing temp directory.                                                        
+Removing global temp directory.                                                 
+                                                                                
+108. Executing SETUNDEF pass (replace undef values with defined constants).     
+                                                                                
+109. Executing HILOMAP pass (mapping to constant drivers).                      
+                                                                                
+110. Executing SPLITNETS pass (splitting up multi-bit signals).                 
+                                                                                
+111. Executing OPT_CLEAN pass (remove unused cells and wires).                  
+Finding unused cells or wires in module \of130_tile..                           
+Removed 0 unused cells and 659 unused wires.                                    
+<suppressed ~4 debug messages>                                                  
+                                                                                
+112. Executing INSBUF pass (insert buffer cells for connected wires).           
+Add of130_tile/$auto$insbuf.cc:97:execute$3174: \e_in [1] -> \e_out [2]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3175: \e_in [3] -> \e_out [4]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3176: \e_in [4] -> \e_out [5]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3177: \e_in [5] -> \e_out [6]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3178: \e_in [7] -> \e_out [8]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3179: \e_in [8] -> \e_out [9]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3180: \e_in [9] -> \e_out [10]        
+Add of130_tile/$auto$insbuf.cc:97:execute$3181: \e_in [10] -> \e_out [11]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3182: \e_in [11] -> \e_out [12]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3183: \e_in [12] -> \e_out [13]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3184: \e_in [13] -> \e_out [14]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3185: \e_in [14] -> \e_out [15]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3186: \e_in [15] -> \e_out [16]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3187: \e_in [16] -> \e_out [17]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3188: \e_in [17] -> \e_out [18]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3189: \e_in [18] -> \e_out [19]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3190: \e_in [19] -> \e_out [20]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3191: \e_in [20] -> \e_out [21]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3192: \e_in [21] -> \e_out [22]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3193: \n_in [1] -> \n_out [2]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3194: \n_in [3] -> \n_out [4]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3195: \n_in [4] -> \n_out [5]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3196: \n_in [5] -> \n_out [6]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3197: \n_in [7] -> \n_out [8]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3198: \n_in [8] -> \n_out [9]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3199: \n_in [9] -> \n_out [10]        
+Add of130_tile/$auto$insbuf.cc:97:execute$3200: \n_in [10] -> \n_out [11]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3201: \n_in [11] -> \n_out [12]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3202: \n_in [12] -> \n_out [13]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3203: \n_in [13] -> \n_out [14]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3204: \n_in [14] -> \n_out [15]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3205: \n_in [15] -> \n_out [16]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3206: \n_in [16] -> \n_out [17]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3207: \n_in [17] -> \n_out [18]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3208: \s_in [1] -> \s_out [2]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3209: \s_in [3] -> \s_out [4]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3210: \s_in [4] -> \s_out [5]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3211: \s_in [5] -> \s_out [6]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3212: \s_in [7] -> \s_out [8]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3213: \s_in [8] -> \s_out [9]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3214: \s_in [9] -> \s_out [10]        
+Add of130_tile/$auto$insbuf.cc:97:execute$3215: \s_in [10] -> \s_out [11]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3216: \s_in [11] -> \s_out [12]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3217: \s_in [12] -> \s_out [13]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3218: \s_in [13] -> \s_out [14]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3219: \s_in [14] -> \s_out [15]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3220: \s_in [15] -> \s_out [16]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3221: \s_in [16] -> \s_out [17]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3222: \s_in [17] -> \s_out [18]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3223: \w_in [1] -> \w_out [2]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3224: \w_in [3] -> \w_out [4]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3225: \w_in [4] -> \w_out [5]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3226: \w_in [5] -> \w_out [6]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3227: \w_in [7] -> \w_out [8]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3228: \w_in [8] -> \w_out [9]         
+Add of130_tile/$auto$insbuf.cc:97:execute$3229: \w_in [9] -> \w_out [10]        
+Add of130_tile/$auto$insbuf.cc:97:execute$3230: \w_in [10] -> \w_out [11]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3231: \w_in [11] -> \w_out [12]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3232: \w_in [12] -> \w_out [13]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3233: \w_in [13] -> \w_out [14]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3234: \w_in [14] -> \w_out [15]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3235: \w_in [15] -> \w_out [16]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3236: \w_in [16] -> \w_out [17]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3237: \w_in [17] -> \w_out [18]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3238: \w_in [18] -> \w_out [19]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3239: \w_in [19] -> \w_out [20]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3240: \w_in [20] -> \w_out [21]       
+Add of130_tile/$auto$insbuf.cc:97:execute$3241: \w_in [21] -> \w_out [22]       
+                                                                                
+113. Executing CHECK pass (checking for obvious problems).                      
+Checking module of130_tile...                                                   
+Found and reported 0 problems.                                                  
+{                                                                               
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf,   
+clang++ 21.1.2 -fPIC -O3)",                                                     
+   "invocation": "stat -json -liberty                                           
+/work/flow/tile/runs/ci/tmp/3ea16c774e9f40e695168fab6172d0ba.lib ",             
+   "modules": {                                                                 
+      "\\of130_tile": {                                                         
+         "num_wires":         532,                                              
+         "num_wire_bits":     704,                                              
+         "num_pub_wires":     120,                                              
+         "num_pub_wire_bits": 292,                                              
+         "num_ports":         15,                                               
+         "num_port_bits":     187,                                              
+         "num_memories":      0,                                                
+         "num_memory_bits":   0,                                                
+         "num_processes":     0,                                                
+         "num_cells":         602,                                              
+         "num_submodules":       0,                                             
+         "area":              7305.756800,                                      
+         "sequential_area":    2183.344000,                                     
+         "num_cells_by_type": {                                                 
+            "sky130_fd_sc_hd__a211o_2": 14,                                     
+            "sky130_fd_sc_hd__a21bo_2": 3,                                      
+            "sky130_fd_sc_hd__a21boi_2": 1,                                     
+            "sky130_fd_sc_hd__a21o_2": 11,                                      
+            "sky130_fd_sc_hd__a21oi_2": 9,                                      
+            "sky130_fd_sc_hd__a221o_2": 7,                                      
+            "sky130_fd_sc_hd__a2bb2o_2": 1,                                     
+            "sky130_fd_sc_hd__a311oi_2": 6,                                     
+            "sky130_fd_sc_hd__a31o_2": 32,                                      
+            "sky130_fd_sc_hd__a31oi_2": 2,                                      
+            "sky130_fd_sc_hd__a32o_2": 9,                                       
+            "sky130_fd_sc_hd__and2_2": 6,                                       
+            "sky130_fd_sc_hd__and2b_2": 15,                                     
+            "sky130_fd_sc_hd__and3_2": 1,                                       
+            "sky130_fd_sc_hd__and3b_2": 13,                                     
+            "sky130_fd_sc_hd__and4bb_2": 8,                                     
+            "sky130_fd_sc_hd__buf_2": 68,                                       
+            "sky130_fd_sc_hd__dfbbn_2": 1,                                      
+            "sky130_fd_sc_hd__dfxtp_2": 101,                                    
+            "sky130_fd_sc_hd__dlxtp_1": 1,                                      
+            "sky130_fd_sc_hd__inv_2": 28,                                       
+            "sky130_fd_sc_hd__mux2_1": 175,                                     
+            "sky130_fd_sc_hd__mux4_2": 38,                                      
+            "sky130_fd_sc_hd__nand2_2": 8,                                      
+            "sky130_fd_sc_hd__nand2b_2": 14,                                    
+            "sky130_fd_sc_hd__nand3_2": 2,                                      
+            "sky130_fd_sc_hd__nor2_2": 2,                                       
+            "sky130_fd_sc_hd__nor4_2": 3,                                       
+            "sky130_fd_sc_hd__o21a_2": 4,                                       
+            "sky130_fd_sc_hd__o21ai_2": 2,                                      
+            "sky130_fd_sc_hd__o21ba_2": 7,                                      
+            "sky130_fd_sc_hd__o22a_2": 1,                                       
+            "sky130_fd_sc_hd__o311a_2": 1,                                      
+            "sky130_fd_sc_hd__o32a_2": 1,                                       
+            "sky130_fd_sc_hd__or2_2": 1,                                        
+            "sky130_fd_sc_hd__or3_2": 1,                                        
+            "sky130_fd_sc_hd__or3b_2": 2,                                       
+            "sky130_fd_sc_hd__xnor2_2": 1,                                      
+            "sky130_fd_sc_hd__xor2_2": 2                                        
+         }                                                                      
+      }                                                                         
+   },                                                                           
+      "design": {                                                               
+         "num_wires":         532,                                              
+         "num_wire_bits":     704,                                              
+         "num_pub_wires":     120,                                              
+         "num_pub_wire_bits": 292,                                              
+         "num_ports":         15,                                               
+         "num_port_bits":     187,                                              
+         "num_memories":      0,                                                
+         "num_memory_bits":   0,                                                
+         "num_processes":     0,                                                
+         "num_cells":         602,                                              
+         "num_submodules":       0,                                             
+         "area":              7305.756800,                                      
+         "sequential_area":    2183.344000,                                     
+         "num_cells_by_type": {                                                 
+            "sky130_fd_sc_hd__a211o_2": 14,                                     
+            "sky130_fd_sc_hd__a21bo_2": 3,                                      
+            "sky130_fd_sc_hd__a21boi_2": 1,                                     
+            "sky130_fd_sc_hd__a21o_2": 11,                                      
+            "sky130_fd_sc_hd__a21oi_2": 9,                                      
+            "sky130_fd_sc_hd__a221o_2": 7,                                      
+            "sky130_fd_sc_hd__a2bb2o_2": 1,                                     
+            "sky130_fd_sc_hd__a311oi_2": 6,                                     
+            "sky130_fd_sc_hd__a31o_2": 32,                                      
+            "sky130_fd_sc_hd__a31oi_2": 2,                                      
+            "sky130_fd_sc_hd__a32o_2": 9,                                       
+            "sky130_fd_sc_hd__and2_2": 6,                                       
+            "sky130_fd_sc_hd__and2b_2": 15,                                     
+            "sky130_fd_sc_hd__and3_2": 1,                                       
+            "sky130_fd_sc_hd__and3b_2": 13,                                     
+            "sky130_fd_sc_hd__and4bb_2": 8,                                     
+            "sky130_fd_sc_hd__buf_2": 68,                                       
+            "sky130_fd_sc_hd__dfbbn_2": 1,                                      
+            "sky130_fd_sc_hd__dfxtp_2": 101,                                    
+            "sky130_fd_sc_hd__dlxtp_1": 1,                                      
+            "sky130_fd_sc_hd__inv_2": 28,                                       
+            "sky130_fd_sc_hd__mux2_1": 175,                                     
+            "sky130_fd_sc_hd__mux4_2": 38,                                      
+            "sky130_fd_sc_hd__nand2_2": 8,                                      
+            "sky130_fd_sc_hd__nand2b_2": 14,                                    
+            "sky130_fd_sc_hd__nand3_2": 2,                                      
+            "sky130_fd_sc_hd__nor2_2": 2,                                       
+            "sky130_fd_sc_hd__nor4_2": 3,                                       
+            "sky130_fd_sc_hd__o21a_2": 4,                                       
+            "sky130_fd_sc_hd__o21ai_2": 2,                                      
+            "sky130_fd_sc_hd__o21ba_2": 7,                                      
+            "sky130_fd_sc_hd__o22a_2": 1,                                       
+            "sky130_fd_sc_hd__o311a_2": 1,                                      
+            "sky130_fd_sc_hd__o32a_2": 1,                                       
+            "sky130_fd_sc_hd__or2_2": 1,                                        
+            "sky130_fd_sc_hd__or3_2": 1,                                        
+            "sky130_fd_sc_hd__or3b_2": 2,                                       
+            "sky130_fd_sc_hd__xnor2_2": 1,                                      
+            "sky130_fd_sc_hd__xor2_2": 2                                        
+         }                                                                      
+      }                                                                         
+}                                                                               
+                                                                                
+114. Printing statistics.                                                       
+                                                                                
+=== of130_tile ===                                                              
+                                                                                
+        +----------Local Count, excluding submodules.                           
+        |        +-Local Area, excluding submodules.                            
+        |        |                                                              
+      532        - wires                                                        
+      704        - wire bits                                                    
+      120        - public wires                                                 
+      292        - public wire bits                                             
+       15        - ports                                                        
+      187        - port bits                                                    
+      602 7.31E+03 cells                                                        
+       14  140.134   sky130_fd_sc_hd__a211o_2                                   
+        3   30.029   sky130_fd_sc_hd__a21bo_2                                   
+        1   11.261   sky130_fd_sc_hd__a21boi_2                                  
+       11   96.342   sky130_fd_sc_hd__a21o_2                                    
+        9   78.826   sky130_fd_sc_hd__a21oi_2                                   
+        7   78.826   sky130_fd_sc_hd__a221o_2                                   
+        1   11.261   sky130_fd_sc_hd__a2bb2o_2                                  
+        6   90.086   sky130_fd_sc_hd__a311oi_2                                  
+       32  280.269   sky130_fd_sc_hd__a31o_2                                    
+        2   25.024   sky130_fd_sc_hd__a31oi_2                                   
+        9  101.347   sky130_fd_sc_hd__a32o_2                                    
+        6   45.043   sky130_fd_sc_hd__and2_2                                    
+       15  131.376   sky130_fd_sc_hd__and2b_2                                   
+        1    7.507   sky130_fd_sc_hd__and3_2                                    
+       13  130.125   sky130_fd_sc_hd__and3b_2                                   
+        8  100.096   sky130_fd_sc_hd__and4bb_2                                  
+       68  340.326   sky130_fd_sc_hd__buf_2                                     
+        1   35.034   sky130_fd_sc_hd__dfbbn_2                                   
+      101  2148.31   sky130_fd_sc_hd__dfxtp_2                                   
+        1   15.014   sky130_fd_sc_hd__dlxtp_1                                   
+       28  105.101   sky130_fd_sc_hd__inv_2                                     
+      175  1970.64   sky130_fd_sc_hd__mux2_1                                    
+       38  855.821   sky130_fd_sc_hd__mux4_2                                    
+        8   50.048   sky130_fd_sc_hd__nand2_2                                   
+       14  122.618   sky130_fd_sc_hd__nand2b_2                                  
+        2   20.019   sky130_fd_sc_hd__nand3_2                                   
+        2   12.512   sky130_fd_sc_hd__nor2_2                                    
+        3   37.536   sky130_fd_sc_hd__nor4_2                                    
+        4   35.034   sky130_fd_sc_hd__o21a_2                                    
+        2   17.517   sky130_fd_sc_hd__o21ai_2                                   
+        7   70.067   sky130_fd_sc_hd__o21ba_2                                   
+        1    10.01   sky130_fd_sc_hd__o22a_2                                    
+        1   11.261   sky130_fd_sc_hd__o311a_2                                   
+        1   11.261   sky130_fd_sc_hd__o32a_2                                    
+        1    6.256   sky130_fd_sc_hd__or2_2                                     
+        1    7.507   sky130_fd_sc_hd__or3_2                                     
+        2   17.517   sky130_fd_sc_hd__or3b_2                                    
+        1   16.266   sky130_fd_sc_hd__xnor2_2                                   
+        2   32.531   sky130_fd_sc_hd__xor2_2                                    
+                                                                                
+   Chip area for module '\of130_tile': 7305.756800                              
+     of which used for sequential elements: 2183.344000 (29.89%)                
+                                                                                
+115. Executing Verilog backend.                                                 
+Dumping module `\of130_tile'.                                                   
+                                                                                
+116. Executing JSON backend.                                                    
+[19:17:24] VERBOSE  Parsing synthesis checks…                       pyosys.py:59
+[19:17:24] VERBOSE  Parsing synthesis checks…                       pyosys.py:59
+──────────────────────────── Unmapped Cells Checker ────────────────────────────
+[19:17:24] VERBOSE  Running 'Checker.YosysUnmappedCells' at         step.py:1138
+                    'runs/ci/07-checker-yosysunmappedcells'…                    
+[19:17:24] INFO     Check for Unmapped Yosys instances clear.     checker.py:131
+────────────────────────────── Yosys Synth Checks ──────────────────────────────
+[19:17:24] VERBOSE  Running 'Checker.YosysSynthChecks' at           step.py:1138
+                    'runs/ci/08-checker-yosyssynthchecks'…                      
+[19:17:24] ERROR    2 Yosys check errors found.                   checker.py:127
+Classic - Stage 8 - Yosys Synth Checks ━━                           7/80 0:00:02
+[19:17:24] WARNING  The following warnings were generated by the     flow.py:699
+                    flow:                                                       
+[19:17:24] WARNING  [Checker.LintWarnings] 2 Lint warnings found.    flow.py:701
+[19:17:24] ERROR    The following error was encountered while    __main__.py:189
                     running the flow:                                           
-                    1 Lint errors found.                                        
-[18:58:19] ERROR    LibreLane will now quit.                     __main__.py:190
+                    2 Yosys check errors found.                                 
+[19:17:24] ERROR    LibreLane will now quit.                     __main__.py:190
