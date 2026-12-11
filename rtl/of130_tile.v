@@ -71,7 +71,14 @@ module of130_tile (
     wire len = rst | set | ck;
     wire ld = ~rst & (set | fl);
     always @* if (len) ql = ld;
-    assign fr = (mode == 2'd0) ? fl : (mode == 2'd2) ? ql : q;
+    wire fr0 = (mode == 2'd0) ? fl : (mode == 2'd2) ? ql : q;
+    // fr drives 13 routing-mux inputs inside a configurable loop, where the resizer does not repair slew: a fixed
+    // strong buffer in the hardened tile (OF130_SKY130 is set by flow/tile/config.json), a wire in simulation
+`ifdef OF130_SKY130
+    sky130_fd_sc_hd__buf_8 u_frbuf (.A(fr0), .X(fr));
+`else
+    assign fr = fr0;
+`endif
 
     // segment drivers: one new segment per direction and span
     wire [15:0] dsrc_E = {2'b0, end_S12, end_S4, end_S2, end_S1, end_N12, end_N4, end_N2, end_N1, end_E16, end_E4, end_E2, end_E1, fr, 1'b0};

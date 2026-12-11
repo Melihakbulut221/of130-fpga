@@ -130,7 +130,7 @@ def analyse(F, cells, sel, arcs, io_in=0.0):
             comb = max(comb, arr_f(x, y))
     for (x, y) in at:
         arr_f(x, y)
-    return {"period_ns": round(period, 3), "fmax_mhz": round(1000.0 / period, 1) if period else None,
+    return {"period_ns": round(period, 3) if period else None, "fmax_mhz": round(1000.0 / period, 1) if period else None,
             "worst_endpoint": worst_ff, "worst_comb_ns": round(comb, 3),
             "arrival": {at[k]["name"]: round(v, 3) for k, v in memo_f.items()}}
 
