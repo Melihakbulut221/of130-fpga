@@ -56,7 +56,11 @@ module tb;
                 n = n + 1;
             end
         end
+`ifdef NO_READBACK
+        if (errs == 0 && n > 0) $display("PASS %0d steps (no readback)", n);
+`else
         if (errs == 0 && rb == 0 && n > 0) $display("PASS %0d steps, readback ok", n);
+`endif
         else $display("FAIL %0d of %0d steps wrong, %0d readback bits wrong", errs, n, rb);
         $finish;
     end

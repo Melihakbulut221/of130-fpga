@@ -34,4 +34,13 @@ while read -r name size np nb; do
     fi
 done < build/tests/manifest.txt
 echo "== $((total - fail)) of $total runs pass"
-[ $fail -eq 0 ]
+# mutation check: one flipped configuration bit per mutant; every one must FAIL
+python3 -m of130.mutate > /dev/null || exit 1
+caught=0; nm=0
+while read -r name size np nb what; do
+    out=$(build/sim/vl_$size/fabric +bits=build/tests/$name.bits +vec=build/tests/$name.vec 2>&1 | grep -E "PASS|FAIL" | head -1)
+    nm=$((nm + 1)); echo "$name ($what): $out" | tee -a build/sim/results.txt
+    echo "$out" | grep -q "^FAIL" && caught=$((caught + 1))
+done < build/tests/mutants.txt
+echo "== mutants caught: $caught of $nm"
+[ $fail -eq 0 ] && [ $caught -eq $nm ]
