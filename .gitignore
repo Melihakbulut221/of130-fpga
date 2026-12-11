@@ -1,0 +1,6 @@
+build/
+__pycache__/
+flow/*/runs/
+flow.log
+*.vvp
+*.vcd
