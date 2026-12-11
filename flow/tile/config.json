@@ -6,8 +6,7 @@
  "CLOCK_PORT": "cfg_clk",
  "CLOCK_PERIOD": 20,
  "IO_DELAY_CONSTRAINT": 10,
- "FP_SIZING": "relative",
- "FP_CORE_UTIL": 40,
+ "FP_SIZING": "absolute",
  "PL_TARGET_DENSITY_PCT": 55,
  "IO_PIN_ORDER_CFG": "dir::pins.cfg",
  "FP_PDN_MULTILAYER": false,
@@ -25,5 +24,11 @@
  ],
  "EXTRA_EXCLUDED_CELLS": [
   "sky130_fd_sc_hd__clkdlybuf4s*"
+ ],
+ "DIE_AREA": [
+  0,
+  0,
+  145,
+  155
  ]
 }

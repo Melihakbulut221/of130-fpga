@@ -10,7 +10,8 @@ set out $::env(OUT)
 set f [open $out w]; close $f
 proc mark {name} { global out; set f [open $out a]; puts $f "ARC $name"; close $f }
 proc arc {name from to} { global out; mark $name; sta::redirect_file_append_begin $out; report_checks -unconstrained -from $from -to $to -path_delay max -digits 4 -fields {}; sta::redirect_file_end }
-proc cfgpin {k} { return [get_pins -of_objects [get_nets "cfg\[$k\]"] -filter "direction == output"] }
+# net names hold brackets: escape them, a bare [k] is a character class in an OpenSTA pattern
+proc cfgpin {k} { set n [get_nets "cfg\\\[$k\\\]"]; if {[llength $n] != 1} { error "no net cfg\[$k\]" }; return [get_pins -of_objects $n -filter "direction == output"] }
 # 1. routing only: the cell output is held at 0 (four leaves = 0, comb mode), so no path runs through the cell
 set_case_analysis 0 [cfgpin 0]
 set_case_analysis 0 [cfgpin 1]
@@ -82,6 +83,9 @@ unset_case_analysis [cfgpin 11]
 unset_case_analysis [cfgpin 12]
 set_case_analysis 1 [cfgpin 11]
 set_case_analysis 0 [cfgpin 12]
+set_case_analysis 0 [cfgpin 13]
+set_case_analysis 0 [cfgpin 14]
+set_case_analysis 0 [cfgpin 15]
 create_clock -name gclk -period 100 [get_ports {g[0]}]
 set_propagated_clock [all_clocks]
 set uf [get_cells -filter "ref_name =~ sky130_fd_sc_hd__dfbb*"]
