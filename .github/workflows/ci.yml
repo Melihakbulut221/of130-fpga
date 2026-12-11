@@ -81,6 +81,7 @@ jobs:
               lef) cp $F/lef/$D.lef $O/;; nl) gzip -9 -c $F/nl/$D.nl.v > $O/$D.nl.v.gz;; pnl) gzip -9 -c $F/pnl/$D.pnl.v > $O/$D.pnl.v.gz;;
               lib) cp $F/lib/nom_*/$D*.lib $O/ 2>/dev/null;; gds) gzip -9 -c $F/gds/$D.gds > $O/$D.gds.gz;; esac; done
           fi
+          cp flow/$B/runs/ci/*-yosys-synthesis/reports/*chk* flow/$B/runs/ci/*-yosys-synthesis/reports/stat* results/$B/ 2>/dev/null || true
           tail -300 flow.log > results/$B/flow_tail.log || true
       - name: gate-level check of the tile
         if: always() && matrix.block == 'tile'
