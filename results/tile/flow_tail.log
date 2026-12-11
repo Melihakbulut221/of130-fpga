@@ -1,7 +1,10 @@
+  Class: sky130_fd_sc_hd__dlxtp_1 instances:   1                                
+  Class: sky130_fd_sc_hd__and2b_2 instances:  15                                
+  Class: sky130_fd_sc_hd__a21boi_2 instances:   1                               
   Class: sky130_fd_sc_hd__a21bo_2 instances:   3                                
   Class: sky130_fd_sc_hd__and3_2 instances:   1                                 
   Class: sky130_fd_sc_hd__dfbbn_2 instances:   1                                
-  Class: sky130_fd_sc_hd__decap_3 instances: 1586                               
+  Class: sky130_fd_sc_hd__decap_3 instances: 1563                               
   Class: sky130_fd_sc_hd__dlygate4sd3_1 instances: 122                          
   Class: sky130_fd_sc_hd__or2_2 instances:   1                                  
   Class: sky130_fd_sc_hd__nand2_2 instances:   8                                
@@ -12,7 +15,7 @@
   Class: sky130_fd_sc_hd__o22a_2 instances:   1                                 
   Class: sky130_fd_sc_hd__xnor2_2 instances:   1                                
   Class: sky130_fd_sc_hd__nand2b_2 instances:  14                               
-  Class: sky130_fd_sc_hd__diode_2 instances: 102                                
+  Class: sky130_fd_sc_hd__diode_2 instances: 103                                
   Class: sky130_fd_sc_hd__a311oi_2 instances:   6                               
   Class: sky130_fd_sc_hd__a221o_2 instances:   7                                
   Class: sky130_fd_sc_hd__a211o_2 instances:  14                                
@@ -23,28 +26,29 @@
   Class: sky130_fd_sc_hd__o21ai_2 instances:   2                                
   Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances: 255                          
   Class: sky130_fd_sc_hd__a21oi_2 instances:   9                                
-  Class: sky130_fd_sc_hd__fill_1 instances: 279                                 
-  Class: sky130_fd_sc_hd__fill_2 instances: 175                                 
+  Class: sky130_fd_sc_hd__fill_1 instances: 288                                 
+  Class: sky130_fd_sc_hd__fill_2 instances: 167                                 
   Class: sky130_fd_sc_hd__and4bb_2 instances:   8                               
   Class: sky130_fd_sc_hd__nor2_2 instances:   2                                 
-Circuit contains 1042 nets.                                                     
+Circuit contains 1062 nets.                                                     
 Contents of circuit 2:  Circuit: 'of130_tile'                                   
-Circuit of130_tile contains 3335 device instances.                              
+Circuit of130_tile contains 3334 device instances.                              
   Class: sky130_fd_sc_hd__clkdlybuf4s25_1 instances: 169                        
   Class: sky130_fd_sc_hd__a31o_2 instances:  32                                 
   Class: sky130_fd_sc_hd__a21o_2 instances:  11                                 
   Class: sky130_fd_sc_hd__clkbuf_16 instances:   1                              
   Class: sky130_fd_sc_hd__dfxtp_2 instances: 101                                
   Class: sky130_fd_sc_hd__a31oi_2 instances:   2                                
-  Class: sky130_fd_sc_hd__buf_1 instances:   4                                  
-  Class: sky130_fd_sc_hd__buf_2 instances:  72                                  
-  Class: sky130_fd_sc_hd__buf_4 instances:   4                                  
+  Class: sky130_fd_sc_hd__buf_1 instances:   1                                  
+  Class: sky130_fd_sc_hd__buf_2 instances:  85                                  
   Class: sky130_fd_sc_hd__a2bb2o_2 instances:   1                               
   Class: sky130_fd_sc_hd__and3b_2 instances:  13                                
-  Class: sky130_fd_sc_hd__xor2_2 instances:   2                                 
+  Class: sky130_fd_sc_hd__xor2_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__xor2_4 instances:   1                                 
   Class: sky130_fd_sc_hd__mux4_2 instances:  38                                 
   Class: sky130_fd_sc_hd__inv_2 instances:  28                                  
-  Class: sky130_fd_sc_hd__clkbuf_4 instances:  16                               
+  Class: sky130_fd_sc_hd__clkbuf_2 instances:  19                               
+  Class: sky130_fd_sc_hd__clkbuf_4 instances:  11                               
   Class: sky130_fd_sc_hd__clkbuf_8 instances:  16                               
   Class: sky130_fd_sc_hd__or3_2 instances:   1                                  
   Class: sky130_fd_sc_hd__nand3_2 instances:   2                                
@@ -55,7 +59,7 @@ Circuit of130_tile contains 3335 device instances.
   Class: sky130_fd_sc_hd__a21bo_2 instances:   3                                
   Class: sky130_fd_sc_hd__and3_2 instances:   1                                 
   Class: sky130_fd_sc_hd__dfbbn_2 instances:   1                                
-  Class: sky130_fd_sc_hd__decap_3 instances: 1586                               
+  Class: sky130_fd_sc_hd__decap_3 instances: 1563                               
   Class: sky130_fd_sc_hd__dlygate4sd3_1 instances: 122                          
   Class: sky130_fd_sc_hd__or2_2 instances:   1                                  
   Class: sky130_fd_sc_hd__nand2_2 instances:   8                                
@@ -66,7 +70,7 @@ Circuit of130_tile contains 3335 device instances.
   Class: sky130_fd_sc_hd__o22a_2 instances:   1                                 
   Class: sky130_fd_sc_hd__xnor2_2 instances:   1                                
   Class: sky130_fd_sc_hd__nand2b_2 instances:  14                               
-  Class: sky130_fd_sc_hd__diode_2 instances: 102                                
+  Class: sky130_fd_sc_hd__diode_2 instances: 103                                
   Class: sky130_fd_sc_hd__a311oi_2 instances:   6                               
   Class: sky130_fd_sc_hd__a221o_2 instances:   7                                
   Class: sky130_fd_sc_hd__a211o_2 instances:  14                                
@@ -77,32 +81,33 @@ Circuit of130_tile contains 3335 device instances.
   Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances: 255                          
   Class: sky130_fd_sc_hd__o21ai_2 instances:   2                                
   Class: sky130_fd_sc_hd__a21oi_2 instances:   9                                
-  Class: sky130_fd_sc_hd__fill_1 instances: 279                                 
-  Class: sky130_fd_sc_hd__fill_2 instances: 175                                 
+  Class: sky130_fd_sc_hd__fill_1 instances: 288                                 
+  Class: sky130_fd_sc_hd__fill_2 instances: 167                                 
   Class: sky130_fd_sc_hd__and4bb_2 instances:   8                               
   Class: sky130_fd_sc_hd__nor2_2 instances:   2                                 
-Circuit contains 1042 nets.                                                     
+Circuit contains 1062 nets.                                                     
                                                                                 
 Circuit was modified by parallel/series device merging.                         
 New circuit summary:                                                            
                                                                                 
 Contents of circuit 1:  Circuit: 'of130_tile'                                   
-Circuit of130_tile contains 1044 device instances.                              
+Circuit of130_tile contains 1065 device instances.                              
   Class: sky130_fd_sc_hd__clkdlybuf4s25_1 instances: 169                        
   Class: sky130_fd_sc_hd__a31o_2 instances:  32                                 
   Class: sky130_fd_sc_hd__a21o_2 instances:  11                                 
   Class: sky130_fd_sc_hd__clkbuf_16 instances:   1                              
   Class: sky130_fd_sc_hd__dfxtp_2 instances: 101                                
   Class: sky130_fd_sc_hd__a31oi_2 instances:   2                                
-  Class: sky130_fd_sc_hd__buf_1 instances:   4                                  
-  Class: sky130_fd_sc_hd__buf_2 instances:  72                                  
-  Class: sky130_fd_sc_hd__buf_4 instances:   4                                  
+  Class: sky130_fd_sc_hd__buf_1 instances:   1                                  
+  Class: sky130_fd_sc_hd__buf_2 instances:  85                                  
   Class: sky130_fd_sc_hd__a2bb2o_2 instances:   1                               
   Class: sky130_fd_sc_hd__and3b_2 instances:  13                                
-  Class: sky130_fd_sc_hd__xor2_2 instances:   2                                 
+  Class: sky130_fd_sc_hd__xor2_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__xor2_4 instances:   1                                 
   Class: sky130_fd_sc_hd__mux4_2 instances:  38                                 
   Class: sky130_fd_sc_hd__inv_2 instances:  28                                  
-  Class: sky130_fd_sc_hd__clkbuf_4 instances:  16                               
+  Class: sky130_fd_sc_hd__clkbuf_2 instances:  19                               
+  Class: sky130_fd_sc_hd__clkbuf_4 instances:  11                               
   Class: sky130_fd_sc_hd__clkbuf_8 instances:  16                               
   Class: sky130_fd_sc_hd__or3_2 instances:   1                                  
   Class: sky130_fd_sc_hd__nand3_2 instances:   2                                
@@ -124,7 +129,7 @@ Circuit of130_tile contains 1044 device instances.
   Class: sky130_fd_sc_hd__o22a_2 instances:   1                                 
   Class: sky130_fd_sc_hd__xnor2_2 instances:   1                                
   Class: sky130_fd_sc_hd__nand2b_2 instances:  14                               
-  Class: sky130_fd_sc_hd__diode_2 instances: 102                                
+  Class: sky130_fd_sc_hd__diode_2 instances: 103                                
   Class: sky130_fd_sc_hd__a311oi_2 instances:   6                               
   Class: sky130_fd_sc_hd__a221o_2 instances:   7                                
   Class: sky130_fd_sc_hd__a211o_2 instances:  14                                
@@ -139,24 +144,25 @@ Circuit of130_tile contains 1044 device instances.
   Class: sky130_fd_sc_hd__fill_2 instances:   1                                 
   Class: sky130_fd_sc_hd__and4bb_2 instances:   8                               
   Class: sky130_fd_sc_hd__nor2_2 instances:   2                                 
-Circuit contains 1042 nets.                                                     
+Circuit contains 1062 nets.                                                     
 Contents of circuit 2:  Circuit: 'of130_tile'                                   
-Circuit of130_tile contains 1044 device instances.                              
+Circuit of130_tile contains 1065 device instances.                              
   Class: sky130_fd_sc_hd__clkdlybuf4s25_1 instances: 169                        
   Class: sky130_fd_sc_hd__a31o_2 instances:  32                                 
   Class: sky130_fd_sc_hd__a21o_2 instances:  11                                 
   Class: sky130_fd_sc_hd__clkbuf_16 instances:   1                              
   Class: sky130_fd_sc_hd__dfxtp_2 instances: 101                                
   Class: sky130_fd_sc_hd__a31oi_2 instances:   2                                
-  Class: sky130_fd_sc_hd__buf_1 instances:   4                                  
-  Class: sky130_fd_sc_hd__buf_2 instances:  72                                  
-  Class: sky130_fd_sc_hd__buf_4 instances:   4                                  
+  Class: sky130_fd_sc_hd__buf_1 instances:   1                                  
+  Class: sky130_fd_sc_hd__buf_2 instances:  85                                  
   Class: sky130_fd_sc_hd__a2bb2o_2 instances:   1                               
   Class: sky130_fd_sc_hd__and3b_2 instances:  13                                
-  Class: sky130_fd_sc_hd__xor2_2 instances:   2                                 
+  Class: sky130_fd_sc_hd__xor2_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__xor2_4 instances:   1                                 
   Class: sky130_fd_sc_hd__mux4_2 instances:  38                                 
   Class: sky130_fd_sc_hd__inv_2 instances:  28                                  
-  Class: sky130_fd_sc_hd__clkbuf_4 instances:  16                               
+  Class: sky130_fd_sc_hd__clkbuf_2 instances:  19                               
+  Class: sky130_fd_sc_hd__clkbuf_4 instances:  11                               
   Class: sky130_fd_sc_hd__clkbuf_8 instances:  16                               
   Class: sky130_fd_sc_hd__or3_2 instances:   1                                  
   Class: sky130_fd_sc_hd__nand3_2 instances:   2                                
@@ -178,7 +184,7 @@ Circuit of130_tile contains 1044 device instances.
   Class: sky130_fd_sc_hd__o22a_2 instances:   1                                 
   Class: sky130_fd_sc_hd__xnor2_2 instances:   1                                
   Class: sky130_fd_sc_hd__nand2b_2 instances:  14                               
-  Class: sky130_fd_sc_hd__diode_2 instances: 102                                
+  Class: sky130_fd_sc_hd__diode_2 instances: 103                                
   Class: sky130_fd_sc_hd__a311oi_2 instances:   6                               
   Class: sky130_fd_sc_hd__a221o_2 instances:   7                                
   Class: sky130_fd_sc_hd__a211o_2 instances:  14                                
@@ -193,10 +199,10 @@ Circuit of130_tile contains 1044 device instances.
   Class: sky130_fd_sc_hd__fill_2 instances:   1                                 
   Class: sky130_fd_sc_hd__and4bb_2 instances:   8                               
   Class: sky130_fd_sc_hd__nor2_2 instances:   2                                 
-Circuit contains 1042 nets.                                                     
+Circuit contains 1062 nets.                                                     
                                                                                 
-Circuit 1 contains 1044 devices, Circuit 2 contains 1044 devices.               
-Circuit 1 contains 1042 nets,    Circuit 2 contains 1042 nets.                  
+Circuit 1 contains 1065 devices, Circuit 2 contains 1065 devices.               
+Circuit 1 contains 1062 nets,    Circuit 2 contains 1062 nets.                  
                                                                                 
                                                                                 
 Final result:                                                                   
@@ -206,38 +212,35 @@ Logging to file "/work/flow/tile/runs/ci/71-netgen-lvs/reports/lvs.netgen.rpt"
 disabled                                                                        
 LVS Done.                                                                       
 ────────────────────── Layout vs. Schematic Error Checker ──────────────────────
-[19:38:33] VERBOSE  Running 'Checker.LVS' at                        step.py:1138
+[20:02:21] VERBOSE  Running 'Checker.LVS' at                        step.py:1138
                     'runs/ci/72-checker-lvs'…                                   
-[19:38:33] INFO     Check for LVS errors clear.                   checker.py:131
-[19:38:33] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
+[20:02:21] INFO     Check for LVS errors clear.                   checker.py:131
+[20:02:21] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
                     to 'False'- the step will be skipped.                       
-[19:38:33] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
+[20:02:21] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
 ─────────────────────── Setup Timing Violations Checker ────────────────────────
-[19:38:33] VERBOSE  Running 'Checker.SetupViolations' at            step.py:1138
+[20:02:21] VERBOSE  Running 'Checker.SetupViolations' at            step.py:1138
                     'runs/ci/73-checker-setupviolations'…                       
-[19:38:33] VERBOSE  No setup violations found                     checker.py:628
+[20:02:21] VERBOSE  No setup violations found                     checker.py:628
 ──────────────────────── Hold Timing Violations Checker ────────────────────────
-[19:38:33] VERBOSE  Running 'Checker.HoldViolations' at             step.py:1138
+[20:02:21] VERBOSE  Running 'Checker.HoldViolations' at             step.py:1138
                     'runs/ci/74-checker-holdviolations'…                        
-[19:38:33] VERBOSE  No hold violations found                      checker.py:628
+[20:02:21] VERBOSE  No hold violations found                      checker.py:628
 ─────────────────────── Maximum Slew Violations Checker ────────────────────────
-[19:38:33] VERBOSE  Running 'Checker.MaxSlewViolations' at          step.py:1138
+[20:02:21] VERBOSE  Running 'Checker.MaxSlewViolations' at          step.py:1138
                     'runs/ci/75-checker-maxslewviolations'…                     
-[19:38:33] WARNING  Max Slew violations found in the following    checker.py:626
+[20:02:21] WARNING  Max Slew violations found in the following    checker.py:626
                     corners:                                                    
                     * max_ss_100C_1v60                                          
-                    * max_tt_025C_1v80                                          
                     * min_ss_100C_1v60                                          
-                    * min_tt_025C_1v80                                          
                     * nom_ss_100C_1v60                                          
-                    * nom_tt_025C_1v80                                          
-[19:38:33] VERBOSE  No max slew violations found                  checker.py:628
+[20:02:21] VERBOSE  No max slew violations found                  checker.py:628
 ──────────────────── Maximum Capacitance Violations Checker ────────────────────
-[19:38:33] VERBOSE  Running 'Checker.MaxCapViolations' at           step.py:1138
+[20:02:21] VERBOSE  Running 'Checker.MaxCapViolations' at           step.py:1138
                     'runs/ci/76-checker-maxcapviolations'…                      
-[19:38:33] VERBOSE  No max cap violations found                   checker.py:628
+[20:02:21] VERBOSE  No max cap violations found                   checker.py:628
 ───────────────── Report Manufacturability (DRC, LVS, Antenna) ─────────────────
-[19:38:33] VERBOSE  Running 'Misc.ReportManufacturability' at       step.py:1138
+[20:02:21] VERBOSE  Running 'Misc.ReportManufacturability' at       step.py:1138
                     'runs/ci/77-misc-reportmanufacturability'…                  
 * Antenna
 Passed ✅
@@ -248,53 +251,50 @@ Passed ✅
 * DRC
 Passed ✅
 
-[19:38:33] INFO     Saving views to                                 state.py:209
+[20:02:21] INFO     Saving views to                                 state.py:209
                     '/work/flow/tile/runs/ci/final'…                            
-[19:38:33] INFO     Flow complete.                             sequential.py:413
-Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━ 80/80 0:01:46
+[20:02:21] INFO     Flow complete.                             sequential.py:413
+Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━ 80/80 0:02:33
 
-[19:38:33] WARNING  The following warnings were generated by the     flow.py:699
+[20:02:21] WARNING  The following warnings were generated by the     flow.py:699
                     flow:                                                       
-[19:38:33] WARNING  [Checker.LintWarnings] 2 Lint warnings found.    flow.py:701
-[19:38:33] WARNING  [Checker.YosysSynthChecks] 2 Yosys check errors  flow.py:701
+[20:02:21] WARNING  [Checker.LintWarnings] 2 Lint warnings found.    flow.py:701
+[20:02:21] WARNING  [Checker.YosysSynthChecks] 2 Yosys check errors  flow.py:701
                     found.                                                      
-[19:38:33] WARNING  [OpenROAD.CheckSDCFiles] 'PNR_SDC_FILE' is not   flow.py:701
+[20:02:21] WARNING  [OpenROAD.CheckSDCFiles] 'PNR_SDC_FILE' is not   flow.py:701
                     defined. Using generic fallback SDC for OpenROAD            
                     PnR steps.                                                  
-[19:38:33] WARNING  [OpenROAD.CheckSDCFiles] 'SIGNOFF_SDC_FILE' is   flow.py:701
+[20:02:21] WARNING  [OpenROAD.CheckSDCFiles] 'SIGNOFF_SDC_FILE' is   flow.py:701
                     not defined. Using generic fallback SDC for                 
                     OpenROAD PnR steps.                                         
-[19:38:33] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
+[20:02:21] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0020] found  flow.py:701
+                    2 floating nets.                                            
+[20:02:21] WARNING  [OpenROAD.CTS] [STA-1140]                        flow.py:701
                     /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba            
                     5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc            
                     _hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line              
                     1, library sky130_fd_sc_hd__tt_025C_1v80 already            
-                    exists. (and 23 similar warnings)                           
-[19:38:33] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0020] found  flow.py:701
-                    2 floating nets.                                            
-[19:38:33] WARNING  [OpenROAD.RepairDesignPostGRT] [EST-0026]        flow.py:701
+                    exists. (and 5 similar warnings)                            
+[20:02:21] WARNING  [OpenROAD.RepairDesignPostGRT] [EST-0026]        flow.py:701
                     Missing route to pin _0843_/RESET_B in net                  
                     _0000_. (and 1000 similar warnings)                         
-[19:38:33] WARNING  [Odb.PortDiodePlacement] 'GPL_CELL_PADDING' is   flow.py:701
+[20:02:21] WARNING  [Odb.PortDiodePlacement] 'GPL_CELL_PADDING' is   flow.py:701
                     set to 0. This step may cause overlap failures.             
-[19:38:33] WARNING  [OpenROAD.DetailedRouting] [DRT-0349]            flow.py:701
+[20:02:21] WARNING  [OpenROAD.DetailedRouting] [DRT-0349]            flow.py:701
                     LEF58_ENCLOSURE with no CUTCLASS is not                     
                     supported. Skipping for layer mcon (and 9                   
                     similar warnings)                                           
-[19:38:33] WARNING  [Checker.WireLength] Threshold for               flow.py:701
+[20:02:21] WARNING  [Checker.WireLength] Threshold for               flow.py:701
                     Threshold-surpassing long wires is not set. The             
                     checker will be skipped.                                    
-[19:38:33] WARNING  [OpenROAD.IRDropReport] 'VSRC_LOC_FILES' was not flow.py:701
+[20:02:21] WARNING  [OpenROAD.IRDropReport] 'VSRC_LOC_FILES' was not flow.py:701
                     given a value, which may make the results of IR             
                     drop analysis inaccurate. If you are not                    
                     integrating a top-level chip for manufacture,               
                     you may ignore this warning, otherwise, see the             
                     documentation for 'VSRC_LOC_FILES'.                         
-[19:38:33] WARNING  [Checker.MaxSlewViolations] Max Slew violations  flow.py:701
+[20:02:21] WARNING  [Checker.MaxSlewViolations] Max Slew violations  flow.py:701
                     found in the following corners:                             
                     * max_ss_100C_1v60                                          
-                    * max_tt_025C_1v80                                          
                     * min_ss_100C_1v60                                          
-                    * min_tt_025C_1v80                                          
                     * nom_ss_100C_1v60                                          
-                    * nom_tt_025C_1v80                                          
