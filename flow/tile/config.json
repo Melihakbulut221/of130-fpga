@@ -18,5 +18,9 @@
  "RUN_POST_GRT_DESIGN_REPAIR": true,
  "DIODE_ON_PORTS": "in",
  "LINTER_ERROR_ON_LATCH": false,
- "ERROR_ON_SYNTH_CHECKS": false
+ "ERROR_ON_SYNTH_CHECKS": false,
+ "RSZ_CORNERS": [
+  "max_ss_100C_1v60",
+  "min_ff_n40C_1v95"
+ ]
 }
