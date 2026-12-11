@@ -1,0 +1,86 @@
+Unable to find image 'ghcr.io/librelane/librelane:3.0.17' locally
+3.0.17: Pulling from librelane/librelane
+69899dceef2a: Pulling fs layer
+1da1f92cc7c0: Pulling fs layer
+1da1f92cc7c0: Verifying Checksum
+1da1f92cc7c0: Download complete
+69899dceef2a: Verifying Checksum
+69899dceef2a: Download complete
+69899dceef2a: Pull complete
+1da1f92cc7c0: Pull complete
+Digest: sha256:24640bd645ae992fa22d4a3e18fde10d728763c78fb140184f9975aa6c7d3e5e
+Status: Downloaded newer image for ghcr.io/librelane/librelane:3.0.17
+Version 8afc8346a57fe1ab7934ba5a6056ea8b43078e71 not found locally, attempting 
+to download…
+Downloading common.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading sky130_fd_io.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading sky130_fd_pr.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading sky130_fd_sc_hd.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading sky130_fd_sc_hvl.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading sky130_ml_xx_hd.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading sky130_sram_macros.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+[18:58:18] INFO     Loading the design configuration file has      config.py:740
+                    generated the following warnings:                           
+[18:58:18] WARNING  The configuration variable 'FP_PDN_MULTILAYER' config.py:744
+                    is deprecated. Please check the docs for the                
+                    usage on the replacement variable                           
+                    'PDN_MULTILAYER'.                                           
+[18:58:18] INFO     Starting a new run of the 'Classic' flow with    flow.py:654
+                    the tag 'ci'.                                               
+[18:58:18] INFO     Starting…                                  sequential.py:339
+──────────────────────────────── Verilator Lint ────────────────────────────────
+[18:58:18] VERBOSE  Running 'Verilator.Lint' at                     step.py:1138
+                    'runs/ci/01-verilator-lint'…                                
+[18:58:18] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/01-verilator-lint/verilator-lint.log'…             
+%Error-LATCH: /work/rtl/of130_tile.v:68:5: Latch inferred for signal            
+'of130_tile.ql' (not all control paths of combinational always assign a value)  
+                                         : ... Suggest use of always_latch for  
+intentional latches                                                             
+   68 |     always @*                                                           
+      |     ^~~~~~                                                              
+              ... For error description see                                     
+https://verilator.org/warn/LATCH?v=5.044                                        
+%Warning-UNOPTFLAT: /work/rtl/of130_tile.v:13:17: Signal unoptimizable: Circular
+combinational logic: 'f'                                                        
+   13 |     output wire f                                                       
+      |                 ^                                                       
+                    ... For warning description see                             
+https://verilator.org/warn/UNOPTFLAT?v=5.044                                    
+                    ... Use "/* verilator lint_off UNOPTFLAT */" and lint_on    
+around source to disable this message.                                          
+                    /work/rtl/of130_tile.v:13:17:      Example path: f          
+                    /work/rtl/of130_tile.v:40:17:      Example path: ASSIGNW    
+                    /work/rtl/of130_tile.v:40:17:      Example path:            
+of130_tile.isrc                                                                 
+                    /work/rtl/of130_tile.v:43:13:      Example path: ASSIGNW    
+                    /work/rtl/of130_tile.v:43:10:      Example path:            
+of130_tile.x3                                                                   
+                    /work/rtl/of130_tile.v:48:13:      Example path: ALWAYS     
+                    /work/rtl/of130_tile.v:48:10:      Example path:            
+of130_tile.l0                                                                   
+                    /work/rtl/of130_tile.v:54:10:      Example path: ASSIGNW    
+                    /work/rtl/of130_tile.v:54:10:      Example path:            
+of130_tile.fl                                                                   
+                    /work/rtl/of130_tile.v:68:5:      Example path: ALWAYS      
+                    /work/rtl/of130_tile.v:63:12:      Example path:            
+of130_tile.ql                                                                   
+                    /work/rtl/of130_tile.v:20:10:      Example path: ASSIGNW    
+                    /work/rtl/of130_tile.v:20:10:      Example path:            
+of130_tile.fr                                                                   
+                    /work/rtl/of130_tile.v:13:17:      Example path: ASSIGNW    
+                    /work/rtl/of130_tile.v:13:17:      Example path: f          
+%Error: Exiting due to 1 error(s)                                               
+────────────────────────── Lint Timing Errors Checker ──────────────────────────
+[18:58:19] VERBOSE  Running 'Checker.LintTimingConstructs' at       step.py:1138
+                    'runs/ci/02-checker-linttimingconstructs'…                  
+[18:58:19] INFO     Check for Lint Timing Errors clear.           checker.py:412
+───────────────────────────── Lint Errors Checker ──────────────────────────────
+[18:58:19] VERBOSE  Running 'Checker.LintErrors' at                 step.py:1138
+                    'runs/ci/03-checker-linterrors'…                            
+[18:58:19] ERROR    1 Lint errors found.                          checker.py:127
+Classic - Stage 3 - Lint Errors Checker ╸                           2/80 0:00:00
+[18:58:19] ERROR    The following error was encountered while    __main__.py:189
+                    running the flow:                                           
+                    1 Lint errors found.                                        
+[18:58:19] ERROR    LibreLane will now quit.                     __main__.py:190
