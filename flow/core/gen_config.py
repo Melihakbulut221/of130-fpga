@@ -35,6 +35,9 @@ CX, CY = 30.0, 30.0                 # channel widths
 MX, MY = 70.0, 70.0                 # margin strips (I/O block logic, pins)
 PX, PY = TW + CX, TH + CY           # tile pitch
 DIE = [0, 0, round(2 * MX + W * PX - CX, 2), round(2 * MY + H * PY - CY, 2)]
+CM = 5.0                            # core margin
+# first strap pair (VPWR at x, VGND at x + 3.3) in the left margin, then one in the middle of every vertical channel
+VOFF = round(MX + TW + CX / 2 - 2.45 - PX - CM, 2)
 
 
 def snap(v, g=0.46):
@@ -60,7 +63,15 @@ cfg = {
     "VERILOG_FILES": [f"dir::../../rtl/of130_core_{W}x{H}.v", f"dir::../../rtl/of130_fabric_{W}x{H}.v"],
     "CLOCK_PORT": "tck", "CLOCK_PERIOD": 50,
     "FP_SIZING": "absolute", "DIE_AREA": DIE,
+    "CORE_AREA": [CM, CM, DIE[2] - CM, DIE[3] - CM],
     "PL_TARGET_DENSITY_PCT": 45,
+    # power: the tile's VPWR/VGND are met4 straps; met5 straps every 60 um cross each 155 um tile two or three times
+    # and via down to them (macro grid). One met4 strap pair runs down the middle of every vertical channel (pitch =
+    # tile pitch) and in both margins, feeding the cell rows of the channels.
+    "PDN_VPITCH": PX, "PDN_VOFFSET": VOFF, "PDN_VWIDTH": 1.6, "PDN_VSPACING": 1.7,
+    "PDN_HPITCH": 60, "PDN_HOFFSET": 20, "PDN_HWIDTH": 1.6, "PDN_HSPACING": 1.7,
+    "PDN_HORIZONTAL_HALO": 3, "PDN_VERTICAL_HALO": 3,
+    "STA_CORNERS": ["nom_tt_025C_1v80", "nom_ss_100C_1v60", "nom_ff_n40C_1v95"],
     "IO_PIN_ORDER_CFG": "dir::pins.cfg",
     "MACROS": {"of130_tile": {
         "gds": ["dir::../../results/tile/macro/of130_tile.gds"],
