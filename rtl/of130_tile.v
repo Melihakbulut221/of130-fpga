@@ -65,10 +65,10 @@ module of130_tile (
         if (rst) q <= 1'b0;
         else if (set) q <= 1'b1;
         else if (mode == 2'd1 || (mode == 2'd3 && x1)) q <= fl;
-    always @*
-        if (rst) ql = 1'b0;
-        else if (set) ql = 1'b1;
-        else if (ck) ql = fl;
+    // latch mode: one plain D latch, open while clear, set or the gate is active (intentional latch)
+    wire len = rst | set | ck;
+    wire ld = ~rst & (set | fl);
+    always @* if (len) ql = ld;
     assign fr = (mode == 2'd0) ? fl : (mode == 2'd2) ? ql : q;
     assign f = fr & ~cfg_en;     // held at 0 while configuring: no loops through half-loaded muxes
 

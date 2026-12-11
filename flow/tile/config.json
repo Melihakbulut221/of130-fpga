@@ -1,6 +1,8 @@
 {
  "DESIGN_NAME": "of130_tile",
- "VERILOG_FILES": ["dir::../../rtl/of130_tile.v"],
+ "VERILOG_FILES": [
+  "dir::../../rtl/of130_tile.v"
+ ],
  "CLOCK_PORT": "cfg_clk",
  "CLOCK_PERIOD": 20,
  "IO_DELAY_CONSTRAINT": 10,
@@ -14,5 +16,6 @@
  "ERROR_ON_KLAYOUT_DRC": false,
  "ERROR_ON_LVS_ERROR": false,
  "RUN_POST_GRT_DESIGN_REPAIR": true,
- "DIODE_ON_PORTS": "in"
+ "DIODE_ON_PORTS": "in",
+ "LINTER_ERROR_ON_LATCH": false
 }
