@@ -83,6 +83,9 @@ jobs:
           fi
           cp flow/$B/runs/ci/*-yosys-synthesis/reports/*chk* flow/$B/runs/ci/*-yosys-synthesis/reports/stat* results/$B/ 2>/dev/null || true
           tail -300 flow.log > results/$B/flow_tail.log || true
+      - name: tile delay classes for the timing model
+        if: always() && matrix.block == 'tile'
+        run: tools/tile_arcs.sh 2>&1 | tee results/tile/arcs.log || true
       - name: gate-level check of the tile
         if: always() && matrix.block == 'tile'
         run: |

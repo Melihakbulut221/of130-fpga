@@ -24,6 +24,19 @@ NB = [("W", -1, 0), ("E", 1, 0), ("S", 0, -1), ("N", 0, 1), ("SW", -1, -1), ("SE
 
 A3P030 = (64, 12)            # target array (columns, rows)
 
+# I/O block, one per pad position, 8 configuration bits (from bit 0 up)
+IOB_FIELDS = [("oe_mode", 2), ("pull", 2), ("slow", 1), ("vtrip", 1), ("inp_dis", 1), ("inv_in", 1)]
+OE_MODES = {"in": 0, "out": 1, "tri": 2, "od": 3}      # input only, output, tristate (enable from the inward tile), open drain
+PULLS = {"none": 0, "up": 1, "down": 2, "keeper": 3}
+IOB_BITS = 8
+# CCC-GL: each global network takes its global pin, an internal net (the output of a fixed tile) or 0
+CCC_SEL = {"pad": 0, "int": 1, "zero": 2}
+CCC_BITS = 2
+# JTAG
+IR_LEN = 4
+IR = {"IDCODE": 0b0001, "ISC_ENABLE": 0b1000, "ISC_DISABLE": 0b1001, "CFG_SHIFT": 0b1010, "BYPASS": 0b1111}
+IDCODE = (0x1 << 28) | (0x0130 << 12) | (0x000 << 1) | 1     # version 1, part 0x0130, no JEDEC manufacturer id
+
 
 def bus_width(d):
     return sum(SPANS[d])
@@ -84,6 +97,18 @@ def tile_fields():
     return f
 
 
+def iob_layout():
+    lay, o = {}, 0
+    for name, w in IOB_FIELDS:
+        lay[name] = (o, w)
+        o += w
+    assert o == IOB_BITS
+    return lay
+
+
+IOB_LAYOUT = iob_layout()
+
+
 def tile_layout():
     lay, o = {}, 0
     for name, w in tile_fields():
@@ -96,7 +121,10 @@ TILE_LAYOUT, TILE_BITS = tile_layout()
 
 
 class Fabric:
-    """Geometry of a W x H array: pads, neighbours, chain order."""
+    """Geometry of a W x H array: pads, neighbours, chain order.
+
+    Configuration chain, from TDI: the tiles in raster order from (0, 0) (TILE_BITS each), then one I/O block per pad
+    (IOB_BITS each), then the CCC-GL selects (CCC_BITS per global)."""
 
     def __init__(self, w, h):
         self.w, self.h = w, h
@@ -105,7 +133,9 @@ class Fabric:
         self.pad_index = {p: i for i, p in enumerate(self.pads)}
         self.npads = len(self.pads)
         self.ntiles = w * h
-        self.chain_bits = self.ntiles * TILE_BITS + self.npads
+        self.iob_base = self.ntiles * TILE_BITS
+        self.ccc_base = self.iob_base + self.npads * IOB_BITS
+        self.chain_bits = self.ccc_base + NG * CCC_BITS
 
     def inside(self, x, y):
         return 0 <= x < self.w and 0 <= y < self.h
@@ -126,6 +156,15 @@ class Fabric:
         """The tile next to pad p (its logic cell drives the pad output)."""
         side, k = self.pads[p]
         return {"B": (k, 0), "T": (k, self.h - 1), "L": (0, k), "R": (self.w - 1, k)}[side]
+
+    def oe_tile(self, p):
+        """The tile one step further in: its cell drives the pad's output enable in tristate mode."""
+        side, k = self.pads[p]
+        return {"B": (k, 1), "T": (k, self.h - 2), "L": (1, k), "R": (self.w - 2, k)}[side]
+
+    def gint_tile(self, g):
+        """The tile whose output a global network can take as its internal source (CCC-GL)."""
+        return (self.w // 2 - 1 + g % 2, self.h // 2 - 1 + g // 2)
 
     def tile_index(self, x, y):
         """Position of tile (x, y) in the configuration chain (raster order, row 0 first)."""

@@ -14,7 +14,9 @@ MUTANTS = [
     ("adder4", (2, 2), "imux0", 0, "routing: input x1 of s0 picks another source"),
     ("counter4", (4, 2), "clk", 0, "clock: q2 is clocked by global 1 instead of 0"),
     ("seqmodes", (4, 3), "clr_set", 0, "set becomes clear"),
-    ("longshift", None, "pad", None, "pad output enable of the output pad off"),
+    ("longshift", "iob", "oe_mode", 0, "I/O block: the output pad becomes an input"),
+    ("iomodes", "iob", "inv_in", 0, "I/O block: input inversion of pad B2 lost"),
+    ("clkdiv", "ccc", 1, 0, "CCC-GL: global 1 takes its pin instead of the divided clock"),
 ]
 
 
@@ -26,19 +28,26 @@ def main():
         w, h = map(int, size.split("x"))
         F = A.Fabric(w, h)
         bits = [l.strip() for l in open(os.path.join(OUT, name + ".bits")) if l.strip()]
-        if tile:
+        if tile == "iob":
+            # the first pad whose I/O block is set in this bitstream and has the field set (or the output pad)
+            vec = open(os.path.join(OUT, name + ".vec")).readline().split()
+            oe = vec[3]
+            if fld == "oe_mode":
+                p = len(oe) - 1 - oe.rindex("1")
+            else:
+                p = F.pad_index[("B", 2)]
+            pos = F.iob_base + p * A.IOB_BITS + A.IOB_LAYOUT[fld][0] + bit
+        elif tile == "ccc":
+            pos = F.ccc_base + fld * A.CCC_BITS + bit
+        else:
             o, _ = A.TILE_LAYOUT[fld]
             pos = F.tile_index(*tile) * A.TILE_BITS + o + bit
-        else:
-            # the first output pad of the vectors' mask
-            mask = open(os.path.join(OUT, name + ".vec")).readline().split()[3]
-            p = len(mask) - 1 - mask.rindex("1")
-            pos = F.ntiles * A.TILE_BITS + p
         i = len(bits) - 1 - pos          # shift order is the chain reversed
         bits[i] = "1" if bits[i] == "0" else "0"
         m = "mut_" + name
         open(os.path.join(OUT, m + ".bits"), "w").write("\n".join(bits) + "\n")
         shutil.copy(os.path.join(OUT, name + ".vec"), os.path.join(OUT, m + ".vec"))
+        shutil.copy(os.path.join(OUT, name + ".ioc"), os.path.join(OUT, m + ".ioc"))
         lines.append(f"{m} {size} {np_} {nb} {what}")
     open(os.path.join(OUT, "mutants.txt"), "w").write("\n".join(lines) + "\n")
     print("\n".join(lines))

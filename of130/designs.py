@@ -1,4 +1,4 @@
-"""Test designs for the OF130 fabric: each returns (design, steps) for golden.vectors / pnr.build."""
+"""Hand-placed test designs for the OF130 device: each returns (design, steps) for golden.vectors / pnr.build."""
 import random
 
 from . import arch as A
@@ -116,8 +116,57 @@ def longshift(seed=3):
     return d, steps
 
 
+def iomodes(seed=4):
+    """I/O blocks: tristate (enable from the inward tile), open drain, inverted input, disabled input, pad-cell controls;
+    input pin inversion in the logic cell."""
+    w, h = 8, 6
+    P = pads(w, h)
+    cells = [
+        {"name": "o_tri", "at": (2, 5), "tt": tt(lambda a, b, c: a ^ b), "in": ["a", "b", None], "out": "o_tri"},
+        {"name": "e_tri", "at": (2, 4), "tt": tt(lambda a, b, c: a), "in": ["en", None, None], "out": "e_tri"},
+        {"name": "o_od", "at": (4, 5), "tt": tt(lambda a, b, c: a & b), "in": ["a", "en", None], "out": "o_od"},
+        {"name": "o_inv", "at": (6, 5), "tt": tt(lambda a, b, c: a & b), "in": ["a", "b", None], "out": "o_inv", "inv": [1, 0, 0]},
+        {"name": "o_dis", "at": (7, 3), "tt": tt(lambda a, b, c: a | b), "in": ["dis", "en", None], "out": "o_dis"},
+    ]
+    d = {"w": w, "h": h,
+         "inputs": {"a": P("B", 2), "b": P("B", 4), "en": P("L", 2), "dis": P("B", 6)},
+         "outputs": {"o_tri": P("T", 2), "o_od": P("T", 4), "o_inv": P("T", 6), "o_dis": P("R", 3)},
+         "io": {P("T", 2): {"oe_mode": "tri", "oe_net": "e_tri", "slow": 1},
+                P("T", 4): {"oe_mode": "od", "pull": "up", "vtrip": 1},
+                P("B", 2): {"inv_in": 1, "pull": "down"},
+                P("B", 6): {"inp_dis": 1, "pull": "keeper"},
+                P("T", 6): {"slow": 1, "vtrip": 1}},
+         "cells": cells}
+    rng = random.Random(seed)
+    steps = [(0, {k: rng.randint(0, 1) for k in ("a", "b", "en", "dis")}) for _ in range(64)]
+    return d, steps
+
+
+def clkdiv(seed=5):
+    """CCC-GL: a toggle flip-flop on global 0 divides the pin clock by 2; global 1 takes it internally and clocks
+    a 2-bit counter; global 2 takes another internal net as an asynchronous clear."""
+    w, h = 8, 6
+    P = pads(w, h)
+    F = A.Fabric(w, h)
+    cells = [
+        {"name": "t", "at": F.gint_tile(1), "tt": tt(lambda a, b, c: 1 - a), "in": ["t", None, None], "out": "t", "mode": "dff", "clk": 0},
+        {"name": "c0", "at": (2, 2), "tt": tt(lambda a, b, c: 1 - a), "in": ["c0", None, None], "out": "c0", "mode": "dff", "clk": 1, "clr": (2, 0, 0)},
+        {"name": "c1", "at": (2, 3), "tt": tt(lambda a, b, c: a ^ b), "in": ["c0", "c1", None], "out": "c1", "mode": "dff", "clk": 1, "clr": (2, 0, 0)},
+        {"name": "rq", "at": (5, 1), "tt": tt(lambda a, b, c: a), "in": ["rin", None, None], "out": "rq"},
+    ]
+    d = {"w": w, "h": h, "inputs": {"rin": P("B", 5)}, "globals": {"clk": 0, "t": 1, "rq": 2}, "ccc": {1: "t", 2: "rq"},
+         "outputs": {"c0": P("T", 2), "c1": P("T", 3), "t": P("T", 4)}, "cells": cells}
+    rng = random.Random(seed)
+    steps = []
+    for i in range(48):
+        r = 1 if (i % 17 == 16) else 0
+        steps += [(0, {"rin": r}), (1, {"rin": r})]
+    return d, steps
+
+
 def all_tests():
     funcs = list(range(256))
     out = [(f"lut_{k:02d}", lut_sweep(funcs[k * 6:(k + 1) * 6])) for k in range((256 + 5) // 6)]
-    out += [("counter4", counter4()), ("adder4", adder4()), ("seqmodes", seqmodes()), ("longshift", longshift())]
+    out += [("counter4", counter4()), ("adder4", adder4()), ("seqmodes", seqmodes()), ("iomodes", iomodes()), ("clkdiv", clkdiv()),
+            ("longshift", longshift())]
     return out
