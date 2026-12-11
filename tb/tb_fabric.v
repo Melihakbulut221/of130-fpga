@@ -33,10 +33,12 @@ module tb;
         for (i = 0; i < `NBITS; i = i + 1) begin cfg_in = bits[i]; #(`HC) cfg_clk = 1; #(`HC) cfg_clk = 0; end
         // read back: shifting the same stream in again must push the loaded one out, first bit first
         rb = 0;
+`ifndef NO_READBACK
         for (i = 0; i < `NBITS; i = i + 1) begin
             if (cfg_out !== bits[i]) rb = rb + 1;
             cfg_in = bits[i]; #(`HC) cfg_clk = 1; #(`HC) cfg_clk = 0;
         end
+`endif
         #(`HC) cfg_en = 0;
         #(`TG);
         n = 0; errs = 0;

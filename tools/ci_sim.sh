@@ -8,23 +8,30 @@ verilator --lint-only -Wall -Wno-DECLFILENAME -Wno-UNUSEDSIGNAL -Wno-UNOPTFLAT r
 echo "verilator lint (tile): exit $?"; cat build/lint.log | head -30
 fail=0; total=0
 mkdir -p build/sim
-while read -r name size np nb; do
-    # small arrays: Icarus; the 768-tile array: Verilator (Icarus needs hours to shift 77,720 bits through it)
-    if [ "$size" = "8x6" ]; then
-        exe=build/sim/fabric_$size.vvp
-        [ -f $exe ] || iverilog -g2005 -o $exe -DFABRIC=of130_fabric_$size -DNP=$np -DNBITS=$nb tb/tb_fabric.v rtl/of130_tile.v rtl/of130_fabric_$size.v || { echo "compile $size failed"; exit 1; }
-        run="vvp -n $exe"
-    else
-        exe=build/sim/vl_$size/fabric
-        [ -f $exe ] || verilator --binary --timing -O2 -Wno-fatal -Wno-lint -Wno-style -Wno-UNOPTFLAT -Wno-LATCH -Wno-COMBDLY \
-            --top-module tb -DFABRIC=of130_fabric_$size -DNP=$np -DNBITS=$nb -Mdir build/sim/vl_$size -o fabric \
-            tb/tb_fabric.v rtl/of130_tile.v rtl/of130_fabric_$size.v > build/sim/vl_$size.log 2>&1 || { tail -30 build/sim/vl_$size.log; echo "compile $size failed"; exit 1; }
-        run="$exe"
-    fi
-    out=$( { time -p $run +bits=build/tests/$name.bits +vec=build/tests/$name.vec ; } 2>&1 | grep -E "PASS|FAIL|step|^real")
+: > build/sim/results.txt
+# Verilator runs every test; Icarus re-runs a few on the 8 x 6 array as a second, independent simulator.
+ICARUS_TESTS="lut_00 lut_21 counter4 adder4 seqmodes"
+check() {   # name label command...
+    local name=$1 label=$2; shift 2
+    local out
+    out=$( { time -p "$@" +bits=build/tests/$name.bits +vec=build/tests/$name.vec ; } 2>&1 | grep -E "PASS|FAIL|step|^real" | tr '\n' ' ')
     total=$((total + 1))
-    echo "$name $size: $out" | tee -a build/sim/results.txt | head -6
+    echo "$name [$label]: $out" | tee -a build/sim/results.txt
     echo "$out" | grep -q "PASS" || fail=$((fail + 1))
+}
+while read -r name size np nb; do
+    exe=build/sim/vl_$size/fabric
+    if [ ! -f $exe ]; then
+        verilator --binary --timing -O2 -Wno-fatal -Wno-lint -Wno-style -Wno-UNOPTFLAT -Wno-LATCH -Wno-COMBDLY \
+            --top-module tb -DFABRIC=of130_fabric_$size -DNP=$np -DNBITS=$nb -Mdir build/sim/vl_$size -o fabric \
+            tb/tb_fabric.v rtl/of130_tile.v rtl/of130_fabric_$size.v > build/sim/vl_$size.log 2>&1 || { tail -30 build/sim/vl_$size.log; echo "verilator compile $size failed"; exit 1; }
+    fi
+    check $name verilator $exe
+    if [ "$size" = "8x6" ] && echo " $ICARUS_TESTS " | grep -q " $name "; then
+        vvp=build/sim/fabric_$size.vvp
+        [ -f $vvp ] || iverilog -g2005 -o $vvp -DFABRIC=of130_fabric_$size -DNP=$np -DNBITS=$nb tb/tb_fabric.v rtl/of130_tile.v rtl/of130_fabric_$size.v || { echo "icarus compile failed"; exit 1; }
+        check $name icarus vvp -n $vvp
+    fi
 done < build/tests/manifest.txt
-echo "== $((total - fail)) of $total tests pass"
+echo "== $((total - fail)) of $total runs pass"
 [ $fail -eq 0 ]
