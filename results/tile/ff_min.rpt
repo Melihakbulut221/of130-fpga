@@ -4,8 +4,8 @@ report_checks -path_delay min (Hold)
 ============================================================================
 ======================= max_ff_n40C_1v95 Corner ===================================
 
-Startpoint: _780_ (rising edge-triggered flip-flop clocked by cfg_clk)
-Endpoint: _781_ (rising edge-triggered flip-flop clocked by cfg_clk)
+Startpoint: _766_ (rising edge-triggered flip-flop clocked by cfg_clk)
+Endpoint: _767_ (rising edge-triggered flip-flop clocked by cfg_clk)
 Path Group: cfg_clk
 Path Type: min
 
@@ -13,101 +13,50 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                                   0.000000    0.000000   clock cfg_clk (rise edge)
                                   0.000000    0.000000   clock source latency
-     2    0.030788    0.107701    0.072375    0.072375 ^ cfg_clk (in)
+     2    0.028395    0.099268    0.066251    0.066251 ^ cfg_clk (in)
                                                          cfg_clk (net)
-                      0.108009    0.000000    0.072375 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
-    16    0.124034    0.106734    0.150023    0.222397 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                      0.099380    0.000000    0.066251 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    16    0.120889    0.104953    0.148113    0.214365 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
                                                          clknet_0_cfg_clk (net)
-                      0.108338    0.009836    0.232233 ^ clkbuf_4_10_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
-     7    0.026830    0.046069    0.109844    0.342076 ^ clkbuf_4_10_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
-                                                         clknet_4_10_0_cfg_clk (net)
-                      0.046097    0.000977    0.343054 ^ _780_/CLK (sky130_fd_sc_hd__dfxtp_2)
-     2    0.009457    0.043397    0.199395    0.542449 ^ _780_/Q (sky130_fd_sc_hd__dfxtp_2)
-                                                         cfg[22] (net)
-                      0.043401    0.000422    0.542871 ^ fanout128/A (sky130_fd_sc_hd__clkbuf_2)
-    10    0.068005    0.282386    0.225347    0.768218 ^ fanout128/X (sky130_fd_sc_hd__clkbuf_2)
-                                                         net128 (net)
-                      0.282621    0.006393    0.774611 ^ _679_/A1 (sky130_fd_sc_hd__mux2_1)
-     1    0.002870    0.029085    0.101366    0.875977 ^ _679_/X (sky130_fd_sc_hd__mux2_1)
-                                                         _027_ (net)
-                      0.029085    0.000110    0.876087 ^ _781_/D (sky130_fd_sc_hd__dfxtp_2)
-                                              0.876087   data arrival time
-
-                                  0.000000    0.000000   clock cfg_clk (rise edge)
-                                  0.000000    0.000000   clock source latency
-     2    0.030788    0.107701    0.079993    0.079993 ^ cfg_clk (in)
-                                                         cfg_clk (net)
-                      0.108009    0.000000    0.079993 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
-    16    0.124034    0.106734    0.165814    0.245808 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
-                                                         clknet_0_cfg_clk (net)
-                      0.108336    0.010865    0.256673 ^ clkbuf_4_11_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
-     7    0.030333    0.050113    0.124709    0.381382 ^ clkbuf_4_11_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
-                                                         clknet_4_11_0_cfg_clk (net)
-                      0.050146    0.001232    0.382614 ^ _781_/CLK (sky130_fd_sc_hd__dfxtp_2)
-                                  0.250000    0.632614   clock uncertainty
-                                 -0.023410    0.609203   clock reconvergence pessimism
-                                 -0.016708    0.592495   library hold time
-                                              0.592495   data required time
----------------------------------------------------------------------------------------------
-                                              0.592495   data required time
-                                             -0.876087   data arrival time
----------------------------------------------------------------------------------------------
-                                              0.283591   slack (MET)
-
-
-Startpoint: _785_ (rising edge-triggered flip-flop clocked by cfg_clk)
-Endpoint: _785_ (rising edge-triggered flip-flop clocked by cfg_clk)
-Path Group: cfg_clk
-Path Type: min
-
-Fanout         Cap        Slew       Delay        Time   Description
----------------------------------------------------------------------------------------------
-                                  0.000000    0.000000   clock cfg_clk (rise edge)
-                                  0.000000    0.000000   clock source latency
-     2    0.030788    0.107701    0.072375    0.072375 ^ cfg_clk (in)
-                                                         cfg_clk (net)
-                      0.108009    0.000000    0.072375 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
-    16    0.124034    0.106734    0.150023    0.222397 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
-                                                         clknet_0_cfg_clk (net)
-                      0.107949    0.008592    0.230989 ^ clkbuf_4_14_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
-     7    0.024257    0.043086    0.107530    0.338519 ^ clkbuf_4_14_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                      0.105790    0.007179    0.221543 ^ clkbuf_4_14_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     7    0.022747    0.041629    0.105515    0.327058 ^ clkbuf_4_14_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
                                                          clknet_4_14_0_cfg_clk (net)
-                      0.043140    0.001241    0.339760 ^ _785_/CLK (sky130_fd_sc_hd__dfxtp_2)
-     2    0.007134    0.035473    0.192632    0.532392 ^ _785_/Q (sky130_fd_sc_hd__dfxtp_2)
-                                                         cfg[27] (net)
-                      0.035473    0.000418    0.532810 ^ fanout127/A (sky130_fd_sc_hd__clkbuf_2)
-    10    0.068324    0.282426    0.225927    0.758737 ^ fanout127/X (sky130_fd_sc_hd__clkbuf_2)
-                                                         net127 (net)
-                      0.282491    0.003385    0.762122 ^ _683_/A0 (sky130_fd_sc_hd__mux2_1)
-     1    0.002797    0.028836    0.098945    0.861068 ^ _683_/X (sky130_fd_sc_hd__mux2_1)
-                                                         _031_ (net)
-                      0.028836    0.000179    0.861247 ^ _785_/D (sky130_fd_sc_hd__dfxtp_2)
-                                              0.861247   data arrival time
+                      0.041664    0.001028    0.328086 ^ _766_/CLK (sky130_fd_sc_hd__dfxtp_2)
+     2    0.013401    0.056967    0.207847    0.535933 ^ _766_/Q (sky130_fd_sc_hd__dfxtp_2)
+                                                         cfg[8] (net)
+                      0.056973    0.000608    0.536541 ^ hold281/A (sky130_fd_sc_hd__clkbuf_2)
+     2    0.005044    0.028774    0.069142    0.605684 ^ hold281/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         net281 (net)
+                      0.028777    0.000248    0.605932 ^ _665_/A1 (sky130_fd_sc_hd__mux2_1)
+     1    0.002604    0.027568    0.067542    0.673474 ^ _665_/X (sky130_fd_sc_hd__mux2_1)
+                                                         _013_ (net)
+                      0.027569    0.000157    0.673631 ^ _767_/D (sky130_fd_sc_hd__dfxtp_2)
+                                              0.673631   data arrival time
 
                                   0.000000    0.000000   clock cfg_clk (rise edge)
                                   0.000000    0.000000   clock source latency
-     2    0.030788    0.107701    0.079993    0.079993 ^ cfg_clk (in)
+     2    0.028395    0.099268    0.073225    0.073225 ^ cfg_clk (in)
                                                          cfg_clk (net)
-                      0.108009    0.000000    0.079993 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
-    16    0.124034    0.106734    0.165814    0.245808 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                      0.099380    0.000000    0.073225 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    16    0.120889    0.104953    0.163704    0.236929 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
                                                          clknet_0_cfg_clk (net)
-                      0.107949    0.009496    0.255304 ^ clkbuf_4_14_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
-     7    0.024257    0.043086    0.118848    0.374153 ^ clkbuf_4_14_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                      0.105790    0.007934    0.244864 ^ clkbuf_4_14_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     7    0.022747    0.041629    0.116621    0.361485 ^ clkbuf_4_14_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
                                                          clknet_4_14_0_cfg_clk (net)
-                      0.043140    0.001371    0.375524 ^ _785_/CLK (sky130_fd_sc_hd__dfxtp_2)
-                                  0.250000    0.625524   clock uncertainty
-                                 -0.035764    0.589760   clock reconvergence pessimism
-                                 -0.016857    0.572902   library hold time
-                                              0.572902   data required time
+                      0.041668    0.001191    0.362676 ^ _767_/CLK (sky130_fd_sc_hd__dfxtp_2)
+                                  0.250000    0.612676   clock uncertainty
+                                 -0.034427    0.578249   clock reconvergence pessimism
+                                 -0.016803    0.561446   library hold time
+                                              0.561446   data required time
 ---------------------------------------------------------------------------------------------
-                                              0.572902   data required time
-                                             -0.861247   data arrival time
+                                              0.561446   data required time
+                                             -0.673631   data arrival time
 ---------------------------------------------------------------------------------------------
-                                              0.288345   slack (MET)
+                                              0.112185   slack (MET)
 
 
-Startpoint: _791_ (rising edge-triggered flip-flop clocked by cfg_clk)
-Endpoint: _791_ (rising edge-triggered flip-flop clocked by cfg_clk)
+Startpoint: _850_ (rising edge-triggered flip-flop clocked by cfg_clk)
+Endpoint: _850_ (rising edge-triggered flip-flop clocked by cfg_clk)
 Path Group: cfg_clk
 Path Type: min
 
@@ -115,50 +64,50 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                                   0.000000    0.000000   clock cfg_clk (rise edge)
                                   0.000000    0.000000   clock source latency
-     2    0.030788    0.107701    0.072375    0.072375 ^ cfg_clk (in)
+     2    0.028395    0.099268    0.066251    0.066251 ^ cfg_clk (in)
                                                          cfg_clk (net)
-                      0.108009    0.000000    0.072375 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
-    16    0.124034    0.106734    0.150023    0.222397 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                      0.099380    0.000000    0.066251 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    16    0.120889    0.104953    0.148113    0.214365 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
                                                          clknet_0_cfg_clk (net)
-                      0.107886    0.008377    0.230775 ^ clkbuf_4_12_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
-     7    0.029257    0.048937    0.111572    0.342347 ^ clkbuf_4_12_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
-                                                         clknet_4_12_0_cfg_clk (net)
-                      0.049020    0.001651    0.343998 ^ _791_/CLK (sky130_fd_sc_hd__dfxtp_2)
-     3    0.008361    0.039607    0.197327    0.541325 ^ _791_/Q (sky130_fd_sc_hd__dfxtp_2)
-                                                         cfg[33] (net)
-                      0.039642    0.000485    0.541810 ^ _689_/A0 (sky130_fd_sc_hd__mux2_1)
-     1    0.003036    0.030035    0.071158    0.612968 ^ _689_/X (sky130_fd_sc_hd__mux2_1)
-                                                         _037_ (net)
-                      0.030036    0.000192    0.613160 ^ hold211/A (sky130_fd_sc_hd__dlygate4sd3_1)
-     1    0.002445    0.035171    0.349849    0.963009 ^ hold211/X (sky130_fd_sc_hd__dlygate4sd3_1)
-                                                         net211 (net)
-                      0.035171    0.000154    0.963163 ^ _791_/D (sky130_fd_sc_hd__dfxtp_2)
-                                              0.963163   data arrival time
+                      0.105681    0.006713    0.221078 ^ clkbuf_4_3_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     7    0.023575    0.042583    0.106151    0.327229 ^ clkbuf_4_3_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_4_3_0_cfg_clk (net)
+                      0.042645    0.001347    0.328576 ^ _850_/CLK (sky130_fd_sc_hd__dfxtp_2)
+     4    0.015402    0.063848    0.213119    0.541695 ^ _850_/Q (sky130_fd_sc_hd__dfxtp_2)
+                                                         cfg[92] (net)
+                      0.063858    0.000761    0.542457 ^ hold307/A (sky130_fd_sc_hd__clkbuf_2)
+     2    0.005094    0.029157    0.070698    0.613155 ^ hold307/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         net307 (net)
+                      0.029157    0.000162    0.613317 ^ _748_/A0 (sky130_fd_sc_hd__mux2_1)
+     1    0.002279    0.025762    0.064632    0.677949 ^ _748_/X (sky130_fd_sc_hd__mux2_1)
+                                                         _096_ (net)
+                      0.025762    0.000147    0.678096 ^ _850_/D (sky130_fd_sc_hd__dfxtp_2)
+                                              0.678096   data arrival time
 
                                   0.000000    0.000000   clock cfg_clk (rise edge)
                                   0.000000    0.000000   clock source latency
-     2    0.030788    0.107701    0.079993    0.079993 ^ cfg_clk (in)
+     2    0.028395    0.099268    0.073225    0.073225 ^ cfg_clk (in)
                                                          cfg_clk (net)
-                      0.108009    0.000000    0.079993 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
-    16    0.124034    0.106734    0.165814    0.245808 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                      0.099380    0.000000    0.073225 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    16    0.120889    0.104953    0.163704    0.236929 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
                                                          clknet_0_cfg_clk (net)
-                      0.107886    0.009259    0.255067 ^ clkbuf_4_12_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
-     7    0.029257    0.048937    0.123317    0.378383 ^ clkbuf_4_12_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
-                                                         clknet_4_12_0_cfg_clk (net)
-                      0.049020    0.001825    0.380209 ^ _791_/CLK (sky130_fd_sc_hd__dfxtp_2)
-                                  0.250000    0.630208   clock uncertainty
-                                 -0.036210    0.593998   clock reconvergence pessimism
-                                 -0.017164    0.576834   library hold time
-                                              0.576834   data required time
+                      0.105681    0.007420    0.244349 ^ clkbuf_4_3_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     7    0.023575    0.042583    0.117325    0.361674 ^ clkbuf_4_3_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_4_3_0_cfg_clk (net)
+                      0.042645    0.001489    0.363163 ^ _850_/CLK (sky130_fd_sc_hd__dfxtp_2)
+                                  0.250000    0.613163   clock uncertainty
+                                 -0.034587    0.578576   clock reconvergence pessimism
+                                 -0.016652    0.561924   library hold time
+                                              0.561924   data required time
 ---------------------------------------------------------------------------------------------
-                                              0.576834   data required time
-                                             -0.963163   data arrival time
+                                              0.561924   data required time
+                                             -0.678096   data arrival time
 ---------------------------------------------------------------------------------------------
-                                              0.386329   slack (MET)
+                                              0.116172   slack (MET)
 
 
-Startpoint: _773_ (rising edge-triggered flip-flop clocked by cfg_clk)
-Endpoint: _773_ (rising edge-triggered flip-flop clocked by cfg_clk)
+Startpoint: _800_ (rising edge-triggered flip-flop clocked by cfg_clk)
+Endpoint: _800_ (rising edge-triggered flip-flop clocked by cfg_clk)
 Path Group: cfg_clk
 Path Type: min
 
@@ -166,50 +115,50 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                                   0.000000    0.000000   clock cfg_clk (rise edge)
                                   0.000000    0.000000   clock source latency
-     2    0.030788    0.107701    0.072375    0.072375 ^ cfg_clk (in)
+     2    0.028395    0.099268    0.066251    0.066251 ^ cfg_clk (in)
                                                          cfg_clk (net)
-                      0.108009    0.000000    0.072375 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
-    16    0.124034    0.106734    0.150023    0.222397 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                      0.099380    0.000000    0.066251 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    16    0.120889    0.104953    0.148113    0.214365 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
                                                          clknet_0_cfg_clk (net)
-                      0.108256    0.009585    0.231982 ^ clkbuf_4_8_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
-     7    0.024536    0.043362    0.107613    0.339595 ^ clkbuf_4_8_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
-                                                         clknet_4_8_0_cfg_clk (net)
-                      0.043402    0.001135    0.340730 ^ _773_/CLK (sky130_fd_sc_hd__dfxtp_2)
-     4    0.014032    0.059095    0.210094    0.550824 ^ _773_/Q (sky130_fd_sc_hd__dfxtp_2)
-                                                         cfg[15] (net)
-                      0.059095    0.000181    0.551005 ^ _671_/A0 (sky130_fd_sc_hd__mux2_1)
-     1    0.002681    0.028115    0.074177    0.625182 ^ _671_/X (sky130_fd_sc_hd__mux2_1)
-                                                         _019_ (net)
-                      0.028116    0.000162    0.625344 ^ hold219/A (sky130_fd_sc_hd__dlygate4sd3_1)
-     1    0.002636    0.036270    0.350609    0.975953 ^ hold219/X (sky130_fd_sc_hd__dlygate4sd3_1)
-                                                         net219 (net)
-                      0.036270    0.000178    0.976131 ^ _773_/D (sky130_fd_sc_hd__dfxtp_2)
-                                              0.976131   data arrival time
+                      0.105678    0.006702    0.221067 ^ clkbuf_4_2_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     7    0.022717    0.041612    0.105357    0.326423 ^ clkbuf_4_2_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_4_2_0_cfg_clk (net)
+                      0.041664    0.001233    0.327656 ^ _800_/CLK (sky130_fd_sc_hd__dfxtp_2)
+     7    0.020604    0.082790    0.225294    0.552951 ^ _800_/Q (sky130_fd_sc_hd__dfxtp_2)
+                                                         cfg[42] (net)
+                      0.082799    0.000877    0.553827 ^ hold328/A (sky130_fd_sc_hd__clkbuf_2)
+     1    0.002105    0.019284    0.065470    0.619297 ^ hold328/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         net328 (net)
+                      0.019284    0.000094    0.619392 ^ _698_/A0 (sky130_fd_sc_hd__mux2_1)
+     1    0.002113    0.024847    0.061193    0.680585 ^ _698_/X (sky130_fd_sc_hd__mux2_1)
+                                                         _046_ (net)
+                      0.024847    0.000144    0.680729 ^ _800_/D (sky130_fd_sc_hd__dfxtp_2)
+                                              0.680729   data arrival time
 
                                   0.000000    0.000000   clock cfg_clk (rise edge)
                                   0.000000    0.000000   clock source latency
-     2    0.030788    0.107701    0.079993    0.079993 ^ cfg_clk (in)
+     2    0.028395    0.099268    0.073225    0.073225 ^ cfg_clk (in)
                                                          cfg_clk (net)
-                      0.108009    0.000000    0.079993 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
-    16    0.124034    0.106734    0.165814    0.245808 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                      0.099380    0.000000    0.073225 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    16    0.120889    0.104953    0.163704    0.236929 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
                                                          clknet_0_cfg_clk (net)
-                      0.108256    0.010594    0.256401 ^ clkbuf_4_8_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
-     7    0.024536    0.043362    0.118940    0.375342 ^ clkbuf_4_8_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
-                                                         clknet_4_8_0_cfg_clk (net)
-                      0.043402    0.001254    0.376596 ^ _773_/CLK (sky130_fd_sc_hd__dfxtp_2)
-                                  0.250000    0.626596   clock uncertainty
-                                 -0.035866    0.590730   clock reconvergence pessimism
-                                 -0.017376    0.573353   library hold time
-                                              0.573353   data required time
+                      0.105678    0.007408    0.244337 ^ clkbuf_4_2_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     7    0.022717    0.041612    0.116447    0.360784 ^ clkbuf_4_2_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_4_2_0_cfg_clk (net)
+                      0.041664    0.001363    0.362147 ^ _800_/CLK (sky130_fd_sc_hd__dfxtp_2)
+                                  0.250000    0.612146   clock uncertainty
+                                 -0.034490    0.577656   clock reconvergence pessimism
+                                 -0.016611    0.561046   library hold time
+                                              0.561046   data required time
 ---------------------------------------------------------------------------------------------
-                                              0.573353   data required time
-                                             -0.976131   data arrival time
+                                              0.561046   data required time
+                                             -0.680729   data arrival time
 ---------------------------------------------------------------------------------------------
-                                              0.402777   slack (MET)
+                                              0.119683   slack (MET)
 
 
-Startpoint: _794_ (rising edge-triggered flip-flop clocked by cfg_clk)
-Endpoint: _795_ (rising edge-triggered flip-flop clocked by cfg_clk)
+Startpoint: _830_ (rising edge-triggered flip-flop clocked by cfg_clk)
+Endpoint: _830_ (rising edge-triggered flip-flop clocked by cfg_clk)
 Path Group: cfg_clk
 Path Type: min
 
@@ -217,50 +166,50 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                                   0.000000    0.000000   clock cfg_clk (rise edge)
                                   0.000000    0.000000   clock source latency
-     2    0.030788    0.107701    0.072375    0.072375 ^ cfg_clk (in)
+     2    0.028395    0.099268    0.066251    0.066251 ^ cfg_clk (in)
                                                          cfg_clk (net)
-                      0.108009    0.000000    0.072375 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
-    16    0.124034    0.106734    0.150023    0.222397 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                      0.099380    0.000000    0.066251 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    16    0.120889    0.104953    0.148113    0.214365 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
                                                          clknet_0_cfg_clk (net)
-                      0.108106    0.009115    0.231513 ^ clkbuf_4_9_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
-     7    0.021367    0.040232    0.104540    0.336053 ^ clkbuf_4_9_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
-                                                         clknet_4_9_0_cfg_clk (net)
-                      0.040276    0.001138    0.337191 ^ _794_/CLK (sky130_fd_sc_hd__dfxtp_2)
-     2    0.007972    0.038308    0.193944    0.531135 ^ _794_/Q (sky130_fd_sc_hd__dfxtp_2)
-                                                         cfg[36] (net)
-                      0.038340    0.000382    0.531517 ^ hold222/A (sky130_fd_sc_hd__dlygate4sd3_1)
-     2    0.005387    0.054765    0.367878    0.899395 ^ hold222/X (sky130_fd_sc_hd__dlygate4sd3_1)
-                                                         net222 (net)
-                      0.054765    0.000251    0.899646 ^ _693_/A1 (sky130_fd_sc_hd__mux2_1)
-     1    0.002542    0.027411    0.074015    0.973662 ^ _693_/X (sky130_fd_sc_hd__mux2_1)
-                                                         _041_ (net)
-                      0.027411    0.000172    0.973833 ^ _795_/D (sky130_fd_sc_hd__dfxtp_2)
-                                              0.973833   data arrival time
+                      0.105912    0.007664    0.222029 ^ clkbuf_4_5_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     7    0.025704    0.044668    0.108137    0.330166 ^ clkbuf_4_5_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_4_5_0_cfg_clk (net)
+                      0.044847    0.001866    0.332032 ^ _830_/CLK (sky130_fd_sc_hd__dfxtp_2)
+     4    0.015836    0.065383    0.214522    0.546554 ^ _830_/Q (sky130_fd_sc_hd__dfxtp_2)
+                                                         cfg[72] (net)
+                      0.065396    0.000880    0.547434 ^ hold308/A (sky130_fd_sc_hd__clkbuf_2)
+     2    0.005645    0.031263    0.072474    0.619907 ^ hold308/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         net308 (net)
+                      0.031264    0.000175    0.620083 ^ _728_/A0 (sky130_fd_sc_hd__mux2_1)
+     1    0.002265    0.025687    0.065124    0.685207 ^ _728_/X (sky130_fd_sc_hd__mux2_1)
+                                                         _076_ (net)
+                      0.025687    0.000148    0.685355 ^ _830_/D (sky130_fd_sc_hd__dfxtp_2)
+                                              0.685355   data arrival time
 
                                   0.000000    0.000000   clock cfg_clk (rise edge)
                                   0.000000    0.000000   clock source latency
-     2    0.030788    0.107701    0.079993    0.079993 ^ cfg_clk (in)
+     2    0.028395    0.099268    0.073225    0.073225 ^ cfg_clk (in)
                                                          cfg_clk (net)
-                      0.108009    0.000000    0.079993 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
-    16    0.124034    0.106734    0.165814    0.245808 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                      0.099380    0.000000    0.073225 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    16    0.120889    0.104953    0.163704    0.236929 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
                                                          clknet_0_cfg_clk (net)
-                      0.108106    0.010075    0.255882 ^ clkbuf_4_9_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
-     7    0.021367    0.040232    0.115544    0.371427 ^ clkbuf_4_9_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
-                                                         clknet_4_9_0_cfg_clk (net)
-                      0.040259    0.001030    0.372457 ^ _795_/CLK (sky130_fd_sc_hd__dfxtp_2)
-                                  0.250000    0.622457   clock uncertainty
-                                 -0.035374    0.587083   clock reconvergence pessimism
-                                 -0.016825    0.570258   library hold time
-                                              0.570258   data required time
+                      0.105912    0.008471    0.245400 ^ clkbuf_4_5_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     7    0.025704    0.044668    0.119520    0.364920 ^ clkbuf_4_5_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_4_5_0_cfg_clk (net)
+                      0.044847    0.002062    0.366983 ^ _830_/CLK (sky130_fd_sc_hd__dfxtp_2)
+                                  0.250000    0.616983   clock uncertainty
+                                 -0.034951    0.582032   clock reconvergence pessimism
+                                 -0.016594    0.565438   library hold time
+                                              0.565438   data required time
 ---------------------------------------------------------------------------------------------
-                                              0.570258   data required time
-                                             -0.973833   data arrival time
+                                              0.565438   data required time
+                                             -0.685355   data arrival time
 ---------------------------------------------------------------------------------------------
-                                              0.403576   slack (MET)
+                                              0.119918   slack (MET)
 
 
-Startpoint: _773_ (rising edge-triggered flip-flop clocked by cfg_clk)
-Endpoint: _774_ (rising edge-triggered flip-flop clocked by cfg_clk)
+Startpoint: _850_ (rising edge-triggered flip-flop clocked by cfg_clk)
+Endpoint: _851_ (rising edge-triggered flip-flop clocked by cfg_clk)
 Path Group: cfg_clk
 Path Type: min
 
@@ -268,33 +217,84 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                                   0.000000    0.000000   clock cfg_clk (rise edge)
                                   0.000000    0.000000   clock source latency
-     2    0.030788    0.107701    0.072375    0.072375 ^ cfg_clk (in)
+     2    0.028395    0.099268    0.066251    0.066251 ^ cfg_clk (in)
                                                          cfg_clk (net)
-                      0.108009    0.000000    0.072375 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
-    16    0.124034    0.106734    0.150023    0.222397 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                      0.099380    0.000000    0.066251 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    16    0.120889    0.104953    0.148113    0.214365 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
                                                          clknet_0_cfg_clk (net)
-                      0.108256    0.009585    0.231982 ^ clkbuf_4_8_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
-     7    0.024536    0.043362    0.107613    0.339595 ^ clkbuf_4_8_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
-                                                         clknet_4_8_0_cfg_clk (net)
-                      0.043402    0.001135    0.340730 ^ _773_/CLK (sky130_fd_sc_hd__dfxtp_2)
-     4    0.014032    0.059095    0.210094    0.550824 ^ _773_/Q (sky130_fd_sc_hd__dfxtp_2)
-                                                         cfg[15] (net)
-                      0.059104    0.000709    0.551533 ^ _672_/A1 (sky130_fd_sc_hd__mux2_1)
-     1    0.002632    0.027832    0.075362    0.626895 ^ _672_/X (sky130_fd_sc_hd__mux2_1)
-                                                         _020_ (net)
-                      0.027832    0.000106    0.627000 ^ hold207/A (sky130_fd_sc_hd__dlygate4sd3_1)
-     1    0.002620    0.036177    0.350455    0.977455 ^ hold207/X (sky130_fd_sc_hd__dlygate4sd3_1)
-                                                         net207 (net)
-                      0.036177    0.000175    0.977631 ^ _774_/D (sky130_fd_sc_hd__dfxtp_2)
-                                              0.977631   data arrival time
+                      0.105681    0.006713    0.221078 ^ clkbuf_4_3_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     7    0.023575    0.042583    0.106151    0.327229 ^ clkbuf_4_3_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_4_3_0_cfg_clk (net)
+                      0.042645    0.001347    0.328576 ^ _850_/CLK (sky130_fd_sc_hd__dfxtp_2)
+     4    0.015402    0.063848    0.213119    0.541695 ^ _850_/Q (sky130_fd_sc_hd__dfxtp_2)
+                                                         cfg[92] (net)
+                      0.063858    0.000761    0.542457 ^ hold307/A (sky130_fd_sc_hd__clkbuf_2)
+     2    0.005094    0.029157    0.070698    0.613155 ^ hold307/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         net307 (net)
+                      0.029158    0.000181    0.613336 ^ _749_/A1 (sky130_fd_sc_hd__mux2_1)
+     1    0.002769    0.028502    0.068438    0.681774 ^ _749_/X (sky130_fd_sc_hd__mux2_1)
+                                                         _097_ (net)
+                      0.028503    0.000171    0.681944 ^ _851_/D (sky130_fd_sc_hd__dfxtp_2)
+                                              0.681944   data arrival time
 
                                   0.000000    0.000000   clock cfg_clk (rise edge)
                                   0.000000    0.000000   clock source latency
-     2    0.030788    0.107701    0.079993    0.079993 ^ cfg_clk (in)
+     2    0.028395    0.099268    0.073225    0.073225 ^ cfg_clk (in)
                                                          cfg_clk (net)
-                      0.108009    0.000000    0.079993 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
-    16    0.124034    0.106734    0.165814    0.245808 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                      0.099380    0.000000    0.073225 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    16    0.120889    0.104953    0.163704    0.236929 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
                                                          clknet_0_cfg_clk (net)
-                      0.108256    0.010594    0.256401 ^ clkbuf_4_8_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
-     7    0.024536    0.043362    0.118940    0.375342 ^ clkbuf_4_8_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
-                                                         clknet_4_8_0_cfg_clk (net)
+                      0.105681    0.007420    0.244349 ^ clkbuf_4_3_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     7    0.023575    0.042583    0.117325    0.361674 ^ clkbuf_4_3_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_4_3_0_cfg_clk (net)
+                      0.042656    0.001598    0.363272 ^ _851_/CLK (sky130_fd_sc_hd__dfxtp_2)
+                                  0.250000    0.613272   clock uncertainty
+                                 -0.034445    0.578827   clock reconvergence pessimism
+                                 -0.016845    0.561982   library hold time
+                                              0.561982   data required time
+---------------------------------------------------------------------------------------------
+                                              0.561982   data required time
+                                             -0.681944   data arrival time
+---------------------------------------------------------------------------------------------
+                                              0.119963   slack (MET)
+
+
+Startpoint: _837_ (rising edge-triggered flip-flop clocked by cfg_clk)
+Endpoint: _837_ (rising edge-triggered flip-flop clocked by cfg_clk)
+Path Group: cfg_clk
+Path Type: min
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock cfg_clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     2    0.028395    0.099268    0.066251    0.066251 ^ cfg_clk (in)
+                                                         cfg_clk (net)
+                      0.099380    0.000000    0.066251 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    16    0.120889    0.104953    0.148113    0.214365 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                                         clknet_0_cfg_clk (net)
+                      0.105685    0.006733    0.221098 ^ clkbuf_4_7_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     7    0.022143    0.041160    0.104459    0.325556 ^ clkbuf_4_7_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_4_7_0_cfg_clk (net)
+                      0.041368    0.002020    0.327577 ^ _837_/CLK (sky130_fd_sc_hd__dfxtp_2)
+     4    0.015848    0.065468    0.213807    0.541384 ^ _837_/Q (sky130_fd_sc_hd__dfxtp_2)
+                                                         cfg[79] (net)
+                      0.065469    0.000409    0.541793 ^ hold258/A (sky130_fd_sc_hd__clkbuf_2)
+     2    0.006142    0.033128    0.073770    0.615563 ^ hold258/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         net258 (net)
+                      0.033132    0.000360    0.615924 ^ _735_/A0 (sky130_fd_sc_hd__mux2_1)
+     1    0.002159    0.025103    0.065092    0.681015 ^ _735_/X (sky130_fd_sc_hd__mux2_1)
+                                                         _083_ (net)
+                      0.025103    0.000144    0.681160 ^ _837_/D (sky130_fd_sc_hd__dfxtp_2)
+                                              0.681160   data arrival time
+
+                                  0.000000    0.000000   clock cfg_clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     2    0.028395    0.099268    0.073225    0.073225 ^ cfg_clk (in)
+                                                         cfg_clk (net)
+                      0.099380    0.000000    0.073225 ^ clkbuf_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    16    0.120889    0.104953    0.163704    0.236929 ^ clkbuf_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                                         clknet_0_cfg_clk (net)
+                      0.105685    0.007442    0.244371 ^ clkbuf_4_7_0_cfg_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     7    0.022143    0.041160    0.115454    0.359826 ^ clkbuf_4_7_0_cfg_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_4_7_0_cfg_clk (net)
