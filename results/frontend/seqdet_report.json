@@ -1,0 +1,51 @@
+{
+ "design": "seqdet",
+ "device": "64x12",
+ "synthesis": {
+  "luts": 9,
+  "ffs": 8,
+  "packed": 6,
+  "tiles": 11
+ },
+ "globals": {
+  "n2": 0,
+  "n3": 1
+ },
+ "ccc": {},
+ "io": 5,
+ "hpwl": 38,
+ "route": {
+  "attempts": 1,
+  "segments": 16,
+  "nets": 13,
+  "cells": 16,
+  "chain_bits": 78796
+ },
+ "rtl_vs_netlist_mismatches": 0,
+ "steps": 400,
+ "pads": {
+  "x": 19,
+  "hit": 26,
+  "count[0]": 34,
+  "count[1]": 31,
+  "count[2]": 28
+ },
+ "timing_tt_025C_1v80": {
+  "period_ns": 24.648,
+  "fmax_mhz": 40.6,
+  "worst_endpoint": "$auto$ff.cc:266:slice$147",
+  "worst_comb_ns": 13.02
+ },
+ "timing_ss_100C_1v60": {
+  "period_ns": 48.319,
+  "fmax_mhz": 20.7,
+  "worst_endpoint": "$auto$ff.cc:266:slice$147",
+  "worst_comb_ns": 25.467
+ },
+ "timing_ff_n40C_1v95": {
+  "period_ns": 15.406,
+  "fmax_mhz": 64.9,
+  "worst_endpoint": "$auto$ff.cc:266:slice$147",
+  "worst_comb_ns": 8.206
+ }
+}

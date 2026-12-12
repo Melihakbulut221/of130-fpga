@@ -1,0 +1,53 @@
+{
+ "design": "pwm8",
+ "device": "64x12",
+ "synthesis": {
+  "luts": 16,
+  "ffs": 12,
+  "packed": 8,
+  "tiles": 20
+ },
+ "globals": {
+  "n2": 0,
+  "n3": 1
+ },
+ "ccc": {},
+ "io": 7,
+ "hpwl": 109,
+ "route": {
+  "attempts": 2,
+  "segments": 31,
+  "nets": 30,
+  "cells": 27,
+  "chain_bits": 78796
+ },
+ "rtl_vs_netlist_mismatches": 0,
+ "steps": 400,
+ "pads": {
+  "ld": 91,
+  "duty[0]": 96,
+  "duty[1]": 90,
+  "duty[2]": 83,
+  "duty[3]": 81,
+  "pwm": 76,
+  "wrap": 77
+ },
+ "timing_tt_025C_1v80": {
+  "period_ns": 51.305,
+  "fmax_mhz": 19.5,
+  "worst_endpoint": "$auto$ff.cc:266:slice$134",
+  "worst_comb_ns": 56.674
+ },
+ "timing_ss_100C_1v60": {
+  "period_ns": 96.728,
+  "fmax_mhz": 10.3,
+  "worst_endpoint": "$auto$ff.cc:266:slice$134",
+  "worst_comb_ns": 107.022
+ },
+ "timing_ff_n40C_1v95": {
+  "period_ns": 33.075,
+  "fmax_mhz": 30.2,
+  "worst_endpoint": "$auto$ff.cc:266:slice$134",
+  "worst_comb_ns": 36.576
+ }
+}

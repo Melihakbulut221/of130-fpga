@@ -1,0 +1,68 @@
+{
+ "design": "lfsr16",
+ "device": "64x12",
+ "synthesis": {
+  "luts": 18,
+  "ffs": 16,
+  "packed": 16,
+  "tiles": 18
+ },
+ "globals": {
+  "n2": 0,
+  "n3": 1
+ },
+ "ccc": {},
+ "io": 22,
+ "hpwl": 111,
+ "route": {
+  "attempts": 2,
+  "segments": 66,
+  "nets": 27,
+  "cells": 40,
+  "chain_bits": 78796
+ },
+ "rtl_vs_netlist_mismatches": 0,
+ "steps": 400,
+ "pads": {
+  "load": 22,
+  "seed[0]": 136,
+  "seed[1]": 20,
+  "seed[2]": 16,
+  "seed[3]": 80,
+  "q[0]": 21,
+  "q[1]": 18,
+  "q[2]": 82,
+  "q[3]": 84,
+  "q[4]": 86,
+  "q[5]": 88,
+  "q[6]": 90,
+  "q[7]": 94,
+  "q[8]": 93,
+  "q[9]": 95,
+  "q[10]": 25,
+  "q[11]": 28,
+  "q[12]": 30,
+  "q[13]": 32,
+  "q[14]": 37,
+  "q[15]": 36,
+  "tap": 26
+ },
+ "timing_tt_025C_1v80": {
+  "period_ns": 26.13,
+  "fmax_mhz": 38.3,
+  "worst_endpoint": "$auto$ff.cc:266:slice$114",
+  "worst_comb_ns": 18.018
+ },
+ "timing_ss_100C_1v60": {
+  "period_ns": 50.564,
+  "fmax_mhz": 19.8,
+  "worst_endpoint": "$auto$ff.cc:266:slice$114",
+  "worst_comb_ns": 35.0
+ },
+ "timing_ff_n40C_1v95": {
+  "period_ns": 16.328,
+  "fmax_mhz": 61.2,
+  "worst_endpoint": "$auto$ff.cc:266:slice$114",
+  "worst_comb_ns": 11.438
+ }
+}

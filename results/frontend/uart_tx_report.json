@@ -1,0 +1,57 @@
+{
+ "design": "uart_tx",
+ "device": "64x12",
+ "synthesis": {
+  "luts": 23,
+  "ffs": 16,
+  "packed": 6,
+  "tiles": 33
+ },
+ "globals": {
+  "n2": 0,
+  "n3": 1
+ },
+ "ccc": {},
+ "io": 11,
+ "hpwl": 191,
+ "route": {
+  "attempts": 1,
+  "segments": 80,
+  "nets": 51,
+  "cells": 44,
+  "chain_bits": 78796
+ },
+ "rtl_vs_netlist_mismatches": 0,
+ "steps": 400,
+ "pads": {
+  "start": 85,
+  "data[0]": 2,
+  "data[1]": 3,
+  "data[2]": 27,
+  "data[3]": 30,
+  "data[4]": 33,
+  "data[5]": 95,
+  "data[6]": 96,
+  "data[7]": 97,
+  "tx": 130,
+  "busy": 12
+ },
+ "timing_tt_025C_1v80": {
+  "period_ns": 35.445,
+  "fmax_mhz": 28.2,
+  "worst_endpoint": "$auto$ff.cc:266:slice$203",
+  "worst_comb_ns": 33.282
+ },
+ "timing_ss_100C_1v60": {
+  "period_ns": 67.511,
+  "fmax_mhz": 14.8,
+  "worst_endpoint": "$auto$ff.cc:266:slice$203",
+  "worst_comb_ns": 62.568
+ },
+ "timing_ff_n40C_1v95": {
+  "period_ns": 22.604,
+  "fmax_mhz": 44.2,
+  "worst_endpoint": "$auto$ff.cc:266:slice$203",
+  "worst_comb_ns": 21.567
+ }
+}
