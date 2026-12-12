@@ -1,0 +1,300 @@
+  Class: sky130_fd_sc_hd__a22oi_2 instances:   2                                
+  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances: 46099                        
+  Class: sky130_fd_sc_hd__a21oi_2 instances: 306                                
+  Class: sky130_fd_sc_hd__fill_1 instances: 47156                               
+  Class: sky130_fd_sc_hd__fill_2 instances: 7814                                
+  Class: sky130_fd_sc_hd__clkinv_16 instances:   5                              
+  Class: sky130_fd_sc_hd__and4bb_2 instances:   2                               
+  Class: sky130_fd_sc_hd__nor2_2 instances:   4                                 
+Circuit contains 118662 nets.                                                   
+Contents of circuit 2:  Circuit: 'of130_core_64x12'                             
+Circuit of130_core_64x12 contains 1041413 device instances.                     
+  Class: sky130_fd_sc_hd__bufinv_16 instances:   9                              
+  Class: sky130_fd_sc_hd__clkbuf_16 instances:  10                              
+  Class: sky130_fd_sc_hd__dfxtp_2 instances: 1252                               
+  Class: sky130_fd_sc_hd__dfxtp_4 instances:   9                                
+  Class: sky130_fd_sc_hd__buf_2 instances: 2385                                 
+  Class: sky130_fd_sc_hd__buf_4 instances: 1686                                 
+  Class: sky130_fd_sc_hd__buf_6 instances: 2229                                 
+  Class: sky130_fd_sc_hd__buf_8 instances: 1112                                 
+  Class: sky130_fd_sc_hd__and3b_2 instances:   1                                
+  Class: of130_tile            instances: 768                                   
+  Class: sky130_fd_sc_hd__and3b_4 instances:   1                                
+  Class: sky130_fd_sc_hd__dfstp_2 instances:   2                                
+  Class: sky130_fd_sc_hd__dfstp_4 instances:   1                                
+  Class: sky130_fd_sc_hd__dfrtp_2 instances:  23                                
+  Class: sky130_fd_sc_hd__inv_2 instances:   6                                  
+  Class: sky130_fd_sc_hd__inv_4 instances:   1                                  
+  Class: sky130_fd_sc_hd__inv_6 instances:   3                                  
+  Class: sky130_fd_sc_hd__inv_8 instances:   1                                  
+  Class: sky130_fd_sc_hd__clkbuf_2 instances: 7985                              
+  Class: sky130_fd_sc_hd__clkbuf_4 instances:  39                               
+  Class: sky130_fd_sc_hd__clkbuf_8 instances: 615                               
+  Class: sky130_fd_sc_hd__or3_2 instances:   1                                  
+  Class: sky130_fd_sc_hd__nand3_2 instances:   1                                
+  Class: sky130_fd_sc_hd__o21ba_2 instances:  33                                
+  Class: sky130_fd_sc_hd__conb_1 instances: 2988                                
+  Class: sky130_fd_sc_hd__and2b_2 instances:   4                                
+  Class: sky130_fd_sc_hd__a21boi_2 instances: 152                               
+  Class: sky130_fd_sc_hd__buf_12 instances: 468                                 
+  Class: sky130_fd_sc_hd__clkinv_2 instances:   9                               
+  Class: sky130_fd_sc_hd__clkinv_4 instances:   2                               
+  Class: sky130_fd_sc_hd__decap_3 instances: 916282                             
+  Class: sky130_fd_sc_hd__or2_2 instances:   8                                  
+  Class: sky130_fd_sc_hd__mux2_1 instances: 1241                                
+  Class: sky130_fd_sc_hd__and2_2 instances:   6                                 
+  Class: sky130_fd_sc_hd__or4b_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__clkinvlp_4 instances:   4                             
+  Class: sky130_fd_sc_hd__inv_12 instances:  12                                 
+  Class: sky130_fd_sc_hd__nor3b_4 instances:   5                                
+  Class: sky130_fd_sc_hd__diode_2 instances: 328                                
+  Class: sky130_fd_sc_hd__a311oi_2 instances: 149                               
+  Class: sky130_fd_sc_hd__a311oi_4 instances:   3                               
+  Class: sky130_fd_sc_hd__a32o_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__a22o_2 instances:   5                                 
+  Class: sky130_fd_sc_hd__o21a_2 instances: 178                                 
+  Class: sky130_fd_sc_hd__o21a_4 instances:   6                                 
+  Class: sky130_fd_sc_hd__a22oi_2 instances:   2                                
+  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances: 46099                        
+  Class: sky130_fd_sc_hd__a21oi_2 instances: 306                                
+  Class: sky130_fd_sc_hd__fill_1 instances: 47156                               
+  Class: sky130_fd_sc_hd__fill_2 instances: 7814                                
+  Class: sky130_fd_sc_hd__clkinv_16 instances:   5                              
+  Class: sky130_fd_sc_hd__and4bb_2 instances:   2                               
+  Class: sky130_fd_sc_hd__nor2_2 instances:   4                                 
+Circuit contains 94470 nets.                                                    
+                                                                                
+Circuit was modified by parallel/series device merging.                         
+New circuit summary:                                                            
+                                                                                
+Contents of circuit 1:  Circuit: 'of130_core_64x12'                             
+Circuit of130_core_64x12 contains 59379 device instances.                       
+  Class: sky130_fd_sc_hd__bufinv_16 instances:   9                              
+  Class: sky130_fd_sc_hd__clkbuf_16 instances:  10                              
+  Class: sky130_fd_sc_hd__dfxtp_2 instances: 1252                               
+  Class: sky130_fd_sc_hd__dfxtp_4 instances:   9                                
+  Class: sky130_fd_sc_hd__buf_2 instances: 2385                                 
+  Class: sky130_fd_sc_hd__buf_4 instances: 1686                                 
+  Class: sky130_fd_sc_hd__buf_6 instances: 2229                                 
+  Class: sky130_fd_sc_hd__buf_8 instances: 1112                                 
+  Class: sky130_fd_sc_hd__and3b_2 instances:   1                                
+  Class: of130_tile            instances: 768                                   
+  Class: sky130_fd_sc_hd__and3b_4 instances:   1                                
+  Class: sky130_fd_sc_hd__dfstp_2 instances:   2                                
+  Class: sky130_fd_sc_hd__dfstp_4 instances:   1                                
+  Class: sky130_fd_sc_hd__dfrtp_2 instances:  23                                
+  Class: sky130_fd_sc_hd__inv_2 instances:   6                                  
+  Class: sky130_fd_sc_hd__inv_4 instances:   1                                  
+  Class: sky130_fd_sc_hd__inv_6 instances:   3                                  
+  Class: sky130_fd_sc_hd__inv_8 instances:   1                                  
+  Class: sky130_fd_sc_hd__clkbuf_2 instances: 7985                              
+  Class: sky130_fd_sc_hd__clkbuf_4 instances:  39                               
+  Class: sky130_fd_sc_hd__clkbuf_8 instances: 615                               
+  Class: sky130_fd_sc_hd__or3_2 instances:   1                                  
+  Class: sky130_fd_sc_hd__nand3_2 instances:   1                                
+  Class: sky130_fd_sc_hd__o21ba_2 instances:  33                                
+  Class: sky130_fd_sc_hd__and2b_2 instances:   4                                
+  Class: sky130_fd_sc_hd__conb_1 instances: 2988                                
+  Class: sky130_fd_sc_hd__a21boi_2 instances: 152                               
+  Class: sky130_fd_sc_hd__buf_12 instances: 468                                 
+  Class: sky130_fd_sc_hd__clkinv_2 instances:   9                               
+  Class: sky130_fd_sc_hd__clkinv_4 instances:   2                               
+  Class: sky130_fd_sc_hd__decap_3 instances: 24193                              
+  Class: sky130_fd_sc_hd__or2_2 instances:   8                                  
+  Class: sky130_fd_sc_hd__mux2_1 instances: 1241                                
+  Class: sky130_fd_sc_hd__and2_2 instances:   6                                 
+  Class: sky130_fd_sc_hd__or4b_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__clkinvlp_4 instances:   4                             
+  Class: sky130_fd_sc_hd__inv_12 instances:  12                                 
+  Class: sky130_fd_sc_hd__nor3b_4 instances:   5                                
+  Class: sky130_fd_sc_hd__diode_2 instances: 310                                
+  Class: sky130_fd_sc_hd__a311oi_2 instances: 149                               
+  Class: sky130_fd_sc_hd__a311oi_4 instances:   3                               
+  Class: sky130_fd_sc_hd__a32o_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__a22o_2 instances:   5                                 
+  Class: sky130_fd_sc_hd__o21a_2 instances: 178                                 
+  Class: sky130_fd_sc_hd__o21a_4 instances:   6                                 
+  Class: sky130_fd_sc_hd__a22oi_2 instances:   2                                
+  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances:   1                          
+  Class: sky130_fd_sc_hd__a21oi_2 instances: 306                                
+  Class: sky130_fd_sc_hd__fill_1 instances: 10906                               
+  Class: sky130_fd_sc_hd__fill_2 instances: 235                                 
+  Class: sky130_fd_sc_hd__clkinv_16 instances:   5                              
+  Class: sky130_fd_sc_hd__and4bb_2 instances:   2                               
+  Class: sky130_fd_sc_hd__nor2_2 instances:   4                                 
+Circuit contains 118662 nets.                                                   
+Contents of circuit 2:  Circuit: 'of130_core_64x12'                             
+Circuit of130_core_64x12 contains 24048 device instances.                       
+  Class: sky130_fd_sc_hd__bufinv_16 instances:   9                              
+  Class: sky130_fd_sc_hd__clkbuf_16 instances:  10                              
+  Class: sky130_fd_sc_hd__dfxtp_2 instances: 1252                               
+  Class: sky130_fd_sc_hd__dfxtp_4 instances:   9                                
+  Class: sky130_fd_sc_hd__buf_2 instances: 2385                                 
+  Class: sky130_fd_sc_hd__buf_4 instances: 1686                                 
+  Class: sky130_fd_sc_hd__buf_6 instances: 2229                                 
+  Class: sky130_fd_sc_hd__buf_8 instances: 1112                                 
+  Class: sky130_fd_sc_hd__and3b_2 instances:   1                                
+  Class: of130_tile            instances: 768                                   
+  Class: sky130_fd_sc_hd__and3b_4 instances:   1                                
+  Class: sky130_fd_sc_hd__dfstp_2 instances:   2                                
+  Class: sky130_fd_sc_hd__dfstp_4 instances:   1                                
+  Class: sky130_fd_sc_hd__dfrtp_2 instances:  23                                
+  Class: sky130_fd_sc_hd__inv_2 instances:   6                                  
+  Class: sky130_fd_sc_hd__inv_4 instances:   1                                  
+  Class: sky130_fd_sc_hd__inv_6 instances:   3                                  
+  Class: sky130_fd_sc_hd__inv_8 instances:   1                                  
+  Class: sky130_fd_sc_hd__clkbuf_2 instances: 7985                              
+  Class: sky130_fd_sc_hd__clkbuf_4 instances:  39                               
+  Class: sky130_fd_sc_hd__clkbuf_8 instances: 615                               
+  Class: sky130_fd_sc_hd__or3_2 instances:   1                                  
+  Class: sky130_fd_sc_hd__nand3_2 instances:   1                                
+  Class: sky130_fd_sc_hd__o21ba_2 instances:  33                                
+  Class: sky130_fd_sc_hd__conb_1 instances: 2988                                
+  Class: sky130_fd_sc_hd__and2b_2 instances:   4                                
+  Class: sky130_fd_sc_hd__a21boi_2 instances: 152                               
+  Class: sky130_fd_sc_hd__buf_12 instances: 468                                 
+  Class: sky130_fd_sc_hd__clkinv_2 instances:   9                               
+  Class: sky130_fd_sc_hd__clkinv_4 instances:   2                               
+  Class: sky130_fd_sc_hd__decap_3 instances:   1                                
+  Class: sky130_fd_sc_hd__or2_2 instances:   8                                  
+  Class: sky130_fd_sc_hd__mux2_1 instances: 1241                                
+  Class: sky130_fd_sc_hd__and2_2 instances:   6                                 
+  Class: sky130_fd_sc_hd__or4b_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__clkinvlp_4 instances:   4                             
+  Class: sky130_fd_sc_hd__inv_12 instances:  12                                 
+  Class: sky130_fd_sc_hd__nor3b_4 instances:   5                                
+  Class: sky130_fd_sc_hd__diode_2 instances: 310                                
+  Class: sky130_fd_sc_hd__a311oi_2 instances: 149                               
+  Class: sky130_fd_sc_hd__a311oi_4 instances:   3                               
+  Class: sky130_fd_sc_hd__a32o_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__a22o_2 instances:   5                                 
+  Class: sky130_fd_sc_hd__o21a_2 instances: 178                                 
+  Class: sky130_fd_sc_hd__o21a_4 instances:   6                                 
+  Class: sky130_fd_sc_hd__a22oi_2 instances:   2                                
+  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances:   1                          
+  Class: sky130_fd_sc_hd__a21oi_2 instances: 306                                
+  Class: sky130_fd_sc_hd__fill_1 instances:   1                                 
+  Class: sky130_fd_sc_hd__fill_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__clkinv_16 instances:   5                              
+  Class: sky130_fd_sc_hd__and4bb_2 instances:   2                               
+  Class: sky130_fd_sc_hd__nor2_2 instances:   4                                 
+Circuit contains 94470 nets.                                                    
+                                                                                
+Circuit 1 contains 59379 devices, Circuit 2 contains 24048 devices. *** MISMATCH
+***                                                                             
+Circuit 1 contains 118662 nets,    Circuit 2 contains 94470 nets. *** MISMATCH  
+***                                                                             
+                                                                                
+                                                                                
+Final result:                                                                   
+Netlists do not match.                                                          
+Port matching may fail to disambiguate symmetries.                              
+Logging to file "/work/flow/core/runs/ci/71-netgen-lvs/reports/lvs.netgen.rpt"  
+disabled                                                                        
+LVS Done.                                                                       
+────────────────────── Layout vs. Schematic Error Checker ──────────────────────
+[05:37:20] VERBOSE  Running 'Checker.LVS' at                        step.py:1138
+                    'runs/ci/72-checker-lvs'…                                   
+[05:37:20] WARNING  59525 LVS errors found.                       checker.py:122
+[05:37:20] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
+                    to 'False'- the step will be skipped.                       
+[05:37:20] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
+─────────────────────── Setup Timing Violations Checker ────────────────────────
+[05:37:20] VERBOSE  Running 'Checker.SetupViolations' at            step.py:1138
+                    'runs/ci/73-checker-setupviolations'…                       
+[05:37:20] VERBOSE  No setup violations found                     checker.py:628
+──────────────────────── Hold Timing Violations Checker ────────────────────────
+[05:37:20] VERBOSE  Running 'Checker.HoldViolations' at             step.py:1138
+                    'runs/ci/74-checker-holdviolations'…                        
+─────────────────────── Maximum Slew Violations Checker ────────────────────────
+[05:37:20] VERBOSE  Running 'Checker.MaxSlewViolations' at          step.py:1138
+                    'runs/ci/75-checker-maxslewviolations'…                     
+[05:37:20] WARNING  Max Slew violations found in the following    checker.py:626
+                    corners:                                                    
+                    * nom_ss_100C_1v60                                          
+[05:37:20] VERBOSE  No max slew violations found                  checker.py:628
+──────────────────── Maximum Capacitance Violations Checker ────────────────────
+[05:37:20] VERBOSE  Running 'Checker.MaxCapViolations' at           step.py:1138
+                    'runs/ci/76-checker-maxcapviolations'…                      
+[05:37:20] VERBOSE  No max cap violations found                   checker.py:628
+───────────────── Report Manufacturability (DRC, LVS, Antenna) ─────────────────
+[05:37:20] VERBOSE  Running 'Misc.ReportManufacturability' at       step.py:1138
+                    'runs/ci/77-misc-reportmanufacturability'…                  
+* Antenna
+Failed 𐄂
+Pin violations: 1
+Net violations: 1
+Check the report directory of OpenROAD.CheckAntennas.
+
+* LVS
+Failed 𐄂
+Total Errors: 59525
+Unmatched Pins: 0
+Unmatched Nets: 1
+Check the report directory of Netgen.LVS.
+
+* DRC
+Failed 𐄂
+KLayout DRC errors: 0
+Magic DRC errors: 31154
+Check the report directories of KLayout.DRC and Magic.DRC.
+
+[05:37:20] INFO     Saving views to                                 state.py:209
+                    '/work/flow/core/runs/ci/final'…                            
+Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━ 80/80 5:03:01
+[05:37:22] WARNING  The following warnings were generated by the     flow.py:699
+                    flow:                                                       
+[05:37:22] WARNING  [Checker.LintWarnings] 1688 Lint warnings found. flow.py:701
+[05:37:22] WARNING  [OpenROAD.Floorplan] [IFP-0028] Core area lower  flow.py:701
+                    left (5.000, 5.000) snapped to (5.060, 5.440).              
+[05:37:22] WARNING  [OpenROAD.GeneratePDN] [PDN-0110] No via         flow.py:701
+                    inserted between met4 and met5 at (90.9600,                 
+                    265.4800) - (92.5600, 266.2400) on VPWR (and 63             
+                    similar warnings)                                           
+[05:37:22] WARNING  [OpenROAD.GlobalPlacement] [GRT-0281] Net cfg_sh flow.py:701
+                    has a large fanout of 1234 terminals. (and 1                
+                    similar warnings)                                           
+[05:37:22] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
+                    /work/flow/core/of130_tile__ff_n40C_1v95.noloop.            
+                    lib line 1, library of130_tile already exists.              
+                    (and 4 similar warnings)                                    
+[05:37:22] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0065] max    flow.py:701
+                    wire length less than 6111u increases wire                  
+                    delays. (and 2 similar warnings)                            
+[05:37:22] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0020] found  flow.py:701
+                    2 floating nets.                                            
+[05:37:22] WARNING  [OpenROAD.RepairDesignPostGRT] [EST-0026]        flow.py:701
+                    Missing route to pin _07063_/D in net _00000_.              
+                    (and 1000 similar warnings)                                 
+[05:37:22] WARNING  [Odb.PortDiodePlacement] 'GPL_CELL_PADDING' is   flow.py:701
+                    set to 0. This step may cause overlap failures.             
+[05:37:22] WARNING  [OpenROAD.DetailedRouting] [DRT-0349]            flow.py:701
+                    LEF58_ENCLOSURE with no CUTCLASS is not                     
+                    supported. Skipping for layer mcon (and 9                   
+                    similar warnings)                                           
+[05:37:22] WARNING  [OpenROAD.DetailedRouting] [DRT-0418] Term       flow.py:701
+                    u_fabric.t_17_11/cfg_out has no pins on routing             
+                    grid (and 440 similar warnings)                             
+[05:37:22] WARNING  [Checker.WireLength] Threshold for               flow.py:701
+                    Threshold-surpassing long wires is not set. The             
+                    checker will be skipped.                                    
+[05:37:22] WARNING  [OpenROAD.IRDropReport] 'VSRC_LOC_FILES' was not flow.py:701
+                    given a value, which may make the results of IR             
+                    drop analysis inaccurate. If you are not                    
+                    integrating a top-level chip for manufacture,               
+                    you may ignore this warning, otherwise, see the             
+                    documentation for 'VSRC_LOC_FILES'.                         
+[05:37:22] WARNING  [Checker.MagicDRC] 31154 Magic DRC errors found. flow.py:701
+[05:37:22] WARNING  [Checker.LVS] 59525 LVS errors found.            flow.py:701
+[05:37:22] WARNING  [Checker.MaxSlewViolations] Max Slew violations  flow.py:701
+                    found in the following corners:                             
+                    * nom_ss_100C_1v60                                          
+[05:37:22] ERROR    The following error was encountered while    __main__.py:189
+                    running the flow:                                           
+                    One or more deferred errors were                            
+                    encountered:                                                
+                    Hold violations found in the following                      
+                    corners:                                                    
+                    * nom_ff_n40C_1v95                                          
+                    * nom_ss_100C_1v60                                          
+[05:37:22] ERROR    LibreLane will now quit.                     __main__.py:190

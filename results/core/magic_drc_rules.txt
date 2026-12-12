@@ -1,0 +1,2 @@
+29452	All nwells must contain metal-connected N+ taps (nwell.4)
+1702	Metal3 > 3um spacing to unrelated m3 < 80 (met3.3d)
