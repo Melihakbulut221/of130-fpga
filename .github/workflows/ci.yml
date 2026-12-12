@@ -51,8 +51,10 @@ jobs:
       matrix:
         block: ${{ fromJson(needs.plan.outputs.blocks) }}
     steps:
-      - name: free disk
-        run: sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /opt/hostedtoolcache/CodeQL; df -h / | tail -1
+      - name: free disk, add swap
+        run: |
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /opt/hostedtoolcache/CodeQL; df -h / | tail -1
+          sudo swapoff -a; sudo fallocate -l 40G /swapfile2 && sudo chmod 600 /swapfile2 && sudo mkswap -q /swapfile2 && sudo swapon /swapfile2; free -g
       - uses: actions/checkout@v4
       - uses: actions/cache@v4
         with:
@@ -63,9 +65,11 @@ jobs:
           mkdir -p ~/pdk
           python3 -m of130.gen_rtl 8 6 64 12
           if [ -f flow/${{ matrix.block }}/gen_config.py ]; then python3 flow/${{ matrix.block }}/gen_config.py; fi
+          ( while sleep 120; do echo "$(date +%H:%M) $(free -m | awk '/Mem/{print "mem",$3} /Swap/{print "swap",$3}' | tr '\n' ' ') $(ls -d flow/${{ matrix.block }}/runs/ci/[0-9]* 2>/dev/null | tail -1)"; done ) &
           docker run --rm -v "$PWD:/work" -v "$HOME/pdk:/pdk" -w /work/flow/${{ matrix.block }} \
             ghcr.io/librelane/librelane:3.0.17 \
             librelane --pdk-root /pdk --pdk sky130A --run-tag ci config.json > flow.log 2>&1 || echo "FLOW FAILED"
+          kill %1 2>/dev/null || true
           tail -80 flow.log
           sudo chown -R $USER flow ~/pdk
       - name: summary
