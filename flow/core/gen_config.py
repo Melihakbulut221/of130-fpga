@@ -27,6 +27,43 @@ if not os.path.exists(os.path.join(MAC, "of130_tile.gds")):           # stored c
     with gzip.open(os.path.join(MAC, "of130_tile.gds.gz")) as a, open(os.path.join(MAC, "of130_tile.gds"), "wb") as b:
         shutil.copyfileobj(a, b)
 
+
+
+def strip_comb(src, dst):
+    """Copy a tile liberty without its combinational arcs. Placed side by side, 768 tiles joined through those
+    arcs form configurable combinational loops beyond counting, and OpenSTA ran out of 50 GB enumerating them.
+    The configuration-clock arcs (cfg_in / cfg_sh setup and hold, cfg_out clock-to-output, clock tree) and every
+    pin capacitance stay; user-path timing is of130/timing.py's job."""
+    t = open(src).read()
+    out, i, dropped = [], 0, 0
+    while True:
+        mt = re.compile(r"timing\s*\(\s*\)\s*\{").search(t, i)
+        j = mt.start() if mt else -1
+        if j < 0:
+            out.append(t[i:])
+            break
+        k = t.index("{", j)
+        depth, m = 1, k + 1
+        while depth:
+            depth += {"{": 1, "}": -1}.get(t[m], 0)
+            m += 1
+        if "timing_type : combinational" in t[j:m]:
+            out.append(t[i:j])
+            dropped += 1
+        else:
+            out.append(t[i:m])
+        i = m
+    open(dst, "w").write("".join(out))
+    return dropped
+
+
+LIBS = {}
+for corner in ("tt_025C_1v80", "ss_100C_1v60", "ff_n40C_1v95"):
+    dst = os.path.join(HERE, f"of130_tile__{corner}.noloop.lib")
+    n = strip_comb(os.path.join(MAC, f"of130_tile__nom_{corner}.lib"), dst)
+    LIBS[f"*_{corner}"] = [f"dir::of130_tile__{corner}.noloop.lib"]
+print("combinational arcs dropped per corner:", n)
+
 W, H = A.A3P030
 F = A.Fabric(W, H)
 lef = open(os.path.join(HERE, "..", "..", "results", "tile", "macro", "of130_tile.lef")).read()
@@ -77,9 +114,7 @@ cfg = {
     "MACROS": {"of130_tile": {
         "gds": ["dir::../../results/tile/macro/of130_tile.gds"],
         "lef": ["dir::../../results/tile/macro/of130_tile.lef"],
-        "lib": {"*_tt_025C_1v80": ["dir::../../results/tile/macro/of130_tile__nom_tt_025C_1v80.lib"],
-                "*_ss_100C_1v60": ["dir::../../results/tile/macro/of130_tile__nom_ss_100C_1v60.lib"],
-                "*_ff_n40C_1v95": ["dir::../../results/tile/macro/of130_tile__nom_ff_n40C_1v95.lib"]},
+        "lib": LIBS,
         "vh": ["dir::tile_bb.v"],
         "instances": inst}},
     "PDN_MACRO_CONNECTIONS": [".*t_.* VPWR VGND VPWR VGND"],

@@ -5,3 +5,4 @@ flow.log
 *.vvp
 *.vcd
 results/tile/macro/of130_tile.gds
+flow/core/*.noloop.lib

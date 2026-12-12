@@ -6,6 +6,8 @@
  ],
  "CLOCK_PORT": "tck",
  "CLOCK_PERIOD": 50,
+ "PNR_SDC_FILE": "dir::core.sdc",
+ "SIGNOFF_SDC_FILE": "dir::core.sdc",
  "FP_SIZING": "absolute",
  "DIE_AREA": [
   0,
@@ -46,13 +48,13 @@
    ],
    "lib": {
     "*_tt_025C_1v80": [
-     "dir::../../results/tile/macro/of130_tile__nom_tt_025C_1v80.lib"
+     "dir::of130_tile__tt_025C_1v80.noloop.lib"
     ],
     "*_ss_100C_1v60": [
-     "dir::../../results/tile/macro/of130_tile__nom_ss_100C_1v60.lib"
+     "dir::of130_tile__ss_100C_1v60.noloop.lib"
     ],
     "*_ff_n40C_1v95": [
-     "dir::../../results/tile/macro/of130_tile__nom_ff_n40C_1v95.lib"
+     "dir::of130_tile__ff_n40C_1v95.noloop.lib"
     ]
    },
    "vh": [
@@ -26958,7 +26960,11 @@
  "MAGIC_DRC_USE_GDS": false,
  "PRIMARY_GDSII_STREAMOUT_TOOL": "klayout",
  "EXTRA_EXCLUDED_CELLS": [
-  "sky130_fd_sc_hd__clkdlybuf4s*"
+  "sky130_fd_sc_hd__clkdlybuf4s*",
+  "sky130_fd_sc_hd__dlygate4sd*",
+  "sky130_fd_sc_hd__dlymetal6s*",
+  "sky130_fd_sc_hd__buf_1",
+  "sky130_fd_sc_hd__clkbuf_1"
  ],
  "RSZ_CORNERS": [
   "max_ss_100C_1v60",
