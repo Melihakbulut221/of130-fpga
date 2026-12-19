@@ -5,7 +5,9 @@ create_clock [get_ports tck] -name tck -period $::env(CLOCK_PERIOD)
 set_clock_uncertainty $::env(CLOCK_UNCERTAINTY_CONSTRAINT) [get_clocks tck]
 set_clock_transition $::env(CLOCK_TRANSITION_CONSTRAINT) [get_clocks tck]
 set io [expr $::env(CLOCK_PERIOD) * $::env(IO_DELAY_CONSTRAINT) / 100]
-set_input_delay $io -clock tck [get_ports {tms tdi}]
+# IEEE 1149.1: the host changes TMS and TDI on the falling edge of TCK and the TAP samples them on the rising edge, which
+# leaves half a period of hold margin; timed against the rising edge, the 11 mm clock tree made them hold violations
+set_input_delay $io -clock tck -clock_fall [get_ports {tms tdi}]
 set_output_delay $io -clock tck [get_ports tdo]
 set_false_path -from [get_ports trst_n]
 set_max_fanout $::env(MAX_FANOUT_CONSTRAINT) [current_design]

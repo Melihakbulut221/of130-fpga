@@ -88,6 +88,24 @@ jobs:
           fi
           cp flow/$B/runs/ci/*-yosys-synthesis/reports/*chk* flow/$B/runs/ci/*-yosys-synthesis/reports/stat* results/$B/ 2>/dev/null || true
           tail -300 flow.log > results/$B/flow_tail.log || true
+          # sign-off detail kept in the repository: Magic DRC by rule and place, the LVS summary
+          R=flow/$B/runs/ci
+          L=$(ls $R/*-netgen-lvs/reports/lvs.netgen.rpt 2>/dev/null | head -1)
+          if [ -n "$L" ]; then { grep -n -i -E "mismatch|unmatched|do not match|circuits match|property errors|equivalent" $L | head -80; echo ...; tail -120 $L; } > results/$B/lvs_summary.txt; fi
+          M=$(ls $R/*-magic-drc/reports/drc.magic.rpt 2>/dev/null | head -1)
+          if [ -n "$M" ]; then head -400 $M > results/$B/magic_drc_head.txt; fi
+      - name: keep sign-off reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: signoff-${{ matrix.block }}
+          retention-days: 30
+          path: |
+            flow/${{ matrix.block }}/runs/ci/*-magic-drc/reports
+            flow/${{ matrix.block }}/runs/ci/*-klayout-drc/reports
+            flow/${{ matrix.block }}/runs/ci/*-netgen-lvs/reports
+            flow/${{ matrix.block }}/runs/ci/*-magic-spiceextraction/*.log
+            flow/${{ matrix.block }}/runs/ci/*-openroad-checkantennas-1/reports
       - name: tile delay classes for the timing model
         if: always() && matrix.block == 'tile'
         run: tools/tile_arcs.sh 2>&1 | tee results/tile/arcs.log || true
