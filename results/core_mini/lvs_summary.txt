@@ -3,29 +3,29 @@
 29:Cell pin lists are equivalent.
 30:Device classes sky130_fd_sc_hd__decap_3 and sky130_fd_sc_hd__decap_3 are equivalent.
 49:Cell pin lists are equivalent.
-50:Device classes sky130_fd_sc_hd__fill_1 and sky130_fd_sc_hd__fill_1 are equivalent.
+50:Device classes sky130_fd_sc_hd__fill_2 and sky130_fd_sc_hd__fill_2 are equivalent.
 69:Cell pin lists are equivalent.
-70:Device classes sky130_fd_sc_hd__fill_2 and sky130_fd_sc_hd__fill_2 are equivalent.
+70:Device classes sky130_fd_sc_hd__fill_1 and sky130_fd_sc_hd__fill_1 are equivalent.
 89:Cell pin lists are equivalent.
 90:Device classes sky130_fd_sc_hd__buf_6 and sky130_fd_sc_hd__buf_6 are equivalent.
-111:Cell pin lists are equivalent.
-112:Device classes sky130_fd_sc_hd__conb_1 and sky130_fd_sc_hd__conb_1 are equivalent.
-135:Cell pin lists are equivalent.
-136:Device classes sky130_fd_sc_hd__mux2_1 and sky130_fd_sc_hd__mux2_1 are equivalent.
-157:Cell pin lists are equivalent.
-158:Device classes sky130_fd_sc_hd__dfxtp_2 and sky130_fd_sc_hd__dfxtp_2 are equivalent.
+109:Cell pin lists are equivalent.
+110:Device classes sky130_fd_sc_hd__buf_2 and sky130_fd_sc_hd__buf_2 are equivalent.
+131:Cell pin lists are equivalent.
+132:Device classes sky130_fd_sc_hd__conb_1 and sky130_fd_sc_hd__conb_1 are equivalent.
+155:Cell pin lists are equivalent.
+156:Device classes sky130_fd_sc_hd__mux2_1 and sky130_fd_sc_hd__mux2_1 are equivalent.
 177:Cell pin lists are equivalent.
-178:Device classes sky130_fd_sc_hd__buf_2 and sky130_fd_sc_hd__buf_2 are equivalent.
+178:Device classes sky130_fd_sc_hd__dfxtp_2 and sky130_fd_sc_hd__dfxtp_2 are equivalent.
 197:Cell pin lists are equivalent.
-198:Device classes sky130_fd_sc_hd__clkbuf_4 and sky130_fd_sc_hd__clkbuf_4 are equivalent.
+198:Device classes sky130_fd_sc_hd__clkbuf_2 and sky130_fd_sc_hd__clkbuf_2 are equivalent.
 217:Cell pin lists are equivalent.
-218:Device classes sky130_fd_sc_hd__clkbuf_8 and sky130_fd_sc_hd__clkbuf_8 are equivalent.
-239:Cell pin lists are equivalent.
-240:Device classes sky130_fd_sc_hd__or2_2 and sky130_fd_sc_hd__or2_2 are equivalent.
+218:Device classes sky130_fd_sc_hd__clkbuf_4 and sky130_fd_sc_hd__clkbuf_4 are equivalent.
+237:Cell pin lists are equivalent.
+238:Device classes sky130_fd_sc_hd__clkbuf_8 and sky130_fd_sc_hd__clkbuf_8 are equivalent.
 259:Cell pin lists are equivalent.
-260:Device classes sky130_fd_sc_hd__clkbuf_16 and sky130_fd_sc_hd__clkbuf_16 are equivalent.
+260:Device classes sky130_fd_sc_hd__or2_2 and sky130_fd_sc_hd__or2_2 are equivalent.
 279:Cell pin lists are equivalent.
-280:Device classes sky130_fd_sc_hd__clkbuf_2 and sky130_fd_sc_hd__clkbuf_2 are equivalent.
+280:Device classes sky130_fd_sc_hd__clkbuf_16 and sky130_fd_sc_hd__clkbuf_16 are equivalent.
 301:Cell pin lists are equivalent.
 302:Device classes sky130_fd_sc_hd__nand2_2 and sky130_fd_sc_hd__nand2_2 are equivalent.
 325:Cell pin lists are equivalent.
@@ -50,12 +50,12 @@
 917:Device classes sky130_fd_sc_hd__dfxtp_4 and sky130_fd_sc_hd__dfxtp_4 are equivalent.
 938:Cell pin lists are equivalent.
 939:Device classes sky130_fd_sc_hd__and2_2 and sky130_fd_sc_hd__and2_2 are equivalent.
-958:Cell pin lists are equivalent.
-959:Device classes sky130_fd_sc_hd__buf_4 and sky130_fd_sc_hd__buf_4 are equivalent.
-982:Cell pin lists are equivalent.
-983:Device classes sky130_fd_sc_hd__o21a_4 and sky130_fd_sc_hd__o21a_4 are equivalent.
+962:Cell pin lists are equivalent.
+963:Device classes sky130_fd_sc_hd__o21a_4 and sky130_fd_sc_hd__o21a_4 are equivalent.
+988:Cell pin lists are equivalent.
+989:Device classes sky130_fd_sc_hd__a22o_2 and sky130_fd_sc_hd__a22o_2 are equivalent.
 1008:Cell pin lists are equivalent.
-1009:Device classes sky130_fd_sc_hd__a22o_2 and sky130_fd_sc_hd__a22o_2 are equivalent.
+1009:Device classes sky130_fd_sc_hd__buf_8 and sky130_fd_sc_hd__buf_8 are equivalent.
 1032:Cell pin lists are equivalent.
 1033:Device classes sky130_fd_sc_hd__o21a_2 and sky130_fd_sc_hd__o21a_2 are equivalent.
 1056:Cell pin lists are equivalent.
@@ -65,79 +65,39 @@
 1104:Cell pin lists are equivalent.
 1105:Device classes sky130_fd_sc_hd__and2b_2 and sky130_fd_sc_hd__and2b_2 are equivalent.
 1124:Cell pin lists are equivalent.
-1125:Device classes sky130_fd_sc_hd__buf_8 and sky130_fd_sc_hd__buf_8 are equivalent.
+1125:Device classes sky130_fd_sc_hd__clkinvlp_4 and sky130_fd_sc_hd__clkinvlp_4 are equivalent.
 1144:Cell pin lists are equivalent.
-1145:Device classes sky130_fd_sc_hd__clkinv_4 and sky130_fd_sc_hd__clkinv_4 are equivalent.
-1164:Cell pin lists are equivalent.
-1165:Device classes sky130_fd_sc_hd__inv_12 and sky130_fd_sc_hd__inv_12 are equivalent.
-1190:Cell pin lists are equivalent.
-1191:Device classes sky130_fd_sc_hd__a211o_2 and sky130_fd_sc_hd__a211o_2 are equivalent.
+1145:Device classes sky130_fd_sc_hd__inv_12 and sky130_fd_sc_hd__inv_12 are equivalent.
+1170:Cell pin lists are equivalent.
+1171:Device classes sky130_fd_sc_hd__a211o_2 and sky130_fd_sc_hd__a211o_2 are equivalent.
+1194:Cell pin lists are equivalent.
+1195:Device classes sky130_fd_sc_hd__a21o_2 and sky130_fd_sc_hd__a21o_2 are equivalent.
 1214:Cell pin lists are equivalent.
-1215:Device classes sky130_fd_sc_hd__a21o_2 and sky130_fd_sc_hd__a21o_2 are equivalent.
-1238:Cell pin lists are equivalent.
-1239:Device classes sky130_fd_sc_hd__a21bo_2 and sky130_fd_sc_hd__a21bo_2 are equivalent.
-1262:Cell pin lists are equivalent.
-1263:Device classes sky130_fd_sc_hd__and3_2 and sky130_fd_sc_hd__and3_2 are equivalent.
+1215:Device classes sky130_fd_sc_hd__clkinv_4 and sky130_fd_sc_hd__clkinv_4 are equivalent.
+1234:Cell pin lists are equivalent.
+1235:Device classes sky130_fd_sc_hd__clkinv_2 and sky130_fd_sc_hd__clkinv_2 are equivalent.
+1258:Cell pin lists are equivalent.
+1259:Device classes sky130_fd_sc_hd__a21bo_2 and sky130_fd_sc_hd__a21bo_2 are equivalent.
 ...
-pad_pu[27]                                 |pad_pu[27]                                 
-pad_pu[26]                                 |pad_pu[26]                                 
-pad_pu[16]                                 |pad_pu[16]                                 
-pad_pd[0]                                  |pad_pd[0]                                  
-pad_slow[0]                                |pad_slow[0]                                
-pad_pu[0]                                  |pad_pu[0]                                  
-pad_vtrip[0]                               |pad_vtrip[0]                               
-pad_pd[16]                                 |pad_pd[16]                                 
-pad_slow[16]                               |pad_slow[16]                               
-pad_vtrip[16]                              |pad_vtrip[16]                              
-pad_pu[17]                                 |pad_pu[17]                                 
-pad_pu[9]                                  |pad_pu[9]                                  
-pad_pu[7]                                  |pad_pu[7]                                  
 pad_pd[24]                                 |pad_pd[24]                                 
-pad_pd[25]                                 |pad_pd[25]                                 
-pad_pu[24]                                 |pad_pu[24]                                 
 pad_slow[24]                               |pad_slow[24]                               
 pad_pu[25]                                 |pad_pu[25]                                 
+pad_pd[25]                                 |pad_pd[25]                                 
 pad_slow[25]                               |pad_slow[25]                               
-pad_pd[14]                                 |pad_pd[14]                                 
-pad_pd[4]                                  |pad_pd[4]                                  
-pad_pd[6]                                  |pad_pd[6]                                  
-pad_pu[14]                                 |pad_pu[14]                                 
-pad_pu[4]                                  |pad_pu[4]                                  
-pad_pd[5]                                  |pad_pd[5]                                  
-pad_pu[5]                                  |pad_pu[5]                                  
-pad_pu[6]                                  |pad_pu[6]                                  
-pad_pd[1]                                  |pad_pd[1]                                  
-pad_pu[1]                                  |pad_pu[1]                                  
-pad_pd[23]                                 |pad_pd[23]                                 
-pad_pu[23]                                 |pad_pu[23]                                 
-pad_slow[23]                               |pad_slow[23]                               
-pad_pd[19]                                 |pad_pd[19]                                 
-pad_pu[19]                                 |pad_pu[19]                                 
-pad_slow[19]                               |pad_slow[19]                               
-pad_pu[22]                                 |pad_pu[22]                                 
-pad_slow[22]                               |pad_slow[22]                               
-pad_pd[13]                                 |pad_pd[13]                                 
-pad_pd[12]                                 |pad_pd[12]                                 
-pad_pu[12]                                 |pad_pu[12]                                 
-pad_slow[12]                               |pad_slow[12]                               
-pad_pu[13]                                 |pad_pu[13]                                 
-pad_slow[13]                               |pad_slow[13]                               
-pad_pd[2]                                  |pad_pd[2]                                  
 pad_pd[3]                                  |pad_pd[3]                                  
-pad_pu[2]                                  |pad_pu[2]                                  
 pad_pu[3]                                  |pad_pu[3]                                  
+pad_pd[2]                                  |pad_pd[2]                                  
+pad_pu[2]                                  |pad_pu[2]                                  
 pad_pd[11]                                 |pad_pd[11]                                 
 pad_pu[11]                                 |pad_pu[11]                                 
 pad_slow[11]                               |pad_slow[11]                               
-pad_vtrip[12]                              |pad_vtrip[12]                              
-pad_vtrip[11]                              |pad_vtrip[11]                              
 pad_vtrip[10]                              |pad_vtrip[10]                              
 pad_vtrip[18]                              |pad_vtrip[18]                              
+pad_pd[27]                                 |pad_pd[27]                                 
+pad_pu[18]                                 |pad_pu[18]                                 
 pad_slow[18]                               |pad_slow[18]                               
 pad_pd[18]                                 |pad_pd[18]                                 
-pad_pu[18]                                 |pad_pu[18]                                 
 pad_slow[27]                               |pad_slow[27]                               
-pad_pd[27]                                 |pad_pd[27]                                 
 pad_vtrip[27]                              |pad_vtrip[27]                              
 pad_slow[26]                               |pad_slow[26]                               
 pad_pd[26]                                 |pad_pd[26]                                 
@@ -146,51 +106,91 @@ pad_pd[15]                                 |pad_pd[15]
 pad_pu[15]                                 |pad_pu[15]                                 
 pad_slow[15]                               |pad_slow[15]                               
 pad_vtrip[15]                              |pad_vtrip[15]                              
-pad_vtrip[24]                              |pad_vtrip[24]                              
+pad_vtrip[11]                              |pad_vtrip[11]                              
+pad_vtrip[12]                              |pad_vtrip[12]                              
 pad_vtrip[22]                              |pad_vtrip[22]                              
 pad_vtrip[23]                              |pad_vtrip[23]                              
+pad_vtrip[24]                              |pad_vtrip[24]                              
 pad_vtrip[25]                              |pad_vtrip[25]                              
-pad_pu[8]                                  |pad_pu[8]                                  
 pad_pd[21]                                 |pad_pd[21]                                 
 pad_pu[21]                                 |pad_pu[21]                                 
 pad_slow[21]                               |pad_slow[21]                               
 pad_vtrip[21]                              |pad_vtrip[21]                              
-pad_pd[17]                                 |pad_pd[17]                                 
 pad_slow[17]                               |pad_slow[17]                               
+pad_pd[17]                                 |pad_pd[17]                                 
 pad_vtrip[17]                              |pad_vtrip[17]                              
 pad_pd[8]                                  |pad_pd[8]                                  
+pad_pu[8]                                  |pad_pu[8]                                  
 pad_slow[8]                                |pad_slow[8]                                
 pad_vtrip[8]                               |pad_vtrip[8]                               
-pad_pd[9]                                  |pad_pd[9]                                  
 pad_pd[22]                                 |pad_pd[22]                                 
 pad_pd[10]                                 |pad_pd[10]                                 
-pad_slow[10]                               |pad_slow[10]                               
 pad_pu[10]                                 |pad_pu[10]                                 
-pad_pu[20]                                 |pad_pu[20]                                 
+pad_slow[10]                               |pad_slow[10]                               
 pad_pd[20]                                 |pad_pd[20]                                 
+pad_pu[20]                                 |pad_pu[20]                                 
 pad_slow[20]                               |pad_slow[20]                               
 pad_vtrip[20]                              |pad_vtrip[20]                              
 pad_vtrip[19]                              |pad_vtrip[19]                              
+pad_slow[2]                                |pad_slow[2]                                
 pad_slow[1]                                |pad_slow[1]                                
 pad_vtrip[1]                               |pad_vtrip[1]                               
-pad_slow[2]                                |pad_slow[2]                                
 pad_vtrip[2]                               |pad_vtrip[2]                               
 pad_slow[6]                                |pad_slow[6]                                
 pad_vtrip[6]                               |pad_vtrip[6]                               
+pad_pd[9]                                  |pad_pd[9]                                  
 pad_slow[9]                                |pad_slow[9]                                
 pad_vtrip[9]                               |pad_vtrip[9]                               
 pad_slow[14]                               |pad_slow[14]                               
-pad_vtrip[14]                              |pad_vtrip[14]                              
 pad_slow[3]                                |pad_slow[3]                                
+pad_vtrip[14]                              |pad_vtrip[14]                              
 pad_vtrip[3]                               |pad_vtrip[3]                               
-pad_slow[5]                                |pad_slow[5]                                
 pad_vtrip[5]                               |pad_vtrip[5]                               
+pad_slow[5]                                |pad_slow[5]                                
 pad_slow[4]                                |pad_slow[4]                                
 pad_vtrip[4]                               |pad_vtrip[4]                               
 pad_vtrip[13]                              |pad_vtrip[13]                              
 pad_pd[7]                                  |pad_pd[7]                                  
 pad_slow[7]                                |pad_slow[7]                                
 pad_vtrip[7]                               |pad_vtrip[7]                               
+tdi                                        |tdi                                        
+gpad[0]                                    |gpad[0]                                    
+gpad[2]                                    |gpad[2]                                    
+gpad[1]                                    |gpad[1]                                    
+gpad[4]                                    |gpad[4]                                    
+gpad[3]                                    |gpad[3]                                    
+trst_n                                     |trst_n                                     
+gpad[5]                                    |gpad[5]                                    
+pad_in[17]                                 |pad_in[17]                                 
+tms                                        |tms                                        
+pad_in[15]                                 |pad_in[15]                                 
+pad_in[21]                                 |pad_in[21]                                 
+pad_in[16]                                 |pad_in[16]                                 
+pad_in[22]                                 |pad_in[22]                                 
+pad_in[27]                                 |pad_in[27]                                 
+pad_in[7]                                  |pad_in[7]                                  
+pad_in[8]                                  |pad_in[8]                                  
+pad_in[0]                                  |pad_in[0]                                  
+pad_in[12]                                 |pad_in[12]                                 
+pad_in[13]                                 |pad_in[13]                                 
+pad_in[14]                                 |pad_in[14]                                 
+pad_in[18]                                 |pad_in[18]                                 
+pad_in[19]                                 |pad_in[19]                                 
+pad_in[1]                                  |pad_in[1]                                  
+pad_in[20]                                 |pad_in[20]                                 
+pad_in[23]                                 |pad_in[23]                                 
+pad_in[24]                                 |pad_in[24]                                 
+pad_in[25]                                 |pad_in[25]                                 
+pad_in[26]                                 |pad_in[26]                                 
+pad_in[2]                                  |pad_in[2]                                  
+pad_in[3]                                  |pad_in[3]                                  
+pad_in[4]                                  |pad_in[4]                                  
+pad_in[5]                                  |pad_in[5]                                  
+pad_in[6]                                  |pad_in[6]                                  
+pad_in[9]                                  |pad_in[9]                                  
+pad_in[10]                                 |pad_in[10]                                 
+pad_in[11]                                 |pad_in[11]                                 
+tck                                        |tck                                        
 VGND                                       |VGND                                       
 VPWR                                       |VPWR                                       
 ---------------------------------------------------------------------------------------
