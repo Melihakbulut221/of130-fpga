@@ -1,0 +1,62 @@
+magic DRC of the full 64 x 12 GDS (run 50486072217)
+magic__drc_error__count 0
+    2445000 uses                                                                
+    2450000 uses                                                                
+    2455000 uses                                                                
+    2460000 uses                                                                
+    2465000 uses                                                                
+    2470000 uses                                                                
+    2475000 uses                                                                
+    2480000 uses                                                                
+    2485000 uses                                                                
+    2490000 uses                                                                
+    2495000 uses                                                                
+    2500000 uses                                                                
+    2505000 uses                                                                
+    2510000 uses                                                                
+    2515000 uses                                                                
+    2520000 uses                                                                
+    2525000 uses                                                                
+    2530000 uses                                                                
+    2535000 uses                                                                
+    2540000 uses                                                                
+    2545000 uses                                                                
+    2550000 uses                                                                
+CIF file read error: Warning:  Cell of130_core_64x12 boundary was redefined.    
+[INFO] Loading of130_core_64x12                                                 
+                                                                                
+DRC style is now "drc(full)"                                                    
+Loading DRC CIF style.                                                          
+No errors found.                                                                
+[INFO] COUNT: 0                                                                 
+[INFO] Should be divided by 3 or 4                                              
+[INFO] DRC Checking DONE                                                        
+(/work/flow/core/runs/drc/01-magic-drc/reports/drc.magic.rpt)                   
+[INFO] Saving mag view with DRC errors                                          
+(/work/flow/core/runs/drc/01-magic-drc/views/of130_core_64x12.drc.mag)          
+[INFO] Saved                                                                    
+[18:53:29] INFO     Skipping step 'Design Rule Check           sequential.py:370
+                    (KLayout)'…                                                 
+[18:53:29] INFO     Skipping step 'Magic DRC Checker'…         sequential.py:370
+[18:53:29] INFO     Skipping step 'KLayout DRC Checker'…       sequential.py:370
+[18:53:29] INFO     Skipping step 'SPICE Extraction'…          sequential.py:370
+[18:53:29] INFO     Skipping step 'Illegal Overlap Checker'…   sequential.py:370
+[18:53:29] INFO     Skipping step 'Netgen LVS'…                sequential.py:370
+[18:53:29] INFO     Skipping step 'LVS Error Checker'…         sequential.py:370
+[18:53:29] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
+                    to 'False'- the step will be skipped.                       
+[18:53:29] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
+[18:53:29] INFO     Skipping step 'Setup Timing Violations     sequential.py:370
+                    Checker'…                                                   
+[18:53:29] INFO     Skipping step 'Hold Timing Violations      sequential.py:370
+                    Checker'…                                                   
+[18:53:29] INFO     Skipping step 'Max Slew Violations         sequential.py:370
+                    Checker'…                                                   
+[18:53:29] INFO     Skipping step 'Max Cap Violations          sequential.py:370
+                    Checker'…                                                   
+[18:53:29] INFO     Skipping step 'Report Manufacturability'…  sequential.py:370
+[18:53:29] INFO     Saving views to                                 state.py:209
+                    '/work/flow/core/runs/drc/final'…                           
+[18:53:30] INFO     Flow complete.                             sequential.py:413
+Classic' - Stage 78 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━ 78/78 2:29:55
+
