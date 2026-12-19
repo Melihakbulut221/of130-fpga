@@ -1,300 +1,300 @@
-  Class: sky130_fd_sc_hd__a22oi_2 instances:   2                                
-  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances: 46099                        
-  Class: sky130_fd_sc_hd__a21oi_2 instances: 306                                
-  Class: sky130_fd_sc_hd__fill_1 instances: 47156                               
-  Class: sky130_fd_sc_hd__fill_2 instances: 7814                                
-  Class: sky130_fd_sc_hd__clkinv_16 instances:   5                              
-  Class: sky130_fd_sc_hd__and4bb_2 instances:   2                               
-  Class: sky130_fd_sc_hd__nor2_2 instances:   4                                 
-Circuit contains 118662 nets.                                                   
-Contents of circuit 2:  Circuit: 'of130_core_64x12'                             
-Circuit of130_core_64x12 contains 1041413 device instances.                     
-  Class: sky130_fd_sc_hd__bufinv_16 instances:   9                              
-  Class: sky130_fd_sc_hd__clkbuf_16 instances:  10                              
-  Class: sky130_fd_sc_hd__dfxtp_2 instances: 1252                               
-  Class: sky130_fd_sc_hd__dfxtp_4 instances:   9                                
-  Class: sky130_fd_sc_hd__buf_2 instances: 2385                                 
-  Class: sky130_fd_sc_hd__buf_4 instances: 1686                                 
-  Class: sky130_fd_sc_hd__buf_6 instances: 2229                                 
-  Class: sky130_fd_sc_hd__buf_8 instances: 1112                                 
-  Class: sky130_fd_sc_hd__and3b_2 instances:   1                                
-  Class: of130_tile            instances: 768                                   
-  Class: sky130_fd_sc_hd__and3b_4 instances:   1                                
-  Class: sky130_fd_sc_hd__dfstp_2 instances:   2                                
-  Class: sky130_fd_sc_hd__dfstp_4 instances:   1                                
-  Class: sky130_fd_sc_hd__dfrtp_2 instances:  23                                
-  Class: sky130_fd_sc_hd__inv_2 instances:   6                                  
-  Class: sky130_fd_sc_hd__inv_4 instances:   1                                  
-  Class: sky130_fd_sc_hd__inv_6 instances:   3                                  
-  Class: sky130_fd_sc_hd__inv_8 instances:   1                                  
-  Class: sky130_fd_sc_hd__clkbuf_2 instances: 7985                              
-  Class: sky130_fd_sc_hd__clkbuf_4 instances:  39                               
-  Class: sky130_fd_sc_hd__clkbuf_8 instances: 615                               
-  Class: sky130_fd_sc_hd__or3_2 instances:   1                                  
-  Class: sky130_fd_sc_hd__nand3_2 instances:   1                                
-  Class: sky130_fd_sc_hd__o21ba_2 instances:  33                                
-  Class: sky130_fd_sc_hd__conb_1 instances: 2988                                
-  Class: sky130_fd_sc_hd__and2b_2 instances:   4                                
-  Class: sky130_fd_sc_hd__a21boi_2 instances: 152                               
-  Class: sky130_fd_sc_hd__buf_12 instances: 468                                 
-  Class: sky130_fd_sc_hd__clkinv_2 instances:   9                               
-  Class: sky130_fd_sc_hd__clkinv_4 instances:   2                               
-  Class: sky130_fd_sc_hd__decap_3 instances: 916282                             
-  Class: sky130_fd_sc_hd__or2_2 instances:   8                                  
-  Class: sky130_fd_sc_hd__mux2_1 instances: 1241                                
-  Class: sky130_fd_sc_hd__and2_2 instances:   6                                 
-  Class: sky130_fd_sc_hd__or4b_2 instances:   1                                 
-  Class: sky130_fd_sc_hd__clkinvlp_4 instances:   4                             
-  Class: sky130_fd_sc_hd__inv_12 instances:  12                                 
-  Class: sky130_fd_sc_hd__nor3b_4 instances:   5                                
-  Class: sky130_fd_sc_hd__diode_2 instances: 328                                
-  Class: sky130_fd_sc_hd__a311oi_2 instances: 149                               
-  Class: sky130_fd_sc_hd__a311oi_4 instances:   3                               
-  Class: sky130_fd_sc_hd__a32o_2 instances:   1                                 
-  Class: sky130_fd_sc_hd__a22o_2 instances:   5                                 
-  Class: sky130_fd_sc_hd__o21a_2 instances: 178                                 
-  Class: sky130_fd_sc_hd__o21a_4 instances:   6                                 
-  Class: sky130_fd_sc_hd__a22oi_2 instances:   2                                
-  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances: 46099                        
-  Class: sky130_fd_sc_hd__a21oi_2 instances: 306                                
-  Class: sky130_fd_sc_hd__fill_1 instances: 47156                               
-  Class: sky130_fd_sc_hd__fill_2 instances: 7814                                
-  Class: sky130_fd_sc_hd__clkinv_16 instances:   5                              
-  Class: sky130_fd_sc_hd__and4bb_2 instances:   2                               
-  Class: sky130_fd_sc_hd__nor2_2 instances:   4                                 
-Circuit contains 94470 nets.                                                    
+.*t_.* matched with PHY_EDGE_ROW_795_65_Left_93897                              
+.*t_.* matched with PHY_EDGE_ROW_796_65_Left_93898                              
+.*t_.* matched with PHY_EDGE_ROW_797_65_Left_93899                              
+.*t_.* matched with PHY_EDGE_ROW_798_65_Left_93900                              
+.*t_.* matched with PHY_EDGE_ROW_799_65_Left_93901                              
+.*t_.* matched with PHY_EDGE_ROW_800_65_Left_93902                              
+.*t_.* matched with PHY_EDGE_ROW_801_65_Left_93903                              
+.*t_.* matched with PHY_EDGE_ROW_802_65_Left_93904                              
+.*t_.* matched with PHY_EDGE_ROW_803_65_Left_93905                              
+.*t_.* matched with PHY_EDGE_ROW_804_65_Left_93906                              
+.*t_.* matched with PHY_EDGE_ROW_805_65_Left_93907                              
+.*t_.* matched with PHY_EDGE_ROW_806_65_Left_93908                              
+.*t_.* matched with PHY_EDGE_ROW_807_65_Left_93909                              
+.*t_.* matched with PHY_EDGE_ROW_808_65_Left_93910                              
+.*t_.* matched with PHY_EDGE_ROW_809_65_Left_93911                              
+.*t_.* matched with PHY_EDGE_ROW_810_65_Left_93912                              
+.*t_.* matched with PHY_EDGE_ROW_811_65_Left_93913                              
+.*t_.* matched with PHY_EDGE_ROW_812_65_Left_93914                              
+.*t_.* matched with PHY_EDGE_ROW_813_65_Left_93915                              
+.*t_.* matched with PHY_EDGE_ROW_814_65_Left_93916                              
+.*t_.* matched with PHY_EDGE_ROW_815_65_Left_93917                              
+.*t_.* matched with PHY_EDGE_ROW_816_65_Left_93918                              
+.*t_.* matched with PHY_EDGE_ROW_817_65_Left_93919                              
+.*t_.* matched with PHY_EDGE_ROW_818_65_Left_93920                              
+.*t_.* matched with PHY_EDGE_ROW_819_65_Left_93921                              
+.*t_.* matched with PHY_EDGE_ROW_820_65_Left_93922                              
+.*t_.* matched with PHY_EDGE_ROW_821_65_Left_93923                              
+.*t_.* matched with PHY_EDGE_ROW_822_65_Left_93924                              
+.*t_.* matched with PHY_EDGE_ROW_823_65_Left_93925                              
+.*t_.* matched with PHY_EDGE_ROW_824_65_Left_93926                              
+.*t_.* matched with PHY_EDGE_ROW_825_65_Left_93927                              
+.*t_.* matched with PHY_EDGE_ROW_826_65_Left_93928                              
+.*t_.* matched with PHY_EDGE_ROW_827_65_Left_93929                              
+.*t_.* matched with PHY_EDGE_ROW_828_65_Left_93930                              
+.*t_.* matched with PHY_EDGE_ROW_829_65_Left_93931                              
+.*t_.* matched with PHY_EDGE_ROW_770_64_Right_93932                             
+.*t_.* matched with PHY_EDGE_ROW_771_64_Right_93933                             
+.*t_.* matched with PHY_EDGE_ROW_772_64_Right_93934                             
+.*t_.* matched with PHY_EDGE_ROW_773_64_Right_93935                             
+.*t_.* matched with PHY_EDGE_ROW_774_64_Right_93936                             
+.*t_.* matched with PHY_EDGE_ROW_775_64_Right_93937                             
+.*t_.* matched with PHY_EDGE_ROW_776_64_Right_93938                             
+.*t_.* matched with PHY_EDGE_ROW_777_64_Right_93939                             
+.*t_.* matched with PHY_EDGE_ROW_778_64_Right_93940                             
+.*t_.* matched with PHY_EDGE_ROW_779_64_Right_93941                             
+.*t_.* matched with PHY_EDGE_ROW_780_64_Right_93942                             
+.*t_.* matched with PHY_EDGE_ROW_781_64_Right_93943                             
+.*t_.* matched with PHY_EDGE_ROW_782_64_Right_93944                             
+.*t_.* matched with PHY_EDGE_ROW_783_64_Right_93945                             
+.*t_.* matched with PHY_EDGE_ROW_784_64_Right_93946                             
+.*t_.* matched with PHY_EDGE_ROW_785_64_Right_93947                             
+.*t_.* matched with PHY_EDGE_ROW_786_64_Right_93948                             
+.*t_.* matched with PHY_EDGE_ROW_787_64_Right_93949                             
+.*t_.* matched with PHY_EDGE_ROW_788_64_Right_93950                             
+.*t_.* matched with PHY_EDGE_ROW_789_64_Right_93951                             
+.*t_.* matched with PHY_EDGE_ROW_790_64_Right_93952                             
+.*t_.* matched with PHY_EDGE_ROW_791_64_Right_93953                             
+.*t_.* matched with PHY_EDGE_ROW_792_64_Right_93954                             
+.*t_.* matched with PHY_EDGE_ROW_793_64_Right_93955                             
+.*t_.* matched with PHY_EDGE_ROW_794_64_Right_93956                             
+.*t_.* matched with PHY_EDGE_ROW_795_64_Right_93957                             
+.*t_.* matched with PHY_EDGE_ROW_796_64_Right_93958                             
+.*t_.* matched with PHY_EDGE_ROW_797_64_Right_93959                             
+.*t_.* matched with PHY_EDGE_ROW_798_64_Right_93960                             
+.*t_.* matched with PHY_EDGE_ROW_799_64_Right_93961                             
+.*t_.* matched with PHY_EDGE_ROW_800_64_Right_93962                             
+.*t_.* matched with PHY_EDGE_ROW_801_64_Right_93963                             
+.*t_.* matched with PHY_EDGE_ROW_802_64_Right_93964                             
+.*t_.* matched with PHY_EDGE_ROW_803_64_Right_93965                             
+.*t_.* matched with PHY_EDGE_ROW_804_64_Right_93966                             
+.*t_.* matched with PHY_EDGE_ROW_805_64_Right_93967                             
+.*t_.* matched with PHY_EDGE_ROW_806_64_Right_93968                             
+.*t_.* matched with PHY_EDGE_ROW_807_64_Right_93969                             
+.*t_.* matched with PHY_EDGE_ROW_808_64_Right_93970                             
+.*t_.* matched with PHY_EDGE_ROW_809_64_Right_93971                             
+.*t_.* matched with PHY_EDGE_ROW_810_64_Right_93972                             
+.*t_.* matched with PHY_EDGE_ROW_811_64_Right_93973                             
+.*t_.* matched with PHY_EDGE_ROW_812_64_Right_93974                             
+.*t_.* matched with PHY_EDGE_ROW_813_64_Right_93975                             
+.*t_.* matched with PHY_EDGE_ROW_814_64_Right_93976                             
+.*t_.* matched with PHY_EDGE_ROW_815_64_Right_93977                             
+.*t_.* matched with PHY_EDGE_ROW_816_64_Right_93978                             
+.*t_.* matched with PHY_EDGE_ROW_817_64_Right_93979                             
+.*t_.* matched with PHY_EDGE_ROW_818_64_Right_93980                             
+.*t_.* matched with PHY_EDGE_ROW_819_64_Right_93981                             
+.*t_.* matched with PHY_EDGE_ROW_820_64_Right_93982                             
+.*t_.* matched with PHY_EDGE_ROW_821_64_Right_93983                             
+.*t_.* matched with PHY_EDGE_ROW_822_64_Right_93984                             
+.*t_.* matched with PHY_EDGE_ROW_823_64_Right_93985                             
+.*t_.* matched with PHY_EDGE_ROW_824_64_Right_93986                             
+.*t_.* matched with PHY_EDGE_ROW_825_64_Right_93987                             
+.*t_.* matched with PHY_EDGE_ROW_826_64_Right_93988                             
+.*t_.* matched with PHY_EDGE_ROW_827_64_Right_93989                             
+.*t_.* matched with PHY_EDGE_ROW_828_64_Right_93990                             
+.*t_.* matched with PHY_EDGE_ROW_829_64_Right_93991                             
+.*t_.* matched with u_fabric.t_0_0_9421                                         
+[INFO ODB-0403] 31192 connections made, 0 conflicts skipped.                    
+Updating metrics…                                                               
+Cell type report:                       Count       Area                        
+  Macro                                   768 17260800.00                       
+  Fill cell                             93992  352808.37                        
+  Tap cell                             223663  279847.15                        
+  Buffer                                  760    3803.65                        
+  Clock buffer                           1277   16415.74                        
+  Timing Repair Buffer                  17218  116718.19                        
+  Inverter                                  5      26.28                        
+  Clock inverter                          109    2048.21                        
+  Sequential cell                        1275   27218.60                        
+  Multi-Input combinational cell         5117   34395.49                        
+  Total                                344184 18094081.68                       
+Writing OpenROAD database to                                                    
+'/work/flow/core/runs/ci/37-openroad-resizertimingpostcts/of130_core_64x12.odb'…
+Writing netlist to                                                              
+'/work/flow/core/runs/ci/37-openroad-resizertimingpostcts/of130_core_64x12.nl.v'
+…                                                                               
+Writing powered netlist to                                                      
+'/work/flow/core/runs/ci/37-openroad-resizertimingpostcts/of130_core_64x12.pnl.v
+'…                                                                              
+Writing layout to                                                               
+'/work/flow/core/runs/ci/37-openroad-resizertimingpostcts/of130_core_64x12.def'…
+Writing timing constraints to                                                   
+'/work/flow/core/runs/ci/37-openroad-resizertimingpostcts/of130_core_64x12.sdc'…
+─────────────────────── Static Timing Analysis (Mid-PnR) ───────────────────────
+[05:08:55] VERBOSE  Running 'OpenROAD.STAMidPNR-2' at               step.py:1138
+                    'runs/ci/38-openroad-stamidpnr-2'…                          
+[05:08:55] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/38-openroad-stamidpnr-2/openroad-stami             
+                    dpnr-2.log'…                                                
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/core/of130_tile__tt_025C_1v80.noloop.lib'…                          
+Reading OpenROAD database at                                                    
+'/work/flow/core/runs/ci/37-openroad-resizertimingpostcts/of130_core_64x12.odb'…
+Reading design constraints file at '/work/flow/core/core_pnr.sdc'…              
+[INFO] No information on clock propagation in input SDC file-- propagating all  
+clocks.                                                                         
+──────────────────────────────── Global Routing ────────────────────────────────
+[05:09:04] VERBOSE  Running 'OpenROAD.GlobalRouting' at             step.py:1138
+                    'runs/ci/39-openroad-globalrouting'…                        
+[05:09:04] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/39-openroad-globalrouting/openroad-glo             
+                    balrouting.log'…                                            
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/core/of130_tile__tt_025C_1v80.noloop.lib'…                          
+Reading OpenROAD database at                                                    
+'/work/flow/core/runs/ci/37-openroad-resizertimingpostcts/of130_core_64x12.odb'…
+Reading design constraints file at '/work/flow/core/core_pnr.sdc'…              
+[INFO] No information on clock propagation in input SDC file-- propagating all  
+clocks.                                                                         
+[INFO] Setting signal min routing layer to: met1 and clock min routing layer to 
+met1.                                                                           
+[INFO] Setting signal max routing layer to: met4 and clock max routing layer to 
+met4.                                                                           
++ global_route -congestion_iterations 50 -verbose                               
+[INFO GRT-0020] Min routing layer: met1                                         
+[INFO GRT-0021] Max routing layer: met4                                         
+[INFO GRT-0022] Global adjustment: 30%                                          
+[INFO GRT-0023] Grid origin: (0, 0)                                             
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400    
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400    
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500    
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150    
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 0.6150    
+[INFO GRT-0003] Macros: 768                                                     
+[INFO GRT-0004] Blockages: 170686                                               
+[INFO GRT-0019] Found 1248 clock nets.                                          
+[INFO GRT-0001] Minimum degree: 2                                               
+[INFO GRT-0002] Maximum degree: 11                                              
                                                                                 
-Circuit was modified by parallel/series device merging.                         
-New circuit summary:                                                            
+[INFO GRT-0053] Routing resources analysis:                                     
+          Routing      Original      Derated      Resource                      
+Layer     Direction    Resources     Resources    Reduction (%)                 
+---------------------------------------------------------------                 
+li1        Vertical            0             0          0.00%                   
+met1       Horizontal    2976248       1984241          33.33%                  
+met2       Vertical      2360745       1632846          30.83%                  
+met3       Horizontal    1948117       1387874          28.76%                  
+met4       Vertical      1269589        763811          39.84%                  
+---------------------------------------------------------------                 
                                                                                 
-Contents of circuit 1:  Circuit: 'of130_core_64x12'                             
-Circuit of130_core_64x12 contains 59379 device instances.                       
-  Class: sky130_fd_sc_hd__bufinv_16 instances:   9                              
-  Class: sky130_fd_sc_hd__clkbuf_16 instances:  10                              
-  Class: sky130_fd_sc_hd__dfxtp_2 instances: 1252                               
-  Class: sky130_fd_sc_hd__dfxtp_4 instances:   9                                
-  Class: sky130_fd_sc_hd__buf_2 instances: 2385                                 
-  Class: sky130_fd_sc_hd__buf_4 instances: 1686                                 
-  Class: sky130_fd_sc_hd__buf_6 instances: 2229                                 
-  Class: sky130_fd_sc_hd__buf_8 instances: 1112                                 
-  Class: sky130_fd_sc_hd__and3b_2 instances:   1                                
-  Class: of130_tile            instances: 768                                   
-  Class: sky130_fd_sc_hd__and3b_4 instances:   1                                
-  Class: sky130_fd_sc_hd__dfstp_2 instances:   2                                
-  Class: sky130_fd_sc_hd__dfstp_4 instances:   1                                
-  Class: sky130_fd_sc_hd__dfrtp_2 instances:  23                                
-  Class: sky130_fd_sc_hd__inv_2 instances:   6                                  
-  Class: sky130_fd_sc_hd__inv_4 instances:   1                                  
-  Class: sky130_fd_sc_hd__inv_6 instances:   3                                  
-  Class: sky130_fd_sc_hd__inv_8 instances:   1                                  
-  Class: sky130_fd_sc_hd__clkbuf_2 instances: 7985                              
-  Class: sky130_fd_sc_hd__clkbuf_4 instances:  39                               
-  Class: sky130_fd_sc_hd__clkbuf_8 instances: 615                               
-  Class: sky130_fd_sc_hd__or3_2 instances:   1                                  
-  Class: sky130_fd_sc_hd__nand3_2 instances:   1                                
-  Class: sky130_fd_sc_hd__o21ba_2 instances:  33                                
-  Class: sky130_fd_sc_hd__and2b_2 instances:   4                                
-  Class: sky130_fd_sc_hd__conb_1 instances: 2988                                
-  Class: sky130_fd_sc_hd__a21boi_2 instances: 152                               
-  Class: sky130_fd_sc_hd__buf_12 instances: 468                                 
-  Class: sky130_fd_sc_hd__clkinv_2 instances:   9                               
-  Class: sky130_fd_sc_hd__clkinv_4 instances:   2                               
-  Class: sky130_fd_sc_hd__decap_3 instances: 24193                              
-  Class: sky130_fd_sc_hd__or2_2 instances:   8                                  
-  Class: sky130_fd_sc_hd__mux2_1 instances: 1241                                
-  Class: sky130_fd_sc_hd__and2_2 instances:   6                                 
-  Class: sky130_fd_sc_hd__or4b_2 instances:   1                                 
-  Class: sky130_fd_sc_hd__clkinvlp_4 instances:   4                             
-  Class: sky130_fd_sc_hd__inv_12 instances:  12                                 
-  Class: sky130_fd_sc_hd__nor3b_4 instances:   5                                
-  Class: sky130_fd_sc_hd__diode_2 instances: 310                                
-  Class: sky130_fd_sc_hd__a311oi_2 instances: 149                               
-  Class: sky130_fd_sc_hd__a311oi_4 instances:   3                               
-  Class: sky130_fd_sc_hd__a32o_2 instances:   1                                 
-  Class: sky130_fd_sc_hd__a22o_2 instances:   5                                 
-  Class: sky130_fd_sc_hd__o21a_2 instances: 178                                 
-  Class: sky130_fd_sc_hd__o21a_4 instances:   6                                 
-  Class: sky130_fd_sc_hd__a22oi_2 instances:   2                                
-  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances:   1                          
-  Class: sky130_fd_sc_hd__a21oi_2 instances: 306                                
-  Class: sky130_fd_sc_hd__fill_1 instances: 10906                               
-  Class: sky130_fd_sc_hd__fill_2 instances: 235                                 
-  Class: sky130_fd_sc_hd__clkinv_16 instances:   5                              
-  Class: sky130_fd_sc_hd__and4bb_2 instances:   2                               
-  Class: sky130_fd_sc_hd__nor2_2 instances:   4                                 
-Circuit contains 118662 nets.                                                   
-Contents of circuit 2:  Circuit: 'of130_core_64x12'                             
-Circuit of130_core_64x12 contains 24048 device instances.                       
-  Class: sky130_fd_sc_hd__bufinv_16 instances:   9                              
-  Class: sky130_fd_sc_hd__clkbuf_16 instances:  10                              
-  Class: sky130_fd_sc_hd__dfxtp_2 instances: 1252                               
-  Class: sky130_fd_sc_hd__dfxtp_4 instances:   9                                
-  Class: sky130_fd_sc_hd__buf_2 instances: 2385                                 
-  Class: sky130_fd_sc_hd__buf_4 instances: 1686                                 
-  Class: sky130_fd_sc_hd__buf_6 instances: 2229                                 
-  Class: sky130_fd_sc_hd__buf_8 instances: 1112                                 
-  Class: sky130_fd_sc_hd__and3b_2 instances:   1                                
-  Class: of130_tile            instances: 768                                   
-  Class: sky130_fd_sc_hd__and3b_4 instances:   1                                
-  Class: sky130_fd_sc_hd__dfstp_2 instances:   2                                
-  Class: sky130_fd_sc_hd__dfstp_4 instances:   1                                
-  Class: sky130_fd_sc_hd__dfrtp_2 instances:  23                                
-  Class: sky130_fd_sc_hd__inv_2 instances:   6                                  
-  Class: sky130_fd_sc_hd__inv_4 instances:   1                                  
-  Class: sky130_fd_sc_hd__inv_6 instances:   3                                  
-  Class: sky130_fd_sc_hd__inv_8 instances:   1                                  
-  Class: sky130_fd_sc_hd__clkbuf_2 instances: 7985                              
-  Class: sky130_fd_sc_hd__clkbuf_4 instances:  39                               
-  Class: sky130_fd_sc_hd__clkbuf_8 instances: 615                               
-  Class: sky130_fd_sc_hd__or3_2 instances:   1                                  
-  Class: sky130_fd_sc_hd__nand3_2 instances:   1                                
-  Class: sky130_fd_sc_hd__o21ba_2 instances:  33                                
-  Class: sky130_fd_sc_hd__conb_1 instances: 2988                                
-  Class: sky130_fd_sc_hd__and2b_2 instances:   4                                
-  Class: sky130_fd_sc_hd__a21boi_2 instances: 152                               
-  Class: sky130_fd_sc_hd__buf_12 instances: 468                                 
-  Class: sky130_fd_sc_hd__clkinv_2 instances:   9                               
-  Class: sky130_fd_sc_hd__clkinv_4 instances:   2                               
-  Class: sky130_fd_sc_hd__decap_3 instances:   1                                
-  Class: sky130_fd_sc_hd__or2_2 instances:   8                                  
-  Class: sky130_fd_sc_hd__mux2_1 instances: 1241                                
-  Class: sky130_fd_sc_hd__and2_2 instances:   6                                 
-  Class: sky130_fd_sc_hd__or4b_2 instances:   1                                 
-  Class: sky130_fd_sc_hd__clkinvlp_4 instances:   4                             
-  Class: sky130_fd_sc_hd__inv_12 instances:  12                                 
-  Class: sky130_fd_sc_hd__nor3b_4 instances:   5                                
-  Class: sky130_fd_sc_hd__diode_2 instances: 310                                
-  Class: sky130_fd_sc_hd__a311oi_2 instances: 149                               
-  Class: sky130_fd_sc_hd__a311oi_4 instances:   3                               
-  Class: sky130_fd_sc_hd__a32o_2 instances:   1                                 
-  Class: sky130_fd_sc_hd__a22o_2 instances:   5                                 
-  Class: sky130_fd_sc_hd__o21a_2 instances: 178                                 
-  Class: sky130_fd_sc_hd__o21a_4 instances:   6                                 
-  Class: sky130_fd_sc_hd__a22oi_2 instances:   2                                
-  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances:   1                          
-  Class: sky130_fd_sc_hd__a21oi_2 instances: 306                                
-  Class: sky130_fd_sc_hd__fill_1 instances:   1                                 
-  Class: sky130_fd_sc_hd__fill_2 instances:   1                                 
-  Class: sky130_fd_sc_hd__clkinv_16 instances:   5                              
-  Class: sky130_fd_sc_hd__and4bb_2 instances:   2                               
-  Class: sky130_fd_sc_hd__nor2_2 instances:   4                                 
-Circuit contains 94470 nets.                                                    
+[INFO GRT-0101] Running extra iterations to remove overflow.                    
+[INFO GRT-0102] Start extra iteration 1/50                                      
+[INFO GRT-0102] Start extra iteration 2/50                                      
+[INFO GRT-0102] Start extra iteration 3/50                                      
+[INFO GRT-0102] Start extra iteration 4/50                                      
+[INFO GRT-0102] Start extra iteration 5/50                                      
+[INFO GRT-0102] Start extra iteration 6/50                                      
+[INFO GRT-0102] Start extra iteration 7/50                                      
+[INFO GRT-0102] Start extra iteration 8/50                                      
+[INFO GRT-0102] Start extra iteration 9/50                                      
+[INFO GRT-0102] Start extra iteration 10/50                                     
+[INFO GRT-0102] Start extra iteration 11/50                                     
+[INFO GRT-0102] Start extra iteration 12/50                                     
+[INFO GRT-0102] Start extra iteration 13/50                                     
+[INFO GRT-0102] Start extra iteration 14/50                                     
+[INFO GRT-0102] Start extra iteration 15/50                                     
+[INFO GRT-0102] Start extra iteration 16/50                                     
+[INFO GRT-0102] Start extra iteration 17/50                                     
+[INFO GRT-0102] Start extra iteration 18/50                                     
+[INFO GRT-0102] Start extra iteration 19/50                                     
+[INFO GRT-0102] Start extra iteration 20/50                                     
+[INFO GRT-0102] Start extra iteration 21/50                                     
+[INFO GRT-0102] Start extra iteration 22/50                                     
+[INFO GRT-0102] Start extra iteration 23/50                                     
+[INFO GRT-0102] Start extra iteration 24/50                                     
+[INFO GRT-0102] Start extra iteration 25/50                                     
+[INFO GRT-0102] Start extra iteration 26/50                                     
+[INFO GRT-0102] Start extra iteration 27/50                                     
+[INFO GRT-0102] Start extra iteration 28/50                                     
+[INFO GRT-0102] Start extra iteration 29/50                                     
+[INFO GRT-0102] Start extra iteration 30/50                                     
+[INFO GRT-0102] Start extra iteration 31/50                                     
+[INFO GRT-0102] Start extra iteration 32/50                                     
+[INFO GRT-0102] Start extra iteration 33/50                                     
+[INFO GRT-0102] Start extra iteration 34/50                                     
+[INFO GRT-0102] Start extra iteration 35/50                                     
+[INFO GRT-0102] Start extra iteration 36/50                                     
+[INFO GRT-0102] Start extra iteration 37/50                                     
+[INFO GRT-0102] Start extra iteration 38/50                                     
+[INFO GRT-0102] Start extra iteration 39/50                                     
+[INFO GRT-0102] Start extra iteration 40/50                                     
+[INFO GRT-0102] Start extra iteration 41/50                                     
+[INFO GRT-0102] Start extra iteration 42/50                                     
+[INFO GRT-0102] Start extra iteration 43/50                                     
+[INFO GRT-0102] Start extra iteration 44/50                                     
+[INFO GRT-0102] Start extra iteration 45/50                                     
+[INFO GRT-0102] Start extra iteration 46/50                                     
+[INFO GRT-0102] Start extra iteration 47/50                                     
+[INFO GRT-0102] Start extra iteration 48/50                                     
+[INFO GRT-0102] Start extra iteration 49/50                                     
+[INFO GRT-0102] Start extra iteration 50/50                                     
+[INFO GRT-0197] Via related to pin nodes: 115438                                
+[INFO GRT-0198] Via related Steiner nodes: 4839                                 
+[INFO GRT-0199] Via filling finished.                                           
+[INFO GRT-0111] Final number of vias: 197273                                    
+[INFO GRT-0112] Final usage 3D: 1336441                                         
                                                                                 
-Circuit 1 contains 59379 devices, Circuit 2 contains 24048 devices. *** MISMATCH
-***                                                                             
-Circuit 1 contains 118662 nets,    Circuit 2 contains 94470 nets. *** MISMATCH  
-***                                                                             
+[INFO GRT-0096] Final congestion report:                                        
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total  
+Overflow                                                                        
+--------------------------------------------------------------------------------
+-------                                                                         
+li1                  0             0            0.00%             0 /  0 /  0   
+met1           1984241        256306           12.92%             0 /  0 /  0   
+met2           1632846        203810           12.48%             0 /  1 /  2   
+met3           1387874        279857           20.16%             2 /  0 / 57   
+met4            763811          4649            0.61%             0 /  1 / 53   
+--------------------------------------------------------------------------------
+-------                                                                         
+Total          5768772        744622           12.91%             2 /  2 / 112  
                                                                                 
-                                                                                
-Final result:                                                                   
-Netlists do not match.                                                          
-Port matching may fail to disambiguate symmetries.                              
-Logging to file "/work/flow/core/runs/ci/71-netgen-lvs/reports/lvs.netgen.rpt"  
-disabled                                                                        
-LVS Done.                                                                       
-────────────────────── Layout vs. Schematic Error Checker ──────────────────────
-[05:37:20] VERBOSE  Running 'Checker.LVS' at                        step.py:1138
-                    'runs/ci/72-checker-lvs'…                                   
-[05:37:20] WARNING  59525 LVS errors found.                       checker.py:122
-[05:37:20] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
-                    to 'False'- the step will be skipped.                       
-[05:37:20] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
-─────────────────────── Setup Timing Violations Checker ────────────────────────
-[05:37:20] VERBOSE  Running 'Checker.SetupViolations' at            step.py:1138
-                    'runs/ci/73-checker-setupviolations'…                       
-[05:37:20] VERBOSE  No setup violations found                     checker.py:628
-──────────────────────── Hold Timing Violations Checker ────────────────────────
-[05:37:20] VERBOSE  Running 'Checker.HoldViolations' at             step.py:1138
-                    'runs/ci/74-checker-holdviolations'…                        
-─────────────────────── Maximum Slew Violations Checker ────────────────────────
-[05:37:20] VERBOSE  Running 'Checker.MaxSlewViolations' at          step.py:1138
-                    'runs/ci/75-checker-maxslewviolations'…                     
-[05:37:20] WARNING  Max Slew violations found in the following    checker.py:626
-                    corners:                                                    
-                    * nom_ss_100C_1v60                                          
-[05:37:20] VERBOSE  No max slew violations found                  checker.py:628
-──────────────────── Maximum Capacitance Violations Checker ────────────────────
-[05:37:20] VERBOSE  Running 'Checker.MaxCapViolations' at           step.py:1138
-                    'runs/ci/76-checker-maxcapviolations'…                      
-[05:37:20] VERBOSE  No max cap violations found                   checker.py:628
-───────────────── Report Manufacturability (DRC, LVS, Antenna) ─────────────────
-[05:37:20] VERBOSE  Running 'Misc.ReportManufacturability' at       step.py:1138
-                    'runs/ci/77-misc-reportmanufacturability'…                  
-* Antenna
-Failed 𐄂
-Pin violations: 1
-Net violations: 1
-Check the report directory of OpenROAD.CheckAntennas.
-
-* LVS
-Failed 𐄂
-Total Errors: 59525
-Unmatched Pins: 0
-Unmatched Nets: 1
-Check the report directory of Netgen.LVS.
-
-* DRC
-Failed 𐄂
-KLayout DRC errors: 0
-Magic DRC errors: 31154
-Check the report directories of KLayout.DRC and Magic.DRC.
-
-[05:37:20] INFO     Saving views to                                 state.py:209
-                    '/work/flow/core/runs/ci/final'…                            
-Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━ 80/80 5:03:01
-[05:37:22] WARNING  The following warnings were generated by the     flow.py:699
+[INFO GRT-0018] Total wirelength: 6280842 um                                    
+[INFO GRT-0014] Routed nets: 91152                                              
+[05:10:06] WARNING  [GRT-0704] Try reduce the layer adjustment   openroad.py:314
+                    from 30.000002% to 21%                                      
+[05:10:06] ERROR    [GRT-0116] Global routing finished with      openroad.py:312
+                    congestion. Check the congestion regions in                 
+                    the DRC Viewer.                                             
+Error: grt.tcl, 20 GRT-0116                                                     
+Classic' - Stage 39 - Global Routing ━━━━━━━━━━━━━━                38/78 0:10:36
+[05:10:06] WARNING  The following warnings were generated by the     flow.py:699
                     flow:                                                       
-[05:37:22] WARNING  [Checker.LintWarnings] 1688 Lint warnings found. flow.py:701
-[05:37:22] WARNING  [OpenROAD.Floorplan] [IFP-0028] Core area lower  flow.py:701
+[05:10:06] WARNING  [Checker.LintWarnings] 1688 Lint warnings found. flow.py:701
+[05:10:06] WARNING  [OpenROAD.Floorplan] [IFP-0028] Core area lower  flow.py:701
                     left (5.000, 5.000) snapped to (5.060, 5.440).              
-[05:37:22] WARNING  [OpenROAD.GeneratePDN] [PDN-0110] No via         flow.py:701
+[05:10:06] WARNING  [OpenROAD.GeneratePDN] [PDN-0110] No via         flow.py:701
                     inserted between met4 and met5 at (90.9600,                 
                     265.4800) - (92.5600, 266.2400) on VPWR (and 63             
                     similar warnings)                                           
-[05:37:22] WARNING  [OpenROAD.GlobalPlacement] [GRT-0281] Net cfg_sh flow.py:701
+[05:10:06] WARNING  [OpenROAD.GlobalPlacement] [GRT-0281] Net cfg_sh flow.py:701
                     has a large fanout of 1234 terminals. (and 1                
                     similar warnings)                                           
-[05:37:22] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
+[05:10:06] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
                     /work/flow/core/of130_tile__ff_n40C_1v95.noloop.            
                     lib line 1, library of130_tile already exists.              
-                    (and 4 similar warnings)                                    
-[05:37:22] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0065] max    flow.py:701
+                    (and 3 similar warnings)                                    
+[05:10:06] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0065] max    flow.py:701
                     wire length less than 6111u increases wire                  
-                    delays. (and 2 similar warnings)                            
-[05:37:22] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0020] found  flow.py:701
+                    delays. (and 1 similar warnings)                            
+[05:10:06] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0020] found  flow.py:701
                     2 floating nets.                                            
-[05:37:22] WARNING  [OpenROAD.RepairDesignPostGRT] [EST-0026]        flow.py:701
-                    Missing route to pin _07063_/D in net _00000_.              
-                    (and 1000 similar warnings)                                 
-[05:37:22] WARNING  [Odb.PortDiodePlacement] 'GPL_CELL_PADDING' is   flow.py:701
-                    set to 0. This step may cause overlap failures.             
-[05:37:22] WARNING  [OpenROAD.DetailedRouting] [DRT-0349]            flow.py:701
-                    LEF58_ENCLOSURE with no CUTCLASS is not                     
-                    supported. Skipping for layer mcon (and 9                   
-                    similar warnings)                                           
-[05:37:22] WARNING  [OpenROAD.DetailedRouting] [DRT-0418] Term       flow.py:701
-                    u_fabric.t_17_11/cfg_out has no pins on routing             
-                    grid (and 440 similar warnings)                             
-[05:37:22] WARNING  [Checker.WireLength] Threshold for               flow.py:701
-                    Threshold-surpassing long wires is not set. The             
-                    checker will be skipped.                                    
-[05:37:22] WARNING  [OpenROAD.IRDropReport] 'VSRC_LOC_FILES' was not flow.py:701
-                    given a value, which may make the results of IR             
-                    drop analysis inaccurate. If you are not                    
-                    integrating a top-level chip for manufacture,               
-                    you may ignore this warning, otherwise, see the             
-                    documentation for 'VSRC_LOC_FILES'.                         
-[05:37:22] WARNING  [Checker.MagicDRC] 31154 Magic DRC errors found. flow.py:701
-[05:37:22] WARNING  [Checker.LVS] 59525 LVS errors found.            flow.py:701
-[05:37:22] WARNING  [Checker.MaxSlewViolations] Max Slew violations  flow.py:701
-                    found in the following corners:                             
-                    * nom_ss_100C_1v60                                          
-[05:37:22] ERROR    The following error was encountered while    __main__.py:189
+[05:10:06] WARNING  [OpenROAD.ResizerTimingPostCTS] [RSZ-0062]       flow.py:701
+                    Unable to repair all setup violations.                      
+[05:10:06] WARNING  [OpenROAD.GlobalRouting] [GRT-0704] Try reduce   flow.py:701
+                    the layer adjustment from 30.000002% to 21%                 
+[05:10:06] ERROR    The following error was encountered while    __main__.py:189
                     running the flow:                                           
-                    One or more deferred errors were                            
-                    encountered:                                                
-                    Hold violations found in the following                      
-                    corners:                                                    
-                    * nom_ff_n40C_1v95                                          
-                    * nom_ss_100C_1v60                                          
-[05:37:22] ERROR    LibreLane will now quit.                     __main__.py:190
+                    OpenROAD.GlobalRouting failed with the                      
+                    following errors:                                           
+                    [GRT-0116] Global routing finished with                     
+                    congestion. Check the congestion regions in                 
+                    the DRC Viewer.                                             
+[05:10:06] ERROR    LibreLane will now quit.                     __main__.py:190
