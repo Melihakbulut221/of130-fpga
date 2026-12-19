@@ -1,0 +1,201 @@
+13:Cell pin lists are equivalent.
+14:Device classes sky130_fd_sc_hd__tapvpwrvgnd_1 and sky130_fd_sc_hd__tapvpwrvgnd_1 are equivalent.
+33:Cell pin lists are equivalent.
+34:Device classes sky130_fd_sc_hd__fill_1 and sky130_fd_sc_hd__fill_1 are equivalent.
+49:Cell pin lists are equivalent.
+50:Device classes sky130_fd_sc_hd__decap_3 and sky130_fd_sc_hd__decap_3 are equivalent.
+69:Cell pin lists are equivalent.
+70:Device classes sky130_fd_sc_hd__fill_2 and sky130_fd_sc_hd__fill_2 are equivalent.
+93:Cell pin lists are equivalent.
+94:Device classes sky130_fd_sc_hd__mux2_1 and sky130_fd_sc_hd__mux2_1 are equivalent.
+113:Cell pin lists are equivalent.
+114:Device classes sky130_fd_sc_hd__buf_2 and sky130_fd_sc_hd__buf_2 are equivalent.
+133:Cell pin lists are equivalent.
+134:Device classes sky130_fd_sc_hd__clkbuf_2 and sky130_fd_sc_hd__clkbuf_2 are equivalent.
+155:Cell pin lists are equivalent.
+156:Device classes sky130_fd_sc_hd__dfxtp_2 and sky130_fd_sc_hd__dfxtp_2 are equivalent.
+179:Cell pin lists are equivalent.
+180:Device classes sky130_fd_sc_hd__o21a_4 and sky130_fd_sc_hd__o21a_4 are equivalent.
+199:Cell pin lists are equivalent.
+200:Device classes sky130_fd_sc_hd__clkbuf_8 and sky130_fd_sc_hd__clkbuf_8 are equivalent.
+221:Cell pin lists are equivalent.
+222:Device classes sky130_fd_sc_hd__conb_1 and sky130_fd_sc_hd__conb_1 are equivalent.
+241:Cell pin lists are equivalent.
+242:Device classes sky130_fd_sc_hd__clkbuf_4 and sky130_fd_sc_hd__clkbuf_4 are equivalent.
+261:Cell pin lists are equivalent.
+262:Device classes sky130_fd_sc_hd__buf_6 and sky130_fd_sc_hd__buf_6 are equivalent.
+655:Cell pin lists are equivalent.
+656:Device classes of130_tile and of130_tile are equivalent.
+675:Cell pin lists are equivalent.
+676:Device classes sky130_fd_sc_hd__buf_8 and sky130_fd_sc_hd__buf_8 are equivalent.
+696:Cell pin lists are equivalent.
+697:Device classes sky130_fd_sc_hd__diode_2 and sky130_fd_sc_hd__diode_2 are equivalent.
+716:Cell pin lists are equivalent.
+717:Device classes sky130_fd_sc_hd__buf_4 and sky130_fd_sc_hd__buf_4 are equivalent.
+740:Cell pin lists are equivalent.
+741:Device classes sky130_fd_sc_hd__a21oi_2 and sky130_fd_sc_hd__a21oi_2 are equivalent.
+766:Cell pin lists are equivalent.
+767:Device classes sky130_fd_sc_hd__o211a_2 and sky130_fd_sc_hd__o211a_2 are equivalent.
+790:Cell pin lists are equivalent.
+791:Device classes sky130_fd_sc_hd__a21boi_2 and sky130_fd_sc_hd__a21boi_2 are equivalent.
+816:Cell pin lists are equivalent.
+817:Device classes sky130_fd_sc_hd__o31a_4 and sky130_fd_sc_hd__o31a_4 are equivalent.
+844:Cell pin lists are equivalent.
+845:Device classes sky130_fd_sc_hd__a311oi_4 and sky130_fd_sc_hd__a311oi_4 are equivalent.
+864:Cell pin lists are equivalent.
+865:Device classes sky130_fd_sc_hd__clkbuf_16 and sky130_fd_sc_hd__clkbuf_16 are equivalent.
+890:Cell pin lists are equivalent.
+891:Device classes sky130_fd_sc_hd__a211o_2 and sky130_fd_sc_hd__a211o_2 are equivalent.
+910:Cell pin lists are equivalent.
+911:Device classes sky130_fd_sc_hd__clkinv_4 and sky130_fd_sc_hd__clkinv_4 are equivalent.
+930:Cell pin lists are equivalent.
+931:Device classes sky130_fd_sc_hd__inv_2 and sky130_fd_sc_hd__inv_2 are equivalent.
+950:Cell pin lists are equivalent.
+951:Device classes sky130_fd_sc_hd__inv_8 and sky130_fd_sc_hd__inv_8 are equivalent.
+974:Cell pin lists are equivalent.
+975:Device classes sky130_fd_sc_hd__o21a_2 and sky130_fd_sc_hd__o21a_2 are equivalent.
+996:Cell pin lists are equivalent.
+997:Device classes sky130_fd_sc_hd__dfxtp_4 and sky130_fd_sc_hd__dfxtp_4 are equivalent.
+1018:Cell pin lists are equivalent.
+1019:Device classes sky130_fd_sc_hd__nand2_8 and sky130_fd_sc_hd__nand2_8 are equivalent.
+1044:Cell pin lists are equivalent.
+1045:Device classes sky130_fd_sc_hd__or4b_2 and sky130_fd_sc_hd__or4b_2 are equivalent.
+1070:Cell pin lists are equivalent.
+1071:Device classes sky130_fd_sc_hd__or4_4 and sky130_fd_sc_hd__or4_4 are equivalent.
+1090:Cell pin lists are equivalent.
+1091:Device classes sky130_fd_sc_hd__buf_12 and sky130_fd_sc_hd__buf_12 are equivalent.
+1112:Cell pin lists are equivalent.
+1113:Device classes sky130_fd_sc_hd__nor2_8 and sky130_fd_sc_hd__nor2_8 are equivalent.
+1134:Cell pin lists are equivalent.
+1135:Device classes sky130_fd_sc_hd__or2_2 and sky130_fd_sc_hd__or2_2 are equivalent.
+1160:Cell pin lists are equivalent.
+1161:Device classes sky130_fd_sc_hd__or4b_4 and sky130_fd_sc_hd__or4b_4 are equivalent.
+1180:Cell pin lists are equivalent.
+1181:Device classes sky130_fd_sc_hd__bufinv_16 and sky130_fd_sc_hd__bufinv_16 are equivalent.
+1200:Cell pin lists are equivalent.
+1201:Device classes sky130_fd_sc_hd__inv_4 and sky130_fd_sc_hd__inv_4 are equivalent.
+1226:Cell pin lists are equivalent.
+1227:Device classes sky130_fd_sc_hd__a31o_2 and sky130_fd_sc_hd__a31o_2 are equivalent.
+1250:Cell pin lists are equivalent.
+1251:Device classes sky130_fd_sc_hd__or3_2 and sky130_fd_sc_hd__or3_2 are equivalent.
+...
+pad_in[86]                                 |pad_in[86]                                 
+pad_in[87]                                 |pad_in[87]                                 
+pad_in[88]                                 |pad_in[88]                                 
+pad_in[8]                                  |pad_in[8]                                  
+pad_in[90]                                 |pad_in[90]                                 
+pad_in[91]                                 |pad_in[91]                                 
+pad_in[92]                                 |pad_in[92]                                 
+pad_in[93]                                 |pad_in[93]                                 
+pad_in[72]                                 |pad_in[72]                                 
+pad_in[81]                                 |pad_in[81]                                 
+pad_in[89]                                 |pad_in[89]                                 
+pad_in[94]                                 |pad_in[94]                                 
+pad_in[95]                                 |pad_in[95]                                 
+pad_in[96]                                 |pad_in[96]                                 
+pad_in[99]                                 |pad_in[99]                                 
+pad_in[9]                                  |pad_in[9]                                  
+pad_in[107]                                |pad_in[107]                                
+pad_in[103]                                |pad_in[103]                                
+pad_in[108]                                |pad_in[108]                                
+pad_in[109]                                |pad_in[109]                                
+pad_in[10]                                 |pad_in[10]                                 
+pad_in[110]                                |pad_in[110]                                
+pad_in[111]                                |pad_in[111]                                
+pad_in[112]                                |pad_in[112]                                
+pad_in[113]                                |pad_in[113]                                
+pad_in[114]                                |pad_in[114]                                
+pad_in[115]                                |pad_in[115]                                
+pad_in[116]                                |pad_in[116]                                
+pad_in[104]                                |pad_in[104]                                
+pad_in[73]                                 |pad_in[73]                                 
+pad_in[82]                                 |pad_in[82]                                 
+pad_in[118]                                |pad_in[118]                                
+pad_in[119]                                |pad_in[119]                                
+pad_in[11]                                 |pad_in[11]                                 
+pad_in[120]                                |pad_in[120]                                
+pad_in[121]                                |pad_in[121]                                
+pad_in[117]                                |pad_in[117]                                
+pad_in[97]                                 |pad_in[97]                                 
+pad_in[122]                                |pad_in[122]                                
+pad_in[102]                                |pad_in[102]                                
+pad_in[106]                                |pad_in[106]                                
+pad_in[74]                                 |pad_in[74]                                 
+pad_in[79]                                 |pad_in[79]                                 
+pad_in[98]                                 |pad_in[98]                                 
+pad_in[123]                                |pad_in[123]                                
+pad_in[80]                                 |pad_in[80]                                 
+pad_in[75]                                 |pad_in[75]                                 
+pad_in[124]                                |pad_in[124]                                
+pad_in[70]                                 |pad_in[70]                                 
+pad_in[71]                                 |pad_in[71]                                 
+pad_in[125]                                |pad_in[125]                                
+pad_in[126]                                |pad_in[126]                                
+pad_in[129]                                |pad_in[129]                                
+pad_in[12]                                 |pad_in[12]                                 
+pad_in[130]                                |pad_in[130]                                
+pad_in[131]                                |pad_in[131]                                
+pad_in[132]                                |pad_in[132]                                
+pad_in[133]                                |pad_in[133]                                
+pad_in[134]                                |pad_in[134]                                
+pad_in[135]                                |pad_in[135]                                
+pad_in[136]                                |pad_in[136]                                
+pad_in[137]                                |pad_in[137]                                
+pad_in[138]                                |pad_in[138]                                
+pad_in[141]                                |pad_in[141]                                
+pad_in[142]                                |pad_in[142]                                
+pad_in[143]                                |pad_in[143]                                
+pad_in[144]                                |pad_in[144]                                
+pad_in[145]                                |pad_in[145]                                
+pad_in[146]                                |pad_in[146]                                
+pad_in[147]                                |pad_in[147]                                
+pad_in[149]                                |pad_in[149]                                
+pad_in[150]                                |pad_in[150]                                
+pad_in[15]                                 |pad_in[15]                                 
+pad_in[16]                                 |pad_in[16]                                 
+pad_in[17]                                 |pad_in[17]                                 
+pad_in[18]                                 |pad_in[18]                                 
+pad_in[19]                                 |pad_in[19]                                 
+pad_in[1]                                  |pad_in[1]                                  
+pad_in[20]                                 |pad_in[20]                                 
+pad_in[24]                                 |pad_in[24]                                 
+pad_in[25]                                 |pad_in[25]                                 
+pad_in[26]                                 |pad_in[26]                                 
+pad_in[28]                                 |pad_in[28]                                 
+pad_in[22]                                 |pad_in[22]                                 
+pad_in[14]                                 |pad_in[14]                                 
+pad_in[29]                                 |pad_in[29]                                 
+pad_in[21]                                 |pad_in[21]                                 
+pad_in[23]                                 |pad_in[23]                                 
+pad_in[13]                                 |pad_in[13]                                 
+pad_in[27]                                 |pad_in[27]                                 
+pad_in[2]                                  |pad_in[2]                                  
+pad_in[30]                                 |pad_in[30]                                 
+pad_in[31]                                 |pad_in[31]                                 
+pad_in[32]                                 |pad_in[32]                                 
+pad_in[33]                                 |pad_in[33]                                 
+pad_in[36]                                 |pad_in[36]                                 
+pad_in[100]                                |pad_in[100]                                
+pad_in[38]                                 |pad_in[38]                                 
+pad_in[39]                                 |pad_in[39]                                 
+pad_in[3]                                  |pad_in[3]                                  
+pad_in[40]                                 |pad_in[40]                                 
+pad_in[37]                                 |pad_in[37]                                 
+pad_in[41]                                 |pad_in[41]                                 
+pad_in[34]                                 |pad_in[34]                                 
+pad_in[42]                                 |pad_in[42]                                 
+pad_in[35]                                 |pad_in[35]                                 
+pad_in[43]                                 |pad_in[43]                                 
+pad_in[44]                                 |pad_in[44]                                 
+pad_in[45]                                 |pad_in[45]                                 
+pad_in[46]                                 |pad_in[46]                                 
+pad_in[101]                                |pad_in[101]                                
+tck                                        |tck                                        
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes of130_core_64x12 and of130_core_64x12 are equivalent.
+
+Final result: Circuits match uniquely.
+.

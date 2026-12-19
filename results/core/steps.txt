@@ -60,5 +60,12 @@
 60-klayout-render
 61-klayout-xor
 62-checker-xor
-63-magic-drc
-64-klayout-drc
+63-magic-spiceextraction
+64-checker-illegaloverlap
+65-netgen-lvs
+66-checker-lvs
+67-checker-setupviolations
+68-checker-holdviolations
+69-checker-maxslewviolations
+70-checker-maxcapviolations
+71-misc-reportmanufacturability

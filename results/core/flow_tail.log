@@ -1,300 +1,300 @@
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.200s  Memory: 5403.00M                                           
-"&" in: sky130A_mr.drc:736                                                      
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.190s  Memory: 5403.00M                                           
-"&" in: sky130A_mr.drc:736                                                      
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.200s  Memory: 5403.00M                                           
-"outside" in: sky130A_mr.drc:737                                                
-    Polygons (raw): 44548871 (flat)  3606 (hierarchical)                        
-    Elapsed: 0.190s  Memory: 5403.00M                                           
-"drc" in: sky130A_mr.drc:739                                                    
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 18.010s  Memory: 5467.00M                                          
-"-" in: sky130A_mr.drc:740                                                      
-    Polygons (raw): 44548871 (flat)  3606 (hierarchical)                        
-    Elapsed: 0.190s  Memory: 5467.00M                                           
-"non_rectangles" in: sky130A_mr.drc:744                                         
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 3.210s  Memory: 5467.00M                                           
-"output" in: sky130A_mr.drc:744                                                 
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.230s  Memory: 5467.00M                                           
-"|" in: sky130A_mr.drc:748                                                      
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.370s  Memory: 5467.00M                                           
-"&" in: sky130A_mr.drc:748                                                      
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.190s  Memory: 5467.00M                                           
-"interacting" in: sky130A_mr.drc:748                                            
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.200s  Memory: 5467.00M                                           
-"&" in: sky130A_mr.drc:748                                                      
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.200s  Memory: 5467.00M                                           
-"-" in: sky130A_mr.drc:749                                                      
-    Polygons (raw): 44548871 (flat)  3606 (hierarchical)                        
-    Elapsed: 0.190s  Memory: 5467.00M                                           
-"space" in: sky130A_mr.drc:749                                                  
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 14.460s  Memory: 5845.00M                                          
-"output" in: sky130A_mr.drc:749                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.760s  Memory: 5845.00M                                           
-"-" in: sky130A_mr.drc:753                                                      
-    Polygons (raw): 44548871 (flat)  3606 (hierarchical)                        
-    Elapsed: 0.200s  Memory: 5845.00M                                           
-"drc" in: sky130A_mr.drc:754                                                    
-    Edges: 0 (flat)  0 (hierarchical)                                           
-    Elapsed: 18.740s  Memory: 5808.00M                                          
-"output" in: sky130A_mr.drc:754                                                 
-    Edges: 0 (flat)  0 (hierarchical)                                           
-    Elapsed: 0.240s  Memory: 5467.00M                                           
-"&" in: sky130A_mr.drc:759                                                      
-    Polygons (raw): 34300953 (flat)  2850 (hierarchical)                        
-    Elapsed: 14.540s  Memory: 5846.00M                                          
-"separation" in: sky130A_mr.drc:760                                             
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 16.350s  Memory: 5846.00M                                          
-"output" in: sky130A_mr.drc:761                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.750s  Memory: 5846.00M                                           
-"&" in: sky130A_mr.drc:766                                                      
-    Polygons (raw): 34300953 (flat)  2850 (hierarchical)                        
-    Elapsed: 14.390s  Memory: 5846.00M                                          
-"&" in: sky130A_mr.drc:767                                                      
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 12.310s  Memory: 5846.00M                                          
-"output" in: sky130A_mr.drc:768                                                 
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.750s  Memory: 5846.00M                                           
-"&" in: sky130A_mr.drc:773                                                      
-    Polygons (raw): 10247918 (flat)  756 (hierarchical)                         
-    Elapsed: 12.610s  Memory: 5846.00M                                          
-"&" in: sky130A_mr.drc:774                                                      
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 12.340s  Memory: 5846.00M                                          
-"output" in: sky130A_mr.drc:775                                                 
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.760s  Memory: 5846.00M                                           
-"-" in: sky130A_mr.drc:779                                                      
-    Polygons (raw): 24168179 (flat)  2007 (hierarchical)                        
-    Elapsed: 13.550s  Memory: 5846.00M                                          
-"&" in: sky130A_mr.drc:780                                                      
-    Polygons (raw): 34300953 (flat)  2850 (hierarchical)                        
-    Elapsed: 14.260s  Memory: 5846.00M                                          
-"interacting" in: sky130A_mr.drc:780                                            
-    Polygons (raw): 34300953 (flat)  2850 (hierarchical)                        
-    Elapsed: 14.330s  Memory: 5846.00M                                          
-"-" in: sky130A_mr.drc:782                                                      
-    Polygons (raw): 10247918 (flat)  756 (hierarchical)                         
-    Elapsed: 13.570s  Memory: 5846.00M                                          
-"-" in: sky130A_mr.drc:782                                                      
-    Polygons (raw): 10247918 (flat)  756 (hierarchical)                         
-    Elapsed: 13.330s  Memory: 5846.00M                                          
-"&" in: sky130A_mr.drc:782                                                      
-    Polygons (raw): 10247918 (flat)  756 (hierarchical)                         
-    Elapsed: 11.670s  Memory: 5846.00M                                          
-"interacting" in: sky130A_mr.drc:782                                            
-    Polygons (raw): 10247918 (flat)  756 (hierarchical)                         
-    Elapsed: 16.360s  Memory: 5846.00M                                          
-"&" in: sky130A_mr.drc:783                                                      
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.710s  Memory: 5846.00M                                           
-"enclosing" in: sky130A_mr.drc:784                                              
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.200s  Memory: 5846.00M                                           
-"output" in: sky130A_mr.drc:784                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.230s  Memory: 5846.00M                                           
-"-" in: sky130A_mr.drc:788                                                      
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.200s  Memory: 5846.00M                                           
-"output" in: sky130A_mr.drc:788                                                 
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.240s  Memory: 5846.00M                                           
-END: 66/44 (licon)                                                              
-START: 61/20 (nsm)                                                              
-"space" in: sky130A_mr.drc:796                                                  
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.190s  Memory: 5846.00M                                           
-"output" in: sky130A_mr.drc:796                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.240s  Memory: 5846.00M                                           
-"width" in: sky130A_mr.drc:797                                                  
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.200s  Memory: 5846.00M                                           
-"output" in: sky130A_mr.drc:797                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.240s  Memory: 5846.00M                                           
-END: 61/20 (nsm)                                                                
-START: 89/44 (capm)                                                             
-"width" in: sky130A_mr.drc:802                                                  
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.200s  Memory: 5846.00M                                           
-"output" in: sky130A_mr.drc:802                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.230s  Memory: 5846.00M                                           
-"space" in: sky130A_mr.drc:806                                                  
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.190s  Memory: 5846.00M                                           
-"output" in: sky130A_mr.drc:806                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.230s  Memory: 5846.00M                                           
-"&" in: sky130A_mr.drc:810                                                      
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.190s  Memory: 5846.00M                                           
-"sized" in: sky130A_mr.drc:810                                                  
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.200s  Memory: 5846.00M                                           
-"isolated" in: sky130A_mr.drc:812                                               
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.200s  Memory: 5846.00M                                           
-"polygons" in: sky130A_mr.drc:813                                               
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.000s  Memory: 5846.00M                                           
-"-" in: sky130A_mr.drc:814                                                      
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.200s  Memory: 5846.00M                                           
-"output" in: sky130A_mr.drc:815                                                 
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.240s  Memory: 5846.00M                                           
-"not_interacting" in: sky130A_mr.drc:816                                        
-    Polygons (raw): 720045 (flat)  290394 (hierarchical)                        
-    Elapsed: 0.200s  Memory: 5846.00M                                           
-"separation" in: sky130A_mr.drc:816                                             
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.190s  Memory: 5846.00M                                           
-"output" in: sky130A_mr.drc:820                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.230s  Memory: 5846.00M                                           
-"enclosing" in: sky130A_mr.drc:825                                              
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.710s  Memory: 5846.00M                                           
-"output" in: sky130A_mr.drc:825                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.250s  Memory: 5846.00M                                           
-"enclosing" in: sky130A_mr.drc:829                                              
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.180s  Memory: 5846.00M                                           
-"output" in: sky130A_mr.drc:829                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.250s  Memory: 5846.00M                                           
-"separation" in: sky130A_mr.drc:833                                             
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.170s  Memory: 5846.00M                                           
-"output" in: sky130A_mr.drc:833                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.240s  Memory: 5846.00M                                           
-"not_interacting" in: sky130A_mr.drc:837                                        
-    Polygons (raw): 720045 (flat)  290394 (hierarchical)                        
-    Elapsed: 0.180s  Memory: 5846.00M                                           
-"separation" in: sky130A_mr.drc:837                                             
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.200s  Memory: 5846.00M                                           
-"output" in: sky130A_mr.drc:837                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.240s  Memory: 5846.00M                                           
-END: 89/44 (capm)                                                               
-START: 97/44 (cap2m)                                                            
-"width" in: sky130A_mr.drc:845                                                  
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.700s  Memory: 5846.00M                                           
-"output" in: sky130A_mr.drc:845                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.240s  Memory: 5846.00M                                           
-"space" in: sky130A_mr.drc:849                                                  
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.180s  Memory: 5846.00M                                           
-"output" in: sky130A_mr.drc:849                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.240s  Memory: 5846.00M                                           
-"interacting" in: sky130A_mr.drc:854                                            
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.170s  Memory: 5846.00M                                           
-"isolated" in: sky130A_mr.drc:855                                               
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.200s  Memory: 5846.00M                                           
-"output" in: sky130A_mr.drc:856                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.230s  Memory: 5846.00M                                           
-"interacting" in: sky130A_mr.drc:857                                            
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.190s  Memory: 5846.00M                                           
-"isolated" in: sky130A_mr.drc:857                                               
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.200s  Memory: 5846.00M                                           
-"output" in: sky130A_mr.drc:857                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.230s  Memory: 5846.00M                                           
-"&" in: sky130A_mr.drc:862                                                      
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.190s  Memory: 5846.00M                                           
-"enclosing" in: sky130A_mr.drc:863                                              
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.200s  Memory: 5846.00M                                           
-"output" in: sky130A_mr.drc:864                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.230s  Memory: 5846.00M                                           
-"enclosing" in: sky130A_mr.drc:865                                              
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.190s  Memory: 5846.00M                                           
-"output" in: sky130A_mr.drc:865                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.230s  Memory: 5846.00M                                           
-"enclosing" in: sky130A_mr.drc:869                                              
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.190s  Memory: 5846.00M                                           
-"output" in: sky130A_mr.drc:869                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.220s  Memory: 5846.00M                                           
-"separation" in: sky130A_mr.drc:873                                             
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.190s  Memory: 5846.00M                                           
-"output" in: sky130A_mr.drc:873                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.230s  Memory: 5846.00M                                           
-"not_interacting" in: sky130A_mr.drc:877                                        
-    Polygons (raw): 89742 (flat)  1463 (hierarchical)                           
-    Elapsed: 0.190s  Memory: 5846.00M                                           
-"separation" in: sky130A_mr.drc:877                                             
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.190s  Memory: 5846.00M                                           
-"output" in: sky130A_mr.drc:877                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.230s  Memory: 5846.00M                                           
-END: 97/44 (cap2m)                                                              
-BEOL section                                                                    
-START: 67/20 (li)                                                               
-"outside" in: sky130A_mr.drc:890                                                
-    Polygons (raw): 21247668 (flat)  4530 (hierarchical)                        
-    Elapsed: 0.700s  Memory: 5846.00M                                           
-"interacting" in: sky130A_mr.drc:891                                            
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.190s  Memory: 5846.00M                                           
-"inside" in: sky130A_mr.drc:891                                                 
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.190s  Memory: 5846.00M                                           
-"-" in: sky130A_mr.drc:891                                                      
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.190s  Memory: 5846.00M                                           
-"or" in: sky130A_mr.drc:890                                                     
-    Polygons (raw): 4610359 (flat)  104530 (hierarchical)                       
-    Elapsed: 71.850s  Memory: 6568.00M                                          
-"width" in: sky130A_mr.drc:893                                                  
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 15.060s  Memory: 6568.00M                                          
-"output" in: sky130A_mr.drc:893                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.230s  Memory: 6568.00M                                           
-"space" in: sky130A_mr.drc:897                                                  
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 266.280s  Memory: 6613.00M                                         
-"output" in: sky130A_mr.drc:897                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.240s  Memory: 6613.00M                                           
-"-" in: sky130A_mr.drc:901                                                      
-    Polygons (raw): 44548871 (flat)  3606 (hierarchical)                        
-    Elapsed: 0.180s  Memory: 6613.00M                                           
-"enclosing" in: sky130A_mr.drc:903                                              
+  Class: sky130_fd_sc_hd__mux2_1 instances: 1242                                
+  Class: sky130_fd_sc_hd__mux2_4 instances:   1                                 
+  Class: sky130_fd_sc_hd__mux2_8 instances:   3                                 
+  Class: sky130_fd_sc_hd__and2_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__or4b_2 instances:   2                                 
+  Class: sky130_fd_sc_hd__or4b_4 instances:   3                                 
+  Class: sky130_fd_sc_hd__inv_12 instances:  12                                 
+  Class: sky130_fd_sc_hd__nor3b_4 instances:   6                                
+  Class: sky130_fd_sc_hd__o211a_2 instances:  32                                
+  Class: sky130_fd_sc_hd__diode_2 instances: 524                                
+  Class: sky130_fd_sc_hd__a311oi_4 instances: 152                               
+  Class: sky130_fd_sc_hd__a211o_2 instances:   1                                
+  Class: sky130_fd_sc_hd__or3b_4 instances:   1                                 
+  Class: sky130_fd_sc_hd__or4bb_4 instances:   1                                
+  Class: sky130_fd_sc_hd__a32o_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__o31a_4 instances:   1                                 
+  Class: sky130_fd_sc_hd__o2bb2a_4 instances:   1                               
+  Class: sky130_fd_sc_hd__o21a_2 instances:   9                                 
+  Class: sky130_fd_sc_hd__o21a_4 instances: 144                                 
+  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances: 223663                       
+  Class: sky130_fd_sc_hd__o21ai_4 instances:   2                                
+  Class: sky130_fd_sc_hd__a21oi_2 instances: 300                                
+  Class: sky130_fd_sc_hd__a21oi_4 instances:   5                                
+  Class: sky130_fd_sc_hd__fill_1 instances: 160853                              
+  Class: sky130_fd_sc_hd__fill_2 instances: 44058                               
+  Class: sky130_fd_sc_hd__clkinv_16 instances:   5                              
+  Class: sky130_fd_sc_hd__and4bb_2 instances:   1                               
+  Class: sky130_fd_sc_hd__and4bb_4 instances:   1                               
+  Class: sky130_fd_sc_hd__nor2_2 instances:   2                                 
+  Class: sky130_fd_sc_hd__nor2_8 instances:   3                                 
+Circuit contains 105968 nets.                                                   
+                                                                                
+Circuit was modified by parallel/series device merging.                         
+New circuit summary:                                                            
+                                                                                
+Contents of circuit 1:  Circuit: 'of130_core_64x12'                             
+Circuit of130_core_64x12 contains 35692 device instances.                       
+  Class: sky130_fd_sc_hd__bufinv_16 instances:  36                              
+  Class: sky130_fd_sc_hd__a31o_2 instances:   4                                 
+  Class: sky130_fd_sc_hd__a21o_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__clkbuf_16 instances:   7                              
+  Class: sky130_fd_sc_hd__dfxtp_2 instances: 1249                               
+  Class: sky130_fd_sc_hd__dfxtp_4 instances:  12                                
+  Class: sky130_fd_sc_hd__or4_2 instances:   3                                  
+  Class: sky130_fd_sc_hd__or4_4 instances:   1                                  
+  Class: sky130_fd_sc_hd__buf_2 instances: 2732                                 
+  Class: sky130_fd_sc_hd__buf_4 instances: 404                                  
+  Class: sky130_fd_sc_hd__buf_6 instances: 3429                                 
+  Class: sky130_fd_sc_hd__buf_8 instances: 320                                  
+  Class: of130_tile            instances: 768                                   
+  Class: sky130_fd_sc_hd__dfstp_2 instances:   1                                
+  Class: sky130_fd_sc_hd__dfstp_4 instances:   1                                
+  Class: sky130_fd_sc_hd__dfrtp_2 instances:  12                                
+  Class: sky130_fd_sc_hd__and4_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__inv_1 instances:   2                                  
+  Class: sky130_fd_sc_hd__inv_2 instances:   5                                  
+  Class: sky130_fd_sc_hd__inv_4 instances:   1                                  
+  Class: sky130_fd_sc_hd__inv_8 instances:   1                                  
+  Class: sky130_fd_sc_hd__clkbuf_2 instances: 16152                             
+  Class: sky130_fd_sc_hd__clkbuf_4 instances: 4274                              
+  Class: sky130_fd_sc_hd__clkbuf_8 instances: 626                               
+  Class: sky130_fd_sc_hd__or3_2 instances:   2                                  
+  Class: sky130_fd_sc_hd__nand3_2 instances:   1                                
+  Class: sky130_fd_sc_hd__and2b_2 instances:   5                                
+  Class: sky130_fd_sc_hd__conb_1 instances: 2988                                
+  Class: sky130_fd_sc_hd__a21boi_2 instances: 152                               
+  Class: sky130_fd_sc_hd__buf_12 instances:  55                                 
+  Class: sky130_fd_sc_hd__clkinv_2 instances:   6                               
+  Class: sky130_fd_sc_hd__clkinv_4 instances:   5                               
+  Class: sky130_fd_sc_hd__and3_2 instances:   3                                 
+  Class: sky130_fd_sc_hd__decap_3 instances:   1                                
+  Class: sky130_fd_sc_hd__or2_2 instances:  37                                  
+  Class: sky130_fd_sc_hd__or2_4 instances:   1                                  
+  Class: sky130_fd_sc_hd__nand2_4 instances:   1                                
+  Class: sky130_fd_sc_hd__nand2_8 instances:   2                                
+  Class: sky130_fd_sc_hd__mux2_1 instances: 1242                                
+  Class: sky130_fd_sc_hd__mux2_4 instances:   1                                 
+  Class: sky130_fd_sc_hd__mux2_8 instances:   3                                 
+  Class: sky130_fd_sc_hd__and2_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__or4b_2 instances:   2                                 
+  Class: sky130_fd_sc_hd__or4b_4 instances:   3                                 
+  Class: sky130_fd_sc_hd__inv_12 instances:  12                                 
+  Class: sky130_fd_sc_hd__nor3b_4 instances:   6                                
+  Class: sky130_fd_sc_hd__o211a_2 instances:  32                                
+  Class: sky130_fd_sc_hd__diode_2 instances: 456                                
+  Class: sky130_fd_sc_hd__a311oi_4 instances: 152                               
+  Class: sky130_fd_sc_hd__a211o_2 instances:   1                                
+  Class: sky130_fd_sc_hd__or3b_4 instances:   1                                 
+  Class: sky130_fd_sc_hd__or4bb_4 instances:   1                                
+  Class: sky130_fd_sc_hd__a32o_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__o31a_4 instances:   1                                 
+  Class: sky130_fd_sc_hd__o2bb2a_4 instances:   1                               
+  Class: sky130_fd_sc_hd__o21a_2 instances:   9                                 
+  Class: sky130_fd_sc_hd__o21a_4 instances: 144                                 
+  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances:   1                          
+  Class: sky130_fd_sc_hd__o21ai_4 instances:   2                                
+  Class: sky130_fd_sc_hd__a21oi_2 instances: 300                                
+  Class: sky130_fd_sc_hd__a21oi_4 instances:   5                                
+  Class: sky130_fd_sc_hd__fill_1 instances:   1                                 
+  Class: sky130_fd_sc_hd__fill_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__clkinv_16 instances:   5                              
+  Class: sky130_fd_sc_hd__and4bb_2 instances:   1                               
+  Class: sky130_fd_sc_hd__and4bb_4 instances:   1                               
+  Class: sky130_fd_sc_hd__nor2_2 instances:   2                                 
+  Class: sky130_fd_sc_hd__nor2_8 instances:   3                                 
+Circuit contains 105968 nets.                                                   
+Contents of circuit 2:  Circuit: 'of130_core_64x12'                             
+Circuit of130_core_64x12 contains 35692 device instances.                       
+  Class: sky130_fd_sc_hd__bufinv_16 instances:  36                              
+  Class: sky130_fd_sc_hd__a31o_2 instances:   4                                 
+  Class: sky130_fd_sc_hd__a21o_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__clkbuf_16 instances:   7                              
+  Class: sky130_fd_sc_hd__dfxtp_2 instances: 1249                               
+  Class: sky130_fd_sc_hd__dfxtp_4 instances:  12                                
+  Class: sky130_fd_sc_hd__or4_2 instances:   3                                  
+  Class: sky130_fd_sc_hd__or4_4 instances:   1                                  
+  Class: sky130_fd_sc_hd__buf_2 instances: 2732                                 
+  Class: sky130_fd_sc_hd__buf_4 instances: 404                                  
+  Class: sky130_fd_sc_hd__buf_6 instances: 3429                                 
+  Class: sky130_fd_sc_hd__buf_8 instances: 320                                  
+  Class: of130_tile            instances: 768                                   
+  Class: sky130_fd_sc_hd__dfstp_2 instances:   1                                
+  Class: sky130_fd_sc_hd__dfstp_4 instances:   1                                
+  Class: sky130_fd_sc_hd__dfrtp_2 instances:  12                                
+  Class: sky130_fd_sc_hd__and4_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__inv_1 instances:   2                                  
+  Class: sky130_fd_sc_hd__inv_2 instances:   5                                  
+  Class: sky130_fd_sc_hd__inv_4 instances:   1                                  
+  Class: sky130_fd_sc_hd__inv_8 instances:   1                                  
+  Class: sky130_fd_sc_hd__clkbuf_2 instances: 16152                             
+  Class: sky130_fd_sc_hd__clkbuf_4 instances: 4274                              
+  Class: sky130_fd_sc_hd__clkbuf_8 instances: 626                               
+  Class: sky130_fd_sc_hd__or3_2 instances:   2                                  
+  Class: sky130_fd_sc_hd__nand3_2 instances:   1                                
+  Class: sky130_fd_sc_hd__conb_1 instances: 2988                                
+  Class: sky130_fd_sc_hd__and2b_2 instances:   5                                
+  Class: sky130_fd_sc_hd__a21boi_2 instances: 152                               
+  Class: sky130_fd_sc_hd__buf_12 instances:  55                                 
+  Class: sky130_fd_sc_hd__clkinv_2 instances:   6                               
+  Class: sky130_fd_sc_hd__clkinv_4 instances:   5                               
+  Class: sky130_fd_sc_hd__and3_2 instances:   3                                 
+  Class: sky130_fd_sc_hd__decap_3 instances:   1                                
+  Class: sky130_fd_sc_hd__or2_2 instances:  37                                  
+  Class: sky130_fd_sc_hd__or2_4 instances:   1                                  
+  Class: sky130_fd_sc_hd__nand2_4 instances:   1                                
+  Class: sky130_fd_sc_hd__nand2_8 instances:   2                                
+  Class: sky130_fd_sc_hd__mux2_1 instances: 1242                                
+  Class: sky130_fd_sc_hd__mux2_4 instances:   1                                 
+  Class: sky130_fd_sc_hd__mux2_8 instances:   3                                 
+  Class: sky130_fd_sc_hd__and2_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__or4b_2 instances:   2                                 
+  Class: sky130_fd_sc_hd__or4b_4 instances:   3                                 
+  Class: sky130_fd_sc_hd__inv_12 instances:  12                                 
+  Class: sky130_fd_sc_hd__nor3b_4 instances:   6                                
+  Class: sky130_fd_sc_hd__o211a_2 instances:  32                                
+  Class: sky130_fd_sc_hd__diode_2 instances: 456                                
+  Class: sky130_fd_sc_hd__a311oi_4 instances: 152                               
+  Class: sky130_fd_sc_hd__a211o_2 instances:   1                                
+  Class: sky130_fd_sc_hd__or3b_4 instances:   1                                 
+  Class: sky130_fd_sc_hd__or4bb_4 instances:   1                                
+  Class: sky130_fd_sc_hd__a32o_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__o31a_4 instances:   1                                 
+  Class: sky130_fd_sc_hd__o2bb2a_4 instances:   1                               
+  Class: sky130_fd_sc_hd__o21a_2 instances:   9                                 
+  Class: sky130_fd_sc_hd__o21a_4 instances: 144                                 
+  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances:   1                          
+  Class: sky130_fd_sc_hd__o21ai_4 instances:   2                                
+  Class: sky130_fd_sc_hd__a21oi_2 instances: 300                                
+  Class: sky130_fd_sc_hd__a21oi_4 instances:   5                                
+  Class: sky130_fd_sc_hd__fill_1 instances:   1                                 
+  Class: sky130_fd_sc_hd__fill_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__clkinv_16 instances:   5                              
+  Class: sky130_fd_sc_hd__and4bb_2 instances:   1                               
+  Class: sky130_fd_sc_hd__and4bb_4 instances:   1                               
+  Class: sky130_fd_sc_hd__nor2_2 instances:   2                                 
+  Class: sky130_fd_sc_hd__nor2_8 instances:   3                                 
+Circuit contains 105968 nets.                                                   
+                                                                                
+Circuit 1 contains 35692 devices, Circuit 2 contains 35692 devices.             
+Circuit 1 contains 105968 nets,    Circuit 2 contains 105968 nets.              
+                                                                                
+                                                                                
+Final result:                                                                   
+Circuits match uniquely.                                                        
+.                                                                               
+Logging to file "/work/flow/core/runs/ci/65-netgen-lvs/reports/lvs.netgen.rpt"  
+disabled                                                                        
+LVS Done.                                                                       
+────────────────────── Layout vs. Schematic Error Checker ──────────────────────
+[16:19:25] VERBOSE  Running 'Checker.LVS' at                        step.py:1138
+                    'runs/ci/66-checker-lvs'…                                   
+[16:19:25] INFO     Check for LVS errors clear.                   checker.py:131
+[16:19:25] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
+                    to 'False'- the step will be skipped.                       
+[16:19:25] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
+─────────────────────── Setup Timing Violations Checker ────────────────────────
+[16:19:25] VERBOSE  Running 'Checker.SetupViolations' at            step.py:1138
+                    'runs/ci/67-checker-setupviolations'…                       
+[16:19:25] VERBOSE  No setup violations found                     checker.py:628
+──────────────────────── Hold Timing Violations Checker ────────────────────────
+[16:19:25] VERBOSE  Running 'Checker.HoldViolations' at             step.py:1138
+                    'runs/ci/68-checker-holdviolations'…                        
+[16:19:25] VERBOSE  No hold violations found                      checker.py:628
+─────────────────────── Maximum Slew Violations Checker ────────────────────────
+[16:19:25] VERBOSE  Running 'Checker.MaxSlewViolations' at          step.py:1138
+                    'runs/ci/69-checker-maxslewviolations'…                     
+[16:19:25] WARNING  Max Slew violations found in the following    checker.py:626
+                    corners:                                                    
+                    * nom_ss_100C_1v60                                          
+                    * nom_tt_025C_1v80                                          
+[16:19:25] VERBOSE  No max slew violations found                  checker.py:628
+──────────────────── Maximum Capacitance Violations Checker ────────────────────
+[16:19:25] VERBOSE  Running 'Checker.MaxCapViolations' at           step.py:1138
+                    'runs/ci/70-checker-maxcapviolations'…                      
+[16:19:25] VERBOSE  No max cap violations found                   checker.py:628
+───────────────── Report Manufacturability (DRC, LVS, Antenna) ─────────────────
+[16:19:25] VERBOSE  Running 'Misc.ReportManufacturability' at       step.py:1138
+                    'runs/ci/71-misc-reportmanufacturability'…                  
+[16:19:25] WARNING  klayout__drc_error__count not reported.          misc.py:102
+                    KLayout.DRC may have been skipped.                          
+[16:19:25] WARNING  magic__drc_error__count not reported. Magic.DRC  misc.py:110
+                    may have been skipped.                                      
+* Antenna
+Passed ✅
+
+* LVS
+Passed ✅
+
+* DRC
+N/A
+
+[16:19:25] INFO     Saving views to                                 state.py:209
+                    '/work/flow/core/runs/ci/final'…                            
+Classic' - Stage 74 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━ 74/74 4:02:06
+[16:19:31] WARNING  The following warnings were generated by the     flow.py:699
+                    flow:                                                       
+[16:19:31] WARNING  [Checker.LintWarnings] 1688 Lint warnings found. flow.py:701
+[16:19:31] WARNING  [OpenROAD.Floorplan] [IFP-0028] Core area lower  flow.py:701
+                    left (5.000, 5.000) snapped to (5.060, 5.440).              
+[16:19:31] WARNING  [OpenROAD.GeneratePDN] [PDN-0110] No via         flow.py:701
+                    inserted between met4 and met5 at (90.9600,                 
+                    265.4800) - (92.5600, 266.2400) on VPWR (and 63             
+                    similar warnings)                                           
+[16:19:31] WARNING  [OpenROAD.GlobalPlacement] [GRT-0281] Net cfg_sh flow.py:701
+                    has a large fanout of 1234 terminals. (and 1                
+                    similar warnings)                                           
+[16:19:31] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
+                    /work/flow/core/of130_tile__ff_n40C_1v95.noloop.            
+                    lib line 1, library of130_tile already exists.              
+                    (and 4 similar warnings)                                    
+[16:19:31] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0065] max    flow.py:701
+                    wire length less than 6111u increases wire                  
+                    delays. (and 2 similar warnings)                            
+[16:19:31] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0020] found  flow.py:701
+                    2 floating nets.                                            
+[16:19:31] WARNING  [OpenROAD.GlobalRouting] [GRT-0230] Congestion   flow.py:701
+                    iterations cannot increase overflow, reached the            
+                    maximum number of times the total overflow can              
+                    be increased. (and 3 similar warnings)                      
+[16:19:31] WARNING  [OpenROAD.GlobalRouting] [GRT-0115] Global       flow.py:701
+                    routing finished with congestion. Check the                 
+                    congestion regions in the DRC Viewer. (and 3                
+                    similar warnings)                                           
+[16:19:31] WARNING  [OpenROAD.RepairDesignPostGRT] [EST-0026]        flow.py:701
+                    Missing route to pin _07099_/D in net _00000_.              
+                    (and 1000 similar warnings)                                 
+[16:19:31] WARNING  [Odb.PortDiodePlacement] 'GPL_CELL_PADDING' is   flow.py:701
+                    set to 0. This step may cause overlap failures.             
+[16:19:31] WARNING  [OpenROAD.DetailedRouting] [DRT-0349]            flow.py:701
+                    LEF58_ENCLOSURE with no CUTCLASS is not                     
+                    supported. Skipping for layer mcon (and 9                   
+                    similar warnings)                                           
+[16:19:31] WARNING  [OpenROAD.DetailedRouting] [DRT-0418] Term       flow.py:701
+                    u_fabric.t_17_11/cfg_out has no pins on routing             
+                    grid (and 440 similar warnings)                             
+[16:19:31] WARNING  [Checker.WireLength] Threshold for               flow.py:701
+                    Threshold-surpassing long wires is not set. The             
+                    checker will be skipped.                                    
+[16:19:31] WARNING  [OpenROAD.IRDropReport] 'VSRC_LOC_FILES' was not flow.py:701
+                    given a value, which may make the results of IR             
+                    drop analysis inaccurate. If you are not                    
+                    integrating a top-level chip for manufacture,               
+                    you may ignore this warning, otherwise, see the             
+                    documentation for 'VSRC_LOC_FILES'.                         
+[16:19:31] WARNING  [Checker.MaxSlewViolations] Max Slew violations  flow.py:701
+                    found in the following corners:                             
+                    * nom_ss_100C_1v60                                          
+                    * nom_tt_025C_1v80                                          
+[16:19:31] WARNING  [Misc.ReportManufacturability]                   flow.py:701
+                    klayout__drc_error__count not reported.                     
+                    KLayout.DRC may have been skipped.                          
+[16:19:31] WARNING  [Misc.ReportManufacturability]                   flow.py:701
+                    magic__drc_error__count not reported. Magic.DRC             
+                    may have been skipped.                                      
+[16:19:31] ERROR    The following error was encountered while    __main__.py:189
+                    running the flow:                                           
+                    One or more deferred errors were                            
+                    encountered:                                                
+                    65 Routing DRC errors found.                                
+[16:19:31] ERROR    LibreLane will now quit.                     __main__.py:190
