@@ -5,8 +5,8 @@
  ],
  "blocks": {
   "Clock tree / buffers": {
-   "cells": 3511,
-   "area_um2": 30022.5,
+   "cells": 3636,
+   "area_um2": 30128.9,
    "color": "#bcbd22"
   },
   "Registers / glue": {
