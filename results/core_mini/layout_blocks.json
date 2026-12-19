@@ -1,12 +1,12 @@
 {
  "die_um": [
-  1510.0,
-  1220.0
+  1552.0,
+  1250.0
  ],
  "blocks": {
   "Clock tree / buffers": {
-   "cells": 5048,
-   "area_um2": 37149.4,
+   "cells": 5140,
+   "area_um2": 38025.2,
    "color": "#bcbd22"
   },
   "Registers / glue": {
