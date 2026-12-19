@@ -14,9 +14,9 @@
 8.2. Executing DEMUXMAP pass.
 Dumping module `\of130_core_64x12'.
 
-End of script. Logfile hash: 27de1a4cba, CPU: user 17.68s system 1.05s, MEM: 3215.80 MB peak
+End of script. Logfile hash: 27de1a4cba, CPU: user 18.63s system 1.05s, MEM: 3215.78 MB peak
 Yosys 0.33 (git sha1 2584903a060)
-Time spent: 84% 4x read_verilog (15 sec), 5% 1x opt_clean (1 sec), ...
+Time spent: 82% 4x read_verilog (16 sec), 6% 1x opt_clean (1 sec), ...
 longshift: PASS 48 steps, idcode ok (no readback)
 mutant mut_longshift (must fail): FAIL 48 of 48 steps wrong, 0 readback bits wrong, controls 0, idcode 10130001
 counter8: PASS 400 steps, idcode ok (no readback)
