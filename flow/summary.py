@@ -113,3 +113,17 @@ for d in glob.glob(os.path.join(run, '*-magic-spiceextraction')):
             for k, c in kinds.most_common(12):
                 f.write('%d\t%s\n' % (c, k))
             f.write('--- around the first one\n' + '\n'.join(l[:300] for l in lines[max(0, idx[0] - 6):idx[0] + 10]) + '\n')
+
+# what TritonRoute still flags after detailed routing (by type and layer)
+for f in glob.glob(os.path.join(run, '*-openroad-detailedrouting', '**', '*drc*'), recursive=True):
+    if not os.path.isfile(f) or os.path.getsize(f) > 50e6:
+        continue
+    txt = open(f, errors='replace').read()
+    kinds = collections.Counter(re.findall(r'violation type:\s*(.+)', txt))
+    layers = collections.Counter(re.findall(r'layer\s*:?\s*(\S+)', txt))
+    with open(os.path.join(out, 'route_drc.txt'), 'w') as o:
+        o.write('%s\n%d markers\n' % (os.path.relpath(f, run), sum(kinds.values())))
+        for k, n in kinds.most_common(): o.write('%6d  %s\n' % (n, k.strip()))
+        for k, n in layers.most_common(8): o.write('%6d  layer %s\n' % (n, k))
+        o.write('--- first markers\n' + txt[:6000])
+    break

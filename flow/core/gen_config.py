@@ -77,7 +77,9 @@ if (W, H) == tuple(A.A3P030) and not os.environ.get("OF130_KEEP_DRC"):
     SUBST.update({"Magic.DRC": None, "KLayout.DRC": None, "Checker.MagicDRC": None, "Checker.KLayoutDRC": None})
 lef = open(os.path.join(MAC, "of130_tile.lef")).read()
 TW, TH = map(float, re.search(r"SIZE\s+([\d.]+)\s+BY\s+([\d.]+)", lef).groups())
-CX, CY = 30.0, 30.0                 # channel widths
+# channel widths: with 30 um the 64 x 12 core routed with 65 TritonRoute markers left and 7 slew violations (detours
+# around congested channels after hold buffering); the 8 x 6 core was clean either way
+CX, CY = 36.0, 36.0
 MX, MY = 70.0, 70.0                 # margin strips (I/O block logic, pins)
 PX, PY = TW + CX, TH + CY           # tile pitch
 DIE = [0, 0, round(2 * MX + W * PX - CX, 2), round(2 * MY + H * PY - CY, 2)]
@@ -118,7 +120,7 @@ cfg = {
     "PDN_VPITCH": PX, "PDN_VOFFSET": VOFF, "PDN_VWIDTH": 1.6, "PDN_VSPACING": 1.7,
     "PDN_HPITCH": 60, "PDN_HOFFSET": 20, "PDN_HWIDTH": 1.6, "PDN_HSPACING": 1.7,
     "PDN_HORIZONTAL_HALO": 3, "PDN_VERTICAL_HALO": 3,
-    # cell rows in the 30 um channels: with the default 10 um macro halo the rows between two tiles were 10 um long, the
+    # cell rows in the channels: with the default 10 um macro halo the rows between two tiles were 10 um long, the
     # 13 um tap checkerboard left half of them without a well tap, and Magic (LU.2, LU.3, nwell.4) and LVS (floating
     # VPB of fill and decap cells) flagged every one; 3 um halos and taps every 6 um tap every row piece
     "FP_MACRO_HORIZONTAL_HALO": 3, "FP_MACRO_VERTICAL_HALO": 3, "FP_TAPCELL_DIST": 6,

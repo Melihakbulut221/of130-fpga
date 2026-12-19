@@ -110,6 +110,7 @@ jobs:
             flow/${{ matrix.block }}/runs/ci/*-magic-spiceextraction/*.log
             flow/${{ matrix.block }}/runs/ci/*-openroad-checkantennas-1/reports
             flow/${{ matrix.block }}/runs/ci/*-openroad-stapostpnr/*/*.rpt
+            flow/${{ matrix.block }}/runs/ci/*-openroad-detailedrouting/reports
       - name: final GDS for the DRC jobs (64 x 12 core)
         if: always() && matrix.block == 'core'
         run: |
