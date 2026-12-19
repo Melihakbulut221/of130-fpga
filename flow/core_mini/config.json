@@ -1763,7 +1763,8 @@
   "version": 2,
   "flow": "Classic",
   "substituting_steps": {
-   "Magic.WriteLEF": null
+   "Magic.WriteLEF": null,
+   "Odb.CheckDesignAntennaProperties": null
   }
  },
  "EXTRA_EXCLUDED_CELLS": [
