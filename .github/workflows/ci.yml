@@ -31,6 +31,7 @@ jobs:
     runs-on: ubuntu-24.04
     outputs:
       blocks: ${{ steps.p.outputs.blocks }}
+      core: ${{ steps.p.outputs.core }}
     steps:
       - id: p
         env:
@@ -41,6 +42,7 @@ jobs:
           if [ -z "$b" ]; then b=$(printf '%s' "$MSG" | sed -n 's/.*\[flow:\([^]]*\)\].*/\1/p' | head -1); fi
           json=$(printf '%s' "$b" | tr ' ,' '\n\n' | grep -v '^$' | jq -R . | jq -sc .)
           echo "blocks=$json" >> "$GITHUB_OUTPUT"; echo "blocks: $json"
+          echo "core=$(printf '%s' "$json" | jq 'index("core") != null')" >> "$GITHUB_OUTPUT"
   flow:
     needs: [plan]
     if: needs.plan.outputs.blocks != '[]'
@@ -107,6 +109,21 @@ jobs:
             flow/${{ matrix.block }}/runs/ci/*-netgen-lvs/reports
             flow/${{ matrix.block }}/runs/ci/*-magic-spiceextraction/*.log
             flow/${{ matrix.block }}/runs/ci/*-openroad-checkantennas-1/reports
+            flow/${{ matrix.block }}/runs/ci/*-openroad-stapostpnr/*/*.rpt
+      - name: final GDS for the DRC jobs (64 x 12 core)
+        if: always() && matrix.block == 'core'
+        run: |
+          D=of130_core_64x12; F=flow/core/runs/ci/final; mkdir -p drcin
+          if [ -f $F/gds/$D.gds ]; then cp $F/gds/$D.gds drcin/; cp $F/def/$D.def drcin/ 2>/dev/null || true; fi
+          ls -la drcin
+      - name: keep the final GDS
+        if: always() && matrix.block == 'core'
+        uses: actions/upload-artifact@v4
+        with:
+          name: drcin-core
+          retention-days: 7
+          if-no-files-found: ignore
+          path: drcin
       - name: tile delay classes for the timing model
         if: always() && matrix.block == 'tile'
         run: tools/tile_arcs.sh 2>&1 | tee results/tile/arcs.log || true
@@ -155,6 +172,96 @@ jobs:
             git fetch -q origin main && git reset -q --hard origin/main
             mkdir -p results/core && cp /tmp/gls_core.log results/core/gls.log
             git add results/core/gls.log && git commit -qm "results: core netlist simulation from run ${{ github.run_id }}" || exit 0
+            git push -q origin HEAD:main && exit 0
+            sleep $((RANDOM % 20 + 5))
+          done
+  drc_core:
+    # Magic and KLayout DRC of the 64 x 12 core, each in its own job on the final GDS: together with the flow they do not
+    # fit into one 350 min job (Magic alone took 2 h 42 min)
+    needs: [plan, flow]
+    if: always() && needs.plan.outputs.core == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        step: [Magic.DRC, KLayout.DRC]
+    steps:
+      - name: free disk, add swap
+        run: |
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /opt/hostedtoolcache/CodeQL
+          sudo swapoff -a; sudo fallocate -l 40G /swapfile2 && sudo chmod 600 /swapfile2 && sudo mkswap -q /swapfile2 && sudo swapon /swapfile2; free -g
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with:
+          path: ~/pdk
+          key: pdk-sky130A-librelane-3.0.17
+      - uses: actions/download-artifact@v4
+        with:
+          name: drcin-core
+          path: flow/core/drcin
+      - name: ${{ matrix.step }}
+        run: |
+          python3 -m of130.gen_rtl 8 6 64 12 > /dev/null
+          OF130_KEEP_DRC=1 python3 flow/core/gen_config.py
+          D=of130_core_64x12; ls -la flow/core/drcin
+          python3 -c "
+          import json, os
+          s = {'gds': '/work/flow/core/drcin/$D.gds', 'metrics': {}}
+          if os.path.exists('flow/core/drcin/$D.def'): s['def'] = '/work/flow/core/drcin/$D.def'
+          json.dump(s, open('flow/core/drcin/state.json', 'w'))"
+          ( while sleep 600; do echo "$(date +%H:%M) $(free -m | awk '/Mem/{print "mem",$3}')"; done ) &
+          docker run --rm -v "$PWD:/work" -v "$HOME/pdk:/pdk" -w /work/flow/core ghcr.io/librelane/librelane:3.0.17 \
+            librelane --pdk-root /pdk --pdk sky130A --run-tag drc --with-initial-state /work/flow/core/drcin/state.json \
+            --only ${{ matrix.step }} config.json > drc.log 2>&1 || echo "DRC STEP FAILED"
+          kill %1 2>/dev/null || true
+          tail -40 drc.log
+          sudo chown -R $USER flow
+      - name: summary
+        if: always()
+        run: |
+          T=$(echo ${{ matrix.step }} | cut -d. -f1 | tr A-Z a-z); O=results/core/drc_$T.txt; mkdir -p results/core
+          R=flow/core/runs/drc
+          python3 - "$R" "$T" > $O <<'P' || true
+          import json, glob, sys, re, collections
+          run, t = sys.argv[1], sys.argv[2]
+          st = sorted(glob.glob(run + '/*/state_out.json'))
+          m = json.load(open(st[-1])).get('metrics', {}) if st else {}
+          print('%s DRC of the full 64 x 12 GDS (run ${{ github.run_id }})' % t)
+          for k, v in sorted(m.items()):
+              if 'drc' in k: print(k, v)
+          if t == 'magic':
+              for rpt in glob.glob(run + '/*-magic-drc/reports/drc.magic.rpt'):
+                  rules = collections.Counter(); cur = None
+                  for line in open(rpt, errors='replace'):
+                      l = line.strip()
+                      if l and not re.match(r'^[-0-9. ]+(um)?( |$)', l) and not l.startswith('-') and not l.startswith('['): cur = l[:110]
+                      elif cur and re.match(r'^-?[0-9.]+(um)? ', l): rules[cur] += 1
+                  for r, n in rules.most_common(40): print('%8d  %s' % (n, r))
+          else:
+              for x in glob.glob(run + '/*-klayout-drc/reports/*.xml') + glob.glob(run + '/*-klayout-drc/reports/*.lyrdb'):
+                  cats = collections.Counter(re.findall(r'<category>\'?([^<\']+)\'?</category>', open(x, errors='replace').read()))
+                  print(x.split('/')[-1], sum(cats.values()), 'items'); [print('%8d  %s' % (n, c)) for c, n in cats.most_common(40)]
+          P
+          tail -60 drc.log >> $O 2>/dev/null || true
+          cat $O
+      - name: keep reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: drc-core-${{ matrix.step }}
+          retention-days: 30
+          path: flow/core/runs/drc/*/reports
+      - name: publish
+        if: always()
+        run: |
+          T=$(echo ${{ matrix.step }} | cut -d. -f1 | tr A-Z a-z)
+          git config user.name "of130-ci"; git config user.email "ci@users.noreply.github.com"
+          cp results/core/drc_$T.txt /tmp/drc.txt
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            mkdir -p results/core && cp /tmp/drc.txt results/core/drc_$T.txt
+            git add results/core/drc_$T.txt && git commit -qm "results: core $T DRC from run ${{ github.run_id }}" || exit 0
             git push -q origin HEAD:main && exit 0
             sleep $((RANDOM % 20 + 5))
           done

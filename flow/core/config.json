@@ -26967,7 +26967,11 @@
   "flow": "Classic",
   "substituting_steps": {
    "Magic.WriteLEF": null,
-   "Odb.CheckDesignAntennaProperties": null
+   "Odb.CheckDesignAntennaProperties": null,
+   "Magic.DRC": null,
+   "KLayout.DRC": null,
+   "Checker.MagicDRC": null,
+   "Checker.KLayoutDRC": null
   }
  },
  "EXTRA_EXCLUDED_CELLS": [
@@ -26988,10 +26992,10 @@
  "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": 500,
  "CTS_CLK_MAX_WIRE_LENGTH": 350,
  "CTS_MAX_SLEW": 0.45,
- "CTS_SINK_CLUSTERING_SIZE": 10,
+ "CTS_SINK_CLUSTERING_SIZE": 8,
  "CTS_SINK_CLUSTERING_MAX_DIAMETER": 60,
- "PL_RESIZER_HOLD_SLACK_MARGIN": 0.3,
- "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.25,
+ "PL_RESIZER_HOLD_SLACK_MARGIN": 0.5,
+ "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.5,
  "GRT_ANTENNA_REPAIR_ITERS": 10,
  "GRT_ANTENNA_REPAIR_MARGIN": 20,
  "DRT_ANTENNA_REPAIR_ITERS": 3,

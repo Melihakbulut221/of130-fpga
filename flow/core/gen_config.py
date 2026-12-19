@@ -69,6 +69,12 @@ print("combinational arcs dropped per corner:", n)
 
 W, H = tuple(map(int, os.environ["OF130_CORE_SIZE"].split("x"))) if "OF130_CORE_SIZE" in os.environ else A.A3P030
 F = A.Fabric(W, H)
+# steps replaced by nothing. On the 64 x 12 core Magic DRC of the full GDS alone took 2 h 42 min and the run reached the
+# 350 min CI job limit inside KLayout DRC, so CI runs both DRCs as separate jobs on the final GDS (OF130_KEEP_DRC=1
+# writes the config those jobs use)
+SUBST = {"Magic.WriteLEF": None, "Odb.CheckDesignAntennaProperties": None}
+if (W, H) == tuple(A.A3P030) and not os.environ.get("OF130_KEEP_DRC"):
+    SUBST.update({"Magic.DRC": None, "KLayout.DRC": None, "Checker.MagicDRC": None, "Checker.KLayoutDRC": None})
 lef = open(os.path.join(MAC, "of130_tile.lef")).read()
 TW, TH = map(float, re.search(r"SIZE\s+([\d.]+)\s+BY\s+([\d.]+)", lef).groups())
 CX, CY = 30.0, 30.0                 # channel widths
@@ -133,15 +139,16 @@ cfg = {
     # wide metal (met3.3d) and whose cell abstracts carry n-wells without taps (nwell.4)
     "MAGIC_DRC_USE_GDS": True, "PRIMARY_GDSII_STREAMOUT_TOOL": "klayout",
     # no core LEF (it took 3 of the 5 hours of the first run): nothing places the core yet
-    "meta": {"version": 2, "flow": "Classic", "substituting_steps": {"Magic.WriteLEF": None, "Odb.CheckDesignAntennaProperties": None}},
+    "meta": {"version": 2, "flow": "Classic", "substituting_steps": SUBST},
     "EXTRA_EXCLUDED_CELLS": ["sky130_fd_sc_hd__clkdlybuf4s*", "sky130_fd_sc_hd__dlygate4sd*", "sky130_fd_sc_hd__dlymetal6s*",
                              "sky130_fd_sc_hd__buf_1", "sky130_fd_sc_hd__clkbuf_1"],
     "RSZ_CORNERS": ["max_ss_100C_1v60", "min_ff_n40C_1v95"],
     "RUN_POST_GRT_DESIGN_REPAIR": True, "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 40, "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 30,
     "DESIGN_REPAIR_MAX_WIRE_LENGTH": 500, "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": 500,
     # clock tree: the first run had 25 TCK nets over 0.75 ns at ss (800 um wires) and leaf buffers with 11-13 sinks
-    "CTS_CLK_MAX_WIRE_LENGTH": 350, "CTS_MAX_SLEW": 0.45, "CTS_SINK_CLUSTERING_SIZE": 10, "CTS_SINK_CLUSTERING_MAX_DIAMETER": 60,
-    "PL_RESIZER_HOLD_SLACK_MARGIN": 0.3, "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.25,
+    "CTS_CLK_MAX_WIRE_LENGTH": 350, "CTS_MAX_SLEW": 0.45, "CTS_SINK_CLUSTERING_SIZE": 8, "CTS_SINK_CLUSTERING_MAX_DIAMETER": 60,
+    # the 64 x 12 run with 0.25 ns after global routing still ended 0.13 ns short at ff after detailed routing (4 paths)
+    "PL_RESIZER_HOLD_SLACK_MARGIN": 0.5, "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.5,
     "GRT_ANTENNA_REPAIR_ITERS": 10, "GRT_ANTENNA_REPAIR_MARGIN": 20, "DRT_ANTENNA_REPAIR_ITERS": 3,
     "DRT_OPT_ITERS": 40,
     # 64 x 12 with 3 um halos: global routing ended with 112 overflowing GCells (at most 2 tracks, met3/met4) and

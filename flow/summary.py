@@ -58,9 +58,14 @@ if sta:
             print(''.join(lines[:70])[:6000])
             open(os.path.join(out, 'ss_' + name), 'w').write(''.join(lines[:400] if name == 'max.rpt' else lines[:3000]))
     # the worst hold paths (fast corner, maximum parasitics)
-    f = os.path.join(sta[-1], 'max_ff_n40C_1v95', 'min.rpt')
-    if os.path.exists(f):
-        open(os.path.join(out, 'ff_min.rpt'), 'w').write(''.join(open(f, errors='replace').readlines()[:300]))
+    for c in ('nom_ff_n40C_1v95', 'max_ff_n40C_1v95', 'min_ff_n40C_1v95'):
+        f = os.path.join(sta[-1], c, 'min.rpt')
+        if os.path.exists(f):
+            open(os.path.join(out, 'ff_min.rpt'), 'w').write(''.join(open(f, errors='replace').readlines()[:300]))
+            v = os.path.join(sta[-1], c, 'violator_list.rpt')
+            if os.path.exists(v):
+                shutil.copy(v, os.path.join(out, 'ff_violator_list.rpt'))
+            break
 
 # what the Magic DRC and the XOR found
 import re, collections
