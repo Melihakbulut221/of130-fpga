@@ -1,6 +1,6 @@
 {
    "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
-   "invocation": "stat -json -liberty /work/flow/core/runs/ci/tmp/8de3a621b02b4a1b9fd1f8e08f48eab0.lib ",
+   "invocation": "stat -json -liberty /work/flow/core/runs/ci/tmp/26b23792c1cf447e8397c8a0cc5b50a2.lib ",
    "modules": {
       "\\of130_core_64x12": {
          "num_wires":         74459,
