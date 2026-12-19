@@ -102,7 +102,7 @@ cfg = {
     "DESIGN_NAME": f"of130_core_{W}x{H}",
     "VERILOG_FILES": [f"dir::../../rtl/of130_core_{W}x{H}.v", f"dir::../../rtl/of130_fabric_{W}x{H}.v"],
     "CLOCK_PORT": "tck", "CLOCK_PERIOD": 50,
-    "PNR_SDC_FILE": "dir::../core/core.sdc", "SIGNOFF_SDC_FILE": "dir::../core/core.sdc",
+    "PNR_SDC_FILE": "dir::../core/core_pnr.sdc", "SIGNOFF_SDC_FILE": "dir::../core/core.sdc",
     "FP_SIZING": "absolute", "DIE_AREA": DIE,
     "CORE_AREA": [CM, CM, DIE[2] - CM, DIE[3] - CM],
     "PL_TARGET_DENSITY_PCT": 45,

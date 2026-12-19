@@ -6,7 +6,7 @@
  ],
  "CLOCK_PORT": "tck",
  "CLOCK_PERIOD": 50,
- "PNR_SDC_FILE": "dir::../core/core.sdc",
+ "PNR_SDC_FILE": "dir::../core/core_pnr.sdc",
  "SIGNOFF_SDC_FILE": "dir::../core/core.sdc",
  "FP_SIZING": "absolute",
  "DIE_AREA": [
