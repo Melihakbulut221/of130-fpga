@@ -1,0 +1,24 @@
+   Number of cells:              13359
+     $_AND_                       4799
+     $_DFF_PN0_                     23
+     $_DFF_PN1_                      3
+     $_DFF_P_                     1261
+     $_NOT_                       4258
+     $_OR_                        2247
+     of130_tile                    768
+
+8. Executing Verilog backend.
+
+8.1. Executing BMUXMAP pass.
+
+8.2. Executing DEMUXMAP pass.
+Dumping module `\of130_core_64x12'.
+
+End of script. Logfile hash: 27de1a4cba, CPU: user 20.88s system 0.87s, MEM: 3215.88 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 83% 4x read_verilog (18 sec), 5% 1x opt_clean (1 sec), ...
+longshift: PASS 48 steps, idcode ok (no readback)
+mutant mut_longshift (must fail): FAIL 48 of 48 steps wrong, 0 readback bits wrong, controls 0, idcode 10130001
+counter8: PASS 400 steps, idcode ok (no readback)
+uart_tx: PASS 400 steps, idcode ok (no readback)
+== core netlist: 3 of 3 pass
