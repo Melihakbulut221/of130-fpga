@@ -129,7 +129,7 @@ cfg = {
     # wide metal (met3.3d) and whose cell abstracts carry n-wells without taps (nwell.4)
     "MAGIC_DRC_USE_GDS": True, "PRIMARY_GDSII_STREAMOUT_TOOL": "klayout",
     # no core LEF (it took 3 of the 5 hours of the first run): nothing places the core yet
-    "meta": {"version": 2, "substituting_steps": {"Magic.WriteLEF": None}},
+    "meta": {"version": 2, "flow": "Classic", "substituting_steps": {"Magic.WriteLEF": None}},
     "EXTRA_EXCLUDED_CELLS": ["sky130_fd_sc_hd__clkdlybuf4s*", "sky130_fd_sc_hd__dlygate4sd*", "sky130_fd_sc_hd__dlymetal6s*",
                              "sky130_fd_sc_hd__buf_1", "sky130_fd_sc_hd__clkbuf_1"],
     "RSZ_CORNERS": ["max_ss_100C_1v60", "min_ff_n40C_1v95"],

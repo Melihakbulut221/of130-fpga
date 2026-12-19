@@ -1761,6 +1761,7 @@
  "PRIMARY_GDSII_STREAMOUT_TOOL": "klayout",
  "meta": {
   "version": 2,
+  "flow": "Classic",
   "substituting_steps": {
    "Magic.WriteLEF": null
   }
