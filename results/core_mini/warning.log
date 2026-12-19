@@ -1031,3 +1031,5 @@
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
 Threshold for Threshold-surpassing long wires is not set. The checker will be skipped.
 'VSRC_LOC_FILES' was not given a value, which may make the results of IR drop analysis inaccurate. If you are not integrating a top-level chip for manufacture, you may ignore this warning, otherwise, see the documentation for 'VSRC_LOC_FILES'.
+76585 Magic DRC errors found.
+3329 LVS errors found.
