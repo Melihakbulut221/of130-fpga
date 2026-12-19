@@ -144,6 +144,9 @@ cfg = {
     "PL_RESIZER_HOLD_SLACK_MARGIN": 0.3, "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.25,
     "GRT_ANTENNA_REPAIR_ITERS": 10, "GRT_ANTENNA_REPAIR_MARGIN": 20, "DRT_ANTENNA_REPAIR_ITERS": 3,
     "DRT_OPT_ITERS": 40,
+    # 64 x 12 with 3 um halos: global routing ended with 112 overflowing GCells (at most 2 tracks, met3/met4) and
+    # stopped; detailed routing takes it from there, and route DRC, Magic, KLayout and LVS check the outcome
+    "GRT_ALLOW_CONGESTION": True, "GRT_OVERFLOW_ITERS": 150,
     "LINTER_ERROR_ON_LATCH": False, "ERROR_ON_SYNTH_CHECKS": False,
     "DIODE_ON_PORTS": "in",
 }

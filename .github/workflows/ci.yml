@@ -76,6 +76,7 @@ jobs:
         if: always()
         run: |
           B=${{ matrix.block }}
+          rm -f results/$B/*.txt results/$B/*.json results/$B/*.rpt results/$B/*.log results/$B/layout.*   # nothing stale from an earlier run
           python3 flow/summary.py flow/$B/runs/ci results/$B || true
           D=$(python3 -c "import json;print(json.load(open('flow/$B/config.json'))['DESIGN_NAME'])")
           python3 flow/draw_layout.py flow/$B/runs/ci $D $(ls -d ~/pdk/ciel/sky130/versions/*/sky130A | head -1) results/$B/layout.svg || true
