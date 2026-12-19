@@ -25,8 +25,8 @@ trademarks of their owner and are used here only to name the public document thi
 | Physical (tile) | LibreLane 3.0.17, SKY130A `sky130_fd_sc_hd`: 145 x 155 µm, 1,294 std cells; Magic DRC 0, KLayout DRC 0, LVS 0, antenna 0; max slew 0 and max cap 0 in all 9 corners; setup +15.6 ns / hold +0.11 ns at a 20 ns configuration clock; one fanout warning (the clock-tree root drives 16 clock buffers, limit 10, no slew or cap violation) |
 | Gate level | the routed tile netlist in the 8 x 6 core (JTAG load, unit-delay cell models): 7 of 7 sample tests pass |
 | Timing model | delay classes measured on the routed tile at tt / ss / ff (`results/tile/arcs_*.txt`): segment pass 0.42 / 0.73 / 0.29 ns, segment end to new segment 1.71 / 3.33 / 1.07 ns, user flip-flop clock-to-output 2.39 / 4.75 / 1.52 ns |
-| Top level (64 x 12) | 768 tile macros + 258,651 std cells, 11.31 x 2.33 mm (30 µm channels): Magic DRC 0 and KLayout DRC 0 on the full GDS, LVS "circuits match uniquely", XOR 0, antenna 0; setup +2.14 ns / hold +0.11 ns over tt / ss / ff at a 50 ns TCK; still open: 65 TritonRoute markers (not seen by Magic, KLayout or LVS), 7 max-slew pins at ss (worst 1.31 ns against 0.75 ns) and 5 fanout warnings (11–12 loads, limit 10); a run with 36 µm channels is under way |
-| Top level (8 x 6) | `flow/core_mini`, same recipe: Magic / KLayout DRC 0, LVS match, XOR 0, antenna 0, slew / cap / fanout 0, setup +14.1 ns / hold +0.46 ns |
+| Top level (64 x 12) | 768 tile macros + 311,031 std cells, 11.69 x 2.40 mm (28.0 mm², 36 µm channels): route DRC 0, Magic DRC 0 and KLayout DRC 0 on the full GDS, LVS "circuits match uniquely", XOR 0, antenna 0; max slew 0 and max cap 0 in tt / ss / ff; setup +2.25 ns / hold +0.10 ns at a 50 ns TCK; two fanout warnings (two wire buffers drive 12 loads, limit 10, no slew or cap violation) |
+| Top level (8 x 6) | `flow/core_mini`, same recipe: route / Magic / KLayout DRC 0, LVS match, XOR 0, antenna 0, slew / cap / fanout 0, setup +14.6 ns / hold +0.47 ns |
 | Gate level (core) | the routed 64 x 12 core netlist loaded through JTAG (unit delays): longshift, counter8, uart_tx pass, mutant caught, IDCODE read |
 
 Front-end results (`results/frontend/`, 64 x 12 device):
@@ -57,7 +57,7 @@ python3 -m of130.frontend designs/counter8.v counter8 --size 64x12 --out build/f
 ```
 
 The physical flow runs in CI (`.github/workflows/ci.yml`): put `[flow:tile]`, `[flow:core_mini]` or `[flow:core]` in a
-commit message or start the workflow by hand (`flow` input). The 64 x 12 core takes about 4 hours; its Magic and
+commit message or start the workflow by hand (`flow` input). The 64 x 12 core takes about 2.5 hours; its Magic and
 KLayout DRC run afterwards as two separate jobs on the final GDS (`drc_core`, results in `results/core/drc_*.txt`),
 because the whole sign-off does not fit into one 350-minute CI job.
 
