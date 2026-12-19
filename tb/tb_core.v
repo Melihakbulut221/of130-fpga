@@ -14,7 +14,7 @@
 `define TS 10
 `endif
 module tb;
-    reg tck = 0, tms = 1, tdi = 0, trst_n = 0;
+    reg tck = 0, tms = 1, tdi = 0, trst_n = 1;
     wire tdo;
     reg [5:0] gpad = 0;
     reg [`NP-1:0] pad_in = 0;
@@ -54,6 +54,7 @@ module tb;
             $display("FAIL usage: +bits=<file> +vec=<file> +ioc=<file>"); $finish;
         end
         $readmemb(fbits, bits);
+        #(`HC) trst_n = 0;                                            // a real TRST pulse: the netlist's reset is edge-triggered
         #(`HC) trst_n = 1;
         for (i = 0; i < 5; i = i + 1) clk(1, 0);
         clk(0, 0);                                                      // Run-Test/Idle

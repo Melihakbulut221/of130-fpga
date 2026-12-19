@@ -220,7 +220,7 @@ def core_verilog(W, H):
          "    // ---- JTAG TAP controller",
          "    localparam TLR = 4'd0, RTI = 4'd1, SDS = 4'd2, CDR = 4'd3, SDR = 4'd4, E1D = 4'd5, PDR = 4'd6, E2D = 4'd7, UDR = 4'd8,",
          "               SIS = 4'd9, CIR = 4'd10, SIR = 4'd11, E1I = 4'd12, PIR = 4'd13, E2I = 4'd14, UIR = 4'd15;",
-         "    reg [3:0] st;",
+         "    (* fsm_encoding = \"none\" *) reg [3:0] st;   // binary: every code is a state, so 5 TMS=1 clocks reach TLR from any power-up state",
          "    always @(posedge tck or negedge trst_n)",
          "        if (!trst_n) st <= TLR;",
          "        else case (st)",
