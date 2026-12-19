@@ -13,55 +13,61 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                                  25.000000   25.000000   clock tck' (rise edge)
                                   0.000000   25.000000   clock source latency
-     2    0.045020    0.194834    0.148852   25.148851 v tck (in)
+     2    0.051282    0.221443    0.169402   25.169401 v tck (in)
                                                          tck (net)
-                      0.195246    0.000000   25.148851 v wire1283/A (sky130_fd_sc_hd__buf_6)
-     1    0.038423    0.081495    0.325619   25.474470 v wire1283/X (sky130_fd_sc_hd__buf_6)
-                                                         net1282 (net)
-                      0.082675    0.007367   25.481836 v wire1282/A (sky130_fd_sc_hd__buf_6)
-     2    0.052090    0.099918    0.284690   25.766525 v wire1282/X (sky130_fd_sc_hd__buf_6)
-                                                         net1281 (net)
-                      0.099943    0.001377   25.767902 v delaybuf_0_tck/A (sky130_fd_sc_hd__clkbuf_16)
-     1    0.048980    0.083157    0.314653   26.082556 v delaybuf_0_tck/X (sky130_fd_sc_hd__clkbuf_16)
+                      0.221896    0.000000   25.169401 v wire1287/A (sky130_fd_sc_hd__buf_6)
+     1    0.040904    0.084865    0.341855   25.511255 v wire1287/X (sky130_fd_sc_hd__buf_6)
+                                                         net1286 (net)
+                      0.086116    0.007873   25.519129 v wire1286/A (sky130_fd_sc_hd__buf_6)
+     2    0.048175    0.094746    0.281219   25.800348 v wire1286/X (sky130_fd_sc_hd__buf_6)
+                                                         net1285 (net)
+                      0.094785    0.001668   25.802015 v delaybuf_0_tck/A (sky130_fd_sc_hd__clkbuf_16)
+     1    0.042151    0.077646    0.307184   26.109200 v delaybuf_0_tck/X (sky130_fd_sc_hd__clkbuf_16)
                                                          delaynet_0_tck (net)
-                      0.085996    0.012360   26.094915 v wire1324/A (sky130_fd_sc_hd__buf_6)
-     1    0.038548    0.081886    0.269642   26.364557 v wire1324/X (sky130_fd_sc_hd__buf_6)
-                                                         net1323 (net)
-                      0.083066    0.008022   26.372580 v clkbuf_regs_0_tck/A (sky130_fd_sc_hd__clkbuf_16)
-     1    0.008443    0.046602    0.261510   26.634089 v clkbuf_regs_0_tck/X (sky130_fd_sc_hd__clkbuf_16)
+                      0.078611    0.008370   26.117569 v wire1331/A (sky130_fd_sc_hd__buf_6)
+     1    0.041524    0.085864    0.269283   26.386852 v wire1331/X (sky130_fd_sc_hd__buf_6)
+                                                         net1330 (net)
+                      0.087096    0.008434   26.395287 v clkbuf_regs_0_tck/A (sky130_fd_sc_hd__clkbuf_16)
+     1    0.008528    0.046697    0.263739   26.659025 v clkbuf_regs_0_tck/X (sky130_fd_sc_hd__clkbuf_16)
                                                          tck_regs (net)
-                      0.046602    0.000311   26.634399 v clkbuf_0_tck_regs/A (sky130_fd_sc_hd__clkbuf_16)
-     2    0.040650    0.077426    0.283999   26.918400 v clkbuf_0_tck_regs/X (sky130_fd_sc_hd__clkbuf_16)
+                      0.046697    0.000327   26.659353 v clkbuf_0_tck_regs/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.030601    0.067106    0.271038   26.930391 v clkbuf_0_tck_regs/X (sky130_fd_sc_hd__clkbuf_16)
                                                          clknet_0_tck_regs (net)
-                      0.077457    0.001544   26.919943 v wire1299/A (sky130_fd_sc_hd__buf_6)
-     1    0.023751    0.063697    0.245775   27.165718 v wire1299/X (sky130_fd_sc_hd__buf_6)
-                                                         net1298 (net)
-                      0.063879    0.003116   27.168833 v clkbuf_1_0_0_tck_regs/A (sky130_fd_sc_hd__clkbuf_8)
-     3    0.046567    0.109112    0.308532   27.477365 v clkbuf_1_0_0_tck_regs/X (sky130_fd_sc_hd__clkbuf_8)
+                      0.067284    0.003201   26.933592 v wire1303/A (sky130_fd_sc_hd__buf_6)
+     1    0.024339    0.064360    0.242446   27.176039 v wire1303/X (sky130_fd_sc_hd__buf_6)
+                                                         net1302 (net)
+                      0.064488    0.002736   27.178774 v clkbuf_1_0_0_tck_regs/A (sky130_fd_sc_hd__clkbuf_8)
+     3    0.060418    0.130639    0.329393   27.508167 v clkbuf_1_0_0_tck_regs/X (sky130_fd_sc_hd__clkbuf_8)
                                                          clknet_1_0_0_tck_regs (net)
-                      0.109136    0.001391   27.478756 v max_length1301/A (sky130_fd_sc_hd__buf_6)
-     2    0.042861    0.087510    0.285805   27.764561 v max_length1301/X (sky130_fd_sc_hd__buf_6)
-                                                         net1300 (net)
-                      0.089193    0.009761   27.774323 v clkbuf_3_0_0_tck_regs/A (sky130_fd_sc_hd__clkbuf_8)
-     2    0.083643    0.172425    0.364015   28.138336 v clkbuf_3_0_0_tck_regs/X (sky130_fd_sc_hd__clkbuf_8)
+                      0.130658    0.001782   27.509949 v max_length1305/A (sky130_fd_sc_hd__buf_6)
+     2    0.051738    0.099850    0.306777   27.816725 v max_length1305/X (sky130_fd_sc_hd__buf_6)
+                                                         net1304 (net)
+                      0.101434    0.010427   27.827152 v clkbuf_3_0_0_tck_regs/A (sky130_fd_sc_hd__clkbuf_8)
+     1    0.024500    0.075403    0.293699   28.120852 v clkbuf_3_0_0_tck_regs/X (sky130_fd_sc_hd__clkbuf_8)
                                                          clknet_3_0_0_tck_regs (net)
-                      0.175243    0.018542   28.156879 v clkbuf_4_0__f_tck_regs/A (sky130_fd_sc_hd__clkbuf_16)
-     5    0.084501    0.117375    0.378927   28.535805 v clkbuf_4_0__f_tck_regs/X (sky130_fd_sc_hd__clkbuf_16)
-                                                         clknet_4_0__leaf_tck_regs (net)
-                      0.121435    0.017696   28.553501 v clkbuf_leaf_0_tck_regs/A (sky130_fd_sc_hd__clkbuf_8)
-    10    0.032824    0.087336    0.320600   28.874102 v clkbuf_leaf_0_tck_regs/X (sky130_fd_sc_hd__clkbuf_8)
-                                                         clknet_leaf_0_tck_regs (net)
-                      0.087345    0.000908   28.875010 v _1015__1280/A (sky130_fd_sc_hd__inv_2)
-     1    0.003084    0.039678    0.078744   28.953754 ^ _1015__1280/Y (sky130_fd_sc_hd__inv_2)
-                                                         net1279 (net)
-                      0.039678    0.000076   28.953831 ^ _1720_/CLK (sky130_fd_sc_hd__dfrtp_2)
-     1    0.002872    0.074675    0.816380   29.770210 v _1720_/Q (sky130_fd_sc_hd__dfrtp_2)
+                      0.075525    0.002819   28.123671 v wire1307/A (sky130_fd_sc_hd__buf_8)
+     2    0.073886    0.108371    0.292561   28.416231 v wire1307/X (sky130_fd_sc_hd__buf_8)
+                                                         net1306 (net)
+                      0.109191    0.007798   28.424030 v clkbuf_4_1__f_tck_regs/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.052628    0.086667    0.323460   28.747490 v clkbuf_4_1__f_tck_regs/X (sky130_fd_sc_hd__clkbuf_16)
+                                                         clknet_4_1__leaf_tck_regs (net)
+                      0.088089    0.008811   28.756302 v wire1308/A (sky130_fd_sc_hd__buf_8)
+     4    0.052602    0.085708    0.279071   29.035372 v wire1308/X (sky130_fd_sc_hd__buf_8)
+                                                         net1307 (net)
+                      0.087407    0.009848   29.045221 v clkbuf_leaf_1_tck_regs/A (sky130_fd_sc_hd__clkbuf_8)
+     7    0.026560    0.078786    0.291587   29.336807 v clkbuf_leaf_1_tck_regs/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_leaf_1_tck_regs (net)
+                      0.078791    0.000732   29.337540 v _1015__1284/A (sky130_fd_sc_hd__inv_2)
+     1    0.003932    0.042584    0.080206   29.417746 ^ _1015__1284/Y (sky130_fd_sc_hd__inv_2)
+                                                         net1283 (net)
+                      0.042584    0.000098   29.417843 ^ _1720_/CLK (sky130_fd_sc_hd__dfrtp_2)
+     1    0.004091    0.080556    0.830491   30.248335 v _1720_/Q (sky130_fd_sc_hd__dfrtp_2)
                                                          net234 (net)
-                      0.074675    0.000089   29.770300 v output234/A (sky130_fd_sc_hd__buf_2)
-     1    0.034513    0.166888    0.364796   30.135096 v output234/X (sky130_fd_sc_hd__buf_2)
+                      0.080556    0.000142   30.248476 v output234/A (sky130_fd_sc_hd__buf_2)
+     1    0.034495    0.166798    0.367596   30.616072 v output234/X (sky130_fd_sc_hd__buf_2)
                                                          tdo (net)
-                      0.166889    0.000810   30.135906 v tdo (out)
-                                             30.135906   data arrival time
+                      0.166799    0.000810   30.616882 v tdo (out)
+                                             30.616882   data arrival time
 
                                  50.000000   50.000000   clock tck (rise edge)
                                   0.000000   50.000000   clock network delay (propagated)
@@ -71,9 +77,9 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              39.749996   data required time
 ---------------------------------------------------------------------------------------------
                                              39.749996   data required time
-                                            -30.135906   data arrival time
+                                            -30.616882   data arrival time
 ---------------------------------------------------------------------------------------------
-                                              9.614091   slack (MET)
+                                              9.133114   slack (MET)
 
 
 
@@ -91,18 +97,27 @@ No paths found.
 ============================================================================
 ======================= nom_ss_100C_1v60 Corner ===================================
 
+max slew
+
+Pin                                        Limit        Slew       Slack
+------------------------------------------------------------------------
+wire360/A                               0.750000    0.770522   -0.020522 (VIOLATED)
+load_slew361/A                          0.750000    0.770519   -0.020519 (VIOLATED)
+wire368/A                               0.750000    0.770519   -0.020519 (VIOLATED)
+_1033_/Y                                0.750000    0.770517   -0.020517 (VIOLATED)
+
 max fanout
 
 Pin                                   Limit Fanout  Slack
 ---------------------------------------------------------
-wire692/X                                10     12     -2 (VIOLATED)
+hold1925/X                               10     12     -2 (VIOLATED)
 
 
 
 ===========================================================================
 report_parasitic_annotation -report_unannotated
 ============================================================================
-Found 1228 unannotated drivers.
+Found 1225 unannotated drivers.
  clkload0/X
  clkload1/X
  clkload10/Y
@@ -110,38 +125,38 @@ Found 1228 unannotated drivers.
  clkload12/Y
  clkload13/Y
  clkload14/Y
- clkload15/Y
+ clkload15/X
  clkload16/X
  clkload17/Y
  clkload18/Y
- clkload19/Y
+ clkload19/X
  clkload2/Y
- clkload20/Y
+ clkload20/X
  clkload21/Y
- clkload22/X
+ clkload22/Y
  clkload23/X
- clkload24/X
- clkload25/X
- clkload26/X
- clkload27/X
+ clkload24/Y
+ clkload25/Y
+ clkload26/Y
+ clkload27/Y
  clkload28/Y
  clkload29/Y
  clkload3/Y
  clkload30/Y
- clkload31/X
- clkload32/X
- clkload33/X
+ clkload31/Y
+ clkload32/Y
+ clkload33/Y
  clkload34/X
- clkload35/Y
- clkload36/Y
+ clkload35/X
+ clkload36/X
  clkload37/X
  clkload38/Y
- clkload39/X
+ clkload39/Y
  clkload4/Y
  clkload40/X
  clkload41/X
  clkload42/X
- clkload43/X
+ clkload43/Y
  clkload44/X
  clkload45/X
  clkload46/X
@@ -161,9 +176,6 @@ Found 1228 unannotated drivers.
  clkload59/X
  clkload6/Y
  clkload60/X
- clkload61/X
- clkload62/X
- clkload63/X
  clkload7/Y
  clkload8/Y
  clkload9/Y
@@ -209,10 +221,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_0_0/w_out[7]
  u_fabric.t_0_0/w_out[8]
  u_fabric.t_0_0/w_out[9]
- u_fabric.t_0_0_696/HI
- u_fabric.t_0_0_697/HI
- u_fabric.t_0_0_698/HI
- u_fabric.t_0_0_699/HI
  u_fabric.t_0_0_700/HI
  u_fabric.t_0_0_701/HI
  u_fabric.t_0_0_702/HI
@@ -252,6 +260,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_0_0_736/HI
  u_fabric.t_0_0_737/HI
  u_fabric.t_0_0_738/HI
+ u_fabric.t_0_0_739/HI
+ u_fabric.t_0_0_740/HI
+ u_fabric.t_0_0_741/HI
+ u_fabric.t_0_0_742/HI
  u_fabric.t_0_1/w_out[0]
  u_fabric.t_0_1/w_out[10]
  u_fabric.t_0_1/w_out[11]
@@ -275,10 +287,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_0_1/w_out[7]
  u_fabric.t_0_1/w_out[8]
  u_fabric.t_0_1/w_out[9]
- u_fabric.t_0_1_739/HI
- u_fabric.t_0_1_740/HI
- u_fabric.t_0_1_741/HI
- u_fabric.t_0_1_742/HI
  u_fabric.t_0_1_743/HI
  u_fabric.t_0_1_744/HI
  u_fabric.t_0_1_745/HI
@@ -298,6 +306,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_0_1_759/HI
  u_fabric.t_0_1_760/HI
  u_fabric.t_0_1_761/HI
+ u_fabric.t_0_1_762/HI
+ u_fabric.t_0_1_763/HI
+ u_fabric.t_0_1_764/HI
+ u_fabric.t_0_1_765/HI
  u_fabric.t_0_2/w_out[0]
  u_fabric.t_0_2/w_out[10]
  u_fabric.t_0_2/w_out[11]
@@ -321,10 +333,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_0_2/w_out[7]
  u_fabric.t_0_2/w_out[8]
  u_fabric.t_0_2/w_out[9]
- u_fabric.t_0_2_762/HI
- u_fabric.t_0_2_763/HI
- u_fabric.t_0_2_764/HI
- u_fabric.t_0_2_765/HI
  u_fabric.t_0_2_766/HI
  u_fabric.t_0_2_767/HI
  u_fabric.t_0_2_768/HI
@@ -344,6 +352,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_0_2_782/HI
  u_fabric.t_0_2_783/HI
  u_fabric.t_0_2_784/HI
+ u_fabric.t_0_2_785/HI
+ u_fabric.t_0_2_786/HI
+ u_fabric.t_0_2_787/HI
+ u_fabric.t_0_2_788/HI
  u_fabric.t_0_3/w_out[0]
  u_fabric.t_0_3/w_out[10]
  u_fabric.t_0_3/w_out[11]
@@ -367,10 +379,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_0_3/w_out[7]
  u_fabric.t_0_3/w_out[8]
  u_fabric.t_0_3/w_out[9]
- u_fabric.t_0_3_785/HI
- u_fabric.t_0_3_786/HI
- u_fabric.t_0_3_787/HI
- u_fabric.t_0_3_788/HI
  u_fabric.t_0_3_789/HI
  u_fabric.t_0_3_790/HI
  u_fabric.t_0_3_791/HI
@@ -390,6 +398,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_0_3_805/HI
  u_fabric.t_0_3_806/HI
  u_fabric.t_0_3_807/HI
+ u_fabric.t_0_3_808/HI
+ u_fabric.t_0_3_809/HI
+ u_fabric.t_0_3_810/HI
+ u_fabric.t_0_3_811/HI
  u_fabric.t_0_4/w_out[0]
  u_fabric.t_0_4/w_out[10]
  u_fabric.t_0_4/w_out[11]
@@ -413,10 +425,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_0_4/w_out[7]
  u_fabric.t_0_4/w_out[8]
  u_fabric.t_0_4/w_out[9]
- u_fabric.t_0_4_808/HI
- u_fabric.t_0_4_809/HI
- u_fabric.t_0_4_810/HI
- u_fabric.t_0_4_811/HI
  u_fabric.t_0_4_812/HI
  u_fabric.t_0_4_813/HI
  u_fabric.t_0_4_814/HI
@@ -436,6 +444,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_0_4_828/HI
  u_fabric.t_0_4_829/HI
  u_fabric.t_0_4_830/HI
+ u_fabric.t_0_4_831/HI
+ u_fabric.t_0_4_832/HI
+ u_fabric.t_0_4_833/HI
+ u_fabric.t_0_4_834/HI
  u_fabric.t_0_5/n_out[0]
  u_fabric.t_0_5/n_out[10]
  u_fabric.t_0_5/n_out[11]
@@ -478,10 +490,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_0_5/w_out[7]
  u_fabric.t_0_5/w_out[8]
  u_fabric.t_0_5/w_out[9]
- u_fabric.t_0_5_831/HI
- u_fabric.t_0_5_832/HI
- u_fabric.t_0_5_833/HI
- u_fabric.t_0_5_834/HI
  u_fabric.t_0_5_835/HI
  u_fabric.t_0_5_836/HI
  u_fabric.t_0_5_837/HI
@@ -521,6 +529,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_0_5_871/HI
  u_fabric.t_0_5_872/HI
  u_fabric.t_0_5_873/HI
+ u_fabric.t_0_5_874/HI
+ u_fabric.t_0_5_875/HI
+ u_fabric.t_0_5_876/HI
+ u_fabric.t_0_5_877/HI
  u_fabric.t_1_0/s_out[0]
  u_fabric.t_1_0/s_out[10]
  u_fabric.t_1_0/s_out[11]
@@ -540,10 +552,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_1_0/s_out[7]
  u_fabric.t_1_0/s_out[8]
  u_fabric.t_1_0/s_out[9]
- u_fabric.t_1_0_874/HI
- u_fabric.t_1_0_875/HI
- u_fabric.t_1_0_876/HI
- u_fabric.t_1_0_877/HI
  u_fabric.t_1_0_878/HI
  u_fabric.t_1_0_879/HI
  u_fabric.t_1_0_880/HI
@@ -559,6 +567,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_1_0_890/HI
  u_fabric.t_1_0_891/HI
  u_fabric.t_1_0_892/HI
+ u_fabric.t_1_0_893/HI
+ u_fabric.t_1_0_894/HI
+ u_fabric.t_1_0_895/HI
+ u_fabric.t_1_0_896/HI
  u_fabric.t_1_5/n_out[0]
  u_fabric.t_1_5/n_out[10]
  u_fabric.t_1_5/n_out[11]
@@ -578,10 +590,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_1_5/n_out[7]
  u_fabric.t_1_5/n_out[8]
  u_fabric.t_1_5/n_out[9]
- u_fabric.t_1_5_893/HI
- u_fabric.t_1_5_894/HI
- u_fabric.t_1_5_895/HI
- u_fabric.t_1_5_896/HI
  u_fabric.t_1_5_897/HI
  u_fabric.t_1_5_898/HI
  u_fabric.t_1_5_899/HI
@@ -597,6 +605,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_1_5_909/HI
  u_fabric.t_1_5_910/HI
  u_fabric.t_1_5_911/HI
+ u_fabric.t_1_5_912/HI
+ u_fabric.t_1_5_913/HI
+ u_fabric.t_1_5_914/HI
+ u_fabric.t_1_5_915/HI
  u_fabric.t_2_0/s_out[0]
  u_fabric.t_2_0/s_out[10]
  u_fabric.t_2_0/s_out[11]
@@ -616,10 +628,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_2_0/s_out[7]
  u_fabric.t_2_0/s_out[8]
  u_fabric.t_2_0/s_out[9]
- u_fabric.t_2_0_912/HI
- u_fabric.t_2_0_913/HI
- u_fabric.t_2_0_914/HI
- u_fabric.t_2_0_915/HI
  u_fabric.t_2_0_916/HI
  u_fabric.t_2_0_917/HI
  u_fabric.t_2_0_918/HI
@@ -635,6 +643,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_2_0_928/HI
  u_fabric.t_2_0_929/HI
  u_fabric.t_2_0_930/HI
+ u_fabric.t_2_0_931/HI
+ u_fabric.t_2_0_932/HI
+ u_fabric.t_2_0_933/HI
+ u_fabric.t_2_0_934/HI
  u_fabric.t_2_5/n_out[0]
  u_fabric.t_2_5/n_out[10]
  u_fabric.t_2_5/n_out[11]
@@ -654,10 +666,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_2_5/n_out[7]
  u_fabric.t_2_5/n_out[8]
  u_fabric.t_2_5/n_out[9]
- u_fabric.t_2_5_931/HI
- u_fabric.t_2_5_932/HI
- u_fabric.t_2_5_933/HI
- u_fabric.t_2_5_934/HI
  u_fabric.t_2_5_935/HI
  u_fabric.t_2_5_936/HI
  u_fabric.t_2_5_937/HI
@@ -673,6 +681,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_2_5_947/HI
  u_fabric.t_2_5_948/HI
  u_fabric.t_2_5_949/HI
+ u_fabric.t_2_5_950/HI
+ u_fabric.t_2_5_951/HI
+ u_fabric.t_2_5_952/HI
+ u_fabric.t_2_5_953/HI
  u_fabric.t_3_0/s_out[0]
  u_fabric.t_3_0/s_out[10]
  u_fabric.t_3_0/s_out[11]
@@ -692,10 +704,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_3_0/s_out[7]
  u_fabric.t_3_0/s_out[8]
  u_fabric.t_3_0/s_out[9]
- u_fabric.t_3_0_950/HI
- u_fabric.t_3_0_951/HI
- u_fabric.t_3_0_952/HI
- u_fabric.t_3_0_953/HI
  u_fabric.t_3_0_954/HI
  u_fabric.t_3_0_955/HI
  u_fabric.t_3_0_956/HI
@@ -711,6 +719,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_3_0_966/HI
  u_fabric.t_3_0_967/HI
  u_fabric.t_3_0_968/HI
+ u_fabric.t_3_0_969/HI
+ u_fabric.t_3_0_970/HI
+ u_fabric.t_3_0_971/HI
+ u_fabric.t_3_0_972/HI
  u_fabric.t_3_5/n_out[0]
  u_fabric.t_3_5/n_out[10]
  u_fabric.t_3_5/n_out[11]
@@ -730,10 +742,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_3_5/n_out[7]
  u_fabric.t_3_5/n_out[8]
  u_fabric.t_3_5/n_out[9]
- u_fabric.t_3_5_969/HI
- u_fabric.t_3_5_970/HI
- u_fabric.t_3_5_971/HI
- u_fabric.t_3_5_972/HI
  u_fabric.t_3_5_973/HI
  u_fabric.t_3_5_974/HI
  u_fabric.t_3_5_975/HI
@@ -749,6 +757,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_3_5_985/HI
  u_fabric.t_3_5_986/HI
  u_fabric.t_3_5_987/HI
+ u_fabric.t_3_5_988/HI
+ u_fabric.t_3_5_989/HI
+ u_fabric.t_3_5_990/HI
+ u_fabric.t_3_5_991/HI
  u_fabric.t_4_0/s_out[0]
  u_fabric.t_4_0/s_out[10]
  u_fabric.t_4_0/s_out[11]
@@ -775,10 +787,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_4_0_1004/HI
  u_fabric.t_4_0_1005/HI
  u_fabric.t_4_0_1006/HI
- u_fabric.t_4_0_988/HI
- u_fabric.t_4_0_989/HI
- u_fabric.t_4_0_990/HI
- u_fabric.t_4_0_991/HI
+ u_fabric.t_4_0_1007/HI
+ u_fabric.t_4_0_1008/HI
+ u_fabric.t_4_0_1009/HI
+ u_fabric.t_4_0_1010/HI
  u_fabric.t_4_0_992/HI
  u_fabric.t_4_0_993/HI
  u_fabric.t_4_0_994/HI
@@ -806,10 +818,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_4_5/n_out[7]
  u_fabric.t_4_5/n_out[8]
  u_fabric.t_4_5/n_out[9]
- u_fabric.t_4_5_1007/HI
- u_fabric.t_4_5_1008/HI
- u_fabric.t_4_5_1009/HI
- u_fabric.t_4_5_1010/HI
  u_fabric.t_4_5_1011/HI
  u_fabric.t_4_5_1012/HI
  u_fabric.t_4_5_1013/HI
@@ -825,6 +833,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_4_5_1023/HI
  u_fabric.t_4_5_1024/HI
  u_fabric.t_4_5_1025/HI
+ u_fabric.t_4_5_1026/HI
+ u_fabric.t_4_5_1027/HI
+ u_fabric.t_4_5_1028/HI
+ u_fabric.t_4_5_1029/HI
  u_fabric.t_5_0/s_out[0]
  u_fabric.t_5_0/s_out[10]
  u_fabric.t_5_0/s_out[11]
@@ -844,10 +856,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_5_0/s_out[7]
  u_fabric.t_5_0/s_out[8]
  u_fabric.t_5_0/s_out[9]
- u_fabric.t_5_0_1026/HI
- u_fabric.t_5_0_1027/HI
- u_fabric.t_5_0_1028/HI
- u_fabric.t_5_0_1029/HI
  u_fabric.t_5_0_1030/HI
  u_fabric.t_5_0_1031/HI
  u_fabric.t_5_0_1032/HI
@@ -863,6 +871,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_5_0_1042/HI
  u_fabric.t_5_0_1043/HI
  u_fabric.t_5_0_1044/HI
+ u_fabric.t_5_0_1045/HI
+ u_fabric.t_5_0_1046/HI
+ u_fabric.t_5_0_1047/HI
+ u_fabric.t_5_0_1048/HI
  u_fabric.t_5_5/n_out[0]
  u_fabric.t_5_5/n_out[10]
  u_fabric.t_5_5/n_out[11]
@@ -882,10 +894,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_5_5/n_out[7]
  u_fabric.t_5_5/n_out[8]
  u_fabric.t_5_5/n_out[9]
- u_fabric.t_5_5_1045/HI
- u_fabric.t_5_5_1046/HI
- u_fabric.t_5_5_1047/HI
- u_fabric.t_5_5_1048/HI
  u_fabric.t_5_5_1049/HI
  u_fabric.t_5_5_1050/HI
  u_fabric.t_5_5_1051/HI
@@ -901,6 +909,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_5_5_1061/HI
  u_fabric.t_5_5_1062/HI
  u_fabric.t_5_5_1063/HI
+ u_fabric.t_5_5_1064/HI
+ u_fabric.t_5_5_1065/HI
+ u_fabric.t_5_5_1066/HI
+ u_fabric.t_5_5_1067/HI
  u_fabric.t_6_0/s_out[0]
  u_fabric.t_6_0/s_out[10]
  u_fabric.t_6_0/s_out[11]
@@ -920,10 +932,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_6_0/s_out[7]
  u_fabric.t_6_0/s_out[8]
  u_fabric.t_6_0/s_out[9]
- u_fabric.t_6_0_1064/HI
- u_fabric.t_6_0_1065/HI
- u_fabric.t_6_0_1066/HI
- u_fabric.t_6_0_1067/HI
  u_fabric.t_6_0_1068/HI
  u_fabric.t_6_0_1069/HI
  u_fabric.t_6_0_1070/HI
@@ -939,6 +947,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_6_0_1080/HI
  u_fabric.t_6_0_1081/HI
  u_fabric.t_6_0_1082/HI
+ u_fabric.t_6_0_1083/HI
+ u_fabric.t_6_0_1084/HI
+ u_fabric.t_6_0_1085/HI
+ u_fabric.t_6_0_1086/HI
  u_fabric.t_6_5/n_out[0]
  u_fabric.t_6_5/n_out[10]
  u_fabric.t_6_5/n_out[11]
@@ -958,10 +970,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_6_5/n_out[7]
  u_fabric.t_6_5/n_out[8]
  u_fabric.t_6_5/n_out[9]
- u_fabric.t_6_5_1083/HI
- u_fabric.t_6_5_1084/HI
- u_fabric.t_6_5_1085/HI
- u_fabric.t_6_5_1086/HI
  u_fabric.t_6_5_1087/HI
  u_fabric.t_6_5_1088/HI
  u_fabric.t_6_5_1089/HI
@@ -977,6 +985,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_6_5_1099/HI
  u_fabric.t_6_5_1100/HI
  u_fabric.t_6_5_1101/HI
+ u_fabric.t_6_5_1102/HI
+ u_fabric.t_6_5_1103/HI
+ u_fabric.t_6_5_1104/HI
+ u_fabric.t_6_5_1105/HI
  u_fabric.t_7_0/e_out[0]
  u_fabric.t_7_0/e_out[10]
  u_fabric.t_7_0/e_out[11]
@@ -1019,10 +1031,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_7_0/s_out[7]
  u_fabric.t_7_0/s_out[8]
  u_fabric.t_7_0/s_out[9]
- u_fabric.t_7_0_1102/HI
- u_fabric.t_7_0_1103/HI
- u_fabric.t_7_0_1104/HI
- u_fabric.t_7_0_1105/HI
  u_fabric.t_7_0_1106/HI
  u_fabric.t_7_0_1107/HI
  u_fabric.t_7_0_1108/HI
@@ -1062,6 +1070,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_7_0_1142/HI
  u_fabric.t_7_0_1143/HI
  u_fabric.t_7_0_1144/HI
+ u_fabric.t_7_0_1145/HI
+ u_fabric.t_7_0_1146/HI
+ u_fabric.t_7_0_1147/HI
+ u_fabric.t_7_0_1148/HI
  u_fabric.t_7_1/e_out[0]
  u_fabric.t_7_1/e_out[10]
  u_fabric.t_7_1/e_out[11]
@@ -1085,10 +1097,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_7_1/e_out[7]
  u_fabric.t_7_1/e_out[8]
  u_fabric.t_7_1/e_out[9]
- u_fabric.t_7_1_1145/HI
- u_fabric.t_7_1_1146/HI
- u_fabric.t_7_1_1147/HI
- u_fabric.t_7_1_1148/HI
  u_fabric.t_7_1_1149/HI
  u_fabric.t_7_1_1150/HI
  u_fabric.t_7_1_1151/HI
@@ -1108,6 +1116,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_7_1_1165/HI
  u_fabric.t_7_1_1166/HI
  u_fabric.t_7_1_1167/HI
+ u_fabric.t_7_1_1168/HI
+ u_fabric.t_7_1_1169/HI
+ u_fabric.t_7_1_1170/HI
+ u_fabric.t_7_1_1171/HI
  u_fabric.t_7_2/e_out[0]
  u_fabric.t_7_2/e_out[10]
  u_fabric.t_7_2/e_out[11]
@@ -1131,10 +1143,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_7_2/e_out[7]
  u_fabric.t_7_2/e_out[8]
  u_fabric.t_7_2/e_out[9]
- u_fabric.t_7_2_1168/HI
- u_fabric.t_7_2_1169/HI
- u_fabric.t_7_2_1170/HI
- u_fabric.t_7_2_1171/HI
  u_fabric.t_7_2_1172/HI
  u_fabric.t_7_2_1173/HI
  u_fabric.t_7_2_1174/HI
@@ -1154,6 +1162,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_7_2_1188/HI
  u_fabric.t_7_2_1189/HI
  u_fabric.t_7_2_1190/HI
+ u_fabric.t_7_2_1191/HI
+ u_fabric.t_7_2_1192/HI
+ u_fabric.t_7_2_1193/HI
+ u_fabric.t_7_2_1194/HI
  u_fabric.t_7_3/e_out[0]
  u_fabric.t_7_3/e_out[10]
  u_fabric.t_7_3/e_out[11]
@@ -1177,10 +1189,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_7_3/e_out[7]
  u_fabric.t_7_3/e_out[8]
  u_fabric.t_7_3/e_out[9]
- u_fabric.t_7_3_1191/HI
- u_fabric.t_7_3_1192/HI
- u_fabric.t_7_3_1193/HI
- u_fabric.t_7_3_1194/HI
  u_fabric.t_7_3_1195/HI
  u_fabric.t_7_3_1196/HI
  u_fabric.t_7_3_1197/HI
@@ -1200,6 +1208,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_7_3_1211/HI
  u_fabric.t_7_3_1212/HI
  u_fabric.t_7_3_1213/HI
+ u_fabric.t_7_3_1214/HI
+ u_fabric.t_7_3_1215/HI
+ u_fabric.t_7_3_1216/HI
+ u_fabric.t_7_3_1217/HI
  u_fabric.t_7_4/e_out[0]
  u_fabric.t_7_4/e_out[10]
  u_fabric.t_7_4/e_out[11]
@@ -1223,10 +1235,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_7_4/e_out[7]
  u_fabric.t_7_4/e_out[8]
  u_fabric.t_7_4/e_out[9]
- u_fabric.t_7_4_1214/HI
- u_fabric.t_7_4_1215/HI
- u_fabric.t_7_4_1216/HI
- u_fabric.t_7_4_1217/HI
  u_fabric.t_7_4_1218/HI
  u_fabric.t_7_4_1219/HI
  u_fabric.t_7_4_1220/HI
@@ -1246,6 +1254,10 @@ Found 1228 unannotated drivers.
  u_fabric.t_7_4_1234/HI
  u_fabric.t_7_4_1235/HI
  u_fabric.t_7_4_1236/HI
+ u_fabric.t_7_4_1237/HI
+ u_fabric.t_7_4_1238/HI
+ u_fabric.t_7_4_1239/HI
+ u_fabric.t_7_4_1240/HI
  u_fabric.t_7_5/e_out[0]
  u_fabric.t_7_5/e_out[10]
  u_fabric.t_7_5/e_out[11]
@@ -1288,10 +1300,6 @@ Found 1228 unannotated drivers.
  u_fabric.t_7_5/n_out[7]
  u_fabric.t_7_5/n_out[8]
  u_fabric.t_7_5/n_out[9]
- u_fabric.t_7_5_1237/HI
- u_fabric.t_7_5_1238/HI
- u_fabric.t_7_5_1239/HI
- u_fabric.t_7_5_1240/HI
  u_fabric.t_7_5_1241/HI
  u_fabric.t_7_5_1242/HI
  u_fabric.t_7_5_1243/HI
@@ -1331,10 +1339,14 @@ Found 1228 unannotated drivers.
  u_fabric.t_7_5_1277/HI
  u_fabric.t_7_5_1278/HI
  u_fabric.t_7_5_1279/HI
+ u_fabric.t_7_5_1280/HI
+ u_fabric.t_7_5_1281/HI
+ u_fabric.t_7_5_1282/HI
+ u_fabric.t_7_5_1283/HI
 Found 0 partially unannotated drivers.
 
 ===========================================================================
-max slew violation count 0
+max slew violation count 4
 max fanout violation count 1
 max cap violation count 0
 ============================================================================
