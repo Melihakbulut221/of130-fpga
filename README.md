@@ -18,6 +18,7 @@ trademarks of their owner and are used here only to name the public document thi
 | Logic tile | 3-input cell (all 256 functions), D flip-flop, latch, enable D flip-flop, async set/clear from globals; 101 config bits |
 | Routing | 8-neighbour local lines, segments of span 1/2/4 and 16 (E-W) / 12 (N-S) from every tile, 6 globals |
 | Device | 64 x 12 = 768 tiles (A3P030-sized) with 152 I/O blocks, CCC-GL on the 6 globals, JTAG TAP; 8 x 6 for quick tests |
+| Pads | SkyWater `sky130_ef_io` ring: one GPIO pad per I/O block (drive mode, slew, trip point and input disable set by the I/O block), JTAG and global pads, 3.3 V / 1.8 V supply pads; see [docs/architecture.md](docs/architecture.md#pad-ring-of130gen_chippy-rtlof130_chip_wxhv) |
 | Configuration | JTAG (IDCODE 0x10130001, ISC_ENABLE / CFG_SHIFT / ISC_DISABLE) into a flip-flop chain with read-back: 78,796 bits (SKY130 has no flash switch in the open flow) |
 | I/O block | output / tristate / open drain / input, pull-up / pull-down / keeper, slow slew, input trip point, input disable, input inversion (8 bits per pad) |
 | Front end | Verilog → yosys (LUT3 + flip-flop mapping) → packing → simulated-annealing placement → PathFinder routing → bitstream → static timing (`of130/frontend.py`) |
@@ -27,6 +28,7 @@ trademarks of their owner and are used here only to name the public document thi
 | Timing model | delay classes measured on the routed tile at tt / ss / ff (`results/tile/arcs_*.txt`): segment pass 0.42 / 0.73 / 0.29 ns, segment end to new segment 1.71 / 3.33 / 1.07 ns, user flip-flop clock-to-output 2.39 / 4.75 / 1.52 ns |
 | Top level (64 x 12) | 768 tile macros + 311,031 std cells, 11.69 x 2.40 mm (28.0 mm², 36 µm channels): route DRC 0, Magic DRC 0 and KLayout DRC 0 on the full GDS, LVS "circuits match uniquely", XOR 0, antenna 0; max slew 0 and max cap 0 in tt / ss / ff; setup +2.25 ns / hold +0.10 ns at a 50 ns TCK; two fanout warnings (two wire buffers drive 12 loads, limit 10, no slew or cap violation) |
 | Top level (8 x 6) | `flow/core_mini`, same recipe: route / Magic / KLayout DRC 0, LVS match, XOR 0, antenna 0, slew / cap / fanout 0, setup +14.6 ns / hold +0.47 ns |
+| Chip (8 x 6) | `flow/chip_mini`: the 8 x 6 core inside 49 `sky130_ef_io` pads (39 signal, 10 supply), 2.14 x 1.84 mm: route DRC 0, KLayout DRC 0, Magic DRC 11 (nwell.4 slivers at the inner edge of the 3.3 V supply pads' abstract views; 0 in KLayout on the real GDS), LVS match, XOR 0, antenna 0, core-side slew / cap 0, setup +25.7 ns / hold +0.46 ns at a 100 ns TCK, IR drop 1.9 mV; all 48 tests pass through the bond pads with the PDK pad models |
 | Gate level (core) | the routed 64 x 12 core netlist loaded through JTAG (unit delays): longshift, counter8, uart_tx pass, mutant caught, IDCODE read |
 
 Front-end results (`results/frontend/`, 64 x 12 device):
@@ -56,10 +58,17 @@ tools/ci_sim.sh                         # needs iverilog, verilator and yosys
 python3 -m of130.frontend designs/counter8.v counter8 --size 64x12 --out build/fe   # Verilog to bitstream
 ```
 
-The physical flow runs in CI (`.github/workflows/ci.yml`): put `[flow:tile]`, `[flow:core_mini]` or `[flow:core]` in a
-commit message or start the workflow by hand (`flow` input). The 64 x 12 core takes about 2.5 hours; its Magic and
-KLayout DRC run afterwards as two separate jobs on the final GDS (`drc_core`, results in `results/core/drc_*.txt`),
-because the whole sign-off does not fit into one 350-minute CI job.
+The physical flow runs in CI (`.github/workflows/ci.yml`): put `[flow:tile]`, `[flow:core_mini]`, `[flow:core]`,
+`[flow:chip_mini]` or `[flow:chip]` in a commit message or start the workflow by hand (`flow` input). The 64 x 12
+core takes about 2.5 hours; for it and for the 64 x 12 chip, Magic and KLayout DRC run afterwards as two separate
+jobs on the final GDS (`drc_core`, results in `results/<block>/drc_*.txt`), because the whole sign-off does not fit
+into one 350-minute CI job. The chip flows also write `results/<block>/core_side_checks.txt`: slew / cap / fanout
+without the bond-pad nets (3.3 V board lines, whose edges the pad's drive mode and the board load set) and the
+pads' AMUXBUS pins (two analog buses that run around the ring by abutment, with no driver).
+
+```bash
+tools/sim_chip.sh       # 8 x 6 tests through the padded chip with the PDK pad models (needs iverilog and the PDK in ~/pdk, as in CI)
+```
 
 JTAG timing at the core: TMS / TDI are launched by the host on the falling TCK edge and TDO leaves on the falling
 edge (IEEE 1149.1). The TCK tree across the 11 mm die takes about 15.6 ns at ss, so TCK → TDO is about 17 ns there;
@@ -76,6 +85,8 @@ designs/    Verilog designs for the front end
 flow/tile/  LibreLane configuration of the logic tile (own SDC, delay-class script)
 flow/core/  LibreLane configuration of the 64 x 12 core from 768 tile macros (written by gen_config.py)
 flow/core_mini/  the same recipe for the 8 x 6 core (about 30 minutes in CI)
+flow/chip/  the padded 64 x 12 chip (chip_cfg.py: pad positions, pad ring script, core ring, IR-drop sources)
+flow/chip_mini/  the padded 8 x 6 chip
 results/    sign-off numbers and views written back by CI
 docs/       architecture notes
 ```

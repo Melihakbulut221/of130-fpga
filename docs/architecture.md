@@ -64,7 +64,39 @@ a corner or goes further than 16 tiles.
 | 7 | `inv_in` | the input is inverted before the array |
 
 The core's pad signals (`pad_in`, `pad_out`, `pad_oe` and the five controls) are named after the controls of the
-SKY130 GPIO cell (`sky130_fd_io__gpiov2`: OUT, OE_N, DM, SLOW, VTRIP_SEL, INP_DIS); a pad ring maps them onto it.
+SKY130 GPIO cell (`sky130_fd_io__gpiov2`: OUT, OE_N, DM, SLOW, VTRIP_SEL, INP_DIS); the pad ring maps them onto it.
+
+## Pad ring (`of130/gen_chip.py`, `rtl/of130_chip_WxH.v`)
+
+The padded chip puts one `sky130_ef_io__gpiov2_pad_wrapped` on every I/O block, five on JTAG and six on the
+global pins, plus 3.3 V / 1.8 V supply pads. The I/O block controls become the pad's drive mode (DM) and output.
+The DM table was checked on the PDK's own pad model (`tb/tb_padcell.v`):
+
+| I/O block | DM | OUT | OE_N | pad |
+|---|---|---|---|---|
+| output, tristate (enabled), open drain (driving 0) | 110 strong | data | 0 | push-pull |
+| keeper (`pu` and `pd`) | 111 weak | the pad's own input | 0 | weak driver that holds the last level |
+| pull-up | 010 | 1 | 0 | resistive pull-up (about 5 kΩ) |
+| pull-down | 011 | 0 | 0 | resistive pull-down (about 5 kΩ) |
+| input, tristate (disabled) | 001 | – | 1 | input only |
+
+`SLOW` and `VTRIP_SEL` go straight through. `INP_DIS` comes from the I/O block, except on a keeper pad: the keeper
+senses the pin through the pad's input buffer, so that buffer stays on there and the input is blocked inside the
+core (found by the floating-pin test, where a keeper with its input disabled always pulled low).
+
+JTAG pads: TCK input, TMS / TDI / TRST_N with pull-ups (IEEE 1149.1), TDO push-pull. TDO is driven at all times:
+the core has no TDO enable, so it is not tri-stated outside Shift-DR / Shift-IR as 1149.1 asks. The global pins are
+plain inputs.
+
+Layout: every I/O block pad sits opposite the middle of its tile; supply pads (one VDDIO / VSSIO pair per 16 signal
+pads, one or two VCCD / VSSD pairs, VDDA on the north side, VSSA on the south side) and the JTAG / global pads fill
+the gaps, with at least 10 µm between two signal pads and 12 µm next to a supply pad. The core ring (met4 / met5)
+is strapped to the core-side met3 pins of the VCCD / VSSD pads. TCK crosses two pads and the core's clock tree, so
+JTAG runs at up to 10 MHz on the padded chip.
+
+`tools/sim_chip.sh` runs all 8 x 6 tests through the chip's bond pads with the PDK pad models (Icarus): JTAG load
+and read-back, the DM / SLOW / VTRIP / INP_DIS of every pad, the vectors at the pins and, for every pull-up,
+pull-down and keeper pin, what it settles to when nothing drives it.
 
 ## Front end (Verilog to bitstream)
 
