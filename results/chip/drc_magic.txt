@@ -1,0 +1,63 @@
+magic DRC of the full chip GDS (run 50606797786)
+magic__drc_error__count 20
+      20  All nwells must contain metal-connected N+ taps (nwell.4)
+    2930000 uses                                                                
+    2935000 uses                                                                
+    2940000 uses                                                                
+    2945000 uses                                                                
+    2950000 uses                                                                
+    2955000 uses                                                                
+    2960000 uses                                                                
+    2965000 uses                                                                
+    2970000 uses                                                                
+    2975000 uses                                                                
+    2980000 uses                                                                
+    2985000 uses                                                                
+    2990000 uses                                                                
+    2995000 uses                                                                
+    3000000 uses                                                                
+    3005000 uses                                                                
+    3010000 uses                                                                
+    3015000 uses                                                                
+    3020000 uses                                                                
+    3025000 uses                                                                
+    3030000 uses                                                                
+    3035000 uses                                                                
+    3040000 uses                                                                
+    3045000 uses                                                                
+[INFO] Loading of130_chip_64x12                                                 
+                                                                                
+DRC style is now "drc(full)"                                                    
+Loading DRC CIF style.                                                          
+[INFO] COUNT: 20                                                                
+[INFO] Should be divided by 3 or 4                                              
+[INFO] DRC Checking DONE                                                        
+(/work/flow/chip/runs/drc/01-magic-drc/reports/drc.magic.rpt)                   
+[INFO] Saving mag view with DRC errors                                          
+(/work/flow/chip/runs/drc/01-magic-drc/views/of130_chip_64x12.drc.mag)          
+[INFO] Saved                                                                    
+[15:32:56] INFO     Skipping step 'Design Rule Check           sequential.py:370
+                    (KLayout)'…                                                 
+[15:32:56] INFO     Skipping step 'Magic DRC Checker'…         sequential.py:370
+[15:32:56] INFO     Skipping step 'KLayout DRC Checker'…       sequential.py:370
+[15:32:56] INFO     Skipping step 'SPICE Extraction'…          sequential.py:370
+[15:32:56] INFO     Skipping step 'Illegal Overlap Checker'…   sequential.py:370
+[15:32:56] INFO     Skipping step 'Netgen LVS'…                sequential.py:370
+[15:32:56] INFO     Skipping step 'LVS Error Checker'…         sequential.py:370
+[15:32:56] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
+                    to 'False'- the step will be skipped.                       
+[15:32:56] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
+[15:32:56] INFO     Skipping step 'Setup Timing Violations     sequential.py:370
+                    Checker'…                                                   
+[15:32:56] INFO     Skipping step 'Hold Timing Violations      sequential.py:370
+                    Checker'…                                                   
+[15:32:56] INFO     Skipping step 'Max Slew Violations         sequential.py:370
+                    Checker'…                                                   
+[15:32:56] INFO     Skipping step 'Max Cap Violations          sequential.py:370
+                    Checker'…                                                   
+[15:32:56] INFO     Skipping step 'Report Manufacturability'…  sequential.py:370
+[15:32:56] INFO     Saving views to                                 state.py:209
+                    '/work/flow/chip/runs/drc/final'…                           
+[15:32:57] INFO     Flow complete.                             sequential.py:413
+Chip' - Stage 83 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━━━ 83/83 2:37:22
+
