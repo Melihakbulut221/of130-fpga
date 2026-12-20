@@ -88,6 +88,13 @@ CM = 5.0                            # core margin
 VOFF = round(MX + TW + CX / 2 - 2.45 - PX - CM, 2)
 
 
+# OF130_CHIP: the padded chip (of130/gen_chip.py). The core layout moves by SH into the ring of sky130_ef_io pads
+# (pad 211 um deep, core power ring, room for the pad wires); SH is a whole number of 0.46 um sites.
+CHIP = bool(os.environ.get("OF130_CHIP"))
+SH = 294.4 if CHIP else 0.0
+PFX = "u_core." if CHIP else ""
+
+
 def snap(v, g=0.46):
     return round(round(v / g) * g, 2)
 
@@ -95,7 +102,7 @@ def snap(v, g=0.46):
 inst = {}
 for y in range(H):
     for x in range(W):
-        inst[f"u_fabric.t_{x}_{y}"] = {"location": [snap(MX + x * PX), snap(MY + y * PY)], "orientation": "N"}
+        inst[f"{PFX}u_fabric.t_{x}_{y}"] = {"location": [snap(SH + MX + x * PX), snap(SH + MY + y * PY)], "orientation": "N"}
 
 obs = []
 for v in inst.values():
@@ -159,6 +166,8 @@ cfg = {
     "LINTER_ERROR_ON_LATCH": False, "ERROR_ON_SYNTH_CHECKS": False,
     "DIODE_ON_PORTS": "in",
 }
+if CHIP:
+    exec(open(os.path.join(SRC, "..", "chip", "chip_cfg.py")).read())
 json.dump(cfg, open(os.path.join(HERE, "config.json"), "w"), indent=1)
 
 # pins: every pad position's signals together, along the edge in the order of its tiles
@@ -168,7 +177,7 @@ side = {"S": [], "N": [], "W": [], "E": []}
 for p, (sd, k) in enumerate(F.pads):
     side[{"B": "S", "T": "N", "L": "W", "R": "E"}[sd]] += [esc(f"{s}[{p}]") for s in SIG]
 side["W"] = ["tck", "tms", "tdi", "trst_n", "tdo"] + [esc(f"gpad[{g}]") for g in range(A.NG)] + side["W"]
-with open(os.path.join(HERE, "pins.cfg"), "w") as f:
+with open(os.path.join(HERE, "pins.cfg") if not CHIP else os.devnull, "w") as f:
     for s in ("S", "N", "W", "E"):
         f.write(f"#{s}\n" + "\n".join(side[s]) + "\n")
 

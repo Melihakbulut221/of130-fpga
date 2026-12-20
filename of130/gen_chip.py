@@ -44,8 +44,12 @@ SUPPLY_PIN = {"vccd": "VCCD_PAD", "vssd": "VSSD_PAD", "vddio": "VDDIO_PAD", "vss
 
 
 def supplies(side, n_io):
-    """Supply nets of one side, in order. One I/O supply pair per 16 signal pads (simultaneous switching), at least
-    one core pair per side."""
+    """Supply nets of one side, in order. One I/O supply pair per 16 signal pads (simultaneous switching) and one or two
+    core pairs on the long sides; a side with up to 12 I/O blocks gets one pair: the core pair on the west, an I/O pair
+    elsewhere. VDDA on the north side, VSSA on the south side."""
+    analog = {"N": ["vdda"], "S": ["vssa"]}.get(side, [])     # the pads' analog ring buses
+    if n_io <= 12:
+        return (["vccd", "vssd"] if side == "W" else ["vddio", "vssio"]) + analog
     io_pairs = max(1, round(n_io / 16))
     core_pairs = 1 if n_io <= 32 else 2
     s = []
@@ -54,8 +58,7 @@ def supplies(side, n_io):
             s += ["vddio", "vssio"]
         if i < core_pairs:
             s += ["vccd", "vssd"]
-    s += {"N": ["vdda"], "S": ["vssa"]}.get(side, [])
-    return s
+    return s + analog
 
 
 def pads(F):

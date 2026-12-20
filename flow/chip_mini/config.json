@@ -1,0 +1,2020 @@
+{
+ "DESIGN_NAME": "of130_chip_8x6",
+ "VERILOG_FILES": [
+  "dir::../../rtl/of130_chip_8x6.v",
+  "dir::../../rtl/of130_core_8x6.v",
+  "dir::../../rtl/of130_fabric_8x6.v"
+ ],
+ "CLOCK_PORT": "tck",
+ "CLOCK_PERIOD": 100,
+ "PNR_SDC_FILE": "dir::../chip/chip_pnr.sdc",
+ "SIGNOFF_SDC_FILE": "dir::../chip/chip.sdc",
+ "FP_SIZING": "absolute",
+ "DIE_AREA": [
+  0,
+  0,
+  2140.8,
+  1838.8
+ ],
+ "CORE_AREA": [
+  299.4,
+  299.4,
+  1841.4,
+  1539.4
+ ],
+ "PL_TARGET_DENSITY_PCT": 45,
+ "PDN_VPITCH": 181.0,
+ "PDN_VOFFSET": 44.55,
+ "PDN_VWIDTH": 1.6,
+ "PDN_VSPACING": 1.7,
+ "PDN_HPITCH": 60,
+ "PDN_HOFFSET": 20,
+ "PDN_HWIDTH": 1.6,
+ "PDN_HSPACING": 1.7,
+ "PDN_HORIZONTAL_HALO": 3,
+ "PDN_VERTICAL_HALO": 3,
+ "FP_MACRO_HORIZONTAL_HALO": 3,
+ "FP_MACRO_VERTICAL_HALO": 3,
+ "FP_TAPCELL_DIST": 6,
+ "STA_CORNERS": [
+  "nom_tt_025C_1v80",
+  "nom_ss_100C_1v60",
+  "nom_ff_n40C_1v95"
+ ],
+ "MACROS": {
+  "of130_tile": {
+   "gds": [
+    "dir::../../results/tile/macro/of130_tile.gds"
+   ],
+   "lef": [
+    "dir::../../results/tile/macro/of130_tile.lef"
+   ],
+   "lib": {
+    "*_tt_025C_1v80": [
+     "dir::of130_tile__tt_025C_1v80.noloop.lib"
+    ],
+    "*_ss_100C_1v60": [
+     "dir::of130_tile__ss_100C_1v60.noloop.lib"
+    ],
+    "*_ff_n40C_1v95": [
+     "dir::of130_tile__ff_n40C_1v95.noloop.lib"
+    ]
+   },
+   "vh": [
+    "dir::tile_bb.v"
+   ],
+   "instances": {
+    "u_core.u_fabric.t_0_0": {
+     "location": [
+      364.32,
+      364.32
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_1_0": {
+     "location": [
+      545.56,
+      364.32
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_2_0": {
+     "location": [
+      726.34,
+      364.32
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_3_0": {
+     "location": [
+      907.58,
+      364.32
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_4_0": {
+     "location": [
+      1088.36,
+      364.32
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_5_0": {
+     "location": [
+      1269.6,
+      364.32
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_6_0": {
+     "location": [
+      1450.38,
+      364.32
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_7_0": {
+     "location": [
+      1631.62,
+      364.32
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_0_1": {
+     "location": [
+      364.32,
+      555.22
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_1_1": {
+     "location": [
+      545.56,
+      555.22
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_2_1": {
+     "location": [
+      726.34,
+      555.22
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_3_1": {
+     "location": [
+      907.58,
+      555.22
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_4_1": {
+     "location": [
+      1088.36,
+      555.22
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_5_1": {
+     "location": [
+      1269.6,
+      555.22
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_6_1": {
+     "location": [
+      1450.38,
+      555.22
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_7_1": {
+     "location": [
+      1631.62,
+      555.22
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_0_2": {
+     "location": [
+      364.32,
+      746.58
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_1_2": {
+     "location": [
+      545.56,
+      746.58
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_2_2": {
+     "location": [
+      726.34,
+      746.58
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_3_2": {
+     "location": [
+      907.58,
+      746.58
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_4_2": {
+     "location": [
+      1088.36,
+      746.58
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_5_2": {
+     "location": [
+      1269.6,
+      746.58
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_6_2": {
+     "location": [
+      1450.38,
+      746.58
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_7_2": {
+     "location": [
+      1631.62,
+      746.58
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_0_3": {
+     "location": [
+      364.32,
+      937.48
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_1_3": {
+     "location": [
+      545.56,
+      937.48
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_2_3": {
+     "location": [
+      726.34,
+      937.48
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_3_3": {
+     "location": [
+      907.58,
+      937.48
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_4_3": {
+     "location": [
+      1088.36,
+      937.48
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_5_3": {
+     "location": [
+      1269.6,
+      937.48
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_6_3": {
+     "location": [
+      1450.38,
+      937.48
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_7_3": {
+     "location": [
+      1631.62,
+      937.48
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_0_4": {
+     "location": [
+      364.32,
+      1128.38
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_1_4": {
+     "location": [
+      545.56,
+      1128.38
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_2_4": {
+     "location": [
+      726.34,
+      1128.38
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_3_4": {
+     "location": [
+      907.58,
+      1128.38
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_4_4": {
+     "location": [
+      1088.36,
+      1128.38
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_5_4": {
+     "location": [
+      1269.6,
+      1128.38
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_6_4": {
+     "location": [
+      1450.38,
+      1128.38
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_7_4": {
+     "location": [
+      1631.62,
+      1128.38
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_0_5": {
+     "location": [
+      364.32,
+      1319.28
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_1_5": {
+     "location": [
+      545.56,
+      1319.28
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_2_5": {
+     "location": [
+      726.34,
+      1319.28
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_3_5": {
+     "location": [
+      907.58,
+      1319.28
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_4_5": {
+     "location": [
+      1088.36,
+      1319.28
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_5_5": {
+     "location": [
+      1269.6,
+      1319.28
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_6_5": {
+     "location": [
+      1450.38,
+      1319.28
+     ],
+     "orientation": "N"
+    },
+    "u_core.u_fabric.t_7_5": {
+     "location": [
+      1631.62,
+      1319.28
+     ],
+     "orientation": "N"
+    }
+   }
+  }
+ },
+ "PDN_MACRO_CONNECTIONS": [
+  ".*t_.* vccd vssd VPWR VGND"
+ ],
+ "MAGIC_EXT_ABSTRACT_CELLS": [
+  "of130_tile",
+  "sky130_ef_io__.*",
+  "sky130_fd_io__.*"
+ ],
+ "RT_MAX_LAYER": "met4",
+ "ROUTING_OBSTRUCTIONS": [
+  [
+   "met1",
+   364.32,
+   364.32,
+   509.32,
+   519.3199999999999
+  ],
+  [
+   "met2",
+   364.32,
+   365.32,
+   509.32,
+   518.3199999999999
+  ],
+  [
+   "met3",
+   365.32,
+   366.32,
+   508.32,
+   517.3199999999999
+  ],
+  [
+   "met4",
+   364.32,
+   364.32,
+   509.32,
+   519.3199999999999
+  ],
+  [
+   "met1",
+   545.56,
+   364.32,
+   690.56,
+   519.3199999999999
+  ],
+  [
+   "met2",
+   545.56,
+   365.32,
+   690.56,
+   518.3199999999999
+  ],
+  [
+   "met3",
+   546.56,
+   366.32,
+   689.56,
+   517.3199999999999
+  ],
+  [
+   "met4",
+   545.56,
+   364.32,
+   690.56,
+   519.3199999999999
+  ],
+  [
+   "met1",
+   726.34,
+   364.32,
+   871.34,
+   519.3199999999999
+  ],
+  [
+   "met2",
+   726.34,
+   365.32,
+   871.34,
+   518.3199999999999
+  ],
+  [
+   "met3",
+   727.34,
+   366.32,
+   870.34,
+   517.3199999999999
+  ],
+  [
+   "met4",
+   726.34,
+   364.32,
+   871.34,
+   519.3199999999999
+  ],
+  [
+   "met1",
+   907.58,
+   364.32,
+   1052.58,
+   519.3199999999999
+  ],
+  [
+   "met2",
+   907.58,
+   365.32,
+   1052.58,
+   518.3199999999999
+  ],
+  [
+   "met3",
+   908.58,
+   366.32,
+   1051.58,
+   517.3199999999999
+  ],
+  [
+   "met4",
+   907.58,
+   364.32,
+   1052.58,
+   519.3199999999999
+  ],
+  [
+   "met1",
+   1088.36,
+   364.32,
+   1233.36,
+   519.3199999999999
+  ],
+  [
+   "met2",
+   1088.36,
+   365.32,
+   1233.36,
+   518.3199999999999
+  ],
+  [
+   "met3",
+   1089.36,
+   366.32,
+   1232.36,
+   517.3199999999999
+  ],
+  [
+   "met4",
+   1088.36,
+   364.32,
+   1233.36,
+   519.3199999999999
+  ],
+  [
+   "met1",
+   1269.6,
+   364.32,
+   1414.6,
+   519.3199999999999
+  ],
+  [
+   "met2",
+   1269.6,
+   365.32,
+   1414.6,
+   518.3199999999999
+  ],
+  [
+   "met3",
+   1270.6,
+   366.32,
+   1413.6,
+   517.3199999999999
+  ],
+  [
+   "met4",
+   1269.6,
+   364.32,
+   1414.6,
+   519.3199999999999
+  ],
+  [
+   "met1",
+   1450.38,
+   364.32,
+   1595.38,
+   519.3199999999999
+  ],
+  [
+   "met2",
+   1450.38,
+   365.32,
+   1595.38,
+   518.3199999999999
+  ],
+  [
+   "met3",
+   1451.38,
+   366.32,
+   1594.38,
+   517.3199999999999
+  ],
+  [
+   "met4",
+   1450.38,
+   364.32,
+   1595.38,
+   519.3199999999999
+  ],
+  [
+   "met1",
+   1631.62,
+   364.32,
+   1776.62,
+   519.3199999999999
+  ],
+  [
+   "met2",
+   1631.62,
+   365.32,
+   1776.62,
+   518.3199999999999
+  ],
+  [
+   "met3",
+   1632.62,
+   366.32,
+   1775.62,
+   517.3199999999999
+  ],
+  [
+   "met4",
+   1631.62,
+   364.32,
+   1776.62,
+   519.3199999999999
+  ],
+  [
+   "met1",
+   364.32,
+   555.22,
+   509.32,
+   710.22
+  ],
+  [
+   "met2",
+   364.32,
+   556.22,
+   509.32,
+   709.22
+  ],
+  [
+   "met3",
+   365.32,
+   557.22,
+   508.32,
+   708.22
+  ],
+  [
+   "met4",
+   364.32,
+   555.22,
+   509.32,
+   710.22
+  ],
+  [
+   "met1",
+   545.56,
+   555.22,
+   690.56,
+   710.22
+  ],
+  [
+   "met2",
+   545.56,
+   556.22,
+   690.56,
+   709.22
+  ],
+  [
+   "met3",
+   546.56,
+   557.22,
+   689.56,
+   708.22
+  ],
+  [
+   "met4",
+   545.56,
+   555.22,
+   690.56,
+   710.22
+  ],
+  [
+   "met1",
+   726.34,
+   555.22,
+   871.34,
+   710.22
+  ],
+  [
+   "met2",
+   726.34,
+   556.22,
+   871.34,
+   709.22
+  ],
+  [
+   "met3",
+   727.34,
+   557.22,
+   870.34,
+   708.22
+  ],
+  [
+   "met4",
+   726.34,
+   555.22,
+   871.34,
+   710.22
+  ],
+  [
+   "met1",
+   907.58,
+   555.22,
+   1052.58,
+   710.22
+  ],
+  [
+   "met2",
+   907.58,
+   556.22,
+   1052.58,
+   709.22
+  ],
+  [
+   "met3",
+   908.58,
+   557.22,
+   1051.58,
+   708.22
+  ],
+  [
+   "met4",
+   907.58,
+   555.22,
+   1052.58,
+   710.22
+  ],
+  [
+   "met1",
+   1088.36,
+   555.22,
+   1233.36,
+   710.22
+  ],
+  [
+   "met2",
+   1088.36,
+   556.22,
+   1233.36,
+   709.22
+  ],
+  [
+   "met3",
+   1089.36,
+   557.22,
+   1232.36,
+   708.22
+  ],
+  [
+   "met4",
+   1088.36,
+   555.22,
+   1233.36,
+   710.22
+  ],
+  [
+   "met1",
+   1269.6,
+   555.22,
+   1414.6,
+   710.22
+  ],
+  [
+   "met2",
+   1269.6,
+   556.22,
+   1414.6,
+   709.22
+  ],
+  [
+   "met3",
+   1270.6,
+   557.22,
+   1413.6,
+   708.22
+  ],
+  [
+   "met4",
+   1269.6,
+   555.22,
+   1414.6,
+   710.22
+  ],
+  [
+   "met1",
+   1450.38,
+   555.22,
+   1595.38,
+   710.22
+  ],
+  [
+   "met2",
+   1450.38,
+   556.22,
+   1595.38,
+   709.22
+  ],
+  [
+   "met3",
+   1451.38,
+   557.22,
+   1594.38,
+   708.22
+  ],
+  [
+   "met4",
+   1450.38,
+   555.22,
+   1595.38,
+   710.22
+  ],
+  [
+   "met1",
+   1631.62,
+   555.22,
+   1776.62,
+   710.22
+  ],
+  [
+   "met2",
+   1631.62,
+   556.22,
+   1776.62,
+   709.22
+  ],
+  [
+   "met3",
+   1632.62,
+   557.22,
+   1775.62,
+   708.22
+  ],
+  [
+   "met4",
+   1631.62,
+   555.22,
+   1776.62,
+   710.22
+  ],
+  [
+   "met1",
+   364.32,
+   746.58,
+   509.32,
+   901.58
+  ],
+  [
+   "met2",
+   364.32,
+   747.58,
+   509.32,
+   900.58
+  ],
+  [
+   "met3",
+   365.32,
+   748.58,
+   508.32,
+   899.58
+  ],
+  [
+   "met4",
+   364.32,
+   746.58,
+   509.32,
+   901.58
+  ],
+  [
+   "met1",
+   545.56,
+   746.58,
+   690.56,
+   901.58
+  ],
+  [
+   "met2",
+   545.56,
+   747.58,
+   690.56,
+   900.58
+  ],
+  [
+   "met3",
+   546.56,
+   748.58,
+   689.56,
+   899.58
+  ],
+  [
+   "met4",
+   545.56,
+   746.58,
+   690.56,
+   901.58
+  ],
+  [
+   "met1",
+   726.34,
+   746.58,
+   871.34,
+   901.58
+  ],
+  [
+   "met2",
+   726.34,
+   747.58,
+   871.34,
+   900.58
+  ],
+  [
+   "met3",
+   727.34,
+   748.58,
+   870.34,
+   899.58
+  ],
+  [
+   "met4",
+   726.34,
+   746.58,
+   871.34,
+   901.58
+  ],
+  [
+   "met1",
+   907.58,
+   746.58,
+   1052.58,
+   901.58
+  ],
+  [
+   "met2",
+   907.58,
+   747.58,
+   1052.58,
+   900.58
+  ],
+  [
+   "met3",
+   908.58,
+   748.58,
+   1051.58,
+   899.58
+  ],
+  [
+   "met4",
+   907.58,
+   746.58,
+   1052.58,
+   901.58
+  ],
+  [
+   "met1",
+   1088.36,
+   746.58,
+   1233.36,
+   901.58
+  ],
+  [
+   "met2",
+   1088.36,
+   747.58,
+   1233.36,
+   900.58
+  ],
+  [
+   "met3",
+   1089.36,
+   748.58,
+   1232.36,
+   899.58
+  ],
+  [
+   "met4",
+   1088.36,
+   746.58,
+   1233.36,
+   901.58
+  ],
+  [
+   "met1",
+   1269.6,
+   746.58,
+   1414.6,
+   901.58
+  ],
+  [
+   "met2",
+   1269.6,
+   747.58,
+   1414.6,
+   900.58
+  ],
+  [
+   "met3",
+   1270.6,
+   748.58,
+   1413.6,
+   899.58
+  ],
+  [
+   "met4",
+   1269.6,
+   746.58,
+   1414.6,
+   901.58
+  ],
+  [
+   "met1",
+   1450.38,
+   746.58,
+   1595.38,
+   901.58
+  ],
+  [
+   "met2",
+   1450.38,
+   747.58,
+   1595.38,
+   900.58
+  ],
+  [
+   "met3",
+   1451.38,
+   748.58,
+   1594.38,
+   899.58
+  ],
+  [
+   "met4",
+   1450.38,
+   746.58,
+   1595.38,
+   901.58
+  ],
+  [
+   "met1",
+   1631.62,
+   746.58,
+   1776.62,
+   901.58
+  ],
+  [
+   "met2",
+   1631.62,
+   747.58,
+   1776.62,
+   900.58
+  ],
+  [
+   "met3",
+   1632.62,
+   748.58,
+   1775.62,
+   899.58
+  ],
+  [
+   "met4",
+   1631.62,
+   746.58,
+   1776.62,
+   901.58
+  ],
+  [
+   "met1",
+   364.32,
+   937.48,
+   509.32,
+   1092.48
+  ],
+  [
+   "met2",
+   364.32,
+   938.48,
+   509.32,
+   1091.48
+  ],
+  [
+   "met3",
+   365.32,
+   939.48,
+   508.32,
+   1090.48
+  ],
+  [
+   "met4",
+   364.32,
+   937.48,
+   509.32,
+   1092.48
+  ],
+  [
+   "met1",
+   545.56,
+   937.48,
+   690.56,
+   1092.48
+  ],
+  [
+   "met2",
+   545.56,
+   938.48,
+   690.56,
+   1091.48
+  ],
+  [
+   "met3",
+   546.56,
+   939.48,
+   689.56,
+   1090.48
+  ],
+  [
+   "met4",
+   545.56,
+   937.48,
+   690.56,
+   1092.48
+  ],
+  [
+   "met1",
+   726.34,
+   937.48,
+   871.34,
+   1092.48
+  ],
+  [
+   "met2",
+   726.34,
+   938.48,
+   871.34,
+   1091.48
+  ],
+  [
+   "met3",
+   727.34,
+   939.48,
+   870.34,
+   1090.48
+  ],
+  [
+   "met4",
+   726.34,
+   937.48,
+   871.34,
+   1092.48
+  ],
+  [
+   "met1",
+   907.58,
+   937.48,
+   1052.58,
+   1092.48
+  ],
+  [
+   "met2",
+   907.58,
+   938.48,
+   1052.58,
+   1091.48
+  ],
+  [
+   "met3",
+   908.58,
+   939.48,
+   1051.58,
+   1090.48
+  ],
+  [
+   "met4",
+   907.58,
+   937.48,
+   1052.58,
+   1092.48
+  ],
+  [
+   "met1",
+   1088.36,
+   937.48,
+   1233.36,
+   1092.48
+  ],
+  [
+   "met2",
+   1088.36,
+   938.48,
+   1233.36,
+   1091.48
+  ],
+  [
+   "met3",
+   1089.36,
+   939.48,
+   1232.36,
+   1090.48
+  ],
+  [
+   "met4",
+   1088.36,
+   937.48,
+   1233.36,
+   1092.48
+  ],
+  [
+   "met1",
+   1269.6,
+   937.48,
+   1414.6,
+   1092.48
+  ],
+  [
+   "met2",
+   1269.6,
+   938.48,
+   1414.6,
+   1091.48
+  ],
+  [
+   "met3",
+   1270.6,
+   939.48,
+   1413.6,
+   1090.48
+  ],
+  [
+   "met4",
+   1269.6,
+   937.48,
+   1414.6,
+   1092.48
+  ],
+  [
+   "met1",
+   1450.38,
+   937.48,
+   1595.38,
+   1092.48
+  ],
+  [
+   "met2",
+   1450.38,
+   938.48,
+   1595.38,
+   1091.48
+  ],
+  [
+   "met3",
+   1451.38,
+   939.48,
+   1594.38,
+   1090.48
+  ],
+  [
+   "met4",
+   1450.38,
+   937.48,
+   1595.38,
+   1092.48
+  ],
+  [
+   "met1",
+   1631.62,
+   937.48,
+   1776.62,
+   1092.48
+  ],
+  [
+   "met2",
+   1631.62,
+   938.48,
+   1776.62,
+   1091.48
+  ],
+  [
+   "met3",
+   1632.62,
+   939.48,
+   1775.62,
+   1090.48
+  ],
+  [
+   "met4",
+   1631.62,
+   937.48,
+   1776.62,
+   1092.48
+  ],
+  [
+   "met1",
+   364.32,
+   1128.38,
+   509.32,
+   1283.38
+  ],
+  [
+   "met2",
+   364.32,
+   1129.38,
+   509.32,
+   1282.38
+  ],
+  [
+   "met3",
+   365.32,
+   1130.38,
+   508.32,
+   1281.38
+  ],
+  [
+   "met4",
+   364.32,
+   1128.38,
+   509.32,
+   1283.38
+  ],
+  [
+   "met1",
+   545.56,
+   1128.38,
+   690.56,
+   1283.38
+  ],
+  [
+   "met2",
+   545.56,
+   1129.38,
+   690.56,
+   1282.38
+  ],
+  [
+   "met3",
+   546.56,
+   1130.38,
+   689.56,
+   1281.38
+  ],
+  [
+   "met4",
+   545.56,
+   1128.38,
+   690.56,
+   1283.38
+  ],
+  [
+   "met1",
+   726.34,
+   1128.38,
+   871.34,
+   1283.38
+  ],
+  [
+   "met2",
+   726.34,
+   1129.38,
+   871.34,
+   1282.38
+  ],
+  [
+   "met3",
+   727.34,
+   1130.38,
+   870.34,
+   1281.38
+  ],
+  [
+   "met4",
+   726.34,
+   1128.38,
+   871.34,
+   1283.38
+  ],
+  [
+   "met1",
+   907.58,
+   1128.38,
+   1052.58,
+   1283.38
+  ],
+  [
+   "met2",
+   907.58,
+   1129.38,
+   1052.58,
+   1282.38
+  ],
+  [
+   "met3",
+   908.58,
+   1130.38,
+   1051.58,
+   1281.38
+  ],
+  [
+   "met4",
+   907.58,
+   1128.38,
+   1052.58,
+   1283.38
+  ],
+  [
+   "met1",
+   1088.36,
+   1128.38,
+   1233.36,
+   1283.38
+  ],
+  [
+   "met2",
+   1088.36,
+   1129.38,
+   1233.36,
+   1282.38
+  ],
+  [
+   "met3",
+   1089.36,
+   1130.38,
+   1232.36,
+   1281.38
+  ],
+  [
+   "met4",
+   1088.36,
+   1128.38,
+   1233.36,
+   1283.38
+  ],
+  [
+   "met1",
+   1269.6,
+   1128.38,
+   1414.6,
+   1283.38
+  ],
+  [
+   "met2",
+   1269.6,
+   1129.38,
+   1414.6,
+   1282.38
+  ],
+  [
+   "met3",
+   1270.6,
+   1130.38,
+   1413.6,
+   1281.38
+  ],
+  [
+   "met4",
+   1269.6,
+   1128.38,
+   1414.6,
+   1283.38
+  ],
+  [
+   "met1",
+   1450.38,
+   1128.38,
+   1595.38,
+   1283.38
+  ],
+  [
+   "met2",
+   1450.38,
+   1129.38,
+   1595.38,
+   1282.38
+  ],
+  [
+   "met3",
+   1451.38,
+   1130.38,
+   1594.38,
+   1281.38
+  ],
+  [
+   "met4",
+   1450.38,
+   1128.38,
+   1595.38,
+   1283.38
+  ],
+  [
+   "met1",
+   1631.62,
+   1128.38,
+   1776.62,
+   1283.38
+  ],
+  [
+   "met2",
+   1631.62,
+   1129.38,
+   1776.62,
+   1282.38
+  ],
+  [
+   "met3",
+   1632.62,
+   1130.38,
+   1775.62,
+   1281.38
+  ],
+  [
+   "met4",
+   1631.62,
+   1128.38,
+   1776.62,
+   1283.38
+  ],
+  [
+   "met1",
+   364.32,
+   1319.28,
+   509.32,
+   1474.28
+  ],
+  [
+   "met2",
+   364.32,
+   1320.28,
+   509.32,
+   1473.28
+  ],
+  [
+   "met3",
+   365.32,
+   1321.28,
+   508.32,
+   1472.28
+  ],
+  [
+   "met4",
+   364.32,
+   1319.28,
+   509.32,
+   1474.28
+  ],
+  [
+   "met1",
+   545.56,
+   1319.28,
+   690.56,
+   1474.28
+  ],
+  [
+   "met2",
+   545.56,
+   1320.28,
+   690.56,
+   1473.28
+  ],
+  [
+   "met3",
+   546.56,
+   1321.28,
+   689.56,
+   1472.28
+  ],
+  [
+   "met4",
+   545.56,
+   1319.28,
+   690.56,
+   1474.28
+  ],
+  [
+   "met1",
+   726.34,
+   1319.28,
+   871.34,
+   1474.28
+  ],
+  [
+   "met2",
+   726.34,
+   1320.28,
+   871.34,
+   1473.28
+  ],
+  [
+   "met3",
+   727.34,
+   1321.28,
+   870.34,
+   1472.28
+  ],
+  [
+   "met4",
+   726.34,
+   1319.28,
+   871.34,
+   1474.28
+  ],
+  [
+   "met1",
+   907.58,
+   1319.28,
+   1052.58,
+   1474.28
+  ],
+  [
+   "met2",
+   907.58,
+   1320.28,
+   1052.58,
+   1473.28
+  ],
+  [
+   "met3",
+   908.58,
+   1321.28,
+   1051.58,
+   1472.28
+  ],
+  [
+   "met4",
+   907.58,
+   1319.28,
+   1052.58,
+   1474.28
+  ],
+  [
+   "met1",
+   1088.36,
+   1319.28,
+   1233.36,
+   1474.28
+  ],
+  [
+   "met2",
+   1088.36,
+   1320.28,
+   1233.36,
+   1473.28
+  ],
+  [
+   "met3",
+   1089.36,
+   1321.28,
+   1232.36,
+   1472.28
+  ],
+  [
+   "met4",
+   1088.36,
+   1319.28,
+   1233.36,
+   1474.28
+  ],
+  [
+   "met1",
+   1269.6,
+   1319.28,
+   1414.6,
+   1474.28
+  ],
+  [
+   "met2",
+   1269.6,
+   1320.28,
+   1414.6,
+   1473.28
+  ],
+  [
+   "met3",
+   1270.6,
+   1321.28,
+   1413.6,
+   1472.28
+  ],
+  [
+   "met4",
+   1269.6,
+   1319.28,
+   1414.6,
+   1474.28
+  ],
+  [
+   "met1",
+   1450.38,
+   1319.28,
+   1595.38,
+   1474.28
+  ],
+  [
+   "met2",
+   1450.38,
+   1320.28,
+   1595.38,
+   1473.28
+  ],
+  [
+   "met3",
+   1451.38,
+   1321.28,
+   1594.38,
+   1472.28
+  ],
+  [
+   "met4",
+   1450.38,
+   1319.28,
+   1595.38,
+   1474.28
+  ],
+  [
+   "met1",
+   1631.62,
+   1319.28,
+   1776.62,
+   1474.28
+  ],
+  [
+   "met2",
+   1631.62,
+   1320.28,
+   1776.62,
+   1473.28
+  ],
+  [
+   "met3",
+   1632.62,
+   1321.28,
+   1775.62,
+   1472.28
+  ],
+  [
+   "met4",
+   1631.62,
+   1319.28,
+   1776.62,
+   1474.28
+  ]
+ ],
+ "ERROR_ON_MAGIC_DRC": false,
+ "ERROR_ON_KLAYOUT_DRC": false,
+ "ERROR_ON_LVS_ERROR": false,
+ "ERROR_ON_XOR_ERROR": false,
+ "MAGIC_DRC_USE_GDS": true,
+ "PRIMARY_GDSII_STREAMOUT_TOOL": "klayout",
+ "meta": {
+  "version": 2,
+  "flow": "Chip",
+  "substituting_steps": {
+   "Magic.WriteLEF": null,
+   "Odb.CheckDesignAntennaProperties": null
+  }
+ },
+ "EXTRA_EXCLUDED_CELLS": [
+  "sky130_fd_sc_hd__clkdlybuf4s*",
+  "sky130_fd_sc_hd__dlygate4sd*",
+  "sky130_fd_sc_hd__dlymetal6s*",
+  "sky130_fd_sc_hd__buf_1",
+  "sky130_fd_sc_hd__clkbuf_1"
+ ],
+ "RSZ_CORNERS": [
+  "max_ss_100C_1v60",
+  "min_ff_n40C_1v95"
+ ],
+ "RUN_POST_GRT_DESIGN_REPAIR": true,
+ "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 40,
+ "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 30,
+ "DESIGN_REPAIR_MAX_WIRE_LENGTH": 500,
+ "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": 500,
+ "CTS_CLK_MAX_WIRE_LENGTH": 350,
+ "CTS_MAX_SLEW": 0.45,
+ "CTS_SINK_CLUSTERING_SIZE": 8,
+ "CTS_SINK_CLUSTERING_MAX_DIAMETER": 60,
+ "PL_RESIZER_HOLD_SLACK_MARGIN": 0.5,
+ "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.5,
+ "GRT_ANTENNA_REPAIR_ITERS": 10,
+ "GRT_ANTENNA_REPAIR_MARGIN": 20,
+ "DRT_ANTENNA_REPAIR_ITERS": 3,
+ "DRT_OPT_ITERS": 40,
+ "GRT_ALLOW_CONGESTION": true,
+ "GRT_OVERFLOW_ITERS": 150,
+ "LINTER_ERROR_ON_LATCH": false,
+ "ERROR_ON_SYNTH_CHECKS": false,
+ "DIODE_ON_PORTS": "none",
+ "VDD_NETS": [
+  "vccd"
+ ],
+ "GND_NETS": [
+  "vssd"
+ ],
+ "PAD_CFG": "dir::pad.tcl",
+ "PAD_SOUTH": [
+  "p_io0",
+  "p_vddio_s0",
+  "p_io1",
+  "p_io2",
+  "p_io3",
+  "p_vssio_s1",
+  "p_io4",
+  "p_io5",
+  "p_io6",
+  "p_vssa_s2",
+  "p_io7"
+ ],
+ "PAD_NORTH": [
+  "p_io8",
+  "p_vddio_n0",
+  "p_io9",
+  "p_io10",
+  "p_io11",
+  "p_vssio_n1",
+  "p_io12",
+  "p_io13",
+  "p_io14",
+  "p_vdda_n2",
+  "p_io15"
+ ],
+ "PAD_WEST": [
+  "p_tck",
+  "p_io16",
+  "p_tms",
+  "p_io17",
+  "p_vccd_w0",
+  "p_io18",
+  "p_vssd_w1",
+  "p_io19",
+  "p_tdi",
+  "p_io20",
+  "p_trstn",
+  "p_io21",
+  "p_tdo"
+ ],
+ "PAD_EAST": [
+  "p_gpad0",
+  "p_io22",
+  "p_gpad1",
+  "p_io23",
+  "p_gpad2",
+  "p_io24",
+  "p_vddio_e0",
+  "p_io25",
+  "p_vssio_e1",
+  "p_gpad3",
+  "p_io26",
+  "p_gpad4",
+  "p_io27",
+  "p_gpad5"
+ ],
+ "PAD_LEFS": [
+  "pdk_dir::libs.ref/sky130_fd_io/lef/sky130_ef_io.lef"
+ ],
+ "PAD_GDS": [
+  "pdk_dir::libs.ref/sky130_fd_io/gds/sky130_fd_io.gds",
+  "pdk_dir::libs.ref/sky130_fd_io/gds/sky130_ef_io.gds",
+  "pdk_dir::libs.ref/sky130_fd_io/gds/sky130_ef_io__gpiov2_pad_wrapped.gds",
+  "pdk_dir::libs.ref/sky130_fd_io/gds/sky130_ef_io__connect_vcchib_vccd_and_vswitch_vddio_slice_20um.gds"
+ ],
+ "PAD_VERILOG_MODELS": [
+  "pdk_dir::libs.ref/sky130_fd_io/verilog/sky130_ef_io.v"
+ ],
+ "PAD_LIBS": {
+  "*_tt_025C_1v80": [
+   "pdk_dir::libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib",
+   "pdk_dir::libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib",
+   "pdk_dir::libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib",
+   "pdk_dir::libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib",
+   "pdk_dir::libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib",
+   "pdk_dir::libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib",
+   "pdk_dir::libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib"
+  ],
+  "*_ss_100C_1v60": [
+   "pdk_dir::libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_ss_ss_100C_1v60_3v00.lib",
+   "pdk_dir::libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib",
+   "pdk_dir::libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib",
+   "pdk_dir::libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib",
+   "pdk_dir::libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib",
+   "pdk_dir::libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib",
+   "pdk_dir::libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib"
+  ],
+  "*_ff_n40C_1v95": [
+   "pdk_dir::libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_ff_ff_n40C_1v95_5v50.lib",
+   "pdk_dir::libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib",
+   "pdk_dir::libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib",
+   "pdk_dir::libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib",
+   "pdk_dir::libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib",
+   "pdk_dir::libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib",
+   "pdk_dir::libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib"
+  ]
+ },
+ "PAD_FAKE_SITES": {
+  "sky130_io_site": [
+   1,
+   197.965
+  ],
+  "sky130_io_corner_site": [
+   200,
+   204
+  ]
+ },
+ "PAD_SITE_NAME": "sky130_io_site",
+ "PAD_CORNER_SITE_NAME": "sky130_io_corner_site",
+ "PAD_CORNER": [
+  "sky130_ef_io__corner_pad"
+ ],
+ "PAD_FILLERS": [
+  "sky130_ef_io__com_bus_slice_20um",
+  "sky130_ef_io__com_bus_slice_10um",
+  "sky130_ef_io__com_bus_slice_5um",
+  "sky130_ef_io__com_bus_slice_1um"
+ ],
+ "PAD_EDGE_SPACING": 0,
+ "PAD_PLACE_IO_TERMINALS": [
+  "sky130_ef_io__gpiov2_pad_wrapped/PAD",
+  "sky130_ef_io__vccd_lvc_clamped_pad/VCCD_PAD",
+  "sky130_ef_io__vssd_lvc_clamped_pad/VSSD_PAD",
+  "sky130_ef_io__vddio_hvc_clamped_pad/VDDIO_PAD",
+  "sky130_ef_io__vssio_hvc_clamped_pad/VSSIO_PAD",
+  "sky130_ef_io__vdda_hvc_clamped_pad/VDDA_PAD",
+  "sky130_ef_io__vssa_hvc_clamped_pad/VSSA_PAD"
+ ],
+ "PDN_CORE_RING": true,
+ "PDN_CORE_RING_CONNECT_TO_PADS": true,
+ "PDN_CORE_RING_VWIDTH": 6,
+ "PDN_CORE_RING_HWIDTH": 6,
+ "PDN_CORE_RING_VSPACING": 2,
+ "PDN_CORE_RING_HSPACING": 2,
+ "PDN_CORE_RING_VOFFSET": 6,
+ "PDN_CORE_RING_HOFFSET": 6,
+ "PDN_ENABLE_PINS": false,
+ "PDN_CFG": "dir::../chip/pdn.tcl",
+ "PDN_OBSTRUCTIONS": [
+  [
+   "met4",
+   0,
+   0,
+   2140.8,
+   269.4
+  ],
+  [
+   "met5",
+   0,
+   0,
+   2140.8,
+   269.4
+  ],
+  [
+   "met4",
+   0,
+   1569.4,
+   2140.8,
+   1838.8
+  ],
+  [
+   "met5",
+   0,
+   1569.4,
+   2140.8,
+   1838.8
+  ],
+  [
+   "met4",
+   0,
+   269.4,
+   269.4,
+   1569.4
+  ],
+  [
+   "met5",
+   0,
+   269.4,
+   269.4,
+   1569.4
+  ],
+  [
+   "met4",
+   1871.4,
+   269.4,
+   2140.8,
+   1569.4
+  ],
+  [
+   "met5",
+   1871.4,
+   269.4,
+   2140.8,
+   1569.4
+  ]
+ ],
+ "VSRC_LOC_FILES": {
+  "vccd": "dir::vccd.loc",
+  "vssd": "dir::vssd.loc"
+ },
+ "RSZ_DONT_TOUCH_RX": "^(\\w+_hv[01]|tck|tms|tdi|trst_n|tdo|gpad\\[\\d+\\]|io\\[\\d+\\])$",
+ "DESIGN_REPAIR_BUFFER_INPUT_PORTS": false,
+ "DESIGN_REPAIR_BUFFER_OUTPUT_PORTS": false,
+ "DESIGN_REPAIR_TIE_FANOUT": false,
+ "ERROR_ON_ILLEGAL_OVERLAPS": false,
+ "MAGIC_CAPTURE_ERRORS": false
+}

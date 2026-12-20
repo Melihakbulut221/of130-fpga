@@ -22,6 +22,12 @@ jobs:
           iverilog -V 2>&1 | head -1; verilator --version
       - name: generate, place, route, simulate
         run: tools/ci_sim.sh
+      - uses: actions/cache/restore@v4
+        with:
+          path: ~/pdk
+          key: pdk-sky130A-librelane-3.0.17
+      - name: padded 8 x 6 chip with the PDK pad models
+        run: tools/sim_chip.sh 2>&1 | tee build/chip_sim.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -31,7 +37,7 @@ jobs:
     runs-on: ubuntu-24.04
     outputs:
       blocks: ${{ steps.p.outputs.blocks }}
-      core: ${{ steps.p.outputs.core }}
+      drc: ${{ steps.p.outputs.drc }}
     steps:
       - id: p
         env:
@@ -42,7 +48,7 @@ jobs:
           if [ -z "$b" ]; then b=$(printf '%s' "$MSG" | sed -n 's/.*\[flow:\([^]]*\)\].*/\1/p' | head -1); fi
           json=$(printf '%s' "$b" | tr ' ,' '\n\n' | grep -v '^$' | jq -R . | jq -sc .)
           echo "blocks=$json" >> "$GITHUB_OUTPUT"; echo "blocks: $json"
-          echo "core=$(printf '%s' "$json" | jq 'index("core") != null')" >> "$GITHUB_OUTPUT"
+          echo "drc=$(printf '%s' "$json" | jq -c 'map(select(. == "core" or . == "chip"))')" >> "$GITHUB_OUTPUT"
   flow:
     needs: [plan]
     if: needs.plan.outputs.blocks != '[]'
@@ -111,17 +117,18 @@ jobs:
             flow/${{ matrix.block }}/runs/ci/*-openroad-checkantennas-1/reports
             flow/${{ matrix.block }}/runs/ci/*-openroad-stapostpnr/*/*.rpt
             flow/${{ matrix.block }}/runs/ci/*-openroad-detailedrouting/reports
-      - name: final GDS for the DRC jobs (64 x 12 core)
-        if: always() && matrix.block == 'core'
+      - name: final GDS for the DRC jobs (64 x 12 core and chip)
+        if: always() && (matrix.block == 'core' || matrix.block == 'chip')
         run: |
-          D=of130_core_64x12; F=flow/core/runs/ci/final; mkdir -p drcin
+          B=${{ matrix.block }}; D=$(python3 -c "import json;print(json.load(open('flow/$B/config.json'))['DESIGN_NAME'])")
+          F=flow/$B/runs/ci/final; mkdir -p drcin
           if [ -f $F/gds/$D.gds ]; then cp $F/gds/$D.gds drcin/; cp $F/def/$D.def drcin/ 2>/dev/null || true; fi
           ls -la drcin
       - name: keep the final GDS
-        if: always() && matrix.block == 'core'
+        if: always() && (matrix.block == 'core' || matrix.block == 'chip')
         uses: actions/upload-artifact@v4
         with:
-          name: drcin-core
+          name: drcin-${{ matrix.block }}
           retention-days: 7
           if-no-files-found: ignore
           path: drcin
@@ -177,15 +184,16 @@ jobs:
             sleep $((RANDOM % 20 + 5))
           done
   drc_core:
-    # Magic and KLayout DRC of the 64 x 12 core, each in its own job on the final GDS: together with the flow they do not
-    # fit into one 350 min job (Magic alone took 2 h 42 min)
+    # Magic and KLayout DRC of the 64 x 12 core and chip, each in its own job on the final GDS: together with the flow
+    # they do not fit into one 350 min job (Magic alone took 2 h 42 min on the core)
     needs: [plan, flow]
-    if: always() && needs.plan.outputs.core == 'true'
+    if: always() && needs.plan.outputs.drc != '[]'
     runs-on: ubuntu-24.04
     timeout-minutes: 350
     strategy:
       fail-fast: false
       matrix:
+        block: ${{ fromJson(needs.plan.outputs.drc) }}
         step: [Magic.DRC, KLayout.DRC]
     steps:
       - name: free disk, add swap
@@ -199,21 +207,22 @@ jobs:
           key: pdk-sky130A-librelane-3.0.17
       - uses: actions/download-artifact@v4
         with:
-          name: drcin-core
-          path: flow/core/drcin
+          name: drcin-${{ matrix.block }}
+          path: flow/${{ matrix.block }}/drcin
       - name: ${{ matrix.step }}
         run: |
           python3 -m of130.gen_rtl 8 6 64 12 > /dev/null
-          OF130_KEEP_DRC=1 python3 flow/core/gen_config.py
-          D=of130_core_64x12; ls -la flow/core/drcin
+          B=${{ matrix.block }}
+          OF130_KEEP_DRC=1 python3 flow/$B/gen_config.py
+          D=$(python3 -c "import json;print(json.load(open('flow/$B/config.json'))['DESIGN_NAME'])"); ls -la flow/$B/drcin
           python3 -c "
           import json, os
-          s = {'gds': '/work/flow/core/drcin/$D.gds', 'metrics': {}}
-          if os.path.exists('flow/core/drcin/$D.def'): s['def'] = '/work/flow/core/drcin/$D.def'
-          json.dump(s, open('flow/core/drcin/state.json', 'w'))"
+          s = {'gds': '/work/flow/$B/drcin/$D.gds', 'metrics': {}}
+          if os.path.exists('flow/$B/drcin/$D.def'): s['def'] = '/work/flow/$B/drcin/$D.def'
+          json.dump(s, open('flow/$B/drcin/state.json', 'w'))"
           ( while sleep 600; do echo "$(date +%H:%M) $(free -m | awk '/Mem/{print "mem",$3}')"; done ) &
-          docker run --rm -v "$PWD:/work" -v "$HOME/pdk:/pdk" -w /work/flow/core ghcr.io/librelane/librelane:3.0.17 \
-            librelane --pdk-root /pdk --pdk sky130A --run-tag drc --with-initial-state /work/flow/core/drcin/state.json \
+          docker run --rm -v "$PWD:/work" -v "$HOME/pdk:/pdk" -w /work/flow/$B ghcr.io/librelane/librelane:3.0.17 \
+            librelane --pdk-root /pdk --pdk sky130A --run-tag drc --with-initial-state /work/flow/$B/drcin/state.json \
             --only ${{ matrix.step }} config.json > drc.log 2>&1 || echo "DRC STEP FAILED"
           kill %1 2>/dev/null || true
           tail -40 drc.log
@@ -221,14 +230,14 @@ jobs:
       - name: summary
         if: always()
         run: |
-          T=$(echo ${{ matrix.step }} | cut -d. -f1 | tr A-Z a-z); O=results/core/drc_$T.txt; mkdir -p results/core
-          R=flow/core/runs/drc
+          B=${{ matrix.block }}; T=$(echo ${{ matrix.step }} | cut -d. -f1 | tr A-Z a-z); O=results/$B/drc_$T.txt; mkdir -p results/$B
+          R=flow/$B/runs/drc
           python3 - "$R" "$T" > $O <<'P' || true
           import json, glob, sys, re, collections
           run, t = sys.argv[1], sys.argv[2]
           st = sorted(glob.glob(run + '/*/state_out.json'))
           m = json.load(open(st[-1])).get('metrics', {}) if st else {}
-          print('%s DRC of the full 64 x 12 GDS (run ${{ github.run_id }})' % t)
+          print('%s DRC of the full ${{ matrix.block }} GDS (run ${{ github.run_id }})' % t)
           for k, v in sorted(m.items()):
               if 'drc' in k: print(k, v)
           if t == 'magic':
@@ -250,19 +259,19 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: drc-core-${{ matrix.step }}
+          name: drc-${{ matrix.block }}-${{ matrix.step }}
           retention-days: 30
-          path: flow/core/runs/drc/*/reports
+          path: flow/${{ matrix.block }}/runs/drc/*/reports
       - name: publish
         if: always()
         run: |
-          T=$(echo ${{ matrix.step }} | cut -d. -f1 | tr A-Z a-z)
+          B=${{ matrix.block }}; T=$(echo ${{ matrix.step }} | cut -d. -f1 | tr A-Z a-z)
           git config user.name "of130-ci"; git config user.email "ci@users.noreply.github.com"
-          cp results/core/drc_$T.txt /tmp/drc.txt
+          cp results/$B/drc_$T.txt /tmp/drc.txt
           for i in 1 2 3 4 5 6; do
             git fetch -q origin main && git reset -q --hard origin/main
-            mkdir -p results/core && cp /tmp/drc.txt results/core/drc_$T.txt
-            git add results/core/drc_$T.txt && git commit -qm "results: core $T DRC from run ${{ github.run_id }}" || exit 0
+            mkdir -p results/$B && cp /tmp/drc.txt results/$B/drc_$T.txt
+            git add results/$B/drc_$T.txt && git commit -qm "results: $B $T DRC from run ${{ github.run_id }}" || exit 0
             git push -q origin HEAD:main && exit 0
             sleep $((RANDOM % 20 + 5))
           done
