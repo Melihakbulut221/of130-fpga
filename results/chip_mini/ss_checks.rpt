@@ -1,0 +1,1906 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= nom_ss_100C_1v60 Corner ===================================
+
+Startpoint: _2143_ (rising edge-triggered flip-flop clocked by tck')
+Endpoint: tdo (output port clocked by tck)
+Path Group: tck
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                 50.000000   50.000000   clock tck' (rise edge)
+                                  0.000000   50.000000   clock source latency
+     1    1.163007    0.500000    0.000000   50.000000 v tck (in)
+                                                         tck (net)
+                      0.500000    0.000000   50.000000 v p_tck/PAD (sky130_ef_io__gpiov2_pad_wrapped)
+     1    0.031038    0.180642    2.389321   52.389320 v p_tck/IN (sky130_ef_io__gpiov2_pad_wrapped)
+                                                         c_tck (net)
+                      0.180667    0.004892   52.394211 v wire781/A (sky130_fd_sc_hd__buf_6)
+     1    0.032525    0.073837    0.312600   52.706810 v wire781/X (sky130_fd_sc_hd__buf_6)
+                                                         net781 (net)
+                      0.074049    0.003254   52.710064 v wire780/A (sky130_fd_sc_hd__buf_6)
+     1    0.044918    0.090518    0.270237   52.980301 v wire780/X (sky130_fd_sc_hd__buf_6)
+                                                         net780 (net)
+                      0.092046    0.009656   52.989960 v wire779/A (sky130_fd_sc_hd__buf_6)
+     1    0.041883    0.086313    0.276639   53.266598 v wire779/X (sky130_fd_sc_hd__buf_6)
+                                                         net779 (net)
+                      0.087563    0.008519   53.275116 v wire778/A (sky130_fd_sc_hd__buf_8)
+     2    0.055073    0.088374    0.282736   53.557854 v wire778/X (sky130_fd_sc_hd__buf_8)
+                                                         net778 (net)
+                      0.089088    0.005954   53.563808 v clkbuf_regs_0_tck/A (sky130_fd_sc_hd__clkbuf_16)
+     1    0.008346    0.046514    0.264457   53.828266 v clkbuf_regs_0_tck/X (sky130_fd_sc_hd__clkbuf_16)
+                                                         c_tck_regs (net)
+                      0.046515    0.000309   53.828575 v clkbuf_0_c_tck_regs/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.031563    0.068187    0.271946   54.100521 v clkbuf_0_c_tck_regs/X (sky130_fd_sc_hd__clkbuf_16)
+                                                         clknet_0_c_tck_regs (net)
+                      0.068415    0.003570   54.104092 v wire796/A (sky130_fd_sc_hd__buf_6)
+     1    0.023194    0.062589    0.240977   54.345066 v wire796/X (sky130_fd_sc_hd__buf_6)
+                                                         net796 (net)
+                      0.062701    0.002455   54.347523 v clkbuf_1_0_0_c_tck_regs/A (sky130_fd_sc_hd__clkbuf_8)
+     2    0.025790    0.077682    0.277275   54.624798 v clkbuf_1_0_0_c_tck_regs/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_1_0_0_c_tck_regs (net)
+                      0.077757    0.002366   54.627163 v wire798/A (sky130_fd_sc_hd__buf_6)
+     2    0.027390    0.069888    0.252214   54.879375 v wire798/X (sky130_fd_sc_hd__buf_6)
+                                                         net798 (net)
+                      0.070091    0.003450   54.882828 v clkbuf_3_2_0_c_tck_regs/A (sky130_fd_sc_hd__clkbuf_8)
+     2    0.025244    0.076682    0.279531   55.162357 v clkbuf_3_2_0_c_tck_regs/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_3_2_0_c_tck_regs (net)
+                      0.076751    0.002185   55.164543 v clkbuf_4_4__f_c_tck_regs/A (sky130_fd_sc_hd__clkbuf_16)
+     1    0.026549    0.062896    0.280672   55.445213 v clkbuf_4_4__f_c_tck_regs/X (sky130_fd_sc_hd__clkbuf_16)
+                                                         clknet_4_4__leaf_c_tck_regs (net)
+                      0.063191    0.003187   55.448402 v wire813/A (sky130_fd_sc_hd__buf_8)
+     5    0.063549    0.097461    0.275602   55.724003 v wire813/X (sky130_fd_sc_hd__buf_8)
+                                                         net813 (net)
+                      0.099046    0.010129   55.734131 v clkbuf_leaf_14_c_tck_regs/A (sky130_fd_sc_hd__clkbuf_8)
+     7    0.028613    0.082484    0.301590   56.035721 v clkbuf_leaf_14_c_tck_regs/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_leaf_14_c_tck_regs (net)
+                      0.082487    0.000632   56.036354 v _1178__777/A (sky130_fd_sc_hd__inv_2)
+     1    0.003401    0.040394    0.078732   56.115086 ^ _1178__777/Y (sky130_fd_sc_hd__inv_2)
+                                                         net777 (net)
+                      0.040394    0.000096   56.115181 ^ _2143_/CLK (sky130_fd_sc_hd__dfrtp_4)
+     1    0.070986    0.275944    1.223832   57.339012 v _2143_/Q (sky130_fd_sc_hd__dfrtp_4)
+                                                         c_tdo (net)
+                      0.277479    0.018517   57.357529 v p_tdo/OUT (sky130_ef_io__gpiov2_pad_wrapped)
+     1    6.163007    2.036492    6.723898   64.081429 v p_tdo/PAD (sky130_ef_io__gpiov2_pad_wrapped)
+                                                         tdo (net)
+                      2.036492    0.000000   64.081429 v tdo (out)
+                                             64.081429   data arrival time
+
+                                100.000000  100.000000   clock tck (rise edge)
+                                  0.000000  100.000000   clock network delay (propagated)
+                                 -0.250000   99.750000   clock uncertainty
+                                  0.000000   99.750000   clock reconvergence pessimism
+                                -10.000000   89.750000   output external delay
+                                             89.750000   data required time
+---------------------------------------------------------------------------------------------
+                                             89.750000   data required time
+                                            -64.081429   data arrival time
+---------------------------------------------------------------------------------------------
+                                             25.668570   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= nom_ss_100C_1v60 Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= nom_ss_100C_1v60 Corner ===================================
+
+max slew
+
+Pin                                        Limit        Slew       Slack
+------------------------------------------------------------------------
+io[0]                                   0.750000  223.439026 -222.689011 (VIOLATED)
+io[10]                                  0.750000  223.439026 -222.689011 (VIOLATED)
+io[11]                                  0.750000  223.439041 -222.689026 (VIOLATED)
+io[12]                                  0.750000  223.439041 -222.689026 (VIOLATED)
+io[13]                                  0.750000  223.439041 -222.689026 (VIOLATED)
+io[14]                                  0.750000  223.439026 -222.689011 (VIOLATED)
+io[15]                                  0.750000  223.439026 -222.689011 (VIOLATED)
+io[16]                                  0.750000  223.439041 -222.689026 (VIOLATED)
+io[17]                                  0.750000  223.439041 -222.689026 (VIOLATED)
+io[18]                                  0.750000  223.439041 -222.689026 (VIOLATED)
+io[19]                                  0.750000  223.439041 -222.689026 (VIOLATED)
+io[1]                                   0.750000  223.439041 -222.689026 (VIOLATED)
+io[20]                                  0.750000  223.439026 -222.689011 (VIOLATED)
+io[21]                                  0.750000  223.439041 -222.689026 (VIOLATED)
+io[22]                                  0.750000  223.439041 -222.689026 (VIOLATED)
+io[23]                                  0.750000  223.439041 -222.689026 (VIOLATED)
+io[24]                                  0.750000  223.439041 -222.689026 (VIOLATED)
+io[25]                                  0.750000  223.439041 -222.689026 (VIOLATED)
+io[26]                                  0.750000  223.439026 -222.689011 (VIOLATED)
+io[27]                                  0.750000  223.439041 -222.689026 (VIOLATED)
+io[2]                                   0.750000  223.439026 -222.689011 (VIOLATED)
+io[3]                                   0.750000  223.439026 -222.689011 (VIOLATED)
+io[4]                                   0.750000  223.439026 -222.689011 (VIOLATED)
+io[5]                                   0.750000  223.439041 -222.689026 (VIOLATED)
+io[6]                                   0.750000  223.439041 -222.689026 (VIOLATED)
+io[7]                                   0.750000  223.439041 -222.689026 (VIOLATED)
+io[8]                                   0.750000  223.439041 -222.689026 (VIOLATED)
+io[9]                                   0.750000  223.439041 -222.689026 (VIOLATED)
+p_io0/PAD                               0.750000  223.439026 -222.689011 (VIOLATED)
+p_io1/PAD                               0.750000  223.439041 -222.689026 (VIOLATED)
+p_io10/PAD                              0.750000  223.439026 -222.689011 (VIOLATED)
+p_io11/PAD                              0.750000  223.439041 -222.689026 (VIOLATED)
+p_io12/PAD                              0.750000  223.439041 -222.689026 (VIOLATED)
+p_io13/PAD                              0.750000  223.439041 -222.689026 (VIOLATED)
+p_io14/PAD                              0.750000  223.439026 -222.689011 (VIOLATED)
+p_io15/PAD                              0.750000  223.439026 -222.689011 (VIOLATED)
+p_io16/PAD                              0.750000  223.439041 -222.689026 (VIOLATED)
+p_io17/PAD                              0.750000  223.439041 -222.689026 (VIOLATED)
+p_io18/PAD                              0.750000  223.439041 -222.689026 (VIOLATED)
+p_io19/PAD                              0.750000  223.439041 -222.689026 (VIOLATED)
+p_io2/PAD                               0.750000  223.439026 -222.689011 (VIOLATED)
+p_io20/PAD                              0.750000  223.439026 -222.689011 (VIOLATED)
+p_io21/PAD                              0.750000  223.439041 -222.689026 (VIOLATED)
+p_io22/PAD                              0.750000  223.439041 -222.689026 (VIOLATED)
+p_io23/PAD                              0.750000  223.439041 -222.689026 (VIOLATED)
+p_io24/PAD                              0.750000  223.439041 -222.689026 (VIOLATED)
+p_io25/PAD                              0.750000  223.439041 -222.689026 (VIOLATED)
+p_io26/PAD                              0.750000  223.439026 -222.689011 (VIOLATED)
+p_io27/PAD                              0.750000  223.439041 -222.689026 (VIOLATED)
+p_io3/PAD                               0.750000  223.439026 -222.689011 (VIOLATED)
+p_io4/PAD                               0.750000  223.439026 -222.689011 (VIOLATED)
+p_io5/PAD                               0.750000  223.439041 -222.689026 (VIOLATED)
+p_io6/PAD                               0.750000  223.439041 -222.689026 (VIOLATED)
+p_io7/PAD                               0.750000  223.439041 -222.689026 (VIOLATED)
+p_io8/PAD                               0.750000  223.439041 -222.689026 (VIOLATED)
+p_io9/PAD                               0.750000  223.439041 -222.689026 (VIOLATED)
+tdo                                     0.750000    2.424357   -1.674358 (VIOLATED)
+p_tdo/PAD                               0.750000    2.424357   -1.674358 (VIOLATED)
+
+max fanout
+
+Pin                                   Limit Fanout  Slack
+---------------------------------------------------------
+p_gpad0/AMUXBUS_A                        10    233   -223 (VIOLATED)
+p_gpad0/AMUXBUS_B                        10    233   -223 (VIOLATED)
+p_gpad1/AMUXBUS_A                        10    233   -223 (VIOLATED)
+p_gpad1/AMUXBUS_B                        10    233   -223 (VIOLATED)
+p_gpad2/AMUXBUS_A                        10    233   -223 (VIOLATED)
+p_gpad2/AMUXBUS_B                        10    233   -223 (VIOLATED)
+p_gpad3/AMUXBUS_A                        10    233   -223 (VIOLATED)
+p_gpad3/AMUXBUS_B                        10    233   -223 (VIOLATED)
+p_gpad4/AMUXBUS_A                        10    233   -223 (VIOLATED)
+p_gpad4/AMUXBUS_B                        10    233   -223 (VIOLATED)
+p_gpad5/AMUXBUS_A                        10    233   -223 (VIOLATED)
+p_gpad5/AMUXBUS_B                        10    233   -223 (VIOLATED)
+p_io0/AMUXBUS_A                          10    233   -223 (VIOLATED)
+p_io0/AMUXBUS_B                          10    233   -223 (VIOLATED)
+p_io1/AMUXBUS_A                          10    233   -223 (VIOLATED)
+p_io1/AMUXBUS_B                          10    233   -223 (VIOLATED)
+p_io10/AMUXBUS_A                         10    233   -223 (VIOLATED)
+p_io10/AMUXBUS_B                         10    233   -223 (VIOLATED)
+p_io11/AMUXBUS_A                         10    233   -223 (VIOLATED)
+p_io11/AMUXBUS_B                         10    233   -223 (VIOLATED)
+p_io12/AMUXBUS_A                         10    233   -223 (VIOLATED)
+p_io12/AMUXBUS_B                         10    233   -223 (VIOLATED)
+p_io13/AMUXBUS_A                         10    233   -223 (VIOLATED)
+p_io13/AMUXBUS_B                         10    233   -223 (VIOLATED)
+p_io14/AMUXBUS_A                         10    233   -223 (VIOLATED)
+p_io14/AMUXBUS_B                         10    233   -223 (VIOLATED)
+p_io15/AMUXBUS_A                         10    233   -223 (VIOLATED)
+p_io15/AMUXBUS_B                         10    233   -223 (VIOLATED)
+p_io16/AMUXBUS_A                         10    233   -223 (VIOLATED)
+p_io16/AMUXBUS_B                         10    233   -223 (VIOLATED)
+p_io17/AMUXBUS_A                         10    233   -223 (VIOLATED)
+p_io17/AMUXBUS_B                         10    233   -223 (VIOLATED)
+p_io18/AMUXBUS_A                         10    233   -223 (VIOLATED)
+p_io18/AMUXBUS_B                         10    233   -223 (VIOLATED)
+p_io19/AMUXBUS_A                         10    233   -223 (VIOLATED)
+p_io19/AMUXBUS_B                         10    233   -223 (VIOLATED)
+p_io2/AMUXBUS_A                          10    233   -223 (VIOLATED)
+p_io2/AMUXBUS_B                          10    233   -223 (VIOLATED)
+p_io20/AMUXBUS_A                         10    233   -223 (VIOLATED)
+p_io20/AMUXBUS_B                         10    233   -223 (VIOLATED)
+p_io21/AMUXBUS_A                         10    233   -223 (VIOLATED)
+p_io21/AMUXBUS_B                         10    233   -223 (VIOLATED)
+p_io22/AMUXBUS_A                         10    233   -223 (VIOLATED)
+p_io22/AMUXBUS_B                         10    233   -223 (VIOLATED)
+p_io23/AMUXBUS_A                         10    233   -223 (VIOLATED)
+p_io23/AMUXBUS_B                         10    233   -223 (VIOLATED)
+p_io24/AMUXBUS_A                         10    233   -223 (VIOLATED)
+p_io24/AMUXBUS_B                         10    233   -223 (VIOLATED)
+p_io25/AMUXBUS_A                         10    233   -223 (VIOLATED)
+p_io25/AMUXBUS_B                         10    233   -223 (VIOLATED)
+p_io26/AMUXBUS_A                         10    233   -223 (VIOLATED)
+p_io26/AMUXBUS_B                         10    233   -223 (VIOLATED)
+p_io27/AMUXBUS_A                         10    233   -223 (VIOLATED)
+p_io27/AMUXBUS_B                         10    233   -223 (VIOLATED)
+p_io3/AMUXBUS_A                          10    233   -223 (VIOLATED)
+p_io3/AMUXBUS_B                          10    233   -223 (VIOLATED)
+p_io4/AMUXBUS_A                          10    233   -223 (VIOLATED)
+p_io4/AMUXBUS_B                          10    233   -223 (VIOLATED)
+p_io5/AMUXBUS_A                          10    233   -223 (VIOLATED)
+p_io5/AMUXBUS_B                          10    233   -223 (VIOLATED)
+p_io6/AMUXBUS_A                          10    233   -223 (VIOLATED)
+p_io6/AMUXBUS_B                          10    233   -223 (VIOLATED)
+p_io7/AMUXBUS_A                          10    233   -223 (VIOLATED)
+p_io7/AMUXBUS_B                          10    233   -223 (VIOLATED)
+p_io8/AMUXBUS_A                          10    233   -223 (VIOLATED)
+p_io8/AMUXBUS_B                          10    233   -223 (VIOLATED)
+p_io9/AMUXBUS_A                          10    233   -223 (VIOLATED)
+p_io9/AMUXBUS_B                          10    233   -223 (VIOLATED)
+p_tck/AMUXBUS_A                          10    233   -223 (VIOLATED)
+p_tck/AMUXBUS_B                          10    233   -223 (VIOLATED)
+p_tdi/AMUXBUS_A                          10    233   -223 (VIOLATED)
+p_tdi/AMUXBUS_B                          10    233   -223 (VIOLATED)
+p_tdo/AMUXBUS_A                          10    233   -223 (VIOLATED)
+p_tdo/AMUXBUS_B                          10    233   -223 (VIOLATED)
+p_tms/AMUXBUS_A                          10    233   -223 (VIOLATED)
+p_tms/AMUXBUS_B                          10    233   -223 (VIOLATED)
+p_trstn/AMUXBUS_A                        10    233   -223 (VIOLATED)
+p_trstn/AMUXBUS_B                        10    233   -223 (VIOLATED)
+p_vccd_w0/AMUXBUS_A                      10    233   -223 (VIOLATED)
+p_vccd_w0/AMUXBUS_B                      10    233   -223 (VIOLATED)
+p_vdda_n2/AMUXBUS_A                      10    233   -223 (VIOLATED)
+p_vdda_n2/AMUXBUS_B                      10    233   -223 (VIOLATED)
+p_vddio_e0/AMUXBUS_A                     10    233   -223 (VIOLATED)
+p_vddio_e0/AMUXBUS_B                     10    233   -223 (VIOLATED)
+p_vddio_n0/AMUXBUS_A                     10    233   -223 (VIOLATED)
+p_vddio_n0/AMUXBUS_B                     10    233   -223 (VIOLATED)
+p_vddio_s0/AMUXBUS_A                     10    233   -223 (VIOLATED)
+p_vddio_s0/AMUXBUS_B                     10    233   -223 (VIOLATED)
+p_vssa_s2/AMUXBUS_A                      10    233   -223 (VIOLATED)
+p_vssa_s2/AMUXBUS_B                      10    233   -223 (VIOLATED)
+p_vssd_w1/AMUXBUS_A                      10    233   -223 (VIOLATED)
+p_vssd_w1/AMUXBUS_B                      10    233   -223 (VIOLATED)
+p_vssio_e1/AMUXBUS_A                     10    233   -223 (VIOLATED)
+p_vssio_e1/AMUXBUS_B                     10    233   -223 (VIOLATED)
+p_vssio_n1/AMUXBUS_A                     10    233   -223 (VIOLATED)
+p_vssio_n1/AMUXBUS_B                     10    233   -223 (VIOLATED)
+p_vssio_s1/AMUXBUS_A                     10    233   -223 (VIOLATED)
+p_vssio_s1/AMUXBUS_B                     10    233   -223 (VIOLATED)
+wire747/X                                10     12     -2 (VIOLATED)
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 1558 unannotated drivers.
+ gpad[0]
+ gpad[1]
+ gpad[2]
+ gpad[3]
+ gpad[4]
+ gpad[5]
+ io[0]
+ io[10]
+ io[11]
+ io[12]
+ io[13]
+ io[14]
+ io[15]
+ io[16]
+ io[17]
+ io[18]
+ io[19]
+ io[1]
+ io[20]
+ io[21]
+ io[22]
+ io[23]
+ io[24]
+ io[25]
+ io[26]
+ io[27]
+ io[2]
+ io[3]
+ io[4]
+ io[5]
+ io[6]
+ io[7]
+ io[8]
+ io[9]
+ tck
+ tdi
+ tms
+ trst_n
+ _2148_/HI
+ _2149_/HI
+ _2150_/HI
+ _2151_/HI
+ _2152_/HI
+ _2153_/HI
+ _2154_/HI
+ _2155_/HI
+ _2156_/HI
+ _2157_/HI
+ _2158_/HI
+ _2159_/HI
+ _2160_/HI
+ _2161_/HI
+ _2162_/HI
+ _2163_/HI
+ _2164_/HI
+ _2165_/HI
+ _2166_/HI
+ _2167_/HI
+ _2168_/HI
+ _2169_/HI
+ _2170_/HI
+ _2171_/HI
+ _2172_/HI
+ _2173_/HI
+ _2174_/HI
+ _2175_/HI
+ _2176_/HI
+ _2177_/HI
+ _2178_/HI
+ _2179_/HI
+ _2180_/HI
+ _2181_/HI
+ _2182_/HI
+ _2183_/HI
+ _2184_/HI
+ _2185_/HI
+ _2186_/HI
+ _2187_/HI
+ _2188_/HI
+ _2189_/HI
+ _2190_/HI
+ _2191_/HI
+ _2192_/HI
+ _2193_/HI
+ _2194_/HI
+ _2195_/HI
+ _2196_/HI
+ _2197_/HI
+ _2198_/HI
+ _2199_/HI
+ _2200_/HI
+ _2201_/HI
+ _2202_/HI
+ _2203_/HI
+ _2204_/HI
+ _2205_/HI
+ _2206_/HI
+ _2207_/HI
+ _2208_/HI
+ _2209_/HI
+ _2210_/HI
+ _2211_/HI
+ _2212_/HI
+ _2213_/HI
+ _2214_/HI
+ _2215_/HI
+ _2216_/HI
+ _2217_/HI
+ _2218_/HI
+ _2219_/HI
+ _2220_/HI
+ _2221_/HI
+ _2222_/HI
+ _2223_/HI
+ _2224_/HI
+ _2225_/HI
+ _2226_/HI
+ _2227_/HI
+ _2228_/HI
+ _2229_/HI
+ _2230_/HI
+ _2231_/HI
+ _2232_/HI
+ _2233_/HI
+ _2234_/HI
+ _2235_/HI
+ _2236_/HI
+ _2237_/HI
+ _2238_/HI
+ _2239_/HI
+ _2240_/HI
+ _2241_/HI
+ _2242_/HI
+ _2243_/HI
+ _2244_/HI
+ _2245_/HI
+ _2246_/HI
+ _2247_/HI
+ _2248_/HI
+ _2249_/HI
+ _2250_/HI
+ _2251_/HI
+ _2252_/HI
+ _2253_/HI
+ _2254_/HI
+ _2255_/HI
+ _2256_/HI
+ _2257_/HI
+ _2258_/HI
+ _2259_/HI
+ _2260_/HI
+ _2261_/HI
+ _2262_/HI
+ _2263_/HI
+ _2264_/HI
+ _2265_/HI
+ _2266_/HI
+ _2267_/HI
+ _2268_/HI
+ _2269_/HI
+ _2270_/HI
+ _2271_/HI
+ _2272_/HI
+ _2273_/HI
+ _2274_/HI
+ _2275_/HI
+ _2276_/HI
+ _2277_/HI
+ _2278_/HI
+ _2279_/HI
+ _2280_/HI
+ _2281_/HI
+ _2282_/HI
+ _2283_/HI
+ _2284_/HI
+ _2285_/HI
+ _2286_/HI
+ _2287_/HI
+ _2288_/HI
+ _2289_/HI
+ _2290_/HI
+ _2291_/HI
+ _2292_/HI
+ _2293_/HI
+ _2294_/HI
+ _2295_/HI
+ _2296_/HI
+ _2297_/HI
+ _2298_/HI
+ _2299_/HI
+ _2300_/HI
+ _2301_/HI
+ _2302_/HI
+ _2303_/HI
+ _2304_/HI
+ _2305_/HI
+ _2306_/HI
+ _2307_/HI
+ _2308_/HI
+ _2309_/HI
+ _2310_/HI
+ _2311_/HI
+ _2312_/HI
+ _2313_/HI
+ _2314_/HI
+ _2315_/HI
+ _2316_/HI
+ _2317_/HI
+ _2318_/HI
+ _2319_/HI
+ _2320_/HI
+ _2321_/HI
+ _2322_/HI
+ _2323_/HI
+ _2324_/HI
+ _2325_/HI
+ _2326_/HI
+ _2327_/HI
+ _2328_/HI
+ _2329_/HI
+ _2330_/HI
+ _2331_/HI
+ _2332_/HI
+ _2333_/HI
+ _2334_/HI
+ _2335_/HI
+ _2336_/HI
+ _2337_/HI
+ _2338_/HI
+ _2339_/HI
+ _2340_/HI
+ _2341_/HI
+ _2342_/HI
+ _2343_/HI
+ _2344_/HI
+ _2345_/HI
+ _2346_/HI
+ _2347_/HI
+ _2348_/HI
+ _2349_/HI
+ _2350_/HI
+ _2351_/HI
+ _2352_/HI
+ _2353_/HI
+ _2354_/HI
+ _2355_/HI
+ _2356_/HI
+ _2357_/HI
+ _2358_/HI
+ _2359_/HI
+ _2360_/HI
+ _2361_/HI
+ _2362_/HI
+ _2363_/HI
+ _2364_/HI
+ _2365_/HI
+ _2366_/HI
+ _2367_/HI
+ _2368_/HI
+ _2369_/HI
+ _2370_/HI
+ _2371_/HI
+ _2372_/HI
+ _2373_/HI
+ _2374_/HI
+ _2375_/HI
+ _2376_/HI
+ _2377_/HI
+ _2378_/HI
+ _2379_/HI
+ _2380_/HI
+ _2381_/HI
+ _2382_/HI
+ _2383_/HI
+ _2384_/HI
+ _2385_/HI
+ _2386_/HI
+ _2387_/HI
+ _2388_/HI
+ _2389_/HI
+ _2390_/HI
+ _2391_/HI
+ _2392_/HI
+ _2393_/HI
+ _2394_/HI
+ _2395_/HI
+ _2396_/HI
+ _2397_/HI
+ _2398_/HI
+ _2399_/HI
+ _2400_/HI
+ _2401_/HI
+ _2402_/HI
+ _2403_/HI
+ _2404_/HI
+ _2405_/HI
+ _2406_/HI
+ _2407_/HI
+ _2408_/HI
+ _2409_/HI
+ _2410_/HI
+ _2411_/HI
+ _2412_/HI
+ _2413_/HI
+ _2414_/HI
+ _2415_/HI
+ _2416_/HI
+ _2417_/HI
+ _2418_/HI
+ _2419_/HI
+ _2420_/HI
+ _2421_/HI
+ _2422_/HI
+ _2423_/HI
+ _2424_/HI
+ _2425_/HI
+ _2426_/HI
+ _2427_/HI
+ _2428_/HI
+ _2429_/HI
+ _2430_/HI
+ _2431_/HI
+ _2432_/HI
+ _2433_/HI
+ _2434_/HI
+ _2435_/HI
+ _2436_/HI
+ _2437_/HI
+ _2438_/HI
+ _2439_/HI
+ _2440_/HI
+ _2441_/HI
+ _2442_/HI
+ _2443_/HI
+ _2444_/HI
+ _2445_/HI
+ _2446_/HI
+ _2447_/HI
+ _2448_/HI
+ _2449_/HI
+ _2450_/HI
+ _2451_/HI
+ _2452_/HI
+ _2453_/HI
+ _2454_/HI
+ _2455_/HI
+ _2456_/HI
+ _2457_/HI
+ _2458_/HI
+ _2459_/HI
+ _2460_/HI
+ _2461_/HI
+ _2462_/HI
+ _2463_/HI
+ _2464_/HI
+ _2465_/HI
+ _2466_/HI
+ _2467_/HI
+ _2468_/HI
+ _2469_/HI
+ _2470_/HI
+ _2471_/HI
+ _2472_/HI
+ _2473_/HI
+ _2474_/HI
+ _2475_/HI
+ _2476_/HI
+ _2477_/HI
+ _2478_/HI
+ _2479_/HI
+ _2480_/HI
+ _2481_/HI
+ _2482_/HI
+ _2483_/HI
+ _2484_/HI
+ _2485_/HI
+ _2486_/HI
+ _2487_/HI
+ _2488_/HI
+ _2489_/HI
+ _2490_/HI
+ _2491_/HI
+ _2492_/HI
+ _2493_/HI
+ _2494_/HI
+ _2495_/HI
+ _2496_/HI
+ _2497_/HI
+ _2498_/HI
+ _2499_/HI
+ _2500_/HI
+ _2501_/HI
+ _2502_/HI
+ _2503_/HI
+ _2504_/HI
+ _2505_/HI
+ _2506_/HI
+ _2507_/HI
+ _2508_/HI
+ _2509_/HI
+ _2510_/HI
+ _2511_/HI
+ _2512_/HI
+ _2513_/HI
+ _2514_/HI
+ _2515_/HI
+ _2516_/HI
+ _2517_/HI
+ _2518_/HI
+ _2519_/HI
+ _2520_/HI
+ _2521_/HI
+ _2522_/HI
+ _2523_/HI
+ _2524_/HI
+ _2525_/HI
+ _2526_/HI
+ _2527_/HI
+ _2528_/HI
+ _2529_/HI
+ _2530_/HI
+ _2531_/HI
+ _2532_/HI
+ _2533_/HI
+ _2534_/HI
+ _2535_/HI
+ _2536_/HI
+ _2537_/HI
+ _2538_/HI
+ _2539_/HI
+ _2540_/HI
+ _2541_/HI
+ _2542_/HI
+ _2543_/HI
+ _2544_/HI
+ _2545_/HI
+ _2546_/HI
+ _2547_/HI
+ _2548_/HI
+ _2549_/HI
+ _2550_/HI
+ _2551_/HI
+ _2552_/HI
+ _2553_/HI
+ _2554_/HI
+ _2555_/HI
+ _2556_/HI
+ _2557_/HI
+ _2558_/HI
+ _2559_/HI
+ _2560_/HI
+ _2561_/HI
+ _2562_/HI
+ _2563_/HI
+ _2564_/HI
+ _2565_/HI
+ _2566_/HI
+ _2567_/HI
+ _2568_/HI
+ _2569_/HI
+ _2570_/HI
+ _2571_/HI
+ _2572_/HI
+ _2573_/HI
+ _2574_/HI
+ _2575_/HI
+ _2576_/HI
+ _2577_/HI
+ _2578_/HI
+ _2579_/HI
+ _2580_/HI
+ _2581_/HI
+ _2582_/HI
+ _2583_/HI
+ _2584_/HI
+ _2585_/HI
+ _2586_/HI
+ _2587_/HI
+ _2588_/HI
+ _2589_/HI
+ _2590_/HI
+ _2591_/HI
+ _2592_/HI
+ _2593_/HI
+ _2594_/HI
+ _2595_/HI
+ _2596_/HI
+ _2597_/HI
+ _2598_/HI
+ _2599_/HI
+ _2600_/HI
+ _2601_/HI
+ _2602_/HI
+ _2603_/HI
+ _2604_/HI
+ _2605_/HI
+ _2606_/HI
+ _2607_/HI
+ _2608_/HI
+ _2609_/HI
+ _2610_/HI
+ _2611_/HI
+ _2612_/HI
+ _2613_/HI
+ _2614_/HI
+ _2615_/HI
+ _2616_/HI
+ _2617_/HI
+ _2618_/HI
+ _2619_/HI
+ _2620_/HI
+ _2621_/HI
+ _2622_/HI
+ _2623_/HI
+ _2624_/HI
+ _2625_/HI
+ _2626_/HI
+ _2627_/HI
+ _2628_/HI
+ _2629_/HI
+ _2630_/HI
+ _2631_/HI
+ _2632_/HI
+ _2633_/HI
+ _2634_/HI
+ _2635_/HI
+ _2636_/HI
+ _2637_/HI
+ _2638_/HI
+ _2639_/HI
+ _2640_/HI
+ _2641_/HI
+ _2642_/HI
+ _2643_/HI
+ _2644_/HI
+ _2645_/HI
+ _2646_/HI
+ _2647_/HI
+ _2648_/HI
+ _2649_/HI
+ _2650_/HI
+ _2651_/HI
+ _2652_/HI
+ _2653_/HI
+ _2654_/HI
+ _2655_/HI
+ _2656_/HI
+ _2657_/HI
+ _2658_/HI
+ _2659_/HI
+ _2660_/HI
+ _2661_/HI
+ _2662_/HI
+ _2663_/HI
+ _2664_/HI
+ _2665_/HI
+ _2666_/HI
+ _2667_/HI
+ _2668_/HI
+ _2669_/HI
+ _2670_/HI
+ _2671_/HI
+ _2672_/HI
+ _2673_/HI
+ _2674_/HI
+ _2675_/HI
+ _2676_/HI
+ _2677_/HI
+ _2678_/HI
+ _2679_/HI
+ _2680_/HI
+ _2681_/HI
+ _2682_/HI
+ _2683_/HI
+ _2684_/HI
+ _2685_/HI
+ _2686_/HI
+ _2687_/HI
+ _2688_/HI
+ _2689_/HI
+ _2690_/HI
+ _2691_/HI
+ _2692_/HI
+ _2693_/HI
+ _2694_/HI
+ _2695_/HI
+ _2696_/HI
+ _2697_/HI
+ _2698_/HI
+ _2699_/HI
+ _2700_/HI
+ _2701_/HI
+ _2702_/HI
+ _2703_/HI
+ _2704_/HI
+ _2705_/HI
+ _2706_/HI
+ _2707_/HI
+ _2708_/HI
+ _2709_/HI
+ _2710_/HI
+ _2711_/HI
+ _2712_/HI
+ _2713_/HI
+ _2714_/HI
+ _2715_/HI
+ _2716_/HI
+ _2717_/HI
+ _2718_/HI
+ _2719_/HI
+ _2720_/HI
+ _2721_/HI
+ _2722_/HI
+ _2723_/HI
+ _2724_/HI
+ _2725_/HI
+ _2726_/HI
+ _2727_/HI
+ _2728_/HI
+ _2729_/HI
+ _2730_/HI
+ _2731_/HI
+ clkload0/X
+ clkload1/X
+ clkload10/Y
+ clkload11/Y
+ clkload12/Y
+ clkload13/Y
+ clkload14/Y
+ clkload15/X
+ clkload16/X
+ clkload17/X
+ clkload18/X
+ clkload19/Y
+ clkload2/Y
+ clkload20/Y
+ clkload21/X
+ clkload22/X
+ clkload23/Y
+ clkload24/X
+ clkload25/Y
+ clkload26/Y
+ clkload27/Y
+ clkload28/Y
+ clkload29/Y
+ clkload3/Y
+ clkload30/Y
+ clkload31/Y
+ clkload32/Y
+ clkload33/Y
+ clkload34/X
+ clkload35/X
+ clkload36/X
+ clkload37/Y
+ clkload38/X
+ clkload39/Y
+ clkload4/Y
+ clkload40/X
+ clkload41/X
+ clkload42/Y
+ clkload43/Y
+ clkload44/Y
+ clkload45/Y
+ clkload46/Y
+ clkload47/X
+ clkload48/Y
+ clkload49/X
+ clkload5/Y
+ clkload50/Y
+ clkload51/Y
+ clkload6/Y
+ clkload7/Y
+ clkload8/Y
+ clkload9/Y
+ p_gpad0/AMUXBUS_A
+ p_gpad0/AMUXBUS_B
+ p_gpad0/IN_H
+ p_gpad0/PAD
+ p_gpad0/PAD_A_ESD_0_H
+ p_gpad0/PAD_A_ESD_1_H
+ p_gpad0/PAD_A_NOESD_H
+ p_gpad1/AMUXBUS_A
+ p_gpad1/AMUXBUS_B
+ p_gpad1/IN_H
+ p_gpad1/PAD
+ p_gpad1/PAD_A_ESD_0_H
+ p_gpad1/PAD_A_ESD_1_H
+ p_gpad1/PAD_A_NOESD_H
+ p_gpad2/AMUXBUS_A
+ p_gpad2/AMUXBUS_B
+ p_gpad2/IN_H
+ p_gpad2/PAD
+ p_gpad2/PAD_A_ESD_0_H
+ p_gpad2/PAD_A_ESD_1_H
+ p_gpad2/PAD_A_NOESD_H
+ p_gpad3/AMUXBUS_A
+ p_gpad3/AMUXBUS_B
+ p_gpad3/IN_H
+ p_gpad3/PAD
+ p_gpad3/PAD_A_ESD_0_H
+ p_gpad3/PAD_A_ESD_1_H
+ p_gpad3/PAD_A_NOESD_H
+ p_gpad4/AMUXBUS_A
+ p_gpad4/AMUXBUS_B
+ p_gpad4/IN_H
+ p_gpad4/PAD
+ p_gpad4/PAD_A_ESD_0_H
+ p_gpad4/PAD_A_ESD_1_H
+ p_gpad4/PAD_A_NOESD_H
+ p_gpad5/AMUXBUS_A
+ p_gpad5/AMUXBUS_B
+ p_gpad5/IN_H
+ p_gpad5/PAD
+ p_gpad5/PAD_A_ESD_0_H
+ p_gpad5/PAD_A_ESD_1_H
+ p_gpad5/PAD_A_NOESD_H
+ p_io0/AMUXBUS_A
+ p_io0/AMUXBUS_B
+ p_io0/IN_H
+ p_io0/PAD
+ p_io0/PAD_A_ESD_0_H
+ p_io0/PAD_A_ESD_1_H
+ p_io0/PAD_A_NOESD_H
+ p_io1/AMUXBUS_A
+ p_io1/AMUXBUS_B
+ p_io1/IN_H
+ p_io1/PAD
+ p_io1/PAD_A_ESD_0_H
+ p_io1/PAD_A_ESD_1_H
+ p_io1/PAD_A_NOESD_H
+ p_io10/AMUXBUS_A
+ p_io10/AMUXBUS_B
+ p_io10/IN_H
+ p_io10/PAD
+ p_io10/PAD_A_ESD_0_H
+ p_io10/PAD_A_ESD_1_H
+ p_io10/PAD_A_NOESD_H
+ p_io11/AMUXBUS_A
+ p_io11/AMUXBUS_B
+ p_io11/IN_H
+ p_io11/PAD
+ p_io11/PAD_A_ESD_0_H
+ p_io11/PAD_A_ESD_1_H
+ p_io11/PAD_A_NOESD_H
+ p_io12/AMUXBUS_A
+ p_io12/AMUXBUS_B
+ p_io12/IN_H
+ p_io12/PAD
+ p_io12/PAD_A_ESD_0_H
+ p_io12/PAD_A_ESD_1_H
+ p_io12/PAD_A_NOESD_H
+ p_io13/AMUXBUS_A
+ p_io13/AMUXBUS_B
+ p_io13/IN_H
+ p_io13/PAD
+ p_io13/PAD_A_ESD_0_H
+ p_io13/PAD_A_ESD_1_H
+ p_io13/PAD_A_NOESD_H
+ p_io14/AMUXBUS_A
+ p_io14/AMUXBUS_B
+ p_io14/IN_H
+ p_io14/PAD
+ p_io14/PAD_A_ESD_0_H
+ p_io14/PAD_A_ESD_1_H
+ p_io14/PAD_A_NOESD_H
+ p_io15/AMUXBUS_A
+ p_io15/AMUXBUS_B
+ p_io15/IN_H
+ p_io15/PAD
+ p_io15/PAD_A_ESD_0_H
+ p_io15/PAD_A_ESD_1_H
+ p_io15/PAD_A_NOESD_H
+ p_io16/AMUXBUS_A
+ p_io16/AMUXBUS_B
+ p_io16/IN_H
+ p_io16/PAD
+ p_io16/PAD_A_ESD_0_H
+ p_io16/PAD_A_ESD_1_H
+ p_io16/PAD_A_NOESD_H
+ p_io17/AMUXBUS_A
+ p_io17/AMUXBUS_B
+ p_io17/IN_H
+ p_io17/PAD
+ p_io17/PAD_A_ESD_0_H
+ p_io17/PAD_A_ESD_1_H
+ p_io17/PAD_A_NOESD_H
+ p_io18/AMUXBUS_A
+ p_io18/AMUXBUS_B
+ p_io18/IN_H
+ p_io18/PAD
+ p_io18/PAD_A_ESD_0_H
+ p_io18/PAD_A_ESD_1_H
+ p_io18/PAD_A_NOESD_H
+ p_io19/AMUXBUS_A
+ p_io19/AMUXBUS_B
+ p_io19/IN_H
+ p_io19/PAD
+ p_io19/PAD_A_ESD_0_H
+ p_io19/PAD_A_ESD_1_H
+ p_io19/PAD_A_NOESD_H
+ p_io2/AMUXBUS_A
+ p_io2/AMUXBUS_B
+ p_io2/IN_H
+ p_io2/PAD
+ p_io2/PAD_A_ESD_0_H
+ p_io2/PAD_A_ESD_1_H
+ p_io2/PAD_A_NOESD_H
+ p_io20/AMUXBUS_A
+ p_io20/AMUXBUS_B
+ p_io20/IN_H
+ p_io20/PAD
+ p_io20/PAD_A_ESD_0_H
+ p_io20/PAD_A_ESD_1_H
+ p_io20/PAD_A_NOESD_H
+ p_io21/AMUXBUS_A
+ p_io21/AMUXBUS_B
+ p_io21/IN_H
+ p_io21/PAD
+ p_io21/PAD_A_ESD_0_H
+ p_io21/PAD_A_ESD_1_H
+ p_io21/PAD_A_NOESD_H
+ p_io22/AMUXBUS_A
+ p_io22/AMUXBUS_B
+ p_io22/IN_H
+ p_io22/PAD
+ p_io22/PAD_A_ESD_0_H
+ p_io22/PAD_A_ESD_1_H
+ p_io22/PAD_A_NOESD_H
+ p_io23/AMUXBUS_A
+ p_io23/AMUXBUS_B
+ p_io23/IN_H
+ p_io23/PAD
+ p_io23/PAD_A_ESD_0_H
+ p_io23/PAD_A_ESD_1_H
+ p_io23/PAD_A_NOESD_H
+ p_io24/AMUXBUS_A
+ p_io24/AMUXBUS_B
+ p_io24/IN_H
+ p_io24/PAD
+ p_io24/PAD_A_ESD_0_H
+ p_io24/PAD_A_ESD_1_H
+ p_io24/PAD_A_NOESD_H
+ p_io25/AMUXBUS_A
+ p_io25/AMUXBUS_B
+ p_io25/IN_H
+ p_io25/PAD
+ p_io25/PAD_A_ESD_0_H
+ p_io25/PAD_A_ESD_1_H
+ p_io25/PAD_A_NOESD_H
+ p_io26/AMUXBUS_A
+ p_io26/AMUXBUS_B
+ p_io26/IN_H
+ p_io26/PAD
+ p_io26/PAD_A_ESD_0_H
+ p_io26/PAD_A_ESD_1_H
+ p_io26/PAD_A_NOESD_H
+ p_io27/AMUXBUS_A
+ p_io27/AMUXBUS_B
+ p_io27/IN_H
+ p_io27/PAD
+ p_io27/PAD_A_ESD_0_H
+ p_io27/PAD_A_ESD_1_H
+ p_io27/PAD_A_NOESD_H
+ p_io3/AMUXBUS_A
+ p_io3/AMUXBUS_B
+ p_io3/IN_H
+ p_io3/PAD
+ p_io3/PAD_A_ESD_0_H
+ p_io3/PAD_A_ESD_1_H
+ p_io3/PAD_A_NOESD_H
+ p_io4/AMUXBUS_A
+ p_io4/AMUXBUS_B
+ p_io4/IN_H
+ p_io4/PAD
+ p_io4/PAD_A_ESD_0_H
+ p_io4/PAD_A_ESD_1_H
+ p_io4/PAD_A_NOESD_H
+ p_io5/AMUXBUS_A
+ p_io5/AMUXBUS_B
+ p_io5/IN_H
+ p_io5/PAD
+ p_io5/PAD_A_ESD_0_H
+ p_io5/PAD_A_ESD_1_H
+ p_io5/PAD_A_NOESD_H
+ p_io6/AMUXBUS_A
+ p_io6/AMUXBUS_B
+ p_io6/IN_H
+ p_io6/PAD
+ p_io6/PAD_A_ESD_0_H
+ p_io6/PAD_A_ESD_1_H
+ p_io6/PAD_A_NOESD_H
+ p_io7/AMUXBUS_A
+ p_io7/AMUXBUS_B
+ p_io7/IN_H
+ p_io7/PAD
+ p_io7/PAD_A_ESD_0_H
+ p_io7/PAD_A_ESD_1_H
+ p_io7/PAD_A_NOESD_H
+ p_io8/AMUXBUS_A
+ p_io8/AMUXBUS_B
+ p_io8/IN_H
+ p_io8/PAD
+ p_io8/PAD_A_ESD_0_H
+ p_io8/PAD_A_ESD_1_H
+ p_io8/PAD_A_NOESD_H
+ p_io9/AMUXBUS_A
+ p_io9/AMUXBUS_B
+ p_io9/IN_H
+ p_io9/PAD
+ p_io9/PAD_A_ESD_0_H
+ p_io9/PAD_A_ESD_1_H
+ p_io9/PAD_A_NOESD_H
+ p_tck/AMUXBUS_A
+ p_tck/AMUXBUS_B
+ p_tck/IN_H
+ p_tck/PAD
+ p_tck/PAD_A_ESD_0_H
+ p_tck/PAD_A_ESD_1_H
+ p_tck/PAD_A_NOESD_H
+ p_tdi/AMUXBUS_A
+ p_tdi/AMUXBUS_B
+ p_tdi/IN_H
+ p_tdi/PAD
+ p_tdi/PAD_A_ESD_0_H
+ p_tdi/PAD_A_ESD_1_H
+ p_tdi/PAD_A_NOESD_H
+ p_tdo/AMUXBUS_A
+ p_tdo/AMUXBUS_B
+ p_tdo/IN
+ p_tdo/IN_H
+ p_tdo/PAD
+ p_tdo/PAD_A_ESD_0_H
+ p_tdo/PAD_A_ESD_1_H
+ p_tdo/PAD_A_NOESD_H
+ p_tms/AMUXBUS_A
+ p_tms/AMUXBUS_B
+ p_tms/IN_H
+ p_tms/PAD
+ p_tms/PAD_A_ESD_0_H
+ p_tms/PAD_A_ESD_1_H
+ p_tms/PAD_A_NOESD_H
+ p_trstn/AMUXBUS_A
+ p_trstn/AMUXBUS_B
+ p_trstn/IN_H
+ p_trstn/PAD
+ p_trstn/PAD_A_ESD_0_H
+ p_trstn/PAD_A_ESD_1_H
+ p_trstn/PAD_A_NOESD_H
+ p_vccd_w0/AMUXBUS_A
+ p_vccd_w0/AMUXBUS_B
+ p_vccd_w0/VCCD_PAD
+ p_vdda_n2/AMUXBUS_A
+ p_vdda_n2/AMUXBUS_B
+ p_vdda_n2/VDDA_PAD
+ p_vddio_e0/AMUXBUS_A
+ p_vddio_e0/AMUXBUS_B
+ p_vddio_e0/VDDIO_PAD
+ p_vddio_n0/AMUXBUS_A
+ p_vddio_n0/AMUXBUS_B
+ p_vddio_n0/VDDIO_PAD
+ p_vddio_s0/AMUXBUS_A
+ p_vddio_s0/AMUXBUS_B
+ p_vddio_s0/VDDIO_PAD
+ p_vssa_s2/AMUXBUS_A
+ p_vssa_s2/AMUXBUS_B
+ p_vssa_s2/VSSA_PAD
+ p_vssd_w1/AMUXBUS_A
+ p_vssd_w1/AMUXBUS_B
+ p_vssd_w1/VSSD_PAD
+ p_vssio_e1/AMUXBUS_A
+ p_vssio_e1/AMUXBUS_B
+ p_vssio_e1/VSSIO_PAD
+ p_vssio_n1/AMUXBUS_A
+ p_vssio_n1/AMUXBUS_B
+ p_vssio_n1/VSSIO_PAD
+ p_vssio_s1/AMUXBUS_A
+ p_vssio_s1/AMUXBUS_B
+ p_vssio_s1/VSSIO_PAD
+ u_core.u_fabric.t_0_0/s_out[0]
+ u_core.u_fabric.t_0_0/s_out[10]
+ u_core.u_fabric.t_0_0/s_out[11]
+ u_core.u_fabric.t_0_0/s_out[12]
+ u_core.u_fabric.t_0_0/s_out[13]
+ u_core.u_fabric.t_0_0/s_out[14]
+ u_core.u_fabric.t_0_0/s_out[15]
+ u_core.u_fabric.t_0_0/s_out[16]
+ u_core.u_fabric.t_0_0/s_out[17]
+ u_core.u_fabric.t_0_0/s_out[18]
+ u_core.u_fabric.t_0_0/s_out[1]
+ u_core.u_fabric.t_0_0/s_out[2]
+ u_core.u_fabric.t_0_0/s_out[3]
+ u_core.u_fabric.t_0_0/s_out[4]
+ u_core.u_fabric.t_0_0/s_out[5]
+ u_core.u_fabric.t_0_0/s_out[6]
+ u_core.u_fabric.t_0_0/s_out[7]
+ u_core.u_fabric.t_0_0/s_out[8]
+ u_core.u_fabric.t_0_0/s_out[9]
+ u_core.u_fabric.t_0_0/w_out[0]
+ u_core.u_fabric.t_0_0/w_out[10]
+ u_core.u_fabric.t_0_0/w_out[11]
+ u_core.u_fabric.t_0_0/w_out[12]
+ u_core.u_fabric.t_0_0/w_out[13]
+ u_core.u_fabric.t_0_0/w_out[14]
+ u_core.u_fabric.t_0_0/w_out[15]
+ u_core.u_fabric.t_0_0/w_out[16]
+ u_core.u_fabric.t_0_0/w_out[17]
+ u_core.u_fabric.t_0_0/w_out[18]
+ u_core.u_fabric.t_0_0/w_out[19]
+ u_core.u_fabric.t_0_0/w_out[1]
+ u_core.u_fabric.t_0_0/w_out[20]
+ u_core.u_fabric.t_0_0/w_out[21]
+ u_core.u_fabric.t_0_0/w_out[22]
+ u_core.u_fabric.t_0_0/w_out[2]
+ u_core.u_fabric.t_0_0/w_out[3]
+ u_core.u_fabric.t_0_0/w_out[4]
+ u_core.u_fabric.t_0_0/w_out[5]
+ u_core.u_fabric.t_0_0/w_out[6]
+ u_core.u_fabric.t_0_0/w_out[7]
+ u_core.u_fabric.t_0_0/w_out[8]
+ u_core.u_fabric.t_0_0/w_out[9]
+ u_core.u_fabric.t_0_1/w_out[0]
+ u_core.u_fabric.t_0_1/w_out[10]
+ u_core.u_fabric.t_0_1/w_out[11]
+ u_core.u_fabric.t_0_1/w_out[12]
+ u_core.u_fabric.t_0_1/w_out[13]
+ u_core.u_fabric.t_0_1/w_out[14]
+ u_core.u_fabric.t_0_1/w_out[15]
+ u_core.u_fabric.t_0_1/w_out[16]
+ u_core.u_fabric.t_0_1/w_out[17]
+ u_core.u_fabric.t_0_1/w_out[18]
+ u_core.u_fabric.t_0_1/w_out[19]
+ u_core.u_fabric.t_0_1/w_out[1]
+ u_core.u_fabric.t_0_1/w_out[20]
+ u_core.u_fabric.t_0_1/w_out[21]
+ u_core.u_fabric.t_0_1/w_out[22]
+ u_core.u_fabric.t_0_1/w_out[2]
+ u_core.u_fabric.t_0_1/w_out[3]
+ u_core.u_fabric.t_0_1/w_out[4]
+ u_core.u_fabric.t_0_1/w_out[5]
+ u_core.u_fabric.t_0_1/w_out[6]
+ u_core.u_fabric.t_0_1/w_out[7]
+ u_core.u_fabric.t_0_1/w_out[8]
+ u_core.u_fabric.t_0_1/w_out[9]
+ u_core.u_fabric.t_0_2/w_out[0]
+ u_core.u_fabric.t_0_2/w_out[10]
+ u_core.u_fabric.t_0_2/w_out[11]
+ u_core.u_fabric.t_0_2/w_out[12]
+ u_core.u_fabric.t_0_2/w_out[13]
+ u_core.u_fabric.t_0_2/w_out[14]
+ u_core.u_fabric.t_0_2/w_out[15]
+ u_core.u_fabric.t_0_2/w_out[16]
+ u_core.u_fabric.t_0_2/w_out[17]
+ u_core.u_fabric.t_0_2/w_out[18]
+ u_core.u_fabric.t_0_2/w_out[19]
+ u_core.u_fabric.t_0_2/w_out[1]
+ u_core.u_fabric.t_0_2/w_out[20]
+ u_core.u_fabric.t_0_2/w_out[21]
+ u_core.u_fabric.t_0_2/w_out[22]
+ u_core.u_fabric.t_0_2/w_out[2]
+ u_core.u_fabric.t_0_2/w_out[3]
+ u_core.u_fabric.t_0_2/w_out[4]
+ u_core.u_fabric.t_0_2/w_out[5]
+ u_core.u_fabric.t_0_2/w_out[6]
+ u_core.u_fabric.t_0_2/w_out[7]
+ u_core.u_fabric.t_0_2/w_out[8]
+ u_core.u_fabric.t_0_2/w_out[9]
+ u_core.u_fabric.t_0_3/w_out[0]
+ u_core.u_fabric.t_0_3/w_out[10]
+ u_core.u_fabric.t_0_3/w_out[11]
+ u_core.u_fabric.t_0_3/w_out[12]
+ u_core.u_fabric.t_0_3/w_out[13]
+ u_core.u_fabric.t_0_3/w_out[14]
+ u_core.u_fabric.t_0_3/w_out[15]
+ u_core.u_fabric.t_0_3/w_out[16]
+ u_core.u_fabric.t_0_3/w_out[17]
+ u_core.u_fabric.t_0_3/w_out[18]
+ u_core.u_fabric.t_0_3/w_out[19]
+ u_core.u_fabric.t_0_3/w_out[1]
+ u_core.u_fabric.t_0_3/w_out[20]
+ u_core.u_fabric.t_0_3/w_out[21]
+ u_core.u_fabric.t_0_3/w_out[22]
+ u_core.u_fabric.t_0_3/w_out[2]
+ u_core.u_fabric.t_0_3/w_out[3]
+ u_core.u_fabric.t_0_3/w_out[4]
+ u_core.u_fabric.t_0_3/w_out[5]
+ u_core.u_fabric.t_0_3/w_out[6]
+ u_core.u_fabric.t_0_3/w_out[7]
+ u_core.u_fabric.t_0_3/w_out[8]
+ u_core.u_fabric.t_0_3/w_out[9]
+ u_core.u_fabric.t_0_4/w_out[0]
+ u_core.u_fabric.t_0_4/w_out[10]
+ u_core.u_fabric.t_0_4/w_out[11]
+ u_core.u_fabric.t_0_4/w_out[12]
+ u_core.u_fabric.t_0_4/w_out[13]
+ u_core.u_fabric.t_0_4/w_out[14]
+ u_core.u_fabric.t_0_4/w_out[15]
+ u_core.u_fabric.t_0_4/w_out[16]
+ u_core.u_fabric.t_0_4/w_out[17]
+ u_core.u_fabric.t_0_4/w_out[18]
+ u_core.u_fabric.t_0_4/w_out[19]
+ u_core.u_fabric.t_0_4/w_out[1]
+ u_core.u_fabric.t_0_4/w_out[20]
+ u_core.u_fabric.t_0_4/w_out[21]
+ u_core.u_fabric.t_0_4/w_out[22]
+ u_core.u_fabric.t_0_4/w_out[2]
+ u_core.u_fabric.t_0_4/w_out[3]
+ u_core.u_fabric.t_0_4/w_out[4]
+ u_core.u_fabric.t_0_4/w_out[5]
+ u_core.u_fabric.t_0_4/w_out[6]
+ u_core.u_fabric.t_0_4/w_out[7]
+ u_core.u_fabric.t_0_4/w_out[8]
+ u_core.u_fabric.t_0_4/w_out[9]
+ u_core.u_fabric.t_0_5/n_out[0]
+ u_core.u_fabric.t_0_5/n_out[10]
+ u_core.u_fabric.t_0_5/n_out[11]
+ u_core.u_fabric.t_0_5/n_out[12]
+ u_core.u_fabric.t_0_5/n_out[13]
+ u_core.u_fabric.t_0_5/n_out[14]
+ u_core.u_fabric.t_0_5/n_out[15]
+ u_core.u_fabric.t_0_5/n_out[16]
+ u_core.u_fabric.t_0_5/n_out[17]
+ u_core.u_fabric.t_0_5/n_out[18]
+ u_core.u_fabric.t_0_5/n_out[1]
+ u_core.u_fabric.t_0_5/n_out[2]
+ u_core.u_fabric.t_0_5/n_out[3]
+ u_core.u_fabric.t_0_5/n_out[4]
+ u_core.u_fabric.t_0_5/n_out[5]
+ u_core.u_fabric.t_0_5/n_out[6]
+ u_core.u_fabric.t_0_5/n_out[7]
+ u_core.u_fabric.t_0_5/n_out[8]
+ u_core.u_fabric.t_0_5/n_out[9]
+ u_core.u_fabric.t_0_5/w_out[0]
+ u_core.u_fabric.t_0_5/w_out[10]
+ u_core.u_fabric.t_0_5/w_out[11]
+ u_core.u_fabric.t_0_5/w_out[12]
+ u_core.u_fabric.t_0_5/w_out[13]
+ u_core.u_fabric.t_0_5/w_out[14]
+ u_core.u_fabric.t_0_5/w_out[15]
+ u_core.u_fabric.t_0_5/w_out[16]
+ u_core.u_fabric.t_0_5/w_out[17]
+ u_core.u_fabric.t_0_5/w_out[18]
+ u_core.u_fabric.t_0_5/w_out[19]
+ u_core.u_fabric.t_0_5/w_out[1]
+ u_core.u_fabric.t_0_5/w_out[20]
+ u_core.u_fabric.t_0_5/w_out[21]
+ u_core.u_fabric.t_0_5/w_out[22]
+ u_core.u_fabric.t_0_5/w_out[2]
+ u_core.u_fabric.t_0_5/w_out[3]
+ u_core.u_fabric.t_0_5/w_out[4]
+ u_core.u_fabric.t_0_5/w_out[5]
+ u_core.u_fabric.t_0_5/w_out[6]
+ u_core.u_fabric.t_0_5/w_out[7]
+ u_core.u_fabric.t_0_5/w_out[8]
+ u_core.u_fabric.t_0_5/w_out[9]
+ u_core.u_fabric.t_1_0/s_out[0]
+ u_core.u_fabric.t_1_0/s_out[10]
+ u_core.u_fabric.t_1_0/s_out[11]
+ u_core.u_fabric.t_1_0/s_out[12]
+ u_core.u_fabric.t_1_0/s_out[13]
+ u_core.u_fabric.t_1_0/s_out[14]
+ u_core.u_fabric.t_1_0/s_out[15]
+ u_core.u_fabric.t_1_0/s_out[16]
+ u_core.u_fabric.t_1_0/s_out[17]
+ u_core.u_fabric.t_1_0/s_out[18]
+ u_core.u_fabric.t_1_0/s_out[1]
+ u_core.u_fabric.t_1_0/s_out[2]
+ u_core.u_fabric.t_1_0/s_out[3]
+ u_core.u_fabric.t_1_0/s_out[4]
+ u_core.u_fabric.t_1_0/s_out[5]
+ u_core.u_fabric.t_1_0/s_out[6]
+ u_core.u_fabric.t_1_0/s_out[7]
+ u_core.u_fabric.t_1_0/s_out[8]
+ u_core.u_fabric.t_1_0/s_out[9]
+ u_core.u_fabric.t_1_5/n_out[0]
+ u_core.u_fabric.t_1_5/n_out[10]
+ u_core.u_fabric.t_1_5/n_out[11]
+ u_core.u_fabric.t_1_5/n_out[12]
+ u_core.u_fabric.t_1_5/n_out[13]
+ u_core.u_fabric.t_1_5/n_out[14]
+ u_core.u_fabric.t_1_5/n_out[15]
+ u_core.u_fabric.t_1_5/n_out[16]
+ u_core.u_fabric.t_1_5/n_out[17]
+ u_core.u_fabric.t_1_5/n_out[18]
+ u_core.u_fabric.t_1_5/n_out[1]
+ u_core.u_fabric.t_1_5/n_out[2]
+ u_core.u_fabric.t_1_5/n_out[3]
+ u_core.u_fabric.t_1_5/n_out[4]
+ u_core.u_fabric.t_1_5/n_out[5]
+ u_core.u_fabric.t_1_5/n_out[6]
+ u_core.u_fabric.t_1_5/n_out[7]
+ u_core.u_fabric.t_1_5/n_out[8]
+ u_core.u_fabric.t_1_5/n_out[9]
+ u_core.u_fabric.t_2_0/s_out[0]
+ u_core.u_fabric.t_2_0/s_out[10]
+ u_core.u_fabric.t_2_0/s_out[11]
+ u_core.u_fabric.t_2_0/s_out[12]
+ u_core.u_fabric.t_2_0/s_out[13]
+ u_core.u_fabric.t_2_0/s_out[14]
+ u_core.u_fabric.t_2_0/s_out[15]
+ u_core.u_fabric.t_2_0/s_out[16]
+ u_core.u_fabric.t_2_0/s_out[17]
+ u_core.u_fabric.t_2_0/s_out[18]
+ u_core.u_fabric.t_2_0/s_out[1]
+ u_core.u_fabric.t_2_0/s_out[2]
+ u_core.u_fabric.t_2_0/s_out[3]
+ u_core.u_fabric.t_2_0/s_out[4]
+ u_core.u_fabric.t_2_0/s_out[5]
+ u_core.u_fabric.t_2_0/s_out[6]
+ u_core.u_fabric.t_2_0/s_out[7]
+ u_core.u_fabric.t_2_0/s_out[8]
+ u_core.u_fabric.t_2_0/s_out[9]
+ u_core.u_fabric.t_2_5/n_out[0]
+ u_core.u_fabric.t_2_5/n_out[10]
+ u_core.u_fabric.t_2_5/n_out[11]
+ u_core.u_fabric.t_2_5/n_out[12]
+ u_core.u_fabric.t_2_5/n_out[13]
+ u_core.u_fabric.t_2_5/n_out[14]
+ u_core.u_fabric.t_2_5/n_out[15]
+ u_core.u_fabric.t_2_5/n_out[16]
+ u_core.u_fabric.t_2_5/n_out[17]
+ u_core.u_fabric.t_2_5/n_out[18]
+ u_core.u_fabric.t_2_5/n_out[1]
+ u_core.u_fabric.t_2_5/n_out[2]
+ u_core.u_fabric.t_2_5/n_out[3]
+ u_core.u_fabric.t_2_5/n_out[4]
+ u_core.u_fabric.t_2_5/n_out[5]
+ u_core.u_fabric.t_2_5/n_out[6]
+ u_core.u_fabric.t_2_5/n_out[7]
+ u_core.u_fabric.t_2_5/n_out[8]
+ u_core.u_fabric.t_2_5/n_out[9]
+ u_core.u_fabric.t_3_0/s_out[0]
+ u_core.u_fabric.t_3_0/s_out[10]
+ u_core.u_fabric.t_3_0/s_out[11]
+ u_core.u_fabric.t_3_0/s_out[12]
+ u_core.u_fabric.t_3_0/s_out[13]
+ u_core.u_fabric.t_3_0/s_out[14]
+ u_core.u_fabric.t_3_0/s_out[15]
+ u_core.u_fabric.t_3_0/s_out[16]
+ u_core.u_fabric.t_3_0/s_out[17]
+ u_core.u_fabric.t_3_0/s_out[18]
+ u_core.u_fabric.t_3_0/s_out[1]
+ u_core.u_fabric.t_3_0/s_out[2]
+ u_core.u_fabric.t_3_0/s_out[3]
+ u_core.u_fabric.t_3_0/s_out[4]
+ u_core.u_fabric.t_3_0/s_out[5]
+ u_core.u_fabric.t_3_0/s_out[6]
+ u_core.u_fabric.t_3_0/s_out[7]
+ u_core.u_fabric.t_3_0/s_out[8]
+ u_core.u_fabric.t_3_0/s_out[9]
+ u_core.u_fabric.t_3_5/n_out[0]
+ u_core.u_fabric.t_3_5/n_out[10]
+ u_core.u_fabric.t_3_5/n_out[11]
+ u_core.u_fabric.t_3_5/n_out[12]
+ u_core.u_fabric.t_3_5/n_out[13]
+ u_core.u_fabric.t_3_5/n_out[14]
+ u_core.u_fabric.t_3_5/n_out[15]
+ u_core.u_fabric.t_3_5/n_out[16]
+ u_core.u_fabric.t_3_5/n_out[17]
+ u_core.u_fabric.t_3_5/n_out[18]
+ u_core.u_fabric.t_3_5/n_out[1]
+ u_core.u_fabric.t_3_5/n_out[2]
+ u_core.u_fabric.t_3_5/n_out[3]
+ u_core.u_fabric.t_3_5/n_out[4]
+ u_core.u_fabric.t_3_5/n_out[5]
+ u_core.u_fabric.t_3_5/n_out[6]
+ u_core.u_fabric.t_3_5/n_out[7]
+ u_core.u_fabric.t_3_5/n_out[8]
+ u_core.u_fabric.t_3_5/n_out[9]
+ u_core.u_fabric.t_4_0/s_out[0]
+ u_core.u_fabric.t_4_0/s_out[10]
+ u_core.u_fabric.t_4_0/s_out[11]
+ u_core.u_fabric.t_4_0/s_out[12]
+ u_core.u_fabric.t_4_0/s_out[13]
+ u_core.u_fabric.t_4_0/s_out[14]
+ u_core.u_fabric.t_4_0/s_out[15]
+ u_core.u_fabric.t_4_0/s_out[16]
+ u_core.u_fabric.t_4_0/s_out[17]
+ u_core.u_fabric.t_4_0/s_out[18]
+ u_core.u_fabric.t_4_0/s_out[1]
+ u_core.u_fabric.t_4_0/s_out[2]
+ u_core.u_fabric.t_4_0/s_out[3]
+ u_core.u_fabric.t_4_0/s_out[4]
+ u_core.u_fabric.t_4_0/s_out[5]
+ u_core.u_fabric.t_4_0/s_out[6]
+ u_core.u_fabric.t_4_0/s_out[7]
+ u_core.u_fabric.t_4_0/s_out[8]
+ u_core.u_fabric.t_4_0/s_out[9]
+ u_core.u_fabric.t_4_5/n_out[0]
+ u_core.u_fabric.t_4_5/n_out[10]
+ u_core.u_fabric.t_4_5/n_out[11]
+ u_core.u_fabric.t_4_5/n_out[12]
+ u_core.u_fabric.t_4_5/n_out[13]
+ u_core.u_fabric.t_4_5/n_out[14]
+ u_core.u_fabric.t_4_5/n_out[15]
+ u_core.u_fabric.t_4_5/n_out[16]
+ u_core.u_fabric.t_4_5/n_out[17]
+ u_core.u_fabric.t_4_5/n_out[18]
+ u_core.u_fabric.t_4_5/n_out[1]
+ u_core.u_fabric.t_4_5/n_out[2]
+ u_core.u_fabric.t_4_5/n_out[3]
+ u_core.u_fabric.t_4_5/n_out[4]
+ u_core.u_fabric.t_4_5/n_out[5]
+ u_core.u_fabric.t_4_5/n_out[6]
+ u_core.u_fabric.t_4_5/n_out[7]
+ u_core.u_fabric.t_4_5/n_out[8]
+ u_core.u_fabric.t_4_5/n_out[9]
+ u_core.u_fabric.t_5_0/s_out[0]
+ u_core.u_fabric.t_5_0/s_out[10]
+ u_core.u_fabric.t_5_0/s_out[11]
+ u_core.u_fabric.t_5_0/s_out[12]
+ u_core.u_fabric.t_5_0/s_out[13]
+ u_core.u_fabric.t_5_0/s_out[14]
+ u_core.u_fabric.t_5_0/s_out[15]
+ u_core.u_fabric.t_5_0/s_out[16]
+ u_core.u_fabric.t_5_0/s_out[17]
+ u_core.u_fabric.t_5_0/s_out[18]
+ u_core.u_fabric.t_5_0/s_out[1]
+ u_core.u_fabric.t_5_0/s_out[2]
+ u_core.u_fabric.t_5_0/s_out[3]
+ u_core.u_fabric.t_5_0/s_out[4]
+ u_core.u_fabric.t_5_0/s_out[5]
+ u_core.u_fabric.t_5_0/s_out[6]
+ u_core.u_fabric.t_5_0/s_out[7]
+ u_core.u_fabric.t_5_0/s_out[8]
+ u_core.u_fabric.t_5_0/s_out[9]
+ u_core.u_fabric.t_5_5/n_out[0]
+ u_core.u_fabric.t_5_5/n_out[10]
+ u_core.u_fabric.t_5_5/n_out[11]
+ u_core.u_fabric.t_5_5/n_out[12]
+ u_core.u_fabric.t_5_5/n_out[13]
+ u_core.u_fabric.t_5_5/n_out[14]
+ u_core.u_fabric.t_5_5/n_out[15]
+ u_core.u_fabric.t_5_5/n_out[16]
+ u_core.u_fabric.t_5_5/n_out[17]
+ u_core.u_fabric.t_5_5/n_out[18]
+ u_core.u_fabric.t_5_5/n_out[1]
+ u_core.u_fabric.t_5_5/n_out[2]
+ u_core.u_fabric.t_5_5/n_out[3]
+ u_core.u_fabric.t_5_5/n_out[4]
+ u_core.u_fabric.t_5_5/n_out[5]
+ u_core.u_fabric.t_5_5/n_out[6]
+ u_core.u_fabric.t_5_5/n_out[7]
+ u_core.u_fabric.t_5_5/n_out[8]
+ u_core.u_fabric.t_5_5/n_out[9]
+ u_core.u_fabric.t_6_0/s_out[0]
+ u_core.u_fabric.t_6_0/s_out[10]
+ u_core.u_fabric.t_6_0/s_out[11]
+ u_core.u_fabric.t_6_0/s_out[12]
+ u_core.u_fabric.t_6_0/s_out[13]
+ u_core.u_fabric.t_6_0/s_out[14]
+ u_core.u_fabric.t_6_0/s_out[15]
+ u_core.u_fabric.t_6_0/s_out[16]
+ u_core.u_fabric.t_6_0/s_out[17]
+ u_core.u_fabric.t_6_0/s_out[18]
+ u_core.u_fabric.t_6_0/s_out[1]
+ u_core.u_fabric.t_6_0/s_out[2]
+ u_core.u_fabric.t_6_0/s_out[3]
+ u_core.u_fabric.t_6_0/s_out[4]
+ u_core.u_fabric.t_6_0/s_out[5]
+ u_core.u_fabric.t_6_0/s_out[6]
+ u_core.u_fabric.t_6_0/s_out[7]
+ u_core.u_fabric.t_6_0/s_out[8]
+ u_core.u_fabric.t_6_0/s_out[9]
+ u_core.u_fabric.t_6_5/n_out[0]
+ u_core.u_fabric.t_6_5/n_out[10]
+ u_core.u_fabric.t_6_5/n_out[11]
+ u_core.u_fabric.t_6_5/n_out[12]
+ u_core.u_fabric.t_6_5/n_out[13]
+ u_core.u_fabric.t_6_5/n_out[14]
+ u_core.u_fabric.t_6_5/n_out[15]
+ u_core.u_fabric.t_6_5/n_out[16]
+ u_core.u_fabric.t_6_5/n_out[17]
+ u_core.u_fabric.t_6_5/n_out[18]
+ u_core.u_fabric.t_6_5/n_out[1]
+ u_core.u_fabric.t_6_5/n_out[2]
+ u_core.u_fabric.t_6_5/n_out[3]
+ u_core.u_fabric.t_6_5/n_out[4]
+ u_core.u_fabric.t_6_5/n_out[5]
+ u_core.u_fabric.t_6_5/n_out[6]
+ u_core.u_fabric.t_6_5/n_out[7]
+ u_core.u_fabric.t_6_5/n_out[8]
+ u_core.u_fabric.t_6_5/n_out[9]
+ u_core.u_fabric.t_7_0/e_out[0]
+ u_core.u_fabric.t_7_0/e_out[10]
+ u_core.u_fabric.t_7_0/e_out[11]
+ u_core.u_fabric.t_7_0/e_out[12]
+ u_core.u_fabric.t_7_0/e_out[13]
+ u_core.u_fabric.t_7_0/e_out[14]
+ u_core.u_fabric.t_7_0/e_out[15]
+ u_core.u_fabric.t_7_0/e_out[16]
+ u_core.u_fabric.t_7_0/e_out[17]
+ u_core.u_fabric.t_7_0/e_out[18]
+ u_core.u_fabric.t_7_0/e_out[19]
+ u_core.u_fabric.t_7_0/e_out[1]
+ u_core.u_fabric.t_7_0/e_out[20]
+ u_core.u_fabric.t_7_0/e_out[21]
+ u_core.u_fabric.t_7_0/e_out[22]
+ u_core.u_fabric.t_7_0/e_out[2]
+ u_core.u_fabric.t_7_0/e_out[3]
+ u_core.u_fabric.t_7_0/e_out[4]
+ u_core.u_fabric.t_7_0/e_out[5]
+ u_core.u_fabric.t_7_0/e_out[6]
+ u_core.u_fabric.t_7_0/e_out[7]
+ u_core.u_fabric.t_7_0/e_out[8]
+ u_core.u_fabric.t_7_0/e_out[9]
+ u_core.u_fabric.t_7_0/s_out[0]
+ u_core.u_fabric.t_7_0/s_out[10]
+ u_core.u_fabric.t_7_0/s_out[11]
+ u_core.u_fabric.t_7_0/s_out[12]
+ u_core.u_fabric.t_7_0/s_out[13]
+ u_core.u_fabric.t_7_0/s_out[14]
+ u_core.u_fabric.t_7_0/s_out[15]
+ u_core.u_fabric.t_7_0/s_out[16]
+ u_core.u_fabric.t_7_0/s_out[17]
+ u_core.u_fabric.t_7_0/s_out[18]
+ u_core.u_fabric.t_7_0/s_out[1]
+ u_core.u_fabric.t_7_0/s_out[2]
+ u_core.u_fabric.t_7_0/s_out[3]
+ u_core.u_fabric.t_7_0/s_out[4]
+ u_core.u_fabric.t_7_0/s_out[5]
+ u_core.u_fabric.t_7_0/s_out[6]
+ u_core.u_fabric.t_7_0/s_out[7]
+ u_core.u_fabric.t_7_0/s_out[8]
+ u_core.u_fabric.t_7_0/s_out[9]
+ u_core.u_fabric.t_7_1/e_out[0]
+ u_core.u_fabric.t_7_1/e_out[10]
+ u_core.u_fabric.t_7_1/e_out[11]
+ u_core.u_fabric.t_7_1/e_out[12]
+ u_core.u_fabric.t_7_1/e_out[13]
+ u_core.u_fabric.t_7_1/e_out[14]
+ u_core.u_fabric.t_7_1/e_out[15]
+ u_core.u_fabric.t_7_1/e_out[16]
+ u_core.u_fabric.t_7_1/e_out[17]
+ u_core.u_fabric.t_7_1/e_out[18]
+ u_core.u_fabric.t_7_1/e_out[19]
+ u_core.u_fabric.t_7_1/e_out[1]
+ u_core.u_fabric.t_7_1/e_out[20]
+ u_core.u_fabric.t_7_1/e_out[21]
+ u_core.u_fabric.t_7_1/e_out[22]
+ u_core.u_fabric.t_7_1/e_out[2]
+ u_core.u_fabric.t_7_1/e_out[3]
+ u_core.u_fabric.t_7_1/e_out[4]
+ u_core.u_fabric.t_7_1/e_out[5]
+ u_core.u_fabric.t_7_1/e_out[6]
+ u_core.u_fabric.t_7_1/e_out[7]
+ u_core.u_fabric.t_7_1/e_out[8]
+ u_core.u_fabric.t_7_1/e_out[9]
+ u_core.u_fabric.t_7_2/e_out[0]
+ u_core.u_fabric.t_7_2/e_out[10]
+ u_core.u_fabric.t_7_2/e_out[11]
+ u_core.u_fabric.t_7_2/e_out[12]
+ u_core.u_fabric.t_7_2/e_out[13]
+ u_core.u_fabric.t_7_2/e_out[14]
+ u_core.u_fabric.t_7_2/e_out[15]
+ u_core.u_fabric.t_7_2/e_out[16]
+ u_core.u_fabric.t_7_2/e_out[17]
+ u_core.u_fabric.t_7_2/e_out[18]
+ u_core.u_fabric.t_7_2/e_out[19]
+ u_core.u_fabric.t_7_2/e_out[1]
+ u_core.u_fabric.t_7_2/e_out[20]
+ u_core.u_fabric.t_7_2/e_out[21]
+ u_core.u_fabric.t_7_2/e_out[22]
+ u_core.u_fabric.t_7_2/e_out[2]
+ u_core.u_fabric.t_7_2/e_out[3]
+ u_core.u_fabric.t_7_2/e_out[4]
+ u_core.u_fabric.t_7_2/e_out[5]
+ u_core.u_fabric.t_7_2/e_out[6]
+ u_core.u_fabric.t_7_2/e_out[7]
+ u_core.u_fabric.t_7_2/e_out[8]
+ u_core.u_fabric.t_7_2/e_out[9]
+ u_core.u_fabric.t_7_3/e_out[0]
+ u_core.u_fabric.t_7_3/e_out[10]
+ u_core.u_fabric.t_7_3/e_out[11]
+ u_core.u_fabric.t_7_3/e_out[12]
+ u_core.u_fabric.t_7_3/e_out[13]
+ u_core.u_fabric.t_7_3/e_out[14]
+ u_core.u_fabric.t_7_3/e_out[15]
+ u_core.u_fabric.t_7_3/e_out[16]
+ u_core.u_fabric.t_7_3/e_out[17]
+ u_core.u_fabric.t_7_3/e_out[18]
+ u_core.u_fabric.t_7_3/e_out[19]
+ u_core.u_fabric.t_7_3/e_out[1]
+ u_core.u_fabric.t_7_3/e_out[20]
+ u_core.u_fabric.t_7_3/e_out[21]
+ u_core.u_fabric.t_7_3/e_out[22]
+ u_core.u_fabric.t_7_3/e_out[2]
+ u_core.u_fabric.t_7_3/e_out[3]
+ u_core.u_fabric.t_7_3/e_out[4]
+ u_core.u_fabric.t_7_3/e_out[5]
+ u_core.u_fabric.t_7_3/e_out[6]
+ u_core.u_fabric.t_7_3/e_out[7]
+ u_core.u_fabric.t_7_3/e_out[8]
+ u_core.u_fabric.t_7_3/e_out[9]
+ u_core.u_fabric.t_7_4/e_out[0]
+ u_core.u_fabric.t_7_4/e_out[10]
+ u_core.u_fabric.t_7_4/e_out[11]
+ u_core.u_fabric.t_7_4/e_out[12]
+ u_core.u_fabric.t_7_4/e_out[13]
+ u_core.u_fabric.t_7_4/e_out[14]
+ u_core.u_fabric.t_7_4/e_out[15]
+ u_core.u_fabric.t_7_4/e_out[16]
+ u_core.u_fabric.t_7_4/e_out[17]
+ u_core.u_fabric.t_7_4/e_out[18]
+ u_core.u_fabric.t_7_4/e_out[19]
+ u_core.u_fabric.t_7_4/e_out[1]
+ u_core.u_fabric.t_7_4/e_out[20]
+ u_core.u_fabric.t_7_4/e_out[21]
+ u_core.u_fabric.t_7_4/e_out[22]
+ u_core.u_fabric.t_7_4/e_out[2]
+ u_core.u_fabric.t_7_4/e_out[3]
+ u_core.u_fabric.t_7_4/e_out[4]
+ u_core.u_fabric.t_7_4/e_out[5]
+ u_core.u_fabric.t_7_4/e_out[6]
+ u_core.u_fabric.t_7_4/e_out[7]
+ u_core.u_fabric.t_7_4/e_out[8]
+ u_core.u_fabric.t_7_4/e_out[9]
+ u_core.u_fabric.t_7_5/e_out[0]
+ u_core.u_fabric.t_7_5/e_out[10]
+ u_core.u_fabric.t_7_5/e_out[11]
+ u_core.u_fabric.t_7_5/e_out[12]
+ u_core.u_fabric.t_7_5/e_out[13]
+ u_core.u_fabric.t_7_5/e_out[14]
+ u_core.u_fabric.t_7_5/e_out[15]
+ u_core.u_fabric.t_7_5/e_out[16]
+ u_core.u_fabric.t_7_5/e_out[17]
+ u_core.u_fabric.t_7_5/e_out[18]
+ u_core.u_fabric.t_7_5/e_out[19]
+ u_core.u_fabric.t_7_5/e_out[1]
+ u_core.u_fabric.t_7_5/e_out[20]
+ u_core.u_fabric.t_7_5/e_out[21]
+ u_core.u_fabric.t_7_5/e_out[22]
+ u_core.u_fabric.t_7_5/e_out[2]
+ u_core.u_fabric.t_7_5/e_out[3]
+ u_core.u_fabric.t_7_5/e_out[4]
+ u_core.u_fabric.t_7_5/e_out[5]
+ u_core.u_fabric.t_7_5/e_out[6]
+ u_core.u_fabric.t_7_5/e_out[7]
+ u_core.u_fabric.t_7_5/e_out[8]
+ u_core.u_fabric.t_7_5/e_out[9]
+ u_core.u_fabric.t_7_5/n_out[0]
+ u_core.u_fabric.t_7_5/n_out[10]
+ u_core.u_fabric.t_7_5/n_out[11]
+ u_core.u_fabric.t_7_5/n_out[12]
+ u_core.u_fabric.t_7_5/n_out[13]
+ u_core.u_fabric.t_7_5/n_out[14]
+ u_core.u_fabric.t_7_5/n_out[15]
+ u_core.u_fabric.t_7_5/n_out[16]
+ u_core.u_fabric.t_7_5/n_out[17]
+ u_core.u_fabric.t_7_5/n_out[18]
+ u_core.u_fabric.t_7_5/n_out[1]
+ u_core.u_fabric.t_7_5/n_out[2]
+ u_core.u_fabric.t_7_5/n_out[3]
+ u_core.u_fabric.t_7_5/n_out[4]
+ u_core.u_fabric.t_7_5/n_out[5]
+ u_core.u_fabric.t_7_5/n_out[6]
+ u_core.u_fabric.t_7_5/n_out[7]
+ u_core.u_fabric.t_7_5/n_out[8]
+ u_core.u_fabric.t_7_5/n_out[9]
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 58
+max fanout violation count 99
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================
+Warning: There are 35 input ports missing set_input_delay.
+  gpad[0]
+  gpad[1]
+  gpad[2]
+  gpad[3]
+  gpad[4]
+  gpad[5]
+  io[0]
+  io[10]
+  io[11]
+  io[12]
+  io[13]
+  io[14]
+  io[15]
+  io[16]
+  io[17]
+  io[18]
+  io[19]
+  io[1]
+  io[20]
+  io[21]
+  io[22]
+  io[23]
+  io[24]
+  io[25]
+  io[26]
+  io[27]
+  io[2]
+  io[3]
+  io[4]
+  io[5]
+  io[6]
+  io[7]
+  io[8]
+  io[9]
+  trst_n
+Warning: There are 28 unconstrained endpoints.
+  io[0]
+  io[10]
+  io[11]
+  io[12]
+  io[13]
+  io[14]
+  io[15]
+  io[16]
+  io[17]
+  io[18]
+  io[19]
+  io[1]
+  io[20]
+  io[21]
+  io[22]
+  io[23]
+  io[24]
+  io[25]
+  io[26]
+  io[27]
+  io[2]
+  io[3]
+  io[4]
+  io[5]
+  io[6]
+  io[7]
+  io[8]
+  io[9]

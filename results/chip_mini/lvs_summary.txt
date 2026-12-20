@@ -1,0 +1,201 @@
+15:Cell pin lists are equivalent.
+16:Device classes sky130_fd_sc_hd__decap_3 and sky130_fd_sc_hd__decap_3 are equivalent.
+29:Cell pin lists are equivalent.
+30:Device classes sky130_fd_sc_hd__tapvpwrvgnd_1 and sky130_fd_sc_hd__tapvpwrvgnd_1 are equivalent.
+49:Cell pin lists are equivalent.
+50:Device classes sky130_fd_sc_hd__fill_1 and sky130_fd_sc_hd__fill_1 are equivalent.
+81:Cell pin lists are equivalent.
+82:Device classes sky130_ef_io__com_bus_slice_1um and sky130_ef_io__com_bus_slice_1um are equivalent.
+103:Cell pin lists are equivalent.
+104:Device classes sky130_fd_sc_hd__dfxtp_2 and sky130_fd_sc_hd__dfxtp_2 are equivalent.
+123:Cell pin lists are equivalent.
+124:Device classes sky130_fd_sc_hd__fill_2 and sky130_fd_sc_hd__fill_2 are equivalent.
+143:Cell pin lists are equivalent.
+144:Device classes sky130_fd_sc_hd__buf_6 and sky130_fd_sc_hd__buf_6 are equivalent.
+163:Cell pin lists are equivalent.
+164:Device classes sky130_fd_sc_hd__clkbuf_2 and sky130_fd_sc_hd__clkbuf_2 are equivalent.
+195:Cell pin lists are equivalent.
+196:Device classes sky130_ef_io__com_bus_slice_20um and sky130_ef_io__com_bus_slice_20um are equivalent.
+219:Cell pin lists are equivalent.
+220:Device classes sky130_fd_sc_hd__nor3b_4 and sky130_fd_sc_hd__nor3b_4 are equivalent.
+241:Cell pin lists are equivalent.
+242:Device classes sky130_fd_sc_hd__conb_1 and sky130_fd_sc_hd__conb_1 are equivalent.
+265:Cell pin lists are equivalent.
+266:Device classes sky130_fd_sc_hd__mux2_1 and sky130_fd_sc_hd__mux2_1 are equivalent.
+289:Cell pin lists are equivalent.
+290:Device classes sky130_fd_sc_hd__a21oi_2 and sky130_fd_sc_hd__a21oi_2 are equivalent.
+309:Cell pin lists are equivalent.
+310:Device classes sky130_fd_sc_hd__inv_2 and sky130_fd_sc_hd__inv_2 are equivalent.
+335:Cell pin lists are equivalent.
+336:Device classes sky130_fd_sc_hd__a22oi_4 and sky130_fd_sc_hd__a22oi_4 are equivalent.
+355:Cell pin lists are equivalent.
+356:Device classes sky130_fd_sc_hd__clkbuf_4 and sky130_fd_sc_hd__clkbuf_4 are equivalent.
+441:Cell pin lists are equivalent.
+442:Device classes sky130_ef_io__gpiov2_pad_wrapped and sky130_ef_io__gpiov2_pad_wrapped are equivalent.
+465:Cell pin lists are equivalent.
+466:Device classes sky130_fd_sc_hd__a21oi_4 and sky130_fd_sc_hd__a21oi_4 are equivalent.
+485:Cell pin lists are equivalent.
+486:Device classes sky130_fd_sc_hd__buf_8 and sky130_fd_sc_hd__buf_8 are equivalent.
+509:Cell pin lists are equivalent.
+510:Device classes sky130_fd_sc_hd__a21boi_2 and sky130_fd_sc_hd__a21boi_2 are equivalent.
+529:Cell pin lists are equivalent.
+530:Device classes sky130_fd_sc_hd__buf_4 and sky130_fd_sc_hd__buf_4 are equivalent.
+923:Cell pin lists are equivalent.
+924:Device classes of130_tile and of130_tile are equivalent.
+951:Cell pin lists are equivalent.
+952:Device classes sky130_fd_sc_hd__a311oi_4 and sky130_fd_sc_hd__a311oi_4 are equivalent.
+975:Cell pin lists are equivalent.
+976:Device classes sky130_fd_sc_hd__o21a_4 and sky130_fd_sc_hd__o21a_4 are equivalent.
+995:Cell pin lists are equivalent.
+996:Device classes sky130_fd_sc_hd__clkbuf_16 and sky130_fd_sc_hd__clkbuf_16 are equivalent.
+1015:Cell pin lists are equivalent.
+1016:Device classes sky130_fd_sc_hd__buf_12 and sky130_fd_sc_hd__buf_12 are equivalent.
+1035:Cell pin lists are equivalent.
+1036:Device classes sky130_fd_sc_hd__buf_2 and sky130_fd_sc_hd__buf_2 are equivalent.
+1055:Cell pin lists are equivalent.
+1056:Device classes sky130_fd_sc_hd__clkbuf_8 and sky130_fd_sc_hd__clkbuf_8 are equivalent.
+1076:Cell pin lists are equivalent.
+1077:Device classes sky130_fd_sc_hd__diode_2 and sky130_fd_sc_hd__diode_2 are equivalent.
+1098:Cell pin lists are equivalent.
+1099:Device classes sky130_fd_sc_hd__or2_2 and sky130_fd_sc_hd__or2_2 are equivalent.
+1120:Cell pin lists are equivalent.
+1121:Device classes sky130_fd_sc_hd__nand2_2 and sky130_fd_sc_hd__nand2_2 are equivalent.
+1144:Cell pin lists are equivalent.
+1145:Device classes sky130_fd_sc_hd__nor3_4 and sky130_fd_sc_hd__nor3_4 are equivalent.
+1166:Cell pin lists are equivalent.
+1167:Device classes sky130_fd_sc_hd__dfxtp_4 and sky130_fd_sc_hd__dfxtp_4 are equivalent.
+1190:Cell pin lists are equivalent.
+1191:Device classes sky130_fd_sc_hd__a21boi_4 and sky130_fd_sc_hd__a21boi_4 are equivalent.
+1214:Cell pin lists are equivalent.
+1215:Device classes sky130_fd_sc_hd__a21bo_2 and sky130_fd_sc_hd__a21bo_2 are equivalent.
+1246:Cell pin lists are equivalent.
+1247:Device classes sky130_ef_io__com_bus_slice_10um and sky130_ef_io__com_bus_slice_10um are equivalent.
+1272:Cell pin lists are equivalent.
+1273:Device classes sky130_fd_sc_hd__or4b_2 and sky130_fd_sc_hd__or4b_2 are equivalent.
+1296:Cell pin lists are equivalent.
+1297:Device classes sky130_fd_sc_hd__o21a_2 and sky130_fd_sc_hd__o21a_2 are equivalent.
+1322:Cell pin lists are equivalent.
+1323:Device classes sky130_fd_sc_hd__o211a_2 and sky130_fd_sc_hd__o211a_2 are equivalent.
+1348:Cell pin lists are equivalent.
+1349:Device classes sky130_fd_sc_hd__a211o_2 and sky130_fd_sc_hd__a211o_2 are equivalent.
+...
+sky130_fd_sc_hd__clkbuf_16 (24)            |sky130_fd_sc_hd__clkbuf_16 (24)            
+sky130_fd_sc_hd__buf_12 (11)               |sky130_fd_sc_hd__buf_12 (11)               
+sky130_fd_sc_hd__buf_2 (118)               |sky130_fd_sc_hd__buf_2 (118)               
+sky130_fd_sc_hd__clkbuf_8 (96)             |sky130_fd_sc_hd__clkbuf_8 (96)             
+sky130_fd_sc_hd__diode_2 (35->24)          |sky130_fd_sc_hd__diode_2 (35->24)          
+sky130_fd_sc_hd__or2_2 (36)                |sky130_fd_sc_hd__or2_2 (36)                
+sky130_fd_sc_hd__nand2_2 (30)              |sky130_fd_sc_hd__nand2_2 (30)              
+sky130_fd_sc_hd__nor3_4 (28)               |sky130_fd_sc_hd__nor3_4 (28)               
+sky130_fd_sc_hd__dfxtp_4 (23)              |sky130_fd_sc_hd__dfxtp_4 (23)              
+sky130_fd_sc_hd__a21boi_4 (18)             |sky130_fd_sc_hd__a21boi_4 (18)             
+sky130_fd_sc_hd__a21bo_2 (2)               |sky130_fd_sc_hd__a21bo_2 (2)               
+sky130_ef_io__com_bus_slice_10um (36)      |sky130_ef_io__com_bus_slice_10um (36)      
+sky130_fd_sc_hd__or4b_2 (4)                |sky130_fd_sc_hd__or4b_2 (4)                
+sky130_fd_sc_hd__o21a_2 (12)               |sky130_fd_sc_hd__o21a_2 (12)               
+sky130_fd_sc_hd__o211a_2 (30)              |sky130_fd_sc_hd__o211a_2 (30)              
+sky130_fd_sc_hd__a211o_2 (2)               |sky130_fd_sc_hd__a211o_2 (2)               
+sky130_fd_sc_hd__a21o_2 (30)               |sky130_fd_sc_hd__a21o_2 (30)               
+sky130_fd_sc_hd__and3_2 (4)                |sky130_fd_sc_hd__and3_2 (4)                
+sky130_fd_sc_hd__mux2_2 (3)                |sky130_fd_sc_hd__mux2_2 (3)                
+sky130_fd_sc_hd__nor2_2 (4)                |sky130_fd_sc_hd__nor2_2 (4)                
+sky130_fd_sc_hd__and4bb_2 (2)              |sky130_fd_sc_hd__and4bb_2 (2)              
+sky130_fd_sc_hd__o31a_2 (1)                |sky130_fd_sc_hd__o31a_2 (1)                
+sky130_fd_sc_hd__bufinv_16 (14)            |sky130_fd_sc_hd__bufinv_16 (14)            
+sky130_ef_io__vddio_hvc_clamped_pad (3)    |sky130_ef_io__vddio_hvc_clamped_pad (3)    
+sky130_ef_io__vdda_hvc_clamped_pad (1)     |sky130_ef_io__vdda_hvc_clamped_pad (1)     
+sky130_fd_sc_hd__inv_4 (1)                 |sky130_fd_sc_hd__inv_4 (1)                 
+sky130_fd_sc_hd__and2_2 (2)                |sky130_fd_sc_hd__and2_2 (2)                
+sky130_fd_sc_hd__and2b_2 (3)               |sky130_fd_sc_hd__and2b_2 (3)               
+sky130_fd_sc_hd__inv_12 (13)               |sky130_fd_sc_hd__inv_12 (13)               
+sky130_ef_io__corner_pad (4)               |sky130_ef_io__corner_pad (4)               
+sky130_fd_sc_hd__or4_2 (3)                 |sky130_fd_sc_hd__or4_2 (3)                 
+sky130_fd_sc_hd__inv_1 (2)                 |sky130_fd_sc_hd__inv_1 (2)                 
+sky130_fd_sc_hd__nor2_4 (1)                |sky130_fd_sc_hd__nor2_4 (1)                
+sky130_fd_sc_hd__clkinv_2 (5)              |sky130_fd_sc_hd__clkinv_2 (5)              
+sky130_ef_io__com_bus_slice_5um (9)        |sky130_ef_io__com_bus_slice_5um (9)        
+sky130_fd_sc_hd__a22o_2 (4)                |sky130_fd_sc_hd__a22o_2 (4)                
+sky130_ef_io__connect_vcchib_vccd_and_vswi |sky130_ef_io__connect_vcchib_vccd_and_vswi 
+sky130_fd_sc_hd__dfrtp_2 (11)              |sky130_fd_sc_hd__dfrtp_2 (11)              
+sky130_fd_sc_hd__dfstp_2 (2)               |sky130_fd_sc_hd__dfstp_2 (2)               
+sky130_ef_io__vccd_lvc_clamped_pad (1)     |sky130_ef_io__vccd_lvc_clamped_pad (1)     
+sky130_fd_sc_hd__o21ai_2 (2)               |sky130_fd_sc_hd__o21ai_2 (2)               
+sky130_fd_sc_hd__o22a_2 (1)                |sky130_fd_sc_hd__o22a_2 (1)                
+sky130_fd_sc_hd__nand3_2 (1)               |sky130_fd_sc_hd__nand3_2 (1)               
+sky130_ef_io__vssio_hvc_clamped_pad (3)    |sky130_ef_io__vssio_hvc_clamped_pad (3)    
+sky130_ef_io__vssd_lvc_clamped_pad (1)     |sky130_ef_io__vssd_lvc_clamped_pad (1)     
+sky130_fd_sc_hd__a2111o_2 (1)              |sky130_fd_sc_hd__a2111o_2 (1)              
+sky130_fd_sc_hd__a31o_2 (2)                |sky130_fd_sc_hd__a31o_2 (2)                
+sky130_fd_sc_hd__nand3b_2 (1)              |sky130_fd_sc_hd__nand3b_2 (1)              
+sky130_fd_sc_hd__and3b_2 (2)               |sky130_fd_sc_hd__and3b_2 (2)               
+sky130_fd_sc_hd__o21ba_2 (1)               |sky130_fd_sc_hd__o21ba_2 (1)               
+sky130_fd_sc_hd__and3_4 (1)                |sky130_fd_sc_hd__and3_4 (1)                
+sky130_ef_io__vssa_hvc_clamped_pad (1)     |sky130_ef_io__vssa_hvc_clamped_pad (1)     
+sky130_fd_sc_hd__dfrtp_4 (1)               |sky130_fd_sc_hd__dfrtp_4 (1)               
+sky130_fd_sc_hd__or3_2 (1)                 |sky130_fd_sc_hd__or3_2 (1)                 
+Number of devices: 5857                    |Number of devices: 5857                    
+Number of nets: 10570                      |Number of nets: 10570                      
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 6 symmetries.
+
+Subcircuit pins:
+Circuit 1: of130_chip_8x6                  |Circuit 2: of130_chip_8x6                  
+-------------------------------------------|-------------------------------------------
+io[11]                                     |io[11]                                     
+io[12]                                     |io[12]                                     
+io[2]                                      |io[2]                                      
+io[19]                                     |io[19]                                     
+io[17]                                     |io[17]                                     
+io[18]                                     |io[18]                                     
+io[16]                                     |io[16]                                     
+io[26]                                     |io[26]                                     
+io[15]                                     |io[15]                                     
+io[14]                                     |io[14]                                     
+io[24]                                     |io[24]                                     
+io[25]                                     |io[25]                                     
+io[23]                                     |io[23]                                     
+io[22]                                     |io[22]                                     
+io[21]                                     |io[21]                                     
+io[20]                                     |io[20]                                     
+io[10]                                     |io[10]                                     
+io[9]                                      |io[9]                                      
+io[7]                                      |io[7]                                      
+io[6]                                      |io[6]                                      
+io[3]                                      |io[3]                                      
+io[4]                                      |io[4]                                      
+io[1]                                      |io[1]                                      
+io[13]                                     |io[13]                                     
+io[5]                                      |io[5]                                      
+io[0]                                      |io[0]                                      
+io[27]                                     |io[27]                                     
+io[8]                                      |io[8]                                      
+gpad[0]                                    |gpad[0]                                    
+gpad[2]                                    |gpad[2]                                    
+gpad[1]                                    |gpad[1]                                    
+gpad[3]                                    |gpad[3]                                    
+gpad[5]                                    |gpad[5]                                    
+tck                                        |tck                                        
+gpad[4]                                    |gpad[4]                                    
+tdi                                        |tdi                                        
+tdo                                        |tdo                                        
+tms                                        |tms                                        
+trst_n                                     |trst_n                                     
+vccd_w0                                    |vccd_w0                                    
+vdda_n2                                    |vdda_n2                                    
+vddio_n0                                   |vddio_n0                                   
+vddio_s0                                   |vddio_s0                                   
+vddio_e0                                   |vddio_e0                                   
+vssa_s2                                    |vssa_s2                                    
+vssd_w1                                    |vssd_w1                                    
+vssio_e1                                   |vssio_e1                                   
+vssio_n1                                   |vssio_n1                                   
+vssio_s1                                   |vssio_s1                                   
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes of130_chip_8x6 and of130_chip_8x6 are equivalent.
+
+Final result: Circuits match uniquely.
+.

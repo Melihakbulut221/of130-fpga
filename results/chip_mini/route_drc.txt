@@ -1,0 +1,5 @@
+44-openroad-detailedrouting/of130_chip_8x6.drc.xml
+0 markers
+--- first markers
+<?xml version='1.0' encoding='utf8'?>
+<report-database><cells><cell><name>of130_chip_8x6</name></cell></cells><categories></categories><items></items></report-database>
