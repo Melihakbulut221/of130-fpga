@@ -127,3 +127,32 @@ for f in glob.glob(os.path.join(run, '*-openroad-detailedrouting', '**', '*drc*'
         for k, n in layers.most_common(8): o.write('%6d  layer %s\n' % (n, k))
         o.write('--- first markers\n' + txt[:6000])
     break
+
+# chip: the electrical checks without the pad ring's own nets. The bond-pad nets (top-level ports and the PAD pins) are
+# 3.3 V board lines, whose edges the pad's drive mode and the board load set (5 kOhm pull modes into 5 pF give
+# hundreds of ns), and the AMUXBUS_A/B pins of every pad join two analog buses that run around the ring by abutment
+# without a driver. Neither has a meaning against the core's 0.75 ns / fanout 10 limits.
+import re as _r
+_pad = _r.compile(r'^(p_\w+/(PAD|AMUXBUS_[AB])|io\[\d+\]|gpad\[\d+\]|tck|tms|tdi|trst_n|tdo)$')
+if sta and glob.glob(os.path.join(run, '*-openroad-padring')):
+    with open(os.path.join(out, 'core_side_checks.txt'), 'w') as o:
+        for c in sorted(os.listdir(sta[-1])):
+            f = os.path.join(sta[-1], c, 'checks.rpt')
+            if not os.path.exists(f):
+                continue
+            kind, core, ring = None, collections.Counter(), collections.Counter()
+            rows = []
+            for line in open(f, errors='replace'):
+                t = line.strip()
+                if t in ('max slew', 'max capacitance', 'max fanout'):
+                    kind = t
+                elif 'VIOLATED' in t and kind:
+                    pin = t.split()[0]
+                    (ring if _pad.match(pin) else core)[kind] += 1
+                    if not _pad.match(pin):
+                        rows.append('  %s  %s' % (kind, t))
+            o.write('%s  core side: slew %d, cap %d, fanout %d   pad ring (excluded): slew %d, cap %d, fanout %d\n' % (
+                c, core['max slew'], core['max capacitance'], core['max fanout'],
+                ring['max slew'], ring['max capacitance'], ring['max fanout']))
+            o.write('\n'.join(rows[:20]) + ('\n' if rows else ''))
+    print(open(os.path.join(out, 'core_side_checks.txt')).read())

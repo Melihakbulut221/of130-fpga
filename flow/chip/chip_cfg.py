@@ -161,6 +161,13 @@ cfg.update({
     "DESIGN_REPAIR_BUFFER_INPUT_PORTS": False, "DESIGN_REPAIR_BUFFER_OUTPUT_PORTS": False,
     "DESIGN_REPAIR_TIE_FANOUT": False, "DIODE_ON_PORTS": "none",
     "MAGIC_EXT_ABSTRACT_CELLS": ["of130_tile", "sky130_ef_io__.*", "sky130_fd_io__.*"],
+    # Magic reads the pad cells as their abstract views: on the pads' GDS its sky130 deck reports 1.95 million markers,
+    # all I/O-cell device rules (LV / MV diffusion spacing, HV n-well, poly.7), while KLayout's full deck finds 0 on
+    # the same GDS. Tiles and standard cells stay real layout.
+    "MAGIC_DRC_MAGLEFS": [f"{PDK}/maglef/sky130_ef_io__{c}.mag" for c in (
+        "gpiov2_pad_wrapped", "vccd_lvc_clamped_pad", "vssd_lvc_clamped_pad", "vddio_hvc_clamped_pad",
+        "vssio_hvc_clamped_pad", "vdda_hvc_clamped_pad", "vssa_hvc_clamped_pad", "corner_pad", "com_bus_slice_20um",
+        "com_bus_slice_10um", "com_bus_slice_5um", "com_bus_slice_1um", "connect_vcchib_vccd_and_vswitch_vddio_slice_20um")],
     "ERROR_ON_ILLEGAL_OVERLAPS": False, "MAGIC_CAPTURE_ERRORS": False,
 })
 # the Chip flow has no Magic.WriteLEF and no Odb.CheckDesignAntennaProperties (no core LEF is written), and adds the

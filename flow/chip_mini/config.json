@@ -2012,6 +2012,21 @@
  "DESIGN_REPAIR_BUFFER_INPUT_PORTS": false,
  "DESIGN_REPAIR_BUFFER_OUTPUT_PORTS": false,
  "DESIGN_REPAIR_TIE_FANOUT": false,
+ "MAGIC_DRC_MAGLEFS": [
+  "pdk_dir::libs.ref/sky130_fd_io/maglef/sky130_ef_io__gpiov2_pad_wrapped.mag",
+  "pdk_dir::libs.ref/sky130_fd_io/maglef/sky130_ef_io__vccd_lvc_clamped_pad.mag",
+  "pdk_dir::libs.ref/sky130_fd_io/maglef/sky130_ef_io__vssd_lvc_clamped_pad.mag",
+  "pdk_dir::libs.ref/sky130_fd_io/maglef/sky130_ef_io__vddio_hvc_clamped_pad.mag",
+  "pdk_dir::libs.ref/sky130_fd_io/maglef/sky130_ef_io__vssio_hvc_clamped_pad.mag",
+  "pdk_dir::libs.ref/sky130_fd_io/maglef/sky130_ef_io__vdda_hvc_clamped_pad.mag",
+  "pdk_dir::libs.ref/sky130_fd_io/maglef/sky130_ef_io__vssa_hvc_clamped_pad.mag",
+  "pdk_dir::libs.ref/sky130_fd_io/maglef/sky130_ef_io__corner_pad.mag",
+  "pdk_dir::libs.ref/sky130_fd_io/maglef/sky130_ef_io__com_bus_slice_20um.mag",
+  "pdk_dir::libs.ref/sky130_fd_io/maglef/sky130_ef_io__com_bus_slice_10um.mag",
+  "pdk_dir::libs.ref/sky130_fd_io/maglef/sky130_ef_io__com_bus_slice_5um.mag",
+  "pdk_dir::libs.ref/sky130_fd_io/maglef/sky130_ef_io__com_bus_slice_1um.mag",
+  "pdk_dir::libs.ref/sky130_fd_io/maglef/sky130_ef_io__connect_vcchib_vccd_and_vswitch_vddio_slice_20um.mag"
+ ],
  "ERROR_ON_ILLEGAL_OVERLAPS": false,
  "MAGIC_CAPTURE_ERRORS": false
 }
