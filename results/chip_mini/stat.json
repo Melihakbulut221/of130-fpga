@@ -1,6 +1,6 @@
 {
    "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
-   "invocation": "stat -json -liberty /work/flow/chip_mini/runs/ci/tmp/3eb74ff56c244484ba4945aea7be412a.lib -liberty /work/flow/chip_mini/runs/ci/tmp/ebbadc17a8bb4e55b7a461143cdc932c.lib -liberty /work/flow/chip_mini/runs/ci/tmp/3470e6f6fc674ec593317e5aa20d8071.lib -liberty /work/flow/chip_mini/runs/ci/tmp/1beeeb7b32574010865b80f5207ed54f.lib -liberty /work/flow/chip_mini/runs/ci/tmp/eed4421384554ff99558d45bba449713.lib -liberty /work/flow/chip_mini/runs/ci/tmp/e2b2809aad854390871e18eb9c7d5173.lib -liberty /work/flow/chip_mini/runs/ci/tmp/682bd332549d43d89e8252d0f321d8c1.lib -liberty /work/flow/chip_mini/runs/ci/tmp/6bf454ec00b44081b14363180061e834.lib ",
+   "invocation": "stat -json -liberty /work/flow/chip_mini/runs/ci/tmp/e0e345b160ea4848b8ce35973872ea26.lib -liberty /work/flow/chip_mini/runs/ci/tmp/657b667cabe2429e8898e6d4d36d8fb8.lib -liberty /work/flow/chip_mini/runs/ci/tmp/2d54b58a20ed4eeda533c1eb7d4ab49d.lib -liberty /work/flow/chip_mini/runs/ci/tmp/6bb117b671d648e0bacc734d836900c5.lib -liberty /work/flow/chip_mini/runs/ci/tmp/9081a9c87cb94b69a6768b00b45df334.lib -liberty /work/flow/chip_mini/runs/ci/tmp/4c5f3198e1d7430f8851eea46dc19f48.lib -liberty /work/flow/chip_mini/runs/ci/tmp/2bb5f7c5a41541ea84df442af3d79817.lib -liberty /work/flow/chip_mini/runs/ci/tmp/1d87fd0aaafd4083bee3cadb3755ef3a.lib ",
    "modules": {
       "\\of130_chip_8x6": {
          "num_wires":         6082,

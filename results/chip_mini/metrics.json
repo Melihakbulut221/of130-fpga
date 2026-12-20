@@ -24,7 +24,7 @@
  "design__xor_difference__count": 0,
  "ir__drop__worst": 0.00187,
  "klayout__drc_error__count": 0,
- "magic__drc_error__count": 1951845,
+ "magic__drc_error__count": 11,
  "power__internal__total": 0.0011762052308768034,
  "power__leakage__total": 5.524213520402554e-06,
  "power__switching__total": 0.00842410046607256,
