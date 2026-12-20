@@ -9,13 +9,17 @@ module tb;
     wire pad, in;
     assign (weak1, weak0) pad = ext == 2'd1 ? 1'b1 : ext == 2'd2 ? 1'b0 : 1'bz;
     wire one = 1'b1, zero = 1'b0;
+    supply1 vddio, vdda, vccd, vswitch, vddio_q, vcchib;
+    supply0 vssio, vssa, vssd, vssio_q;
     sky130_ef_io__gpiov2_pad_wrapped u (
         .PAD(pad), .IN(in), .OUT(out), .OE_N(oe_n), .INP_DIS(inp_dis), .DM(dm),
         .SLOW(slow), .VTRIP_SEL(vtrip), .IB_MODE_SEL(zero), .HLD_OVR(zero),
         .ANALOG_EN(zero), .ANALOG_SEL(zero), .ANALOG_POL(zero),
         .ENABLE_VDDIO(one), .ENABLE_H(one), .HLD_H_N(one), .ENABLE_VDDA_H(one), .ENABLE_INP_H(zero), .ENABLE_VSWITCH_H(zero),
         .TIE_HI_ESD(), .TIE_LO_ESD(), .IN_H(), .PAD_A_NOESD_H(), .PAD_A_ESD_0_H(), .PAD_A_ESD_1_H(),
-        .AMUXBUS_A(), .AMUXBUS_B());
+        .AMUXBUS_A(), .AMUXBUS_B(),
+        .VDDIO(vddio), .VDDIO_Q(vddio_q), .VDDA(vdda), .VCCD(vccd), .VSWITCH(vswitch), .VCCHIB(vcchib),
+        .VSSA(vssa), .VSSD(vssd), .VSSIO_Q(vssio_q), .VSSIO(vssio));
     integer d, o, e, n;
     initial begin
         #100;
