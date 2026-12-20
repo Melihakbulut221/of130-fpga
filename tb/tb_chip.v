@@ -85,7 +85,7 @@ module tb;
         fd = $fopen(fioc, "r");
         r = $fscanf(fd, "%b %b %b %b %b\n", c_pu, c_pd, c_slow, c_vtrip, c_dis);
         $fclose(fd);
-        if (r != 5 || pr_slow !== c_slow || pr_vtrip !== c_vtrip || pr_dis !== c_dis) cerr = cerr + 1;
+        if (r != 5 || pr_slow !== c_slow || pr_vtrip !== c_vtrip || pr_dis !== (c_dis & ~(c_pu & c_pd))) cerr = cerr + 1;
         for (i = 0; i < `NP; i = i + 1) begin
             dm = pr_dm[3 * i +: 3];
             if (dm !== 3'b110 && dm !== (c_pu[i] & c_pd[i] ? 3'b111 : c_pu[i] ? 3'b010 : c_pd[i] ? 3'b011 : 3'b001)) begin
@@ -111,23 +111,29 @@ module tb;
             end
         end
         $fclose(fd);
-        // floating pins: release every pin the device does not drive
+        // floating pins: drive every pin with a pull or a keeper against it (a keeper to 1, then to 0), release it,
+        // and read what the pad holds; the other pins stay driven (a floating input reads x and would spread)
         ferr = 0; nf = 0;
-        drv = ~eo & ~(c_pu | c_pd);      // the other pins stay driven: a floating input reads x and would spread
-        #(`TS);
-        for (i = 0; i < `NP; i = i + 1)
-            if (!eo[i] && (c_pu[i] || c_pd[i])) begin
-                nf = nf + 1;
-                if ((c_pu[i] && c_pd[i] && io[i] !== last[i]) || (c_pu[i] && !c_pd[i] && io[i] !== 1'b1) ||
-                    (!c_pu[i] && c_pd[i] && io[i] !== 1'b0)) begin
-                    ferr = ferr + 1;
-                    if (ferr <= 5) $display("  floating pad %0d reads %b (pull-up %b, pull-down %b, last %b)", i, io[i], c_pu[i], c_pd[i], last[i]);
+        for (r = 0; r < 2; r = r + 1) begin
+            val = (val & ~(c_pu | c_pd)) | ((c_pd & ~c_pu) | (c_pu & c_pd & {`NP{r == 0}}));
+            drv = drv | (~eo & (c_pu | c_pd));
+            #(`TS);
+            drv = drv & ~(~eo & (c_pu | c_pd));
+            #(`TS);
+            for (i = 0; i < `NP; i = i + 1)
+                if (!eo[i] && (c_pu[i] || c_pd[i])) begin
+                    nf = nf + 1;
+                    if ((c_pu[i] && c_pd[i] && io[i] !== (r == 0)) || (c_pu[i] && !c_pd[i] && io[i] !== 1'b1) ||
+                        (!c_pu[i] && c_pd[i] && io[i] !== 1'b0)) begin
+                        ferr = ferr + 1;
+                        if (ferr <= 5) $display("  floating pad %0d reads %b (pull-up %b, pull-down %b, phase %0d)", i, io[i], c_pu[i], c_pd[i], r);
+                    end
                 end
-            end
+        end
         if (id !== 32'h10130001) $display("  IDCODE %h", id);
         if (errs == 0 && cerr == 0 && rb == 0 && ferr == 0 && n > 0 && id === 32'h10130001)
-            $display("PASS %0d steps, idcode + readback + pad modes ok, %0d floating pins held", n, nf);
-        else $display("FAIL %0d of %0d steps wrong, %0d readback bits wrong, controls %0d, floating %0d of %0d, idcode %h",
+            $display("PASS %0d steps, idcode + readback + pad modes ok, %0d floating pin checks", n, nf);
+        else $display("FAIL %0d of %0d steps wrong, %0d readback bits wrong, controls %0d, floating %0d of %0d checks, idcode %h",
                       errs, n, rb, cerr, ferr, nf, id);
         $finish;
     end

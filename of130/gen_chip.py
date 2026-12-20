@@ -12,7 +12,8 @@ hardware (drive modes checked against the PDK model in tb/tb_padcell.v):
     keeper (pull-up + pull-down)      DM = 111, OUT = IN, OE_N = 0  (weak push-pull fed back from the input buffer)
     none                              DM = 001, OE_N = 1            (input only)
     slow slew / input trip point      SLOW / VTRIP_SEL
-    input disable                     INP_DIS
+    input disable                     INP_DIS, except with the keeper: it senses the pin through the pad's input
+                                      buffer, so that stays on (the core still ignores the input)
 Open drain is resolved in the core (pad_out = 0, pad_oe = not fab_out). The JTAG pins follow IEEE 1149.1: TMS, TDI
 and TRST_N have pull-ups (an open input reads 1), TCK is a plain input, TDO a push-pull output. The six global pins
 are inputs.
@@ -152,7 +153,8 @@ def chip_rtl(w, h):
                  f"    wire [2:0] {name}_dm = c_oe[{p}] ? 3'b110 : {name}_keep ? 3'b111 : c_pu[{p}] ? 3'b010 : c_pd[{p}] ? 3'b011 : 3'b001;\n"
                  f"    wire {name}_oe_n = ~(c_oe[{p}] | c_pu[{p}] | c_pd[{p}]);\n"
                  f"    wire {name}_o = c_oe[{p}] ? c_out[{p}] : {name}_keep ? c_in[{p}] : c_pu[{p}];")
-        L.append(_gpio(name, f"io[{p}]", f"{name}_dm", f"{name}_o", f"{name}_oe_n", f"c_dis[{p}]",
+        L.append(f"    wire {name}_dis = c_dis[{p}] & ~{name}_keep;   // a keeper senses through the input buffer")
+        L.append(_gpio(name, f"io[{p}]", f"{name}_dm", f"{name}_o", f"{name}_oe_n", f"{name}_dis",
                        f"c_slow[{p}]", f"c_vtrip[{p}]", f"c_in[{p}]"))
     L.append("`ifdef USE_POWER_PINS")
     for e in sup:

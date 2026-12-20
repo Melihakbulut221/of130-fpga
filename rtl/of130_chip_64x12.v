@@ -187,13 +187,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io0_dm = c_oe[0] ? 3'b110 : p_io0_keep ? 3'b111 : c_pu[0] ? 3'b010 : c_pd[0] ? 3'b011 : 3'b001;
     wire p_io0_oe_n = ~(c_oe[0] | c_pu[0] | c_pd[0]);
     wire p_io0_o = c_oe[0] ? c_out[0] : p_io0_keep ? c_in[0] : c_pu[0];
+    wire p_io0_dis = c_dis[0] & ~p_io0_keep;   // a keeper senses through the input buffer
     wire p_io0_hv1, p_io0_hv0, p_io0_one, p_io0_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io0_tie (.HI(p_io0_one), .LO(p_io0_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io0 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[0]), .IN(c_in[0]), .OUT(p_io0_o), .OE_N(p_io0_oe_n), .INP_DIS(c_dis[0]), .DM(p_io0_dm),
+        .PAD(io[0]), .IN(c_in[0]), .OUT(p_io0_o), .OE_N(p_io0_oe_n), .INP_DIS(p_io0_dis), .DM(p_io0_dm),
         .SLOW(c_slow[0]), .VTRIP_SEL(c_vtrip[0]), .IB_MODE_SEL(p_io0_zero), .HLD_OVR(p_io0_zero),
         .ANALOG_EN(p_io0_zero), .ANALOG_SEL(p_io0_zero), .ANALOG_POL(p_io0_zero), .ENABLE_VDDIO(p_io0_one),
         .TIE_HI_ESD(p_io0_hv1), .TIE_LO_ESD(p_io0_hv0),
@@ -206,13 +207,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io1_dm = c_oe[1] ? 3'b110 : p_io1_keep ? 3'b111 : c_pu[1] ? 3'b010 : c_pd[1] ? 3'b011 : 3'b001;
     wire p_io1_oe_n = ~(c_oe[1] | c_pu[1] | c_pd[1]);
     wire p_io1_o = c_oe[1] ? c_out[1] : p_io1_keep ? c_in[1] : c_pu[1];
+    wire p_io1_dis = c_dis[1] & ~p_io1_keep;   // a keeper senses through the input buffer
     wire p_io1_hv1, p_io1_hv0, p_io1_one, p_io1_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io1_tie (.HI(p_io1_one), .LO(p_io1_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io1 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[1]), .IN(c_in[1]), .OUT(p_io1_o), .OE_N(p_io1_oe_n), .INP_DIS(c_dis[1]), .DM(p_io1_dm),
+        .PAD(io[1]), .IN(c_in[1]), .OUT(p_io1_o), .OE_N(p_io1_oe_n), .INP_DIS(p_io1_dis), .DM(p_io1_dm),
         .SLOW(c_slow[1]), .VTRIP_SEL(c_vtrip[1]), .IB_MODE_SEL(p_io1_zero), .HLD_OVR(p_io1_zero),
         .ANALOG_EN(p_io1_zero), .ANALOG_SEL(p_io1_zero), .ANALOG_POL(p_io1_zero), .ENABLE_VDDIO(p_io1_one),
         .TIE_HI_ESD(p_io1_hv1), .TIE_LO_ESD(p_io1_hv0),
@@ -225,13 +227,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io2_dm = c_oe[2] ? 3'b110 : p_io2_keep ? 3'b111 : c_pu[2] ? 3'b010 : c_pd[2] ? 3'b011 : 3'b001;
     wire p_io2_oe_n = ~(c_oe[2] | c_pu[2] | c_pd[2]);
     wire p_io2_o = c_oe[2] ? c_out[2] : p_io2_keep ? c_in[2] : c_pu[2];
+    wire p_io2_dis = c_dis[2] & ~p_io2_keep;   // a keeper senses through the input buffer
     wire p_io2_hv1, p_io2_hv0, p_io2_one, p_io2_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io2_tie (.HI(p_io2_one), .LO(p_io2_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io2 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[2]), .IN(c_in[2]), .OUT(p_io2_o), .OE_N(p_io2_oe_n), .INP_DIS(c_dis[2]), .DM(p_io2_dm),
+        .PAD(io[2]), .IN(c_in[2]), .OUT(p_io2_o), .OE_N(p_io2_oe_n), .INP_DIS(p_io2_dis), .DM(p_io2_dm),
         .SLOW(c_slow[2]), .VTRIP_SEL(c_vtrip[2]), .IB_MODE_SEL(p_io2_zero), .HLD_OVR(p_io2_zero),
         .ANALOG_EN(p_io2_zero), .ANALOG_SEL(p_io2_zero), .ANALOG_POL(p_io2_zero), .ENABLE_VDDIO(p_io2_one),
         .TIE_HI_ESD(p_io2_hv1), .TIE_LO_ESD(p_io2_hv0),
@@ -244,13 +247,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io3_dm = c_oe[3] ? 3'b110 : p_io3_keep ? 3'b111 : c_pu[3] ? 3'b010 : c_pd[3] ? 3'b011 : 3'b001;
     wire p_io3_oe_n = ~(c_oe[3] | c_pu[3] | c_pd[3]);
     wire p_io3_o = c_oe[3] ? c_out[3] : p_io3_keep ? c_in[3] : c_pu[3];
+    wire p_io3_dis = c_dis[3] & ~p_io3_keep;   // a keeper senses through the input buffer
     wire p_io3_hv1, p_io3_hv0, p_io3_one, p_io3_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io3_tie (.HI(p_io3_one), .LO(p_io3_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io3 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[3]), .IN(c_in[3]), .OUT(p_io3_o), .OE_N(p_io3_oe_n), .INP_DIS(c_dis[3]), .DM(p_io3_dm),
+        .PAD(io[3]), .IN(c_in[3]), .OUT(p_io3_o), .OE_N(p_io3_oe_n), .INP_DIS(p_io3_dis), .DM(p_io3_dm),
         .SLOW(c_slow[3]), .VTRIP_SEL(c_vtrip[3]), .IB_MODE_SEL(p_io3_zero), .HLD_OVR(p_io3_zero),
         .ANALOG_EN(p_io3_zero), .ANALOG_SEL(p_io3_zero), .ANALOG_POL(p_io3_zero), .ENABLE_VDDIO(p_io3_one),
         .TIE_HI_ESD(p_io3_hv1), .TIE_LO_ESD(p_io3_hv0),
@@ -263,13 +267,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io4_dm = c_oe[4] ? 3'b110 : p_io4_keep ? 3'b111 : c_pu[4] ? 3'b010 : c_pd[4] ? 3'b011 : 3'b001;
     wire p_io4_oe_n = ~(c_oe[4] | c_pu[4] | c_pd[4]);
     wire p_io4_o = c_oe[4] ? c_out[4] : p_io4_keep ? c_in[4] : c_pu[4];
+    wire p_io4_dis = c_dis[4] & ~p_io4_keep;   // a keeper senses through the input buffer
     wire p_io4_hv1, p_io4_hv0, p_io4_one, p_io4_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io4_tie (.HI(p_io4_one), .LO(p_io4_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io4 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[4]), .IN(c_in[4]), .OUT(p_io4_o), .OE_N(p_io4_oe_n), .INP_DIS(c_dis[4]), .DM(p_io4_dm),
+        .PAD(io[4]), .IN(c_in[4]), .OUT(p_io4_o), .OE_N(p_io4_oe_n), .INP_DIS(p_io4_dis), .DM(p_io4_dm),
         .SLOW(c_slow[4]), .VTRIP_SEL(c_vtrip[4]), .IB_MODE_SEL(p_io4_zero), .HLD_OVR(p_io4_zero),
         .ANALOG_EN(p_io4_zero), .ANALOG_SEL(p_io4_zero), .ANALOG_POL(p_io4_zero), .ENABLE_VDDIO(p_io4_one),
         .TIE_HI_ESD(p_io4_hv1), .TIE_LO_ESD(p_io4_hv0),
@@ -282,13 +287,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io5_dm = c_oe[5] ? 3'b110 : p_io5_keep ? 3'b111 : c_pu[5] ? 3'b010 : c_pd[5] ? 3'b011 : 3'b001;
     wire p_io5_oe_n = ~(c_oe[5] | c_pu[5] | c_pd[5]);
     wire p_io5_o = c_oe[5] ? c_out[5] : p_io5_keep ? c_in[5] : c_pu[5];
+    wire p_io5_dis = c_dis[5] & ~p_io5_keep;   // a keeper senses through the input buffer
     wire p_io5_hv1, p_io5_hv0, p_io5_one, p_io5_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io5_tie (.HI(p_io5_one), .LO(p_io5_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io5 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[5]), .IN(c_in[5]), .OUT(p_io5_o), .OE_N(p_io5_oe_n), .INP_DIS(c_dis[5]), .DM(p_io5_dm),
+        .PAD(io[5]), .IN(c_in[5]), .OUT(p_io5_o), .OE_N(p_io5_oe_n), .INP_DIS(p_io5_dis), .DM(p_io5_dm),
         .SLOW(c_slow[5]), .VTRIP_SEL(c_vtrip[5]), .IB_MODE_SEL(p_io5_zero), .HLD_OVR(p_io5_zero),
         .ANALOG_EN(p_io5_zero), .ANALOG_SEL(p_io5_zero), .ANALOG_POL(p_io5_zero), .ENABLE_VDDIO(p_io5_one),
         .TIE_HI_ESD(p_io5_hv1), .TIE_LO_ESD(p_io5_hv0),
@@ -301,13 +307,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io6_dm = c_oe[6] ? 3'b110 : p_io6_keep ? 3'b111 : c_pu[6] ? 3'b010 : c_pd[6] ? 3'b011 : 3'b001;
     wire p_io6_oe_n = ~(c_oe[6] | c_pu[6] | c_pd[6]);
     wire p_io6_o = c_oe[6] ? c_out[6] : p_io6_keep ? c_in[6] : c_pu[6];
+    wire p_io6_dis = c_dis[6] & ~p_io6_keep;   // a keeper senses through the input buffer
     wire p_io6_hv1, p_io6_hv0, p_io6_one, p_io6_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io6_tie (.HI(p_io6_one), .LO(p_io6_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io6 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[6]), .IN(c_in[6]), .OUT(p_io6_o), .OE_N(p_io6_oe_n), .INP_DIS(c_dis[6]), .DM(p_io6_dm),
+        .PAD(io[6]), .IN(c_in[6]), .OUT(p_io6_o), .OE_N(p_io6_oe_n), .INP_DIS(p_io6_dis), .DM(p_io6_dm),
         .SLOW(c_slow[6]), .VTRIP_SEL(c_vtrip[6]), .IB_MODE_SEL(p_io6_zero), .HLD_OVR(p_io6_zero),
         .ANALOG_EN(p_io6_zero), .ANALOG_SEL(p_io6_zero), .ANALOG_POL(p_io6_zero), .ENABLE_VDDIO(p_io6_one),
         .TIE_HI_ESD(p_io6_hv1), .TIE_LO_ESD(p_io6_hv0),
@@ -320,13 +327,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io7_dm = c_oe[7] ? 3'b110 : p_io7_keep ? 3'b111 : c_pu[7] ? 3'b010 : c_pd[7] ? 3'b011 : 3'b001;
     wire p_io7_oe_n = ~(c_oe[7] | c_pu[7] | c_pd[7]);
     wire p_io7_o = c_oe[7] ? c_out[7] : p_io7_keep ? c_in[7] : c_pu[7];
+    wire p_io7_dis = c_dis[7] & ~p_io7_keep;   // a keeper senses through the input buffer
     wire p_io7_hv1, p_io7_hv0, p_io7_one, p_io7_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io7_tie (.HI(p_io7_one), .LO(p_io7_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io7 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[7]), .IN(c_in[7]), .OUT(p_io7_o), .OE_N(p_io7_oe_n), .INP_DIS(c_dis[7]), .DM(p_io7_dm),
+        .PAD(io[7]), .IN(c_in[7]), .OUT(p_io7_o), .OE_N(p_io7_oe_n), .INP_DIS(p_io7_dis), .DM(p_io7_dm),
         .SLOW(c_slow[7]), .VTRIP_SEL(c_vtrip[7]), .IB_MODE_SEL(p_io7_zero), .HLD_OVR(p_io7_zero),
         .ANALOG_EN(p_io7_zero), .ANALOG_SEL(p_io7_zero), .ANALOG_POL(p_io7_zero), .ENABLE_VDDIO(p_io7_one),
         .TIE_HI_ESD(p_io7_hv1), .TIE_LO_ESD(p_io7_hv0),
@@ -339,13 +347,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io8_dm = c_oe[8] ? 3'b110 : p_io8_keep ? 3'b111 : c_pu[8] ? 3'b010 : c_pd[8] ? 3'b011 : 3'b001;
     wire p_io8_oe_n = ~(c_oe[8] | c_pu[8] | c_pd[8]);
     wire p_io8_o = c_oe[8] ? c_out[8] : p_io8_keep ? c_in[8] : c_pu[8];
+    wire p_io8_dis = c_dis[8] & ~p_io8_keep;   // a keeper senses through the input buffer
     wire p_io8_hv1, p_io8_hv0, p_io8_one, p_io8_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io8_tie (.HI(p_io8_one), .LO(p_io8_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io8 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[8]), .IN(c_in[8]), .OUT(p_io8_o), .OE_N(p_io8_oe_n), .INP_DIS(c_dis[8]), .DM(p_io8_dm),
+        .PAD(io[8]), .IN(c_in[8]), .OUT(p_io8_o), .OE_N(p_io8_oe_n), .INP_DIS(p_io8_dis), .DM(p_io8_dm),
         .SLOW(c_slow[8]), .VTRIP_SEL(c_vtrip[8]), .IB_MODE_SEL(p_io8_zero), .HLD_OVR(p_io8_zero),
         .ANALOG_EN(p_io8_zero), .ANALOG_SEL(p_io8_zero), .ANALOG_POL(p_io8_zero), .ENABLE_VDDIO(p_io8_one),
         .TIE_HI_ESD(p_io8_hv1), .TIE_LO_ESD(p_io8_hv0),
@@ -358,13 +367,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io9_dm = c_oe[9] ? 3'b110 : p_io9_keep ? 3'b111 : c_pu[9] ? 3'b010 : c_pd[9] ? 3'b011 : 3'b001;
     wire p_io9_oe_n = ~(c_oe[9] | c_pu[9] | c_pd[9]);
     wire p_io9_o = c_oe[9] ? c_out[9] : p_io9_keep ? c_in[9] : c_pu[9];
+    wire p_io9_dis = c_dis[9] & ~p_io9_keep;   // a keeper senses through the input buffer
     wire p_io9_hv1, p_io9_hv0, p_io9_one, p_io9_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io9_tie (.HI(p_io9_one), .LO(p_io9_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io9 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[9]), .IN(c_in[9]), .OUT(p_io9_o), .OE_N(p_io9_oe_n), .INP_DIS(c_dis[9]), .DM(p_io9_dm),
+        .PAD(io[9]), .IN(c_in[9]), .OUT(p_io9_o), .OE_N(p_io9_oe_n), .INP_DIS(p_io9_dis), .DM(p_io9_dm),
         .SLOW(c_slow[9]), .VTRIP_SEL(c_vtrip[9]), .IB_MODE_SEL(p_io9_zero), .HLD_OVR(p_io9_zero),
         .ANALOG_EN(p_io9_zero), .ANALOG_SEL(p_io9_zero), .ANALOG_POL(p_io9_zero), .ENABLE_VDDIO(p_io9_one),
         .TIE_HI_ESD(p_io9_hv1), .TIE_LO_ESD(p_io9_hv0),
@@ -377,13 +387,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io10_dm = c_oe[10] ? 3'b110 : p_io10_keep ? 3'b111 : c_pu[10] ? 3'b010 : c_pd[10] ? 3'b011 : 3'b001;
     wire p_io10_oe_n = ~(c_oe[10] | c_pu[10] | c_pd[10]);
     wire p_io10_o = c_oe[10] ? c_out[10] : p_io10_keep ? c_in[10] : c_pu[10];
+    wire p_io10_dis = c_dis[10] & ~p_io10_keep;   // a keeper senses through the input buffer
     wire p_io10_hv1, p_io10_hv0, p_io10_one, p_io10_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io10_tie (.HI(p_io10_one), .LO(p_io10_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io10 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[10]), .IN(c_in[10]), .OUT(p_io10_o), .OE_N(p_io10_oe_n), .INP_DIS(c_dis[10]), .DM(p_io10_dm),
+        .PAD(io[10]), .IN(c_in[10]), .OUT(p_io10_o), .OE_N(p_io10_oe_n), .INP_DIS(p_io10_dis), .DM(p_io10_dm),
         .SLOW(c_slow[10]), .VTRIP_SEL(c_vtrip[10]), .IB_MODE_SEL(p_io10_zero), .HLD_OVR(p_io10_zero),
         .ANALOG_EN(p_io10_zero), .ANALOG_SEL(p_io10_zero), .ANALOG_POL(p_io10_zero), .ENABLE_VDDIO(p_io10_one),
         .TIE_HI_ESD(p_io10_hv1), .TIE_LO_ESD(p_io10_hv0),
@@ -396,13 +407,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io11_dm = c_oe[11] ? 3'b110 : p_io11_keep ? 3'b111 : c_pu[11] ? 3'b010 : c_pd[11] ? 3'b011 : 3'b001;
     wire p_io11_oe_n = ~(c_oe[11] | c_pu[11] | c_pd[11]);
     wire p_io11_o = c_oe[11] ? c_out[11] : p_io11_keep ? c_in[11] : c_pu[11];
+    wire p_io11_dis = c_dis[11] & ~p_io11_keep;   // a keeper senses through the input buffer
     wire p_io11_hv1, p_io11_hv0, p_io11_one, p_io11_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io11_tie (.HI(p_io11_one), .LO(p_io11_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io11 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[11]), .IN(c_in[11]), .OUT(p_io11_o), .OE_N(p_io11_oe_n), .INP_DIS(c_dis[11]), .DM(p_io11_dm),
+        .PAD(io[11]), .IN(c_in[11]), .OUT(p_io11_o), .OE_N(p_io11_oe_n), .INP_DIS(p_io11_dis), .DM(p_io11_dm),
         .SLOW(c_slow[11]), .VTRIP_SEL(c_vtrip[11]), .IB_MODE_SEL(p_io11_zero), .HLD_OVR(p_io11_zero),
         .ANALOG_EN(p_io11_zero), .ANALOG_SEL(p_io11_zero), .ANALOG_POL(p_io11_zero), .ENABLE_VDDIO(p_io11_one),
         .TIE_HI_ESD(p_io11_hv1), .TIE_LO_ESD(p_io11_hv0),
@@ -415,13 +427,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io12_dm = c_oe[12] ? 3'b110 : p_io12_keep ? 3'b111 : c_pu[12] ? 3'b010 : c_pd[12] ? 3'b011 : 3'b001;
     wire p_io12_oe_n = ~(c_oe[12] | c_pu[12] | c_pd[12]);
     wire p_io12_o = c_oe[12] ? c_out[12] : p_io12_keep ? c_in[12] : c_pu[12];
+    wire p_io12_dis = c_dis[12] & ~p_io12_keep;   // a keeper senses through the input buffer
     wire p_io12_hv1, p_io12_hv0, p_io12_one, p_io12_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io12_tie (.HI(p_io12_one), .LO(p_io12_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io12 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[12]), .IN(c_in[12]), .OUT(p_io12_o), .OE_N(p_io12_oe_n), .INP_DIS(c_dis[12]), .DM(p_io12_dm),
+        .PAD(io[12]), .IN(c_in[12]), .OUT(p_io12_o), .OE_N(p_io12_oe_n), .INP_DIS(p_io12_dis), .DM(p_io12_dm),
         .SLOW(c_slow[12]), .VTRIP_SEL(c_vtrip[12]), .IB_MODE_SEL(p_io12_zero), .HLD_OVR(p_io12_zero),
         .ANALOG_EN(p_io12_zero), .ANALOG_SEL(p_io12_zero), .ANALOG_POL(p_io12_zero), .ENABLE_VDDIO(p_io12_one),
         .TIE_HI_ESD(p_io12_hv1), .TIE_LO_ESD(p_io12_hv0),
@@ -434,13 +447,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io13_dm = c_oe[13] ? 3'b110 : p_io13_keep ? 3'b111 : c_pu[13] ? 3'b010 : c_pd[13] ? 3'b011 : 3'b001;
     wire p_io13_oe_n = ~(c_oe[13] | c_pu[13] | c_pd[13]);
     wire p_io13_o = c_oe[13] ? c_out[13] : p_io13_keep ? c_in[13] : c_pu[13];
+    wire p_io13_dis = c_dis[13] & ~p_io13_keep;   // a keeper senses through the input buffer
     wire p_io13_hv1, p_io13_hv0, p_io13_one, p_io13_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io13_tie (.HI(p_io13_one), .LO(p_io13_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io13 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[13]), .IN(c_in[13]), .OUT(p_io13_o), .OE_N(p_io13_oe_n), .INP_DIS(c_dis[13]), .DM(p_io13_dm),
+        .PAD(io[13]), .IN(c_in[13]), .OUT(p_io13_o), .OE_N(p_io13_oe_n), .INP_DIS(p_io13_dis), .DM(p_io13_dm),
         .SLOW(c_slow[13]), .VTRIP_SEL(c_vtrip[13]), .IB_MODE_SEL(p_io13_zero), .HLD_OVR(p_io13_zero),
         .ANALOG_EN(p_io13_zero), .ANALOG_SEL(p_io13_zero), .ANALOG_POL(p_io13_zero), .ENABLE_VDDIO(p_io13_one),
         .TIE_HI_ESD(p_io13_hv1), .TIE_LO_ESD(p_io13_hv0),
@@ -453,13 +467,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io14_dm = c_oe[14] ? 3'b110 : p_io14_keep ? 3'b111 : c_pu[14] ? 3'b010 : c_pd[14] ? 3'b011 : 3'b001;
     wire p_io14_oe_n = ~(c_oe[14] | c_pu[14] | c_pd[14]);
     wire p_io14_o = c_oe[14] ? c_out[14] : p_io14_keep ? c_in[14] : c_pu[14];
+    wire p_io14_dis = c_dis[14] & ~p_io14_keep;   // a keeper senses through the input buffer
     wire p_io14_hv1, p_io14_hv0, p_io14_one, p_io14_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io14_tie (.HI(p_io14_one), .LO(p_io14_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io14 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[14]), .IN(c_in[14]), .OUT(p_io14_o), .OE_N(p_io14_oe_n), .INP_DIS(c_dis[14]), .DM(p_io14_dm),
+        .PAD(io[14]), .IN(c_in[14]), .OUT(p_io14_o), .OE_N(p_io14_oe_n), .INP_DIS(p_io14_dis), .DM(p_io14_dm),
         .SLOW(c_slow[14]), .VTRIP_SEL(c_vtrip[14]), .IB_MODE_SEL(p_io14_zero), .HLD_OVR(p_io14_zero),
         .ANALOG_EN(p_io14_zero), .ANALOG_SEL(p_io14_zero), .ANALOG_POL(p_io14_zero), .ENABLE_VDDIO(p_io14_one),
         .TIE_HI_ESD(p_io14_hv1), .TIE_LO_ESD(p_io14_hv0),
@@ -472,13 +487,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io15_dm = c_oe[15] ? 3'b110 : p_io15_keep ? 3'b111 : c_pu[15] ? 3'b010 : c_pd[15] ? 3'b011 : 3'b001;
     wire p_io15_oe_n = ~(c_oe[15] | c_pu[15] | c_pd[15]);
     wire p_io15_o = c_oe[15] ? c_out[15] : p_io15_keep ? c_in[15] : c_pu[15];
+    wire p_io15_dis = c_dis[15] & ~p_io15_keep;   // a keeper senses through the input buffer
     wire p_io15_hv1, p_io15_hv0, p_io15_one, p_io15_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io15_tie (.HI(p_io15_one), .LO(p_io15_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io15 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[15]), .IN(c_in[15]), .OUT(p_io15_o), .OE_N(p_io15_oe_n), .INP_DIS(c_dis[15]), .DM(p_io15_dm),
+        .PAD(io[15]), .IN(c_in[15]), .OUT(p_io15_o), .OE_N(p_io15_oe_n), .INP_DIS(p_io15_dis), .DM(p_io15_dm),
         .SLOW(c_slow[15]), .VTRIP_SEL(c_vtrip[15]), .IB_MODE_SEL(p_io15_zero), .HLD_OVR(p_io15_zero),
         .ANALOG_EN(p_io15_zero), .ANALOG_SEL(p_io15_zero), .ANALOG_POL(p_io15_zero), .ENABLE_VDDIO(p_io15_one),
         .TIE_HI_ESD(p_io15_hv1), .TIE_LO_ESD(p_io15_hv0),
@@ -491,13 +507,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io16_dm = c_oe[16] ? 3'b110 : p_io16_keep ? 3'b111 : c_pu[16] ? 3'b010 : c_pd[16] ? 3'b011 : 3'b001;
     wire p_io16_oe_n = ~(c_oe[16] | c_pu[16] | c_pd[16]);
     wire p_io16_o = c_oe[16] ? c_out[16] : p_io16_keep ? c_in[16] : c_pu[16];
+    wire p_io16_dis = c_dis[16] & ~p_io16_keep;   // a keeper senses through the input buffer
     wire p_io16_hv1, p_io16_hv0, p_io16_one, p_io16_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io16_tie (.HI(p_io16_one), .LO(p_io16_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io16 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[16]), .IN(c_in[16]), .OUT(p_io16_o), .OE_N(p_io16_oe_n), .INP_DIS(c_dis[16]), .DM(p_io16_dm),
+        .PAD(io[16]), .IN(c_in[16]), .OUT(p_io16_o), .OE_N(p_io16_oe_n), .INP_DIS(p_io16_dis), .DM(p_io16_dm),
         .SLOW(c_slow[16]), .VTRIP_SEL(c_vtrip[16]), .IB_MODE_SEL(p_io16_zero), .HLD_OVR(p_io16_zero),
         .ANALOG_EN(p_io16_zero), .ANALOG_SEL(p_io16_zero), .ANALOG_POL(p_io16_zero), .ENABLE_VDDIO(p_io16_one),
         .TIE_HI_ESD(p_io16_hv1), .TIE_LO_ESD(p_io16_hv0),
@@ -510,13 +527,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io17_dm = c_oe[17] ? 3'b110 : p_io17_keep ? 3'b111 : c_pu[17] ? 3'b010 : c_pd[17] ? 3'b011 : 3'b001;
     wire p_io17_oe_n = ~(c_oe[17] | c_pu[17] | c_pd[17]);
     wire p_io17_o = c_oe[17] ? c_out[17] : p_io17_keep ? c_in[17] : c_pu[17];
+    wire p_io17_dis = c_dis[17] & ~p_io17_keep;   // a keeper senses through the input buffer
     wire p_io17_hv1, p_io17_hv0, p_io17_one, p_io17_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io17_tie (.HI(p_io17_one), .LO(p_io17_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io17 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[17]), .IN(c_in[17]), .OUT(p_io17_o), .OE_N(p_io17_oe_n), .INP_DIS(c_dis[17]), .DM(p_io17_dm),
+        .PAD(io[17]), .IN(c_in[17]), .OUT(p_io17_o), .OE_N(p_io17_oe_n), .INP_DIS(p_io17_dis), .DM(p_io17_dm),
         .SLOW(c_slow[17]), .VTRIP_SEL(c_vtrip[17]), .IB_MODE_SEL(p_io17_zero), .HLD_OVR(p_io17_zero),
         .ANALOG_EN(p_io17_zero), .ANALOG_SEL(p_io17_zero), .ANALOG_POL(p_io17_zero), .ENABLE_VDDIO(p_io17_one),
         .TIE_HI_ESD(p_io17_hv1), .TIE_LO_ESD(p_io17_hv0),
@@ -529,13 +547,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io18_dm = c_oe[18] ? 3'b110 : p_io18_keep ? 3'b111 : c_pu[18] ? 3'b010 : c_pd[18] ? 3'b011 : 3'b001;
     wire p_io18_oe_n = ~(c_oe[18] | c_pu[18] | c_pd[18]);
     wire p_io18_o = c_oe[18] ? c_out[18] : p_io18_keep ? c_in[18] : c_pu[18];
+    wire p_io18_dis = c_dis[18] & ~p_io18_keep;   // a keeper senses through the input buffer
     wire p_io18_hv1, p_io18_hv0, p_io18_one, p_io18_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io18_tie (.HI(p_io18_one), .LO(p_io18_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io18 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[18]), .IN(c_in[18]), .OUT(p_io18_o), .OE_N(p_io18_oe_n), .INP_DIS(c_dis[18]), .DM(p_io18_dm),
+        .PAD(io[18]), .IN(c_in[18]), .OUT(p_io18_o), .OE_N(p_io18_oe_n), .INP_DIS(p_io18_dis), .DM(p_io18_dm),
         .SLOW(c_slow[18]), .VTRIP_SEL(c_vtrip[18]), .IB_MODE_SEL(p_io18_zero), .HLD_OVR(p_io18_zero),
         .ANALOG_EN(p_io18_zero), .ANALOG_SEL(p_io18_zero), .ANALOG_POL(p_io18_zero), .ENABLE_VDDIO(p_io18_one),
         .TIE_HI_ESD(p_io18_hv1), .TIE_LO_ESD(p_io18_hv0),
@@ -548,13 +567,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io19_dm = c_oe[19] ? 3'b110 : p_io19_keep ? 3'b111 : c_pu[19] ? 3'b010 : c_pd[19] ? 3'b011 : 3'b001;
     wire p_io19_oe_n = ~(c_oe[19] | c_pu[19] | c_pd[19]);
     wire p_io19_o = c_oe[19] ? c_out[19] : p_io19_keep ? c_in[19] : c_pu[19];
+    wire p_io19_dis = c_dis[19] & ~p_io19_keep;   // a keeper senses through the input buffer
     wire p_io19_hv1, p_io19_hv0, p_io19_one, p_io19_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io19_tie (.HI(p_io19_one), .LO(p_io19_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io19 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[19]), .IN(c_in[19]), .OUT(p_io19_o), .OE_N(p_io19_oe_n), .INP_DIS(c_dis[19]), .DM(p_io19_dm),
+        .PAD(io[19]), .IN(c_in[19]), .OUT(p_io19_o), .OE_N(p_io19_oe_n), .INP_DIS(p_io19_dis), .DM(p_io19_dm),
         .SLOW(c_slow[19]), .VTRIP_SEL(c_vtrip[19]), .IB_MODE_SEL(p_io19_zero), .HLD_OVR(p_io19_zero),
         .ANALOG_EN(p_io19_zero), .ANALOG_SEL(p_io19_zero), .ANALOG_POL(p_io19_zero), .ENABLE_VDDIO(p_io19_one),
         .TIE_HI_ESD(p_io19_hv1), .TIE_LO_ESD(p_io19_hv0),
@@ -567,13 +587,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io20_dm = c_oe[20] ? 3'b110 : p_io20_keep ? 3'b111 : c_pu[20] ? 3'b010 : c_pd[20] ? 3'b011 : 3'b001;
     wire p_io20_oe_n = ~(c_oe[20] | c_pu[20] | c_pd[20]);
     wire p_io20_o = c_oe[20] ? c_out[20] : p_io20_keep ? c_in[20] : c_pu[20];
+    wire p_io20_dis = c_dis[20] & ~p_io20_keep;   // a keeper senses through the input buffer
     wire p_io20_hv1, p_io20_hv0, p_io20_one, p_io20_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io20_tie (.HI(p_io20_one), .LO(p_io20_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io20 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[20]), .IN(c_in[20]), .OUT(p_io20_o), .OE_N(p_io20_oe_n), .INP_DIS(c_dis[20]), .DM(p_io20_dm),
+        .PAD(io[20]), .IN(c_in[20]), .OUT(p_io20_o), .OE_N(p_io20_oe_n), .INP_DIS(p_io20_dis), .DM(p_io20_dm),
         .SLOW(c_slow[20]), .VTRIP_SEL(c_vtrip[20]), .IB_MODE_SEL(p_io20_zero), .HLD_OVR(p_io20_zero),
         .ANALOG_EN(p_io20_zero), .ANALOG_SEL(p_io20_zero), .ANALOG_POL(p_io20_zero), .ENABLE_VDDIO(p_io20_one),
         .TIE_HI_ESD(p_io20_hv1), .TIE_LO_ESD(p_io20_hv0),
@@ -586,13 +607,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io21_dm = c_oe[21] ? 3'b110 : p_io21_keep ? 3'b111 : c_pu[21] ? 3'b010 : c_pd[21] ? 3'b011 : 3'b001;
     wire p_io21_oe_n = ~(c_oe[21] | c_pu[21] | c_pd[21]);
     wire p_io21_o = c_oe[21] ? c_out[21] : p_io21_keep ? c_in[21] : c_pu[21];
+    wire p_io21_dis = c_dis[21] & ~p_io21_keep;   // a keeper senses through the input buffer
     wire p_io21_hv1, p_io21_hv0, p_io21_one, p_io21_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io21_tie (.HI(p_io21_one), .LO(p_io21_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io21 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[21]), .IN(c_in[21]), .OUT(p_io21_o), .OE_N(p_io21_oe_n), .INP_DIS(c_dis[21]), .DM(p_io21_dm),
+        .PAD(io[21]), .IN(c_in[21]), .OUT(p_io21_o), .OE_N(p_io21_oe_n), .INP_DIS(p_io21_dis), .DM(p_io21_dm),
         .SLOW(c_slow[21]), .VTRIP_SEL(c_vtrip[21]), .IB_MODE_SEL(p_io21_zero), .HLD_OVR(p_io21_zero),
         .ANALOG_EN(p_io21_zero), .ANALOG_SEL(p_io21_zero), .ANALOG_POL(p_io21_zero), .ENABLE_VDDIO(p_io21_one),
         .TIE_HI_ESD(p_io21_hv1), .TIE_LO_ESD(p_io21_hv0),
@@ -605,13 +627,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io22_dm = c_oe[22] ? 3'b110 : p_io22_keep ? 3'b111 : c_pu[22] ? 3'b010 : c_pd[22] ? 3'b011 : 3'b001;
     wire p_io22_oe_n = ~(c_oe[22] | c_pu[22] | c_pd[22]);
     wire p_io22_o = c_oe[22] ? c_out[22] : p_io22_keep ? c_in[22] : c_pu[22];
+    wire p_io22_dis = c_dis[22] & ~p_io22_keep;   // a keeper senses through the input buffer
     wire p_io22_hv1, p_io22_hv0, p_io22_one, p_io22_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io22_tie (.HI(p_io22_one), .LO(p_io22_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io22 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[22]), .IN(c_in[22]), .OUT(p_io22_o), .OE_N(p_io22_oe_n), .INP_DIS(c_dis[22]), .DM(p_io22_dm),
+        .PAD(io[22]), .IN(c_in[22]), .OUT(p_io22_o), .OE_N(p_io22_oe_n), .INP_DIS(p_io22_dis), .DM(p_io22_dm),
         .SLOW(c_slow[22]), .VTRIP_SEL(c_vtrip[22]), .IB_MODE_SEL(p_io22_zero), .HLD_OVR(p_io22_zero),
         .ANALOG_EN(p_io22_zero), .ANALOG_SEL(p_io22_zero), .ANALOG_POL(p_io22_zero), .ENABLE_VDDIO(p_io22_one),
         .TIE_HI_ESD(p_io22_hv1), .TIE_LO_ESD(p_io22_hv0),
@@ -624,13 +647,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io23_dm = c_oe[23] ? 3'b110 : p_io23_keep ? 3'b111 : c_pu[23] ? 3'b010 : c_pd[23] ? 3'b011 : 3'b001;
     wire p_io23_oe_n = ~(c_oe[23] | c_pu[23] | c_pd[23]);
     wire p_io23_o = c_oe[23] ? c_out[23] : p_io23_keep ? c_in[23] : c_pu[23];
+    wire p_io23_dis = c_dis[23] & ~p_io23_keep;   // a keeper senses through the input buffer
     wire p_io23_hv1, p_io23_hv0, p_io23_one, p_io23_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io23_tie (.HI(p_io23_one), .LO(p_io23_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io23 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[23]), .IN(c_in[23]), .OUT(p_io23_o), .OE_N(p_io23_oe_n), .INP_DIS(c_dis[23]), .DM(p_io23_dm),
+        .PAD(io[23]), .IN(c_in[23]), .OUT(p_io23_o), .OE_N(p_io23_oe_n), .INP_DIS(p_io23_dis), .DM(p_io23_dm),
         .SLOW(c_slow[23]), .VTRIP_SEL(c_vtrip[23]), .IB_MODE_SEL(p_io23_zero), .HLD_OVR(p_io23_zero),
         .ANALOG_EN(p_io23_zero), .ANALOG_SEL(p_io23_zero), .ANALOG_POL(p_io23_zero), .ENABLE_VDDIO(p_io23_one),
         .TIE_HI_ESD(p_io23_hv1), .TIE_LO_ESD(p_io23_hv0),
@@ -643,13 +667,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io24_dm = c_oe[24] ? 3'b110 : p_io24_keep ? 3'b111 : c_pu[24] ? 3'b010 : c_pd[24] ? 3'b011 : 3'b001;
     wire p_io24_oe_n = ~(c_oe[24] | c_pu[24] | c_pd[24]);
     wire p_io24_o = c_oe[24] ? c_out[24] : p_io24_keep ? c_in[24] : c_pu[24];
+    wire p_io24_dis = c_dis[24] & ~p_io24_keep;   // a keeper senses through the input buffer
     wire p_io24_hv1, p_io24_hv0, p_io24_one, p_io24_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io24_tie (.HI(p_io24_one), .LO(p_io24_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io24 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[24]), .IN(c_in[24]), .OUT(p_io24_o), .OE_N(p_io24_oe_n), .INP_DIS(c_dis[24]), .DM(p_io24_dm),
+        .PAD(io[24]), .IN(c_in[24]), .OUT(p_io24_o), .OE_N(p_io24_oe_n), .INP_DIS(p_io24_dis), .DM(p_io24_dm),
         .SLOW(c_slow[24]), .VTRIP_SEL(c_vtrip[24]), .IB_MODE_SEL(p_io24_zero), .HLD_OVR(p_io24_zero),
         .ANALOG_EN(p_io24_zero), .ANALOG_SEL(p_io24_zero), .ANALOG_POL(p_io24_zero), .ENABLE_VDDIO(p_io24_one),
         .TIE_HI_ESD(p_io24_hv1), .TIE_LO_ESD(p_io24_hv0),
@@ -662,13 +687,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io25_dm = c_oe[25] ? 3'b110 : p_io25_keep ? 3'b111 : c_pu[25] ? 3'b010 : c_pd[25] ? 3'b011 : 3'b001;
     wire p_io25_oe_n = ~(c_oe[25] | c_pu[25] | c_pd[25]);
     wire p_io25_o = c_oe[25] ? c_out[25] : p_io25_keep ? c_in[25] : c_pu[25];
+    wire p_io25_dis = c_dis[25] & ~p_io25_keep;   // a keeper senses through the input buffer
     wire p_io25_hv1, p_io25_hv0, p_io25_one, p_io25_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io25_tie (.HI(p_io25_one), .LO(p_io25_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io25 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[25]), .IN(c_in[25]), .OUT(p_io25_o), .OE_N(p_io25_oe_n), .INP_DIS(c_dis[25]), .DM(p_io25_dm),
+        .PAD(io[25]), .IN(c_in[25]), .OUT(p_io25_o), .OE_N(p_io25_oe_n), .INP_DIS(p_io25_dis), .DM(p_io25_dm),
         .SLOW(c_slow[25]), .VTRIP_SEL(c_vtrip[25]), .IB_MODE_SEL(p_io25_zero), .HLD_OVR(p_io25_zero),
         .ANALOG_EN(p_io25_zero), .ANALOG_SEL(p_io25_zero), .ANALOG_POL(p_io25_zero), .ENABLE_VDDIO(p_io25_one),
         .TIE_HI_ESD(p_io25_hv1), .TIE_LO_ESD(p_io25_hv0),
@@ -681,13 +707,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io26_dm = c_oe[26] ? 3'b110 : p_io26_keep ? 3'b111 : c_pu[26] ? 3'b010 : c_pd[26] ? 3'b011 : 3'b001;
     wire p_io26_oe_n = ~(c_oe[26] | c_pu[26] | c_pd[26]);
     wire p_io26_o = c_oe[26] ? c_out[26] : p_io26_keep ? c_in[26] : c_pu[26];
+    wire p_io26_dis = c_dis[26] & ~p_io26_keep;   // a keeper senses through the input buffer
     wire p_io26_hv1, p_io26_hv0, p_io26_one, p_io26_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io26_tie (.HI(p_io26_one), .LO(p_io26_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io26 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[26]), .IN(c_in[26]), .OUT(p_io26_o), .OE_N(p_io26_oe_n), .INP_DIS(c_dis[26]), .DM(p_io26_dm),
+        .PAD(io[26]), .IN(c_in[26]), .OUT(p_io26_o), .OE_N(p_io26_oe_n), .INP_DIS(p_io26_dis), .DM(p_io26_dm),
         .SLOW(c_slow[26]), .VTRIP_SEL(c_vtrip[26]), .IB_MODE_SEL(p_io26_zero), .HLD_OVR(p_io26_zero),
         .ANALOG_EN(p_io26_zero), .ANALOG_SEL(p_io26_zero), .ANALOG_POL(p_io26_zero), .ENABLE_VDDIO(p_io26_one),
         .TIE_HI_ESD(p_io26_hv1), .TIE_LO_ESD(p_io26_hv0),
@@ -700,13 +727,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io27_dm = c_oe[27] ? 3'b110 : p_io27_keep ? 3'b111 : c_pu[27] ? 3'b010 : c_pd[27] ? 3'b011 : 3'b001;
     wire p_io27_oe_n = ~(c_oe[27] | c_pu[27] | c_pd[27]);
     wire p_io27_o = c_oe[27] ? c_out[27] : p_io27_keep ? c_in[27] : c_pu[27];
+    wire p_io27_dis = c_dis[27] & ~p_io27_keep;   // a keeper senses through the input buffer
     wire p_io27_hv1, p_io27_hv0, p_io27_one, p_io27_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io27_tie (.HI(p_io27_one), .LO(p_io27_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io27 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[27]), .IN(c_in[27]), .OUT(p_io27_o), .OE_N(p_io27_oe_n), .INP_DIS(c_dis[27]), .DM(p_io27_dm),
+        .PAD(io[27]), .IN(c_in[27]), .OUT(p_io27_o), .OE_N(p_io27_oe_n), .INP_DIS(p_io27_dis), .DM(p_io27_dm),
         .SLOW(c_slow[27]), .VTRIP_SEL(c_vtrip[27]), .IB_MODE_SEL(p_io27_zero), .HLD_OVR(p_io27_zero),
         .ANALOG_EN(p_io27_zero), .ANALOG_SEL(p_io27_zero), .ANALOG_POL(p_io27_zero), .ENABLE_VDDIO(p_io27_one),
         .TIE_HI_ESD(p_io27_hv1), .TIE_LO_ESD(p_io27_hv0),
@@ -719,13 +747,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io28_dm = c_oe[28] ? 3'b110 : p_io28_keep ? 3'b111 : c_pu[28] ? 3'b010 : c_pd[28] ? 3'b011 : 3'b001;
     wire p_io28_oe_n = ~(c_oe[28] | c_pu[28] | c_pd[28]);
     wire p_io28_o = c_oe[28] ? c_out[28] : p_io28_keep ? c_in[28] : c_pu[28];
+    wire p_io28_dis = c_dis[28] & ~p_io28_keep;   // a keeper senses through the input buffer
     wire p_io28_hv1, p_io28_hv0, p_io28_one, p_io28_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io28_tie (.HI(p_io28_one), .LO(p_io28_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io28 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[28]), .IN(c_in[28]), .OUT(p_io28_o), .OE_N(p_io28_oe_n), .INP_DIS(c_dis[28]), .DM(p_io28_dm),
+        .PAD(io[28]), .IN(c_in[28]), .OUT(p_io28_o), .OE_N(p_io28_oe_n), .INP_DIS(p_io28_dis), .DM(p_io28_dm),
         .SLOW(c_slow[28]), .VTRIP_SEL(c_vtrip[28]), .IB_MODE_SEL(p_io28_zero), .HLD_OVR(p_io28_zero),
         .ANALOG_EN(p_io28_zero), .ANALOG_SEL(p_io28_zero), .ANALOG_POL(p_io28_zero), .ENABLE_VDDIO(p_io28_one),
         .TIE_HI_ESD(p_io28_hv1), .TIE_LO_ESD(p_io28_hv0),
@@ -738,13 +767,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io29_dm = c_oe[29] ? 3'b110 : p_io29_keep ? 3'b111 : c_pu[29] ? 3'b010 : c_pd[29] ? 3'b011 : 3'b001;
     wire p_io29_oe_n = ~(c_oe[29] | c_pu[29] | c_pd[29]);
     wire p_io29_o = c_oe[29] ? c_out[29] : p_io29_keep ? c_in[29] : c_pu[29];
+    wire p_io29_dis = c_dis[29] & ~p_io29_keep;   // a keeper senses through the input buffer
     wire p_io29_hv1, p_io29_hv0, p_io29_one, p_io29_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io29_tie (.HI(p_io29_one), .LO(p_io29_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io29 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[29]), .IN(c_in[29]), .OUT(p_io29_o), .OE_N(p_io29_oe_n), .INP_DIS(c_dis[29]), .DM(p_io29_dm),
+        .PAD(io[29]), .IN(c_in[29]), .OUT(p_io29_o), .OE_N(p_io29_oe_n), .INP_DIS(p_io29_dis), .DM(p_io29_dm),
         .SLOW(c_slow[29]), .VTRIP_SEL(c_vtrip[29]), .IB_MODE_SEL(p_io29_zero), .HLD_OVR(p_io29_zero),
         .ANALOG_EN(p_io29_zero), .ANALOG_SEL(p_io29_zero), .ANALOG_POL(p_io29_zero), .ENABLE_VDDIO(p_io29_one),
         .TIE_HI_ESD(p_io29_hv1), .TIE_LO_ESD(p_io29_hv0),
@@ -757,13 +787,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io30_dm = c_oe[30] ? 3'b110 : p_io30_keep ? 3'b111 : c_pu[30] ? 3'b010 : c_pd[30] ? 3'b011 : 3'b001;
     wire p_io30_oe_n = ~(c_oe[30] | c_pu[30] | c_pd[30]);
     wire p_io30_o = c_oe[30] ? c_out[30] : p_io30_keep ? c_in[30] : c_pu[30];
+    wire p_io30_dis = c_dis[30] & ~p_io30_keep;   // a keeper senses through the input buffer
     wire p_io30_hv1, p_io30_hv0, p_io30_one, p_io30_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io30_tie (.HI(p_io30_one), .LO(p_io30_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io30 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[30]), .IN(c_in[30]), .OUT(p_io30_o), .OE_N(p_io30_oe_n), .INP_DIS(c_dis[30]), .DM(p_io30_dm),
+        .PAD(io[30]), .IN(c_in[30]), .OUT(p_io30_o), .OE_N(p_io30_oe_n), .INP_DIS(p_io30_dis), .DM(p_io30_dm),
         .SLOW(c_slow[30]), .VTRIP_SEL(c_vtrip[30]), .IB_MODE_SEL(p_io30_zero), .HLD_OVR(p_io30_zero),
         .ANALOG_EN(p_io30_zero), .ANALOG_SEL(p_io30_zero), .ANALOG_POL(p_io30_zero), .ENABLE_VDDIO(p_io30_one),
         .TIE_HI_ESD(p_io30_hv1), .TIE_LO_ESD(p_io30_hv0),
@@ -776,13 +807,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io31_dm = c_oe[31] ? 3'b110 : p_io31_keep ? 3'b111 : c_pu[31] ? 3'b010 : c_pd[31] ? 3'b011 : 3'b001;
     wire p_io31_oe_n = ~(c_oe[31] | c_pu[31] | c_pd[31]);
     wire p_io31_o = c_oe[31] ? c_out[31] : p_io31_keep ? c_in[31] : c_pu[31];
+    wire p_io31_dis = c_dis[31] & ~p_io31_keep;   // a keeper senses through the input buffer
     wire p_io31_hv1, p_io31_hv0, p_io31_one, p_io31_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io31_tie (.HI(p_io31_one), .LO(p_io31_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io31 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[31]), .IN(c_in[31]), .OUT(p_io31_o), .OE_N(p_io31_oe_n), .INP_DIS(c_dis[31]), .DM(p_io31_dm),
+        .PAD(io[31]), .IN(c_in[31]), .OUT(p_io31_o), .OE_N(p_io31_oe_n), .INP_DIS(p_io31_dis), .DM(p_io31_dm),
         .SLOW(c_slow[31]), .VTRIP_SEL(c_vtrip[31]), .IB_MODE_SEL(p_io31_zero), .HLD_OVR(p_io31_zero),
         .ANALOG_EN(p_io31_zero), .ANALOG_SEL(p_io31_zero), .ANALOG_POL(p_io31_zero), .ENABLE_VDDIO(p_io31_one),
         .TIE_HI_ESD(p_io31_hv1), .TIE_LO_ESD(p_io31_hv0),
@@ -795,13 +827,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io32_dm = c_oe[32] ? 3'b110 : p_io32_keep ? 3'b111 : c_pu[32] ? 3'b010 : c_pd[32] ? 3'b011 : 3'b001;
     wire p_io32_oe_n = ~(c_oe[32] | c_pu[32] | c_pd[32]);
     wire p_io32_o = c_oe[32] ? c_out[32] : p_io32_keep ? c_in[32] : c_pu[32];
+    wire p_io32_dis = c_dis[32] & ~p_io32_keep;   // a keeper senses through the input buffer
     wire p_io32_hv1, p_io32_hv0, p_io32_one, p_io32_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io32_tie (.HI(p_io32_one), .LO(p_io32_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io32 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[32]), .IN(c_in[32]), .OUT(p_io32_o), .OE_N(p_io32_oe_n), .INP_DIS(c_dis[32]), .DM(p_io32_dm),
+        .PAD(io[32]), .IN(c_in[32]), .OUT(p_io32_o), .OE_N(p_io32_oe_n), .INP_DIS(p_io32_dis), .DM(p_io32_dm),
         .SLOW(c_slow[32]), .VTRIP_SEL(c_vtrip[32]), .IB_MODE_SEL(p_io32_zero), .HLD_OVR(p_io32_zero),
         .ANALOG_EN(p_io32_zero), .ANALOG_SEL(p_io32_zero), .ANALOG_POL(p_io32_zero), .ENABLE_VDDIO(p_io32_one),
         .TIE_HI_ESD(p_io32_hv1), .TIE_LO_ESD(p_io32_hv0),
@@ -814,13 +847,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io33_dm = c_oe[33] ? 3'b110 : p_io33_keep ? 3'b111 : c_pu[33] ? 3'b010 : c_pd[33] ? 3'b011 : 3'b001;
     wire p_io33_oe_n = ~(c_oe[33] | c_pu[33] | c_pd[33]);
     wire p_io33_o = c_oe[33] ? c_out[33] : p_io33_keep ? c_in[33] : c_pu[33];
+    wire p_io33_dis = c_dis[33] & ~p_io33_keep;   // a keeper senses through the input buffer
     wire p_io33_hv1, p_io33_hv0, p_io33_one, p_io33_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io33_tie (.HI(p_io33_one), .LO(p_io33_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io33 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[33]), .IN(c_in[33]), .OUT(p_io33_o), .OE_N(p_io33_oe_n), .INP_DIS(c_dis[33]), .DM(p_io33_dm),
+        .PAD(io[33]), .IN(c_in[33]), .OUT(p_io33_o), .OE_N(p_io33_oe_n), .INP_DIS(p_io33_dis), .DM(p_io33_dm),
         .SLOW(c_slow[33]), .VTRIP_SEL(c_vtrip[33]), .IB_MODE_SEL(p_io33_zero), .HLD_OVR(p_io33_zero),
         .ANALOG_EN(p_io33_zero), .ANALOG_SEL(p_io33_zero), .ANALOG_POL(p_io33_zero), .ENABLE_VDDIO(p_io33_one),
         .TIE_HI_ESD(p_io33_hv1), .TIE_LO_ESD(p_io33_hv0),
@@ -833,13 +867,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io34_dm = c_oe[34] ? 3'b110 : p_io34_keep ? 3'b111 : c_pu[34] ? 3'b010 : c_pd[34] ? 3'b011 : 3'b001;
     wire p_io34_oe_n = ~(c_oe[34] | c_pu[34] | c_pd[34]);
     wire p_io34_o = c_oe[34] ? c_out[34] : p_io34_keep ? c_in[34] : c_pu[34];
+    wire p_io34_dis = c_dis[34] & ~p_io34_keep;   // a keeper senses through the input buffer
     wire p_io34_hv1, p_io34_hv0, p_io34_one, p_io34_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io34_tie (.HI(p_io34_one), .LO(p_io34_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io34 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[34]), .IN(c_in[34]), .OUT(p_io34_o), .OE_N(p_io34_oe_n), .INP_DIS(c_dis[34]), .DM(p_io34_dm),
+        .PAD(io[34]), .IN(c_in[34]), .OUT(p_io34_o), .OE_N(p_io34_oe_n), .INP_DIS(p_io34_dis), .DM(p_io34_dm),
         .SLOW(c_slow[34]), .VTRIP_SEL(c_vtrip[34]), .IB_MODE_SEL(p_io34_zero), .HLD_OVR(p_io34_zero),
         .ANALOG_EN(p_io34_zero), .ANALOG_SEL(p_io34_zero), .ANALOG_POL(p_io34_zero), .ENABLE_VDDIO(p_io34_one),
         .TIE_HI_ESD(p_io34_hv1), .TIE_LO_ESD(p_io34_hv0),
@@ -852,13 +887,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io35_dm = c_oe[35] ? 3'b110 : p_io35_keep ? 3'b111 : c_pu[35] ? 3'b010 : c_pd[35] ? 3'b011 : 3'b001;
     wire p_io35_oe_n = ~(c_oe[35] | c_pu[35] | c_pd[35]);
     wire p_io35_o = c_oe[35] ? c_out[35] : p_io35_keep ? c_in[35] : c_pu[35];
+    wire p_io35_dis = c_dis[35] & ~p_io35_keep;   // a keeper senses through the input buffer
     wire p_io35_hv1, p_io35_hv0, p_io35_one, p_io35_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io35_tie (.HI(p_io35_one), .LO(p_io35_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io35 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[35]), .IN(c_in[35]), .OUT(p_io35_o), .OE_N(p_io35_oe_n), .INP_DIS(c_dis[35]), .DM(p_io35_dm),
+        .PAD(io[35]), .IN(c_in[35]), .OUT(p_io35_o), .OE_N(p_io35_oe_n), .INP_DIS(p_io35_dis), .DM(p_io35_dm),
         .SLOW(c_slow[35]), .VTRIP_SEL(c_vtrip[35]), .IB_MODE_SEL(p_io35_zero), .HLD_OVR(p_io35_zero),
         .ANALOG_EN(p_io35_zero), .ANALOG_SEL(p_io35_zero), .ANALOG_POL(p_io35_zero), .ENABLE_VDDIO(p_io35_one),
         .TIE_HI_ESD(p_io35_hv1), .TIE_LO_ESD(p_io35_hv0),
@@ -871,13 +907,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io36_dm = c_oe[36] ? 3'b110 : p_io36_keep ? 3'b111 : c_pu[36] ? 3'b010 : c_pd[36] ? 3'b011 : 3'b001;
     wire p_io36_oe_n = ~(c_oe[36] | c_pu[36] | c_pd[36]);
     wire p_io36_o = c_oe[36] ? c_out[36] : p_io36_keep ? c_in[36] : c_pu[36];
+    wire p_io36_dis = c_dis[36] & ~p_io36_keep;   // a keeper senses through the input buffer
     wire p_io36_hv1, p_io36_hv0, p_io36_one, p_io36_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io36_tie (.HI(p_io36_one), .LO(p_io36_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io36 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[36]), .IN(c_in[36]), .OUT(p_io36_o), .OE_N(p_io36_oe_n), .INP_DIS(c_dis[36]), .DM(p_io36_dm),
+        .PAD(io[36]), .IN(c_in[36]), .OUT(p_io36_o), .OE_N(p_io36_oe_n), .INP_DIS(p_io36_dis), .DM(p_io36_dm),
         .SLOW(c_slow[36]), .VTRIP_SEL(c_vtrip[36]), .IB_MODE_SEL(p_io36_zero), .HLD_OVR(p_io36_zero),
         .ANALOG_EN(p_io36_zero), .ANALOG_SEL(p_io36_zero), .ANALOG_POL(p_io36_zero), .ENABLE_VDDIO(p_io36_one),
         .TIE_HI_ESD(p_io36_hv1), .TIE_LO_ESD(p_io36_hv0),
@@ -890,13 +927,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io37_dm = c_oe[37] ? 3'b110 : p_io37_keep ? 3'b111 : c_pu[37] ? 3'b010 : c_pd[37] ? 3'b011 : 3'b001;
     wire p_io37_oe_n = ~(c_oe[37] | c_pu[37] | c_pd[37]);
     wire p_io37_o = c_oe[37] ? c_out[37] : p_io37_keep ? c_in[37] : c_pu[37];
+    wire p_io37_dis = c_dis[37] & ~p_io37_keep;   // a keeper senses through the input buffer
     wire p_io37_hv1, p_io37_hv0, p_io37_one, p_io37_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io37_tie (.HI(p_io37_one), .LO(p_io37_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io37 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[37]), .IN(c_in[37]), .OUT(p_io37_o), .OE_N(p_io37_oe_n), .INP_DIS(c_dis[37]), .DM(p_io37_dm),
+        .PAD(io[37]), .IN(c_in[37]), .OUT(p_io37_o), .OE_N(p_io37_oe_n), .INP_DIS(p_io37_dis), .DM(p_io37_dm),
         .SLOW(c_slow[37]), .VTRIP_SEL(c_vtrip[37]), .IB_MODE_SEL(p_io37_zero), .HLD_OVR(p_io37_zero),
         .ANALOG_EN(p_io37_zero), .ANALOG_SEL(p_io37_zero), .ANALOG_POL(p_io37_zero), .ENABLE_VDDIO(p_io37_one),
         .TIE_HI_ESD(p_io37_hv1), .TIE_LO_ESD(p_io37_hv0),
@@ -909,13 +947,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io38_dm = c_oe[38] ? 3'b110 : p_io38_keep ? 3'b111 : c_pu[38] ? 3'b010 : c_pd[38] ? 3'b011 : 3'b001;
     wire p_io38_oe_n = ~(c_oe[38] | c_pu[38] | c_pd[38]);
     wire p_io38_o = c_oe[38] ? c_out[38] : p_io38_keep ? c_in[38] : c_pu[38];
+    wire p_io38_dis = c_dis[38] & ~p_io38_keep;   // a keeper senses through the input buffer
     wire p_io38_hv1, p_io38_hv0, p_io38_one, p_io38_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io38_tie (.HI(p_io38_one), .LO(p_io38_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io38 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[38]), .IN(c_in[38]), .OUT(p_io38_o), .OE_N(p_io38_oe_n), .INP_DIS(c_dis[38]), .DM(p_io38_dm),
+        .PAD(io[38]), .IN(c_in[38]), .OUT(p_io38_o), .OE_N(p_io38_oe_n), .INP_DIS(p_io38_dis), .DM(p_io38_dm),
         .SLOW(c_slow[38]), .VTRIP_SEL(c_vtrip[38]), .IB_MODE_SEL(p_io38_zero), .HLD_OVR(p_io38_zero),
         .ANALOG_EN(p_io38_zero), .ANALOG_SEL(p_io38_zero), .ANALOG_POL(p_io38_zero), .ENABLE_VDDIO(p_io38_one),
         .TIE_HI_ESD(p_io38_hv1), .TIE_LO_ESD(p_io38_hv0),
@@ -928,13 +967,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io39_dm = c_oe[39] ? 3'b110 : p_io39_keep ? 3'b111 : c_pu[39] ? 3'b010 : c_pd[39] ? 3'b011 : 3'b001;
     wire p_io39_oe_n = ~(c_oe[39] | c_pu[39] | c_pd[39]);
     wire p_io39_o = c_oe[39] ? c_out[39] : p_io39_keep ? c_in[39] : c_pu[39];
+    wire p_io39_dis = c_dis[39] & ~p_io39_keep;   // a keeper senses through the input buffer
     wire p_io39_hv1, p_io39_hv0, p_io39_one, p_io39_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io39_tie (.HI(p_io39_one), .LO(p_io39_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io39 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[39]), .IN(c_in[39]), .OUT(p_io39_o), .OE_N(p_io39_oe_n), .INP_DIS(c_dis[39]), .DM(p_io39_dm),
+        .PAD(io[39]), .IN(c_in[39]), .OUT(p_io39_o), .OE_N(p_io39_oe_n), .INP_DIS(p_io39_dis), .DM(p_io39_dm),
         .SLOW(c_slow[39]), .VTRIP_SEL(c_vtrip[39]), .IB_MODE_SEL(p_io39_zero), .HLD_OVR(p_io39_zero),
         .ANALOG_EN(p_io39_zero), .ANALOG_SEL(p_io39_zero), .ANALOG_POL(p_io39_zero), .ENABLE_VDDIO(p_io39_one),
         .TIE_HI_ESD(p_io39_hv1), .TIE_LO_ESD(p_io39_hv0),
@@ -947,13 +987,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io40_dm = c_oe[40] ? 3'b110 : p_io40_keep ? 3'b111 : c_pu[40] ? 3'b010 : c_pd[40] ? 3'b011 : 3'b001;
     wire p_io40_oe_n = ~(c_oe[40] | c_pu[40] | c_pd[40]);
     wire p_io40_o = c_oe[40] ? c_out[40] : p_io40_keep ? c_in[40] : c_pu[40];
+    wire p_io40_dis = c_dis[40] & ~p_io40_keep;   // a keeper senses through the input buffer
     wire p_io40_hv1, p_io40_hv0, p_io40_one, p_io40_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io40_tie (.HI(p_io40_one), .LO(p_io40_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io40 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[40]), .IN(c_in[40]), .OUT(p_io40_o), .OE_N(p_io40_oe_n), .INP_DIS(c_dis[40]), .DM(p_io40_dm),
+        .PAD(io[40]), .IN(c_in[40]), .OUT(p_io40_o), .OE_N(p_io40_oe_n), .INP_DIS(p_io40_dis), .DM(p_io40_dm),
         .SLOW(c_slow[40]), .VTRIP_SEL(c_vtrip[40]), .IB_MODE_SEL(p_io40_zero), .HLD_OVR(p_io40_zero),
         .ANALOG_EN(p_io40_zero), .ANALOG_SEL(p_io40_zero), .ANALOG_POL(p_io40_zero), .ENABLE_VDDIO(p_io40_one),
         .TIE_HI_ESD(p_io40_hv1), .TIE_LO_ESD(p_io40_hv0),
@@ -966,13 +1007,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io41_dm = c_oe[41] ? 3'b110 : p_io41_keep ? 3'b111 : c_pu[41] ? 3'b010 : c_pd[41] ? 3'b011 : 3'b001;
     wire p_io41_oe_n = ~(c_oe[41] | c_pu[41] | c_pd[41]);
     wire p_io41_o = c_oe[41] ? c_out[41] : p_io41_keep ? c_in[41] : c_pu[41];
+    wire p_io41_dis = c_dis[41] & ~p_io41_keep;   // a keeper senses through the input buffer
     wire p_io41_hv1, p_io41_hv0, p_io41_one, p_io41_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io41_tie (.HI(p_io41_one), .LO(p_io41_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io41 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[41]), .IN(c_in[41]), .OUT(p_io41_o), .OE_N(p_io41_oe_n), .INP_DIS(c_dis[41]), .DM(p_io41_dm),
+        .PAD(io[41]), .IN(c_in[41]), .OUT(p_io41_o), .OE_N(p_io41_oe_n), .INP_DIS(p_io41_dis), .DM(p_io41_dm),
         .SLOW(c_slow[41]), .VTRIP_SEL(c_vtrip[41]), .IB_MODE_SEL(p_io41_zero), .HLD_OVR(p_io41_zero),
         .ANALOG_EN(p_io41_zero), .ANALOG_SEL(p_io41_zero), .ANALOG_POL(p_io41_zero), .ENABLE_VDDIO(p_io41_one),
         .TIE_HI_ESD(p_io41_hv1), .TIE_LO_ESD(p_io41_hv0),
@@ -985,13 +1027,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io42_dm = c_oe[42] ? 3'b110 : p_io42_keep ? 3'b111 : c_pu[42] ? 3'b010 : c_pd[42] ? 3'b011 : 3'b001;
     wire p_io42_oe_n = ~(c_oe[42] | c_pu[42] | c_pd[42]);
     wire p_io42_o = c_oe[42] ? c_out[42] : p_io42_keep ? c_in[42] : c_pu[42];
+    wire p_io42_dis = c_dis[42] & ~p_io42_keep;   // a keeper senses through the input buffer
     wire p_io42_hv1, p_io42_hv0, p_io42_one, p_io42_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io42_tie (.HI(p_io42_one), .LO(p_io42_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io42 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[42]), .IN(c_in[42]), .OUT(p_io42_o), .OE_N(p_io42_oe_n), .INP_DIS(c_dis[42]), .DM(p_io42_dm),
+        .PAD(io[42]), .IN(c_in[42]), .OUT(p_io42_o), .OE_N(p_io42_oe_n), .INP_DIS(p_io42_dis), .DM(p_io42_dm),
         .SLOW(c_slow[42]), .VTRIP_SEL(c_vtrip[42]), .IB_MODE_SEL(p_io42_zero), .HLD_OVR(p_io42_zero),
         .ANALOG_EN(p_io42_zero), .ANALOG_SEL(p_io42_zero), .ANALOG_POL(p_io42_zero), .ENABLE_VDDIO(p_io42_one),
         .TIE_HI_ESD(p_io42_hv1), .TIE_LO_ESD(p_io42_hv0),
@@ -1004,13 +1047,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io43_dm = c_oe[43] ? 3'b110 : p_io43_keep ? 3'b111 : c_pu[43] ? 3'b010 : c_pd[43] ? 3'b011 : 3'b001;
     wire p_io43_oe_n = ~(c_oe[43] | c_pu[43] | c_pd[43]);
     wire p_io43_o = c_oe[43] ? c_out[43] : p_io43_keep ? c_in[43] : c_pu[43];
+    wire p_io43_dis = c_dis[43] & ~p_io43_keep;   // a keeper senses through the input buffer
     wire p_io43_hv1, p_io43_hv0, p_io43_one, p_io43_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io43_tie (.HI(p_io43_one), .LO(p_io43_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io43 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[43]), .IN(c_in[43]), .OUT(p_io43_o), .OE_N(p_io43_oe_n), .INP_DIS(c_dis[43]), .DM(p_io43_dm),
+        .PAD(io[43]), .IN(c_in[43]), .OUT(p_io43_o), .OE_N(p_io43_oe_n), .INP_DIS(p_io43_dis), .DM(p_io43_dm),
         .SLOW(c_slow[43]), .VTRIP_SEL(c_vtrip[43]), .IB_MODE_SEL(p_io43_zero), .HLD_OVR(p_io43_zero),
         .ANALOG_EN(p_io43_zero), .ANALOG_SEL(p_io43_zero), .ANALOG_POL(p_io43_zero), .ENABLE_VDDIO(p_io43_one),
         .TIE_HI_ESD(p_io43_hv1), .TIE_LO_ESD(p_io43_hv0),
@@ -1023,13 +1067,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io44_dm = c_oe[44] ? 3'b110 : p_io44_keep ? 3'b111 : c_pu[44] ? 3'b010 : c_pd[44] ? 3'b011 : 3'b001;
     wire p_io44_oe_n = ~(c_oe[44] | c_pu[44] | c_pd[44]);
     wire p_io44_o = c_oe[44] ? c_out[44] : p_io44_keep ? c_in[44] : c_pu[44];
+    wire p_io44_dis = c_dis[44] & ~p_io44_keep;   // a keeper senses through the input buffer
     wire p_io44_hv1, p_io44_hv0, p_io44_one, p_io44_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io44_tie (.HI(p_io44_one), .LO(p_io44_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io44 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[44]), .IN(c_in[44]), .OUT(p_io44_o), .OE_N(p_io44_oe_n), .INP_DIS(c_dis[44]), .DM(p_io44_dm),
+        .PAD(io[44]), .IN(c_in[44]), .OUT(p_io44_o), .OE_N(p_io44_oe_n), .INP_DIS(p_io44_dis), .DM(p_io44_dm),
         .SLOW(c_slow[44]), .VTRIP_SEL(c_vtrip[44]), .IB_MODE_SEL(p_io44_zero), .HLD_OVR(p_io44_zero),
         .ANALOG_EN(p_io44_zero), .ANALOG_SEL(p_io44_zero), .ANALOG_POL(p_io44_zero), .ENABLE_VDDIO(p_io44_one),
         .TIE_HI_ESD(p_io44_hv1), .TIE_LO_ESD(p_io44_hv0),
@@ -1042,13 +1087,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io45_dm = c_oe[45] ? 3'b110 : p_io45_keep ? 3'b111 : c_pu[45] ? 3'b010 : c_pd[45] ? 3'b011 : 3'b001;
     wire p_io45_oe_n = ~(c_oe[45] | c_pu[45] | c_pd[45]);
     wire p_io45_o = c_oe[45] ? c_out[45] : p_io45_keep ? c_in[45] : c_pu[45];
+    wire p_io45_dis = c_dis[45] & ~p_io45_keep;   // a keeper senses through the input buffer
     wire p_io45_hv1, p_io45_hv0, p_io45_one, p_io45_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io45_tie (.HI(p_io45_one), .LO(p_io45_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io45 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[45]), .IN(c_in[45]), .OUT(p_io45_o), .OE_N(p_io45_oe_n), .INP_DIS(c_dis[45]), .DM(p_io45_dm),
+        .PAD(io[45]), .IN(c_in[45]), .OUT(p_io45_o), .OE_N(p_io45_oe_n), .INP_DIS(p_io45_dis), .DM(p_io45_dm),
         .SLOW(c_slow[45]), .VTRIP_SEL(c_vtrip[45]), .IB_MODE_SEL(p_io45_zero), .HLD_OVR(p_io45_zero),
         .ANALOG_EN(p_io45_zero), .ANALOG_SEL(p_io45_zero), .ANALOG_POL(p_io45_zero), .ENABLE_VDDIO(p_io45_one),
         .TIE_HI_ESD(p_io45_hv1), .TIE_LO_ESD(p_io45_hv0),
@@ -1061,13 +1107,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io46_dm = c_oe[46] ? 3'b110 : p_io46_keep ? 3'b111 : c_pu[46] ? 3'b010 : c_pd[46] ? 3'b011 : 3'b001;
     wire p_io46_oe_n = ~(c_oe[46] | c_pu[46] | c_pd[46]);
     wire p_io46_o = c_oe[46] ? c_out[46] : p_io46_keep ? c_in[46] : c_pu[46];
+    wire p_io46_dis = c_dis[46] & ~p_io46_keep;   // a keeper senses through the input buffer
     wire p_io46_hv1, p_io46_hv0, p_io46_one, p_io46_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io46_tie (.HI(p_io46_one), .LO(p_io46_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io46 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[46]), .IN(c_in[46]), .OUT(p_io46_o), .OE_N(p_io46_oe_n), .INP_DIS(c_dis[46]), .DM(p_io46_dm),
+        .PAD(io[46]), .IN(c_in[46]), .OUT(p_io46_o), .OE_N(p_io46_oe_n), .INP_DIS(p_io46_dis), .DM(p_io46_dm),
         .SLOW(c_slow[46]), .VTRIP_SEL(c_vtrip[46]), .IB_MODE_SEL(p_io46_zero), .HLD_OVR(p_io46_zero),
         .ANALOG_EN(p_io46_zero), .ANALOG_SEL(p_io46_zero), .ANALOG_POL(p_io46_zero), .ENABLE_VDDIO(p_io46_one),
         .TIE_HI_ESD(p_io46_hv1), .TIE_LO_ESD(p_io46_hv0),
@@ -1080,13 +1127,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io47_dm = c_oe[47] ? 3'b110 : p_io47_keep ? 3'b111 : c_pu[47] ? 3'b010 : c_pd[47] ? 3'b011 : 3'b001;
     wire p_io47_oe_n = ~(c_oe[47] | c_pu[47] | c_pd[47]);
     wire p_io47_o = c_oe[47] ? c_out[47] : p_io47_keep ? c_in[47] : c_pu[47];
+    wire p_io47_dis = c_dis[47] & ~p_io47_keep;   // a keeper senses through the input buffer
     wire p_io47_hv1, p_io47_hv0, p_io47_one, p_io47_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io47_tie (.HI(p_io47_one), .LO(p_io47_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io47 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[47]), .IN(c_in[47]), .OUT(p_io47_o), .OE_N(p_io47_oe_n), .INP_DIS(c_dis[47]), .DM(p_io47_dm),
+        .PAD(io[47]), .IN(c_in[47]), .OUT(p_io47_o), .OE_N(p_io47_oe_n), .INP_DIS(p_io47_dis), .DM(p_io47_dm),
         .SLOW(c_slow[47]), .VTRIP_SEL(c_vtrip[47]), .IB_MODE_SEL(p_io47_zero), .HLD_OVR(p_io47_zero),
         .ANALOG_EN(p_io47_zero), .ANALOG_SEL(p_io47_zero), .ANALOG_POL(p_io47_zero), .ENABLE_VDDIO(p_io47_one),
         .TIE_HI_ESD(p_io47_hv1), .TIE_LO_ESD(p_io47_hv0),
@@ -1099,13 +1147,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io48_dm = c_oe[48] ? 3'b110 : p_io48_keep ? 3'b111 : c_pu[48] ? 3'b010 : c_pd[48] ? 3'b011 : 3'b001;
     wire p_io48_oe_n = ~(c_oe[48] | c_pu[48] | c_pd[48]);
     wire p_io48_o = c_oe[48] ? c_out[48] : p_io48_keep ? c_in[48] : c_pu[48];
+    wire p_io48_dis = c_dis[48] & ~p_io48_keep;   // a keeper senses through the input buffer
     wire p_io48_hv1, p_io48_hv0, p_io48_one, p_io48_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io48_tie (.HI(p_io48_one), .LO(p_io48_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io48 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[48]), .IN(c_in[48]), .OUT(p_io48_o), .OE_N(p_io48_oe_n), .INP_DIS(c_dis[48]), .DM(p_io48_dm),
+        .PAD(io[48]), .IN(c_in[48]), .OUT(p_io48_o), .OE_N(p_io48_oe_n), .INP_DIS(p_io48_dis), .DM(p_io48_dm),
         .SLOW(c_slow[48]), .VTRIP_SEL(c_vtrip[48]), .IB_MODE_SEL(p_io48_zero), .HLD_OVR(p_io48_zero),
         .ANALOG_EN(p_io48_zero), .ANALOG_SEL(p_io48_zero), .ANALOG_POL(p_io48_zero), .ENABLE_VDDIO(p_io48_one),
         .TIE_HI_ESD(p_io48_hv1), .TIE_LO_ESD(p_io48_hv0),
@@ -1118,13 +1167,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io49_dm = c_oe[49] ? 3'b110 : p_io49_keep ? 3'b111 : c_pu[49] ? 3'b010 : c_pd[49] ? 3'b011 : 3'b001;
     wire p_io49_oe_n = ~(c_oe[49] | c_pu[49] | c_pd[49]);
     wire p_io49_o = c_oe[49] ? c_out[49] : p_io49_keep ? c_in[49] : c_pu[49];
+    wire p_io49_dis = c_dis[49] & ~p_io49_keep;   // a keeper senses through the input buffer
     wire p_io49_hv1, p_io49_hv0, p_io49_one, p_io49_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io49_tie (.HI(p_io49_one), .LO(p_io49_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io49 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[49]), .IN(c_in[49]), .OUT(p_io49_o), .OE_N(p_io49_oe_n), .INP_DIS(c_dis[49]), .DM(p_io49_dm),
+        .PAD(io[49]), .IN(c_in[49]), .OUT(p_io49_o), .OE_N(p_io49_oe_n), .INP_DIS(p_io49_dis), .DM(p_io49_dm),
         .SLOW(c_slow[49]), .VTRIP_SEL(c_vtrip[49]), .IB_MODE_SEL(p_io49_zero), .HLD_OVR(p_io49_zero),
         .ANALOG_EN(p_io49_zero), .ANALOG_SEL(p_io49_zero), .ANALOG_POL(p_io49_zero), .ENABLE_VDDIO(p_io49_one),
         .TIE_HI_ESD(p_io49_hv1), .TIE_LO_ESD(p_io49_hv0),
@@ -1137,13 +1187,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io50_dm = c_oe[50] ? 3'b110 : p_io50_keep ? 3'b111 : c_pu[50] ? 3'b010 : c_pd[50] ? 3'b011 : 3'b001;
     wire p_io50_oe_n = ~(c_oe[50] | c_pu[50] | c_pd[50]);
     wire p_io50_o = c_oe[50] ? c_out[50] : p_io50_keep ? c_in[50] : c_pu[50];
+    wire p_io50_dis = c_dis[50] & ~p_io50_keep;   // a keeper senses through the input buffer
     wire p_io50_hv1, p_io50_hv0, p_io50_one, p_io50_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io50_tie (.HI(p_io50_one), .LO(p_io50_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io50 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[50]), .IN(c_in[50]), .OUT(p_io50_o), .OE_N(p_io50_oe_n), .INP_DIS(c_dis[50]), .DM(p_io50_dm),
+        .PAD(io[50]), .IN(c_in[50]), .OUT(p_io50_o), .OE_N(p_io50_oe_n), .INP_DIS(p_io50_dis), .DM(p_io50_dm),
         .SLOW(c_slow[50]), .VTRIP_SEL(c_vtrip[50]), .IB_MODE_SEL(p_io50_zero), .HLD_OVR(p_io50_zero),
         .ANALOG_EN(p_io50_zero), .ANALOG_SEL(p_io50_zero), .ANALOG_POL(p_io50_zero), .ENABLE_VDDIO(p_io50_one),
         .TIE_HI_ESD(p_io50_hv1), .TIE_LO_ESD(p_io50_hv0),
@@ -1156,13 +1207,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io51_dm = c_oe[51] ? 3'b110 : p_io51_keep ? 3'b111 : c_pu[51] ? 3'b010 : c_pd[51] ? 3'b011 : 3'b001;
     wire p_io51_oe_n = ~(c_oe[51] | c_pu[51] | c_pd[51]);
     wire p_io51_o = c_oe[51] ? c_out[51] : p_io51_keep ? c_in[51] : c_pu[51];
+    wire p_io51_dis = c_dis[51] & ~p_io51_keep;   // a keeper senses through the input buffer
     wire p_io51_hv1, p_io51_hv0, p_io51_one, p_io51_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io51_tie (.HI(p_io51_one), .LO(p_io51_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io51 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[51]), .IN(c_in[51]), .OUT(p_io51_o), .OE_N(p_io51_oe_n), .INP_DIS(c_dis[51]), .DM(p_io51_dm),
+        .PAD(io[51]), .IN(c_in[51]), .OUT(p_io51_o), .OE_N(p_io51_oe_n), .INP_DIS(p_io51_dis), .DM(p_io51_dm),
         .SLOW(c_slow[51]), .VTRIP_SEL(c_vtrip[51]), .IB_MODE_SEL(p_io51_zero), .HLD_OVR(p_io51_zero),
         .ANALOG_EN(p_io51_zero), .ANALOG_SEL(p_io51_zero), .ANALOG_POL(p_io51_zero), .ENABLE_VDDIO(p_io51_one),
         .TIE_HI_ESD(p_io51_hv1), .TIE_LO_ESD(p_io51_hv0),
@@ -1175,13 +1227,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io52_dm = c_oe[52] ? 3'b110 : p_io52_keep ? 3'b111 : c_pu[52] ? 3'b010 : c_pd[52] ? 3'b011 : 3'b001;
     wire p_io52_oe_n = ~(c_oe[52] | c_pu[52] | c_pd[52]);
     wire p_io52_o = c_oe[52] ? c_out[52] : p_io52_keep ? c_in[52] : c_pu[52];
+    wire p_io52_dis = c_dis[52] & ~p_io52_keep;   // a keeper senses through the input buffer
     wire p_io52_hv1, p_io52_hv0, p_io52_one, p_io52_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io52_tie (.HI(p_io52_one), .LO(p_io52_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io52 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[52]), .IN(c_in[52]), .OUT(p_io52_o), .OE_N(p_io52_oe_n), .INP_DIS(c_dis[52]), .DM(p_io52_dm),
+        .PAD(io[52]), .IN(c_in[52]), .OUT(p_io52_o), .OE_N(p_io52_oe_n), .INP_DIS(p_io52_dis), .DM(p_io52_dm),
         .SLOW(c_slow[52]), .VTRIP_SEL(c_vtrip[52]), .IB_MODE_SEL(p_io52_zero), .HLD_OVR(p_io52_zero),
         .ANALOG_EN(p_io52_zero), .ANALOG_SEL(p_io52_zero), .ANALOG_POL(p_io52_zero), .ENABLE_VDDIO(p_io52_one),
         .TIE_HI_ESD(p_io52_hv1), .TIE_LO_ESD(p_io52_hv0),
@@ -1194,13 +1247,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io53_dm = c_oe[53] ? 3'b110 : p_io53_keep ? 3'b111 : c_pu[53] ? 3'b010 : c_pd[53] ? 3'b011 : 3'b001;
     wire p_io53_oe_n = ~(c_oe[53] | c_pu[53] | c_pd[53]);
     wire p_io53_o = c_oe[53] ? c_out[53] : p_io53_keep ? c_in[53] : c_pu[53];
+    wire p_io53_dis = c_dis[53] & ~p_io53_keep;   // a keeper senses through the input buffer
     wire p_io53_hv1, p_io53_hv0, p_io53_one, p_io53_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io53_tie (.HI(p_io53_one), .LO(p_io53_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io53 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[53]), .IN(c_in[53]), .OUT(p_io53_o), .OE_N(p_io53_oe_n), .INP_DIS(c_dis[53]), .DM(p_io53_dm),
+        .PAD(io[53]), .IN(c_in[53]), .OUT(p_io53_o), .OE_N(p_io53_oe_n), .INP_DIS(p_io53_dis), .DM(p_io53_dm),
         .SLOW(c_slow[53]), .VTRIP_SEL(c_vtrip[53]), .IB_MODE_SEL(p_io53_zero), .HLD_OVR(p_io53_zero),
         .ANALOG_EN(p_io53_zero), .ANALOG_SEL(p_io53_zero), .ANALOG_POL(p_io53_zero), .ENABLE_VDDIO(p_io53_one),
         .TIE_HI_ESD(p_io53_hv1), .TIE_LO_ESD(p_io53_hv0),
@@ -1213,13 +1267,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io54_dm = c_oe[54] ? 3'b110 : p_io54_keep ? 3'b111 : c_pu[54] ? 3'b010 : c_pd[54] ? 3'b011 : 3'b001;
     wire p_io54_oe_n = ~(c_oe[54] | c_pu[54] | c_pd[54]);
     wire p_io54_o = c_oe[54] ? c_out[54] : p_io54_keep ? c_in[54] : c_pu[54];
+    wire p_io54_dis = c_dis[54] & ~p_io54_keep;   // a keeper senses through the input buffer
     wire p_io54_hv1, p_io54_hv0, p_io54_one, p_io54_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io54_tie (.HI(p_io54_one), .LO(p_io54_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io54 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[54]), .IN(c_in[54]), .OUT(p_io54_o), .OE_N(p_io54_oe_n), .INP_DIS(c_dis[54]), .DM(p_io54_dm),
+        .PAD(io[54]), .IN(c_in[54]), .OUT(p_io54_o), .OE_N(p_io54_oe_n), .INP_DIS(p_io54_dis), .DM(p_io54_dm),
         .SLOW(c_slow[54]), .VTRIP_SEL(c_vtrip[54]), .IB_MODE_SEL(p_io54_zero), .HLD_OVR(p_io54_zero),
         .ANALOG_EN(p_io54_zero), .ANALOG_SEL(p_io54_zero), .ANALOG_POL(p_io54_zero), .ENABLE_VDDIO(p_io54_one),
         .TIE_HI_ESD(p_io54_hv1), .TIE_LO_ESD(p_io54_hv0),
@@ -1232,13 +1287,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io55_dm = c_oe[55] ? 3'b110 : p_io55_keep ? 3'b111 : c_pu[55] ? 3'b010 : c_pd[55] ? 3'b011 : 3'b001;
     wire p_io55_oe_n = ~(c_oe[55] | c_pu[55] | c_pd[55]);
     wire p_io55_o = c_oe[55] ? c_out[55] : p_io55_keep ? c_in[55] : c_pu[55];
+    wire p_io55_dis = c_dis[55] & ~p_io55_keep;   // a keeper senses through the input buffer
     wire p_io55_hv1, p_io55_hv0, p_io55_one, p_io55_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io55_tie (.HI(p_io55_one), .LO(p_io55_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io55 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[55]), .IN(c_in[55]), .OUT(p_io55_o), .OE_N(p_io55_oe_n), .INP_DIS(c_dis[55]), .DM(p_io55_dm),
+        .PAD(io[55]), .IN(c_in[55]), .OUT(p_io55_o), .OE_N(p_io55_oe_n), .INP_DIS(p_io55_dis), .DM(p_io55_dm),
         .SLOW(c_slow[55]), .VTRIP_SEL(c_vtrip[55]), .IB_MODE_SEL(p_io55_zero), .HLD_OVR(p_io55_zero),
         .ANALOG_EN(p_io55_zero), .ANALOG_SEL(p_io55_zero), .ANALOG_POL(p_io55_zero), .ENABLE_VDDIO(p_io55_one),
         .TIE_HI_ESD(p_io55_hv1), .TIE_LO_ESD(p_io55_hv0),
@@ -1251,13 +1307,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io56_dm = c_oe[56] ? 3'b110 : p_io56_keep ? 3'b111 : c_pu[56] ? 3'b010 : c_pd[56] ? 3'b011 : 3'b001;
     wire p_io56_oe_n = ~(c_oe[56] | c_pu[56] | c_pd[56]);
     wire p_io56_o = c_oe[56] ? c_out[56] : p_io56_keep ? c_in[56] : c_pu[56];
+    wire p_io56_dis = c_dis[56] & ~p_io56_keep;   // a keeper senses through the input buffer
     wire p_io56_hv1, p_io56_hv0, p_io56_one, p_io56_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io56_tie (.HI(p_io56_one), .LO(p_io56_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io56 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[56]), .IN(c_in[56]), .OUT(p_io56_o), .OE_N(p_io56_oe_n), .INP_DIS(c_dis[56]), .DM(p_io56_dm),
+        .PAD(io[56]), .IN(c_in[56]), .OUT(p_io56_o), .OE_N(p_io56_oe_n), .INP_DIS(p_io56_dis), .DM(p_io56_dm),
         .SLOW(c_slow[56]), .VTRIP_SEL(c_vtrip[56]), .IB_MODE_SEL(p_io56_zero), .HLD_OVR(p_io56_zero),
         .ANALOG_EN(p_io56_zero), .ANALOG_SEL(p_io56_zero), .ANALOG_POL(p_io56_zero), .ENABLE_VDDIO(p_io56_one),
         .TIE_HI_ESD(p_io56_hv1), .TIE_LO_ESD(p_io56_hv0),
@@ -1270,13 +1327,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io57_dm = c_oe[57] ? 3'b110 : p_io57_keep ? 3'b111 : c_pu[57] ? 3'b010 : c_pd[57] ? 3'b011 : 3'b001;
     wire p_io57_oe_n = ~(c_oe[57] | c_pu[57] | c_pd[57]);
     wire p_io57_o = c_oe[57] ? c_out[57] : p_io57_keep ? c_in[57] : c_pu[57];
+    wire p_io57_dis = c_dis[57] & ~p_io57_keep;   // a keeper senses through the input buffer
     wire p_io57_hv1, p_io57_hv0, p_io57_one, p_io57_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io57_tie (.HI(p_io57_one), .LO(p_io57_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io57 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[57]), .IN(c_in[57]), .OUT(p_io57_o), .OE_N(p_io57_oe_n), .INP_DIS(c_dis[57]), .DM(p_io57_dm),
+        .PAD(io[57]), .IN(c_in[57]), .OUT(p_io57_o), .OE_N(p_io57_oe_n), .INP_DIS(p_io57_dis), .DM(p_io57_dm),
         .SLOW(c_slow[57]), .VTRIP_SEL(c_vtrip[57]), .IB_MODE_SEL(p_io57_zero), .HLD_OVR(p_io57_zero),
         .ANALOG_EN(p_io57_zero), .ANALOG_SEL(p_io57_zero), .ANALOG_POL(p_io57_zero), .ENABLE_VDDIO(p_io57_one),
         .TIE_HI_ESD(p_io57_hv1), .TIE_LO_ESD(p_io57_hv0),
@@ -1289,13 +1347,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io58_dm = c_oe[58] ? 3'b110 : p_io58_keep ? 3'b111 : c_pu[58] ? 3'b010 : c_pd[58] ? 3'b011 : 3'b001;
     wire p_io58_oe_n = ~(c_oe[58] | c_pu[58] | c_pd[58]);
     wire p_io58_o = c_oe[58] ? c_out[58] : p_io58_keep ? c_in[58] : c_pu[58];
+    wire p_io58_dis = c_dis[58] & ~p_io58_keep;   // a keeper senses through the input buffer
     wire p_io58_hv1, p_io58_hv0, p_io58_one, p_io58_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io58_tie (.HI(p_io58_one), .LO(p_io58_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io58 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[58]), .IN(c_in[58]), .OUT(p_io58_o), .OE_N(p_io58_oe_n), .INP_DIS(c_dis[58]), .DM(p_io58_dm),
+        .PAD(io[58]), .IN(c_in[58]), .OUT(p_io58_o), .OE_N(p_io58_oe_n), .INP_DIS(p_io58_dis), .DM(p_io58_dm),
         .SLOW(c_slow[58]), .VTRIP_SEL(c_vtrip[58]), .IB_MODE_SEL(p_io58_zero), .HLD_OVR(p_io58_zero),
         .ANALOG_EN(p_io58_zero), .ANALOG_SEL(p_io58_zero), .ANALOG_POL(p_io58_zero), .ENABLE_VDDIO(p_io58_one),
         .TIE_HI_ESD(p_io58_hv1), .TIE_LO_ESD(p_io58_hv0),
@@ -1308,13 +1367,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io59_dm = c_oe[59] ? 3'b110 : p_io59_keep ? 3'b111 : c_pu[59] ? 3'b010 : c_pd[59] ? 3'b011 : 3'b001;
     wire p_io59_oe_n = ~(c_oe[59] | c_pu[59] | c_pd[59]);
     wire p_io59_o = c_oe[59] ? c_out[59] : p_io59_keep ? c_in[59] : c_pu[59];
+    wire p_io59_dis = c_dis[59] & ~p_io59_keep;   // a keeper senses through the input buffer
     wire p_io59_hv1, p_io59_hv0, p_io59_one, p_io59_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io59_tie (.HI(p_io59_one), .LO(p_io59_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io59 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[59]), .IN(c_in[59]), .OUT(p_io59_o), .OE_N(p_io59_oe_n), .INP_DIS(c_dis[59]), .DM(p_io59_dm),
+        .PAD(io[59]), .IN(c_in[59]), .OUT(p_io59_o), .OE_N(p_io59_oe_n), .INP_DIS(p_io59_dis), .DM(p_io59_dm),
         .SLOW(c_slow[59]), .VTRIP_SEL(c_vtrip[59]), .IB_MODE_SEL(p_io59_zero), .HLD_OVR(p_io59_zero),
         .ANALOG_EN(p_io59_zero), .ANALOG_SEL(p_io59_zero), .ANALOG_POL(p_io59_zero), .ENABLE_VDDIO(p_io59_one),
         .TIE_HI_ESD(p_io59_hv1), .TIE_LO_ESD(p_io59_hv0),
@@ -1327,13 +1387,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io60_dm = c_oe[60] ? 3'b110 : p_io60_keep ? 3'b111 : c_pu[60] ? 3'b010 : c_pd[60] ? 3'b011 : 3'b001;
     wire p_io60_oe_n = ~(c_oe[60] | c_pu[60] | c_pd[60]);
     wire p_io60_o = c_oe[60] ? c_out[60] : p_io60_keep ? c_in[60] : c_pu[60];
+    wire p_io60_dis = c_dis[60] & ~p_io60_keep;   // a keeper senses through the input buffer
     wire p_io60_hv1, p_io60_hv0, p_io60_one, p_io60_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io60_tie (.HI(p_io60_one), .LO(p_io60_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io60 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[60]), .IN(c_in[60]), .OUT(p_io60_o), .OE_N(p_io60_oe_n), .INP_DIS(c_dis[60]), .DM(p_io60_dm),
+        .PAD(io[60]), .IN(c_in[60]), .OUT(p_io60_o), .OE_N(p_io60_oe_n), .INP_DIS(p_io60_dis), .DM(p_io60_dm),
         .SLOW(c_slow[60]), .VTRIP_SEL(c_vtrip[60]), .IB_MODE_SEL(p_io60_zero), .HLD_OVR(p_io60_zero),
         .ANALOG_EN(p_io60_zero), .ANALOG_SEL(p_io60_zero), .ANALOG_POL(p_io60_zero), .ENABLE_VDDIO(p_io60_one),
         .TIE_HI_ESD(p_io60_hv1), .TIE_LO_ESD(p_io60_hv0),
@@ -1346,13 +1407,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io61_dm = c_oe[61] ? 3'b110 : p_io61_keep ? 3'b111 : c_pu[61] ? 3'b010 : c_pd[61] ? 3'b011 : 3'b001;
     wire p_io61_oe_n = ~(c_oe[61] | c_pu[61] | c_pd[61]);
     wire p_io61_o = c_oe[61] ? c_out[61] : p_io61_keep ? c_in[61] : c_pu[61];
+    wire p_io61_dis = c_dis[61] & ~p_io61_keep;   // a keeper senses through the input buffer
     wire p_io61_hv1, p_io61_hv0, p_io61_one, p_io61_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io61_tie (.HI(p_io61_one), .LO(p_io61_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io61 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[61]), .IN(c_in[61]), .OUT(p_io61_o), .OE_N(p_io61_oe_n), .INP_DIS(c_dis[61]), .DM(p_io61_dm),
+        .PAD(io[61]), .IN(c_in[61]), .OUT(p_io61_o), .OE_N(p_io61_oe_n), .INP_DIS(p_io61_dis), .DM(p_io61_dm),
         .SLOW(c_slow[61]), .VTRIP_SEL(c_vtrip[61]), .IB_MODE_SEL(p_io61_zero), .HLD_OVR(p_io61_zero),
         .ANALOG_EN(p_io61_zero), .ANALOG_SEL(p_io61_zero), .ANALOG_POL(p_io61_zero), .ENABLE_VDDIO(p_io61_one),
         .TIE_HI_ESD(p_io61_hv1), .TIE_LO_ESD(p_io61_hv0),
@@ -1365,13 +1427,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io62_dm = c_oe[62] ? 3'b110 : p_io62_keep ? 3'b111 : c_pu[62] ? 3'b010 : c_pd[62] ? 3'b011 : 3'b001;
     wire p_io62_oe_n = ~(c_oe[62] | c_pu[62] | c_pd[62]);
     wire p_io62_o = c_oe[62] ? c_out[62] : p_io62_keep ? c_in[62] : c_pu[62];
+    wire p_io62_dis = c_dis[62] & ~p_io62_keep;   // a keeper senses through the input buffer
     wire p_io62_hv1, p_io62_hv0, p_io62_one, p_io62_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io62_tie (.HI(p_io62_one), .LO(p_io62_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io62 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[62]), .IN(c_in[62]), .OUT(p_io62_o), .OE_N(p_io62_oe_n), .INP_DIS(c_dis[62]), .DM(p_io62_dm),
+        .PAD(io[62]), .IN(c_in[62]), .OUT(p_io62_o), .OE_N(p_io62_oe_n), .INP_DIS(p_io62_dis), .DM(p_io62_dm),
         .SLOW(c_slow[62]), .VTRIP_SEL(c_vtrip[62]), .IB_MODE_SEL(p_io62_zero), .HLD_OVR(p_io62_zero),
         .ANALOG_EN(p_io62_zero), .ANALOG_SEL(p_io62_zero), .ANALOG_POL(p_io62_zero), .ENABLE_VDDIO(p_io62_one),
         .TIE_HI_ESD(p_io62_hv1), .TIE_LO_ESD(p_io62_hv0),
@@ -1384,13 +1447,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io63_dm = c_oe[63] ? 3'b110 : p_io63_keep ? 3'b111 : c_pu[63] ? 3'b010 : c_pd[63] ? 3'b011 : 3'b001;
     wire p_io63_oe_n = ~(c_oe[63] | c_pu[63] | c_pd[63]);
     wire p_io63_o = c_oe[63] ? c_out[63] : p_io63_keep ? c_in[63] : c_pu[63];
+    wire p_io63_dis = c_dis[63] & ~p_io63_keep;   // a keeper senses through the input buffer
     wire p_io63_hv1, p_io63_hv0, p_io63_one, p_io63_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io63_tie (.HI(p_io63_one), .LO(p_io63_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io63 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[63]), .IN(c_in[63]), .OUT(p_io63_o), .OE_N(p_io63_oe_n), .INP_DIS(c_dis[63]), .DM(p_io63_dm),
+        .PAD(io[63]), .IN(c_in[63]), .OUT(p_io63_o), .OE_N(p_io63_oe_n), .INP_DIS(p_io63_dis), .DM(p_io63_dm),
         .SLOW(c_slow[63]), .VTRIP_SEL(c_vtrip[63]), .IB_MODE_SEL(p_io63_zero), .HLD_OVR(p_io63_zero),
         .ANALOG_EN(p_io63_zero), .ANALOG_SEL(p_io63_zero), .ANALOG_POL(p_io63_zero), .ENABLE_VDDIO(p_io63_one),
         .TIE_HI_ESD(p_io63_hv1), .TIE_LO_ESD(p_io63_hv0),
@@ -1403,13 +1467,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io64_dm = c_oe[64] ? 3'b110 : p_io64_keep ? 3'b111 : c_pu[64] ? 3'b010 : c_pd[64] ? 3'b011 : 3'b001;
     wire p_io64_oe_n = ~(c_oe[64] | c_pu[64] | c_pd[64]);
     wire p_io64_o = c_oe[64] ? c_out[64] : p_io64_keep ? c_in[64] : c_pu[64];
+    wire p_io64_dis = c_dis[64] & ~p_io64_keep;   // a keeper senses through the input buffer
     wire p_io64_hv1, p_io64_hv0, p_io64_one, p_io64_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io64_tie (.HI(p_io64_one), .LO(p_io64_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io64 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[64]), .IN(c_in[64]), .OUT(p_io64_o), .OE_N(p_io64_oe_n), .INP_DIS(c_dis[64]), .DM(p_io64_dm),
+        .PAD(io[64]), .IN(c_in[64]), .OUT(p_io64_o), .OE_N(p_io64_oe_n), .INP_DIS(p_io64_dis), .DM(p_io64_dm),
         .SLOW(c_slow[64]), .VTRIP_SEL(c_vtrip[64]), .IB_MODE_SEL(p_io64_zero), .HLD_OVR(p_io64_zero),
         .ANALOG_EN(p_io64_zero), .ANALOG_SEL(p_io64_zero), .ANALOG_POL(p_io64_zero), .ENABLE_VDDIO(p_io64_one),
         .TIE_HI_ESD(p_io64_hv1), .TIE_LO_ESD(p_io64_hv0),
@@ -1422,13 +1487,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io65_dm = c_oe[65] ? 3'b110 : p_io65_keep ? 3'b111 : c_pu[65] ? 3'b010 : c_pd[65] ? 3'b011 : 3'b001;
     wire p_io65_oe_n = ~(c_oe[65] | c_pu[65] | c_pd[65]);
     wire p_io65_o = c_oe[65] ? c_out[65] : p_io65_keep ? c_in[65] : c_pu[65];
+    wire p_io65_dis = c_dis[65] & ~p_io65_keep;   // a keeper senses through the input buffer
     wire p_io65_hv1, p_io65_hv0, p_io65_one, p_io65_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io65_tie (.HI(p_io65_one), .LO(p_io65_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io65 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[65]), .IN(c_in[65]), .OUT(p_io65_o), .OE_N(p_io65_oe_n), .INP_DIS(c_dis[65]), .DM(p_io65_dm),
+        .PAD(io[65]), .IN(c_in[65]), .OUT(p_io65_o), .OE_N(p_io65_oe_n), .INP_DIS(p_io65_dis), .DM(p_io65_dm),
         .SLOW(c_slow[65]), .VTRIP_SEL(c_vtrip[65]), .IB_MODE_SEL(p_io65_zero), .HLD_OVR(p_io65_zero),
         .ANALOG_EN(p_io65_zero), .ANALOG_SEL(p_io65_zero), .ANALOG_POL(p_io65_zero), .ENABLE_VDDIO(p_io65_one),
         .TIE_HI_ESD(p_io65_hv1), .TIE_LO_ESD(p_io65_hv0),
@@ -1441,13 +1507,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io66_dm = c_oe[66] ? 3'b110 : p_io66_keep ? 3'b111 : c_pu[66] ? 3'b010 : c_pd[66] ? 3'b011 : 3'b001;
     wire p_io66_oe_n = ~(c_oe[66] | c_pu[66] | c_pd[66]);
     wire p_io66_o = c_oe[66] ? c_out[66] : p_io66_keep ? c_in[66] : c_pu[66];
+    wire p_io66_dis = c_dis[66] & ~p_io66_keep;   // a keeper senses through the input buffer
     wire p_io66_hv1, p_io66_hv0, p_io66_one, p_io66_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io66_tie (.HI(p_io66_one), .LO(p_io66_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io66 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[66]), .IN(c_in[66]), .OUT(p_io66_o), .OE_N(p_io66_oe_n), .INP_DIS(c_dis[66]), .DM(p_io66_dm),
+        .PAD(io[66]), .IN(c_in[66]), .OUT(p_io66_o), .OE_N(p_io66_oe_n), .INP_DIS(p_io66_dis), .DM(p_io66_dm),
         .SLOW(c_slow[66]), .VTRIP_SEL(c_vtrip[66]), .IB_MODE_SEL(p_io66_zero), .HLD_OVR(p_io66_zero),
         .ANALOG_EN(p_io66_zero), .ANALOG_SEL(p_io66_zero), .ANALOG_POL(p_io66_zero), .ENABLE_VDDIO(p_io66_one),
         .TIE_HI_ESD(p_io66_hv1), .TIE_LO_ESD(p_io66_hv0),
@@ -1460,13 +1527,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io67_dm = c_oe[67] ? 3'b110 : p_io67_keep ? 3'b111 : c_pu[67] ? 3'b010 : c_pd[67] ? 3'b011 : 3'b001;
     wire p_io67_oe_n = ~(c_oe[67] | c_pu[67] | c_pd[67]);
     wire p_io67_o = c_oe[67] ? c_out[67] : p_io67_keep ? c_in[67] : c_pu[67];
+    wire p_io67_dis = c_dis[67] & ~p_io67_keep;   // a keeper senses through the input buffer
     wire p_io67_hv1, p_io67_hv0, p_io67_one, p_io67_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io67_tie (.HI(p_io67_one), .LO(p_io67_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io67 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[67]), .IN(c_in[67]), .OUT(p_io67_o), .OE_N(p_io67_oe_n), .INP_DIS(c_dis[67]), .DM(p_io67_dm),
+        .PAD(io[67]), .IN(c_in[67]), .OUT(p_io67_o), .OE_N(p_io67_oe_n), .INP_DIS(p_io67_dis), .DM(p_io67_dm),
         .SLOW(c_slow[67]), .VTRIP_SEL(c_vtrip[67]), .IB_MODE_SEL(p_io67_zero), .HLD_OVR(p_io67_zero),
         .ANALOG_EN(p_io67_zero), .ANALOG_SEL(p_io67_zero), .ANALOG_POL(p_io67_zero), .ENABLE_VDDIO(p_io67_one),
         .TIE_HI_ESD(p_io67_hv1), .TIE_LO_ESD(p_io67_hv0),
@@ -1479,13 +1547,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io68_dm = c_oe[68] ? 3'b110 : p_io68_keep ? 3'b111 : c_pu[68] ? 3'b010 : c_pd[68] ? 3'b011 : 3'b001;
     wire p_io68_oe_n = ~(c_oe[68] | c_pu[68] | c_pd[68]);
     wire p_io68_o = c_oe[68] ? c_out[68] : p_io68_keep ? c_in[68] : c_pu[68];
+    wire p_io68_dis = c_dis[68] & ~p_io68_keep;   // a keeper senses through the input buffer
     wire p_io68_hv1, p_io68_hv0, p_io68_one, p_io68_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io68_tie (.HI(p_io68_one), .LO(p_io68_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io68 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[68]), .IN(c_in[68]), .OUT(p_io68_o), .OE_N(p_io68_oe_n), .INP_DIS(c_dis[68]), .DM(p_io68_dm),
+        .PAD(io[68]), .IN(c_in[68]), .OUT(p_io68_o), .OE_N(p_io68_oe_n), .INP_DIS(p_io68_dis), .DM(p_io68_dm),
         .SLOW(c_slow[68]), .VTRIP_SEL(c_vtrip[68]), .IB_MODE_SEL(p_io68_zero), .HLD_OVR(p_io68_zero),
         .ANALOG_EN(p_io68_zero), .ANALOG_SEL(p_io68_zero), .ANALOG_POL(p_io68_zero), .ENABLE_VDDIO(p_io68_one),
         .TIE_HI_ESD(p_io68_hv1), .TIE_LO_ESD(p_io68_hv0),
@@ -1498,13 +1567,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io69_dm = c_oe[69] ? 3'b110 : p_io69_keep ? 3'b111 : c_pu[69] ? 3'b010 : c_pd[69] ? 3'b011 : 3'b001;
     wire p_io69_oe_n = ~(c_oe[69] | c_pu[69] | c_pd[69]);
     wire p_io69_o = c_oe[69] ? c_out[69] : p_io69_keep ? c_in[69] : c_pu[69];
+    wire p_io69_dis = c_dis[69] & ~p_io69_keep;   // a keeper senses through the input buffer
     wire p_io69_hv1, p_io69_hv0, p_io69_one, p_io69_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io69_tie (.HI(p_io69_one), .LO(p_io69_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io69 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[69]), .IN(c_in[69]), .OUT(p_io69_o), .OE_N(p_io69_oe_n), .INP_DIS(c_dis[69]), .DM(p_io69_dm),
+        .PAD(io[69]), .IN(c_in[69]), .OUT(p_io69_o), .OE_N(p_io69_oe_n), .INP_DIS(p_io69_dis), .DM(p_io69_dm),
         .SLOW(c_slow[69]), .VTRIP_SEL(c_vtrip[69]), .IB_MODE_SEL(p_io69_zero), .HLD_OVR(p_io69_zero),
         .ANALOG_EN(p_io69_zero), .ANALOG_SEL(p_io69_zero), .ANALOG_POL(p_io69_zero), .ENABLE_VDDIO(p_io69_one),
         .TIE_HI_ESD(p_io69_hv1), .TIE_LO_ESD(p_io69_hv0),
@@ -1517,13 +1587,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io70_dm = c_oe[70] ? 3'b110 : p_io70_keep ? 3'b111 : c_pu[70] ? 3'b010 : c_pd[70] ? 3'b011 : 3'b001;
     wire p_io70_oe_n = ~(c_oe[70] | c_pu[70] | c_pd[70]);
     wire p_io70_o = c_oe[70] ? c_out[70] : p_io70_keep ? c_in[70] : c_pu[70];
+    wire p_io70_dis = c_dis[70] & ~p_io70_keep;   // a keeper senses through the input buffer
     wire p_io70_hv1, p_io70_hv0, p_io70_one, p_io70_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io70_tie (.HI(p_io70_one), .LO(p_io70_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io70 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[70]), .IN(c_in[70]), .OUT(p_io70_o), .OE_N(p_io70_oe_n), .INP_DIS(c_dis[70]), .DM(p_io70_dm),
+        .PAD(io[70]), .IN(c_in[70]), .OUT(p_io70_o), .OE_N(p_io70_oe_n), .INP_DIS(p_io70_dis), .DM(p_io70_dm),
         .SLOW(c_slow[70]), .VTRIP_SEL(c_vtrip[70]), .IB_MODE_SEL(p_io70_zero), .HLD_OVR(p_io70_zero),
         .ANALOG_EN(p_io70_zero), .ANALOG_SEL(p_io70_zero), .ANALOG_POL(p_io70_zero), .ENABLE_VDDIO(p_io70_one),
         .TIE_HI_ESD(p_io70_hv1), .TIE_LO_ESD(p_io70_hv0),
@@ -1536,13 +1607,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io71_dm = c_oe[71] ? 3'b110 : p_io71_keep ? 3'b111 : c_pu[71] ? 3'b010 : c_pd[71] ? 3'b011 : 3'b001;
     wire p_io71_oe_n = ~(c_oe[71] | c_pu[71] | c_pd[71]);
     wire p_io71_o = c_oe[71] ? c_out[71] : p_io71_keep ? c_in[71] : c_pu[71];
+    wire p_io71_dis = c_dis[71] & ~p_io71_keep;   // a keeper senses through the input buffer
     wire p_io71_hv1, p_io71_hv0, p_io71_one, p_io71_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io71_tie (.HI(p_io71_one), .LO(p_io71_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io71 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[71]), .IN(c_in[71]), .OUT(p_io71_o), .OE_N(p_io71_oe_n), .INP_DIS(c_dis[71]), .DM(p_io71_dm),
+        .PAD(io[71]), .IN(c_in[71]), .OUT(p_io71_o), .OE_N(p_io71_oe_n), .INP_DIS(p_io71_dis), .DM(p_io71_dm),
         .SLOW(c_slow[71]), .VTRIP_SEL(c_vtrip[71]), .IB_MODE_SEL(p_io71_zero), .HLD_OVR(p_io71_zero),
         .ANALOG_EN(p_io71_zero), .ANALOG_SEL(p_io71_zero), .ANALOG_POL(p_io71_zero), .ENABLE_VDDIO(p_io71_one),
         .TIE_HI_ESD(p_io71_hv1), .TIE_LO_ESD(p_io71_hv0),
@@ -1555,13 +1627,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io72_dm = c_oe[72] ? 3'b110 : p_io72_keep ? 3'b111 : c_pu[72] ? 3'b010 : c_pd[72] ? 3'b011 : 3'b001;
     wire p_io72_oe_n = ~(c_oe[72] | c_pu[72] | c_pd[72]);
     wire p_io72_o = c_oe[72] ? c_out[72] : p_io72_keep ? c_in[72] : c_pu[72];
+    wire p_io72_dis = c_dis[72] & ~p_io72_keep;   // a keeper senses through the input buffer
     wire p_io72_hv1, p_io72_hv0, p_io72_one, p_io72_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io72_tie (.HI(p_io72_one), .LO(p_io72_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io72 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[72]), .IN(c_in[72]), .OUT(p_io72_o), .OE_N(p_io72_oe_n), .INP_DIS(c_dis[72]), .DM(p_io72_dm),
+        .PAD(io[72]), .IN(c_in[72]), .OUT(p_io72_o), .OE_N(p_io72_oe_n), .INP_DIS(p_io72_dis), .DM(p_io72_dm),
         .SLOW(c_slow[72]), .VTRIP_SEL(c_vtrip[72]), .IB_MODE_SEL(p_io72_zero), .HLD_OVR(p_io72_zero),
         .ANALOG_EN(p_io72_zero), .ANALOG_SEL(p_io72_zero), .ANALOG_POL(p_io72_zero), .ENABLE_VDDIO(p_io72_one),
         .TIE_HI_ESD(p_io72_hv1), .TIE_LO_ESD(p_io72_hv0),
@@ -1574,13 +1647,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io73_dm = c_oe[73] ? 3'b110 : p_io73_keep ? 3'b111 : c_pu[73] ? 3'b010 : c_pd[73] ? 3'b011 : 3'b001;
     wire p_io73_oe_n = ~(c_oe[73] | c_pu[73] | c_pd[73]);
     wire p_io73_o = c_oe[73] ? c_out[73] : p_io73_keep ? c_in[73] : c_pu[73];
+    wire p_io73_dis = c_dis[73] & ~p_io73_keep;   // a keeper senses through the input buffer
     wire p_io73_hv1, p_io73_hv0, p_io73_one, p_io73_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io73_tie (.HI(p_io73_one), .LO(p_io73_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io73 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[73]), .IN(c_in[73]), .OUT(p_io73_o), .OE_N(p_io73_oe_n), .INP_DIS(c_dis[73]), .DM(p_io73_dm),
+        .PAD(io[73]), .IN(c_in[73]), .OUT(p_io73_o), .OE_N(p_io73_oe_n), .INP_DIS(p_io73_dis), .DM(p_io73_dm),
         .SLOW(c_slow[73]), .VTRIP_SEL(c_vtrip[73]), .IB_MODE_SEL(p_io73_zero), .HLD_OVR(p_io73_zero),
         .ANALOG_EN(p_io73_zero), .ANALOG_SEL(p_io73_zero), .ANALOG_POL(p_io73_zero), .ENABLE_VDDIO(p_io73_one),
         .TIE_HI_ESD(p_io73_hv1), .TIE_LO_ESD(p_io73_hv0),
@@ -1593,13 +1667,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io74_dm = c_oe[74] ? 3'b110 : p_io74_keep ? 3'b111 : c_pu[74] ? 3'b010 : c_pd[74] ? 3'b011 : 3'b001;
     wire p_io74_oe_n = ~(c_oe[74] | c_pu[74] | c_pd[74]);
     wire p_io74_o = c_oe[74] ? c_out[74] : p_io74_keep ? c_in[74] : c_pu[74];
+    wire p_io74_dis = c_dis[74] & ~p_io74_keep;   // a keeper senses through the input buffer
     wire p_io74_hv1, p_io74_hv0, p_io74_one, p_io74_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io74_tie (.HI(p_io74_one), .LO(p_io74_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io74 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[74]), .IN(c_in[74]), .OUT(p_io74_o), .OE_N(p_io74_oe_n), .INP_DIS(c_dis[74]), .DM(p_io74_dm),
+        .PAD(io[74]), .IN(c_in[74]), .OUT(p_io74_o), .OE_N(p_io74_oe_n), .INP_DIS(p_io74_dis), .DM(p_io74_dm),
         .SLOW(c_slow[74]), .VTRIP_SEL(c_vtrip[74]), .IB_MODE_SEL(p_io74_zero), .HLD_OVR(p_io74_zero),
         .ANALOG_EN(p_io74_zero), .ANALOG_SEL(p_io74_zero), .ANALOG_POL(p_io74_zero), .ENABLE_VDDIO(p_io74_one),
         .TIE_HI_ESD(p_io74_hv1), .TIE_LO_ESD(p_io74_hv0),
@@ -1612,13 +1687,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io75_dm = c_oe[75] ? 3'b110 : p_io75_keep ? 3'b111 : c_pu[75] ? 3'b010 : c_pd[75] ? 3'b011 : 3'b001;
     wire p_io75_oe_n = ~(c_oe[75] | c_pu[75] | c_pd[75]);
     wire p_io75_o = c_oe[75] ? c_out[75] : p_io75_keep ? c_in[75] : c_pu[75];
+    wire p_io75_dis = c_dis[75] & ~p_io75_keep;   // a keeper senses through the input buffer
     wire p_io75_hv1, p_io75_hv0, p_io75_one, p_io75_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io75_tie (.HI(p_io75_one), .LO(p_io75_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io75 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[75]), .IN(c_in[75]), .OUT(p_io75_o), .OE_N(p_io75_oe_n), .INP_DIS(c_dis[75]), .DM(p_io75_dm),
+        .PAD(io[75]), .IN(c_in[75]), .OUT(p_io75_o), .OE_N(p_io75_oe_n), .INP_DIS(p_io75_dis), .DM(p_io75_dm),
         .SLOW(c_slow[75]), .VTRIP_SEL(c_vtrip[75]), .IB_MODE_SEL(p_io75_zero), .HLD_OVR(p_io75_zero),
         .ANALOG_EN(p_io75_zero), .ANALOG_SEL(p_io75_zero), .ANALOG_POL(p_io75_zero), .ENABLE_VDDIO(p_io75_one),
         .TIE_HI_ESD(p_io75_hv1), .TIE_LO_ESD(p_io75_hv0),
@@ -1631,13 +1707,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io76_dm = c_oe[76] ? 3'b110 : p_io76_keep ? 3'b111 : c_pu[76] ? 3'b010 : c_pd[76] ? 3'b011 : 3'b001;
     wire p_io76_oe_n = ~(c_oe[76] | c_pu[76] | c_pd[76]);
     wire p_io76_o = c_oe[76] ? c_out[76] : p_io76_keep ? c_in[76] : c_pu[76];
+    wire p_io76_dis = c_dis[76] & ~p_io76_keep;   // a keeper senses through the input buffer
     wire p_io76_hv1, p_io76_hv0, p_io76_one, p_io76_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io76_tie (.HI(p_io76_one), .LO(p_io76_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io76 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[76]), .IN(c_in[76]), .OUT(p_io76_o), .OE_N(p_io76_oe_n), .INP_DIS(c_dis[76]), .DM(p_io76_dm),
+        .PAD(io[76]), .IN(c_in[76]), .OUT(p_io76_o), .OE_N(p_io76_oe_n), .INP_DIS(p_io76_dis), .DM(p_io76_dm),
         .SLOW(c_slow[76]), .VTRIP_SEL(c_vtrip[76]), .IB_MODE_SEL(p_io76_zero), .HLD_OVR(p_io76_zero),
         .ANALOG_EN(p_io76_zero), .ANALOG_SEL(p_io76_zero), .ANALOG_POL(p_io76_zero), .ENABLE_VDDIO(p_io76_one),
         .TIE_HI_ESD(p_io76_hv1), .TIE_LO_ESD(p_io76_hv0),
@@ -1650,13 +1727,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io77_dm = c_oe[77] ? 3'b110 : p_io77_keep ? 3'b111 : c_pu[77] ? 3'b010 : c_pd[77] ? 3'b011 : 3'b001;
     wire p_io77_oe_n = ~(c_oe[77] | c_pu[77] | c_pd[77]);
     wire p_io77_o = c_oe[77] ? c_out[77] : p_io77_keep ? c_in[77] : c_pu[77];
+    wire p_io77_dis = c_dis[77] & ~p_io77_keep;   // a keeper senses through the input buffer
     wire p_io77_hv1, p_io77_hv0, p_io77_one, p_io77_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io77_tie (.HI(p_io77_one), .LO(p_io77_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io77 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[77]), .IN(c_in[77]), .OUT(p_io77_o), .OE_N(p_io77_oe_n), .INP_DIS(c_dis[77]), .DM(p_io77_dm),
+        .PAD(io[77]), .IN(c_in[77]), .OUT(p_io77_o), .OE_N(p_io77_oe_n), .INP_DIS(p_io77_dis), .DM(p_io77_dm),
         .SLOW(c_slow[77]), .VTRIP_SEL(c_vtrip[77]), .IB_MODE_SEL(p_io77_zero), .HLD_OVR(p_io77_zero),
         .ANALOG_EN(p_io77_zero), .ANALOG_SEL(p_io77_zero), .ANALOG_POL(p_io77_zero), .ENABLE_VDDIO(p_io77_one),
         .TIE_HI_ESD(p_io77_hv1), .TIE_LO_ESD(p_io77_hv0),
@@ -1669,13 +1747,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io78_dm = c_oe[78] ? 3'b110 : p_io78_keep ? 3'b111 : c_pu[78] ? 3'b010 : c_pd[78] ? 3'b011 : 3'b001;
     wire p_io78_oe_n = ~(c_oe[78] | c_pu[78] | c_pd[78]);
     wire p_io78_o = c_oe[78] ? c_out[78] : p_io78_keep ? c_in[78] : c_pu[78];
+    wire p_io78_dis = c_dis[78] & ~p_io78_keep;   // a keeper senses through the input buffer
     wire p_io78_hv1, p_io78_hv0, p_io78_one, p_io78_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io78_tie (.HI(p_io78_one), .LO(p_io78_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io78 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[78]), .IN(c_in[78]), .OUT(p_io78_o), .OE_N(p_io78_oe_n), .INP_DIS(c_dis[78]), .DM(p_io78_dm),
+        .PAD(io[78]), .IN(c_in[78]), .OUT(p_io78_o), .OE_N(p_io78_oe_n), .INP_DIS(p_io78_dis), .DM(p_io78_dm),
         .SLOW(c_slow[78]), .VTRIP_SEL(c_vtrip[78]), .IB_MODE_SEL(p_io78_zero), .HLD_OVR(p_io78_zero),
         .ANALOG_EN(p_io78_zero), .ANALOG_SEL(p_io78_zero), .ANALOG_POL(p_io78_zero), .ENABLE_VDDIO(p_io78_one),
         .TIE_HI_ESD(p_io78_hv1), .TIE_LO_ESD(p_io78_hv0),
@@ -1688,13 +1767,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io79_dm = c_oe[79] ? 3'b110 : p_io79_keep ? 3'b111 : c_pu[79] ? 3'b010 : c_pd[79] ? 3'b011 : 3'b001;
     wire p_io79_oe_n = ~(c_oe[79] | c_pu[79] | c_pd[79]);
     wire p_io79_o = c_oe[79] ? c_out[79] : p_io79_keep ? c_in[79] : c_pu[79];
+    wire p_io79_dis = c_dis[79] & ~p_io79_keep;   // a keeper senses through the input buffer
     wire p_io79_hv1, p_io79_hv0, p_io79_one, p_io79_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io79_tie (.HI(p_io79_one), .LO(p_io79_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io79 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[79]), .IN(c_in[79]), .OUT(p_io79_o), .OE_N(p_io79_oe_n), .INP_DIS(c_dis[79]), .DM(p_io79_dm),
+        .PAD(io[79]), .IN(c_in[79]), .OUT(p_io79_o), .OE_N(p_io79_oe_n), .INP_DIS(p_io79_dis), .DM(p_io79_dm),
         .SLOW(c_slow[79]), .VTRIP_SEL(c_vtrip[79]), .IB_MODE_SEL(p_io79_zero), .HLD_OVR(p_io79_zero),
         .ANALOG_EN(p_io79_zero), .ANALOG_SEL(p_io79_zero), .ANALOG_POL(p_io79_zero), .ENABLE_VDDIO(p_io79_one),
         .TIE_HI_ESD(p_io79_hv1), .TIE_LO_ESD(p_io79_hv0),
@@ -1707,13 +1787,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io80_dm = c_oe[80] ? 3'b110 : p_io80_keep ? 3'b111 : c_pu[80] ? 3'b010 : c_pd[80] ? 3'b011 : 3'b001;
     wire p_io80_oe_n = ~(c_oe[80] | c_pu[80] | c_pd[80]);
     wire p_io80_o = c_oe[80] ? c_out[80] : p_io80_keep ? c_in[80] : c_pu[80];
+    wire p_io80_dis = c_dis[80] & ~p_io80_keep;   // a keeper senses through the input buffer
     wire p_io80_hv1, p_io80_hv0, p_io80_one, p_io80_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io80_tie (.HI(p_io80_one), .LO(p_io80_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io80 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[80]), .IN(c_in[80]), .OUT(p_io80_o), .OE_N(p_io80_oe_n), .INP_DIS(c_dis[80]), .DM(p_io80_dm),
+        .PAD(io[80]), .IN(c_in[80]), .OUT(p_io80_o), .OE_N(p_io80_oe_n), .INP_DIS(p_io80_dis), .DM(p_io80_dm),
         .SLOW(c_slow[80]), .VTRIP_SEL(c_vtrip[80]), .IB_MODE_SEL(p_io80_zero), .HLD_OVR(p_io80_zero),
         .ANALOG_EN(p_io80_zero), .ANALOG_SEL(p_io80_zero), .ANALOG_POL(p_io80_zero), .ENABLE_VDDIO(p_io80_one),
         .TIE_HI_ESD(p_io80_hv1), .TIE_LO_ESD(p_io80_hv0),
@@ -1726,13 +1807,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io81_dm = c_oe[81] ? 3'b110 : p_io81_keep ? 3'b111 : c_pu[81] ? 3'b010 : c_pd[81] ? 3'b011 : 3'b001;
     wire p_io81_oe_n = ~(c_oe[81] | c_pu[81] | c_pd[81]);
     wire p_io81_o = c_oe[81] ? c_out[81] : p_io81_keep ? c_in[81] : c_pu[81];
+    wire p_io81_dis = c_dis[81] & ~p_io81_keep;   // a keeper senses through the input buffer
     wire p_io81_hv1, p_io81_hv0, p_io81_one, p_io81_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io81_tie (.HI(p_io81_one), .LO(p_io81_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io81 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[81]), .IN(c_in[81]), .OUT(p_io81_o), .OE_N(p_io81_oe_n), .INP_DIS(c_dis[81]), .DM(p_io81_dm),
+        .PAD(io[81]), .IN(c_in[81]), .OUT(p_io81_o), .OE_N(p_io81_oe_n), .INP_DIS(p_io81_dis), .DM(p_io81_dm),
         .SLOW(c_slow[81]), .VTRIP_SEL(c_vtrip[81]), .IB_MODE_SEL(p_io81_zero), .HLD_OVR(p_io81_zero),
         .ANALOG_EN(p_io81_zero), .ANALOG_SEL(p_io81_zero), .ANALOG_POL(p_io81_zero), .ENABLE_VDDIO(p_io81_one),
         .TIE_HI_ESD(p_io81_hv1), .TIE_LO_ESD(p_io81_hv0),
@@ -1745,13 +1827,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io82_dm = c_oe[82] ? 3'b110 : p_io82_keep ? 3'b111 : c_pu[82] ? 3'b010 : c_pd[82] ? 3'b011 : 3'b001;
     wire p_io82_oe_n = ~(c_oe[82] | c_pu[82] | c_pd[82]);
     wire p_io82_o = c_oe[82] ? c_out[82] : p_io82_keep ? c_in[82] : c_pu[82];
+    wire p_io82_dis = c_dis[82] & ~p_io82_keep;   // a keeper senses through the input buffer
     wire p_io82_hv1, p_io82_hv0, p_io82_one, p_io82_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io82_tie (.HI(p_io82_one), .LO(p_io82_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io82 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[82]), .IN(c_in[82]), .OUT(p_io82_o), .OE_N(p_io82_oe_n), .INP_DIS(c_dis[82]), .DM(p_io82_dm),
+        .PAD(io[82]), .IN(c_in[82]), .OUT(p_io82_o), .OE_N(p_io82_oe_n), .INP_DIS(p_io82_dis), .DM(p_io82_dm),
         .SLOW(c_slow[82]), .VTRIP_SEL(c_vtrip[82]), .IB_MODE_SEL(p_io82_zero), .HLD_OVR(p_io82_zero),
         .ANALOG_EN(p_io82_zero), .ANALOG_SEL(p_io82_zero), .ANALOG_POL(p_io82_zero), .ENABLE_VDDIO(p_io82_one),
         .TIE_HI_ESD(p_io82_hv1), .TIE_LO_ESD(p_io82_hv0),
@@ -1764,13 +1847,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io83_dm = c_oe[83] ? 3'b110 : p_io83_keep ? 3'b111 : c_pu[83] ? 3'b010 : c_pd[83] ? 3'b011 : 3'b001;
     wire p_io83_oe_n = ~(c_oe[83] | c_pu[83] | c_pd[83]);
     wire p_io83_o = c_oe[83] ? c_out[83] : p_io83_keep ? c_in[83] : c_pu[83];
+    wire p_io83_dis = c_dis[83] & ~p_io83_keep;   // a keeper senses through the input buffer
     wire p_io83_hv1, p_io83_hv0, p_io83_one, p_io83_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io83_tie (.HI(p_io83_one), .LO(p_io83_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io83 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[83]), .IN(c_in[83]), .OUT(p_io83_o), .OE_N(p_io83_oe_n), .INP_DIS(c_dis[83]), .DM(p_io83_dm),
+        .PAD(io[83]), .IN(c_in[83]), .OUT(p_io83_o), .OE_N(p_io83_oe_n), .INP_DIS(p_io83_dis), .DM(p_io83_dm),
         .SLOW(c_slow[83]), .VTRIP_SEL(c_vtrip[83]), .IB_MODE_SEL(p_io83_zero), .HLD_OVR(p_io83_zero),
         .ANALOG_EN(p_io83_zero), .ANALOG_SEL(p_io83_zero), .ANALOG_POL(p_io83_zero), .ENABLE_VDDIO(p_io83_one),
         .TIE_HI_ESD(p_io83_hv1), .TIE_LO_ESD(p_io83_hv0),
@@ -1783,13 +1867,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io84_dm = c_oe[84] ? 3'b110 : p_io84_keep ? 3'b111 : c_pu[84] ? 3'b010 : c_pd[84] ? 3'b011 : 3'b001;
     wire p_io84_oe_n = ~(c_oe[84] | c_pu[84] | c_pd[84]);
     wire p_io84_o = c_oe[84] ? c_out[84] : p_io84_keep ? c_in[84] : c_pu[84];
+    wire p_io84_dis = c_dis[84] & ~p_io84_keep;   // a keeper senses through the input buffer
     wire p_io84_hv1, p_io84_hv0, p_io84_one, p_io84_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io84_tie (.HI(p_io84_one), .LO(p_io84_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io84 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[84]), .IN(c_in[84]), .OUT(p_io84_o), .OE_N(p_io84_oe_n), .INP_DIS(c_dis[84]), .DM(p_io84_dm),
+        .PAD(io[84]), .IN(c_in[84]), .OUT(p_io84_o), .OE_N(p_io84_oe_n), .INP_DIS(p_io84_dis), .DM(p_io84_dm),
         .SLOW(c_slow[84]), .VTRIP_SEL(c_vtrip[84]), .IB_MODE_SEL(p_io84_zero), .HLD_OVR(p_io84_zero),
         .ANALOG_EN(p_io84_zero), .ANALOG_SEL(p_io84_zero), .ANALOG_POL(p_io84_zero), .ENABLE_VDDIO(p_io84_one),
         .TIE_HI_ESD(p_io84_hv1), .TIE_LO_ESD(p_io84_hv0),
@@ -1802,13 +1887,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io85_dm = c_oe[85] ? 3'b110 : p_io85_keep ? 3'b111 : c_pu[85] ? 3'b010 : c_pd[85] ? 3'b011 : 3'b001;
     wire p_io85_oe_n = ~(c_oe[85] | c_pu[85] | c_pd[85]);
     wire p_io85_o = c_oe[85] ? c_out[85] : p_io85_keep ? c_in[85] : c_pu[85];
+    wire p_io85_dis = c_dis[85] & ~p_io85_keep;   // a keeper senses through the input buffer
     wire p_io85_hv1, p_io85_hv0, p_io85_one, p_io85_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io85_tie (.HI(p_io85_one), .LO(p_io85_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io85 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[85]), .IN(c_in[85]), .OUT(p_io85_o), .OE_N(p_io85_oe_n), .INP_DIS(c_dis[85]), .DM(p_io85_dm),
+        .PAD(io[85]), .IN(c_in[85]), .OUT(p_io85_o), .OE_N(p_io85_oe_n), .INP_DIS(p_io85_dis), .DM(p_io85_dm),
         .SLOW(c_slow[85]), .VTRIP_SEL(c_vtrip[85]), .IB_MODE_SEL(p_io85_zero), .HLD_OVR(p_io85_zero),
         .ANALOG_EN(p_io85_zero), .ANALOG_SEL(p_io85_zero), .ANALOG_POL(p_io85_zero), .ENABLE_VDDIO(p_io85_one),
         .TIE_HI_ESD(p_io85_hv1), .TIE_LO_ESD(p_io85_hv0),
@@ -1821,13 +1907,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io86_dm = c_oe[86] ? 3'b110 : p_io86_keep ? 3'b111 : c_pu[86] ? 3'b010 : c_pd[86] ? 3'b011 : 3'b001;
     wire p_io86_oe_n = ~(c_oe[86] | c_pu[86] | c_pd[86]);
     wire p_io86_o = c_oe[86] ? c_out[86] : p_io86_keep ? c_in[86] : c_pu[86];
+    wire p_io86_dis = c_dis[86] & ~p_io86_keep;   // a keeper senses through the input buffer
     wire p_io86_hv1, p_io86_hv0, p_io86_one, p_io86_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io86_tie (.HI(p_io86_one), .LO(p_io86_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io86 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[86]), .IN(c_in[86]), .OUT(p_io86_o), .OE_N(p_io86_oe_n), .INP_DIS(c_dis[86]), .DM(p_io86_dm),
+        .PAD(io[86]), .IN(c_in[86]), .OUT(p_io86_o), .OE_N(p_io86_oe_n), .INP_DIS(p_io86_dis), .DM(p_io86_dm),
         .SLOW(c_slow[86]), .VTRIP_SEL(c_vtrip[86]), .IB_MODE_SEL(p_io86_zero), .HLD_OVR(p_io86_zero),
         .ANALOG_EN(p_io86_zero), .ANALOG_SEL(p_io86_zero), .ANALOG_POL(p_io86_zero), .ENABLE_VDDIO(p_io86_one),
         .TIE_HI_ESD(p_io86_hv1), .TIE_LO_ESD(p_io86_hv0),
@@ -1840,13 +1927,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io87_dm = c_oe[87] ? 3'b110 : p_io87_keep ? 3'b111 : c_pu[87] ? 3'b010 : c_pd[87] ? 3'b011 : 3'b001;
     wire p_io87_oe_n = ~(c_oe[87] | c_pu[87] | c_pd[87]);
     wire p_io87_o = c_oe[87] ? c_out[87] : p_io87_keep ? c_in[87] : c_pu[87];
+    wire p_io87_dis = c_dis[87] & ~p_io87_keep;   // a keeper senses through the input buffer
     wire p_io87_hv1, p_io87_hv0, p_io87_one, p_io87_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io87_tie (.HI(p_io87_one), .LO(p_io87_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io87 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[87]), .IN(c_in[87]), .OUT(p_io87_o), .OE_N(p_io87_oe_n), .INP_DIS(c_dis[87]), .DM(p_io87_dm),
+        .PAD(io[87]), .IN(c_in[87]), .OUT(p_io87_o), .OE_N(p_io87_oe_n), .INP_DIS(p_io87_dis), .DM(p_io87_dm),
         .SLOW(c_slow[87]), .VTRIP_SEL(c_vtrip[87]), .IB_MODE_SEL(p_io87_zero), .HLD_OVR(p_io87_zero),
         .ANALOG_EN(p_io87_zero), .ANALOG_SEL(p_io87_zero), .ANALOG_POL(p_io87_zero), .ENABLE_VDDIO(p_io87_one),
         .TIE_HI_ESD(p_io87_hv1), .TIE_LO_ESD(p_io87_hv0),
@@ -1859,13 +1947,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io88_dm = c_oe[88] ? 3'b110 : p_io88_keep ? 3'b111 : c_pu[88] ? 3'b010 : c_pd[88] ? 3'b011 : 3'b001;
     wire p_io88_oe_n = ~(c_oe[88] | c_pu[88] | c_pd[88]);
     wire p_io88_o = c_oe[88] ? c_out[88] : p_io88_keep ? c_in[88] : c_pu[88];
+    wire p_io88_dis = c_dis[88] & ~p_io88_keep;   // a keeper senses through the input buffer
     wire p_io88_hv1, p_io88_hv0, p_io88_one, p_io88_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io88_tie (.HI(p_io88_one), .LO(p_io88_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io88 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[88]), .IN(c_in[88]), .OUT(p_io88_o), .OE_N(p_io88_oe_n), .INP_DIS(c_dis[88]), .DM(p_io88_dm),
+        .PAD(io[88]), .IN(c_in[88]), .OUT(p_io88_o), .OE_N(p_io88_oe_n), .INP_DIS(p_io88_dis), .DM(p_io88_dm),
         .SLOW(c_slow[88]), .VTRIP_SEL(c_vtrip[88]), .IB_MODE_SEL(p_io88_zero), .HLD_OVR(p_io88_zero),
         .ANALOG_EN(p_io88_zero), .ANALOG_SEL(p_io88_zero), .ANALOG_POL(p_io88_zero), .ENABLE_VDDIO(p_io88_one),
         .TIE_HI_ESD(p_io88_hv1), .TIE_LO_ESD(p_io88_hv0),
@@ -1878,13 +1967,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io89_dm = c_oe[89] ? 3'b110 : p_io89_keep ? 3'b111 : c_pu[89] ? 3'b010 : c_pd[89] ? 3'b011 : 3'b001;
     wire p_io89_oe_n = ~(c_oe[89] | c_pu[89] | c_pd[89]);
     wire p_io89_o = c_oe[89] ? c_out[89] : p_io89_keep ? c_in[89] : c_pu[89];
+    wire p_io89_dis = c_dis[89] & ~p_io89_keep;   // a keeper senses through the input buffer
     wire p_io89_hv1, p_io89_hv0, p_io89_one, p_io89_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io89_tie (.HI(p_io89_one), .LO(p_io89_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io89 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[89]), .IN(c_in[89]), .OUT(p_io89_o), .OE_N(p_io89_oe_n), .INP_DIS(c_dis[89]), .DM(p_io89_dm),
+        .PAD(io[89]), .IN(c_in[89]), .OUT(p_io89_o), .OE_N(p_io89_oe_n), .INP_DIS(p_io89_dis), .DM(p_io89_dm),
         .SLOW(c_slow[89]), .VTRIP_SEL(c_vtrip[89]), .IB_MODE_SEL(p_io89_zero), .HLD_OVR(p_io89_zero),
         .ANALOG_EN(p_io89_zero), .ANALOG_SEL(p_io89_zero), .ANALOG_POL(p_io89_zero), .ENABLE_VDDIO(p_io89_one),
         .TIE_HI_ESD(p_io89_hv1), .TIE_LO_ESD(p_io89_hv0),
@@ -1897,13 +1987,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io90_dm = c_oe[90] ? 3'b110 : p_io90_keep ? 3'b111 : c_pu[90] ? 3'b010 : c_pd[90] ? 3'b011 : 3'b001;
     wire p_io90_oe_n = ~(c_oe[90] | c_pu[90] | c_pd[90]);
     wire p_io90_o = c_oe[90] ? c_out[90] : p_io90_keep ? c_in[90] : c_pu[90];
+    wire p_io90_dis = c_dis[90] & ~p_io90_keep;   // a keeper senses through the input buffer
     wire p_io90_hv1, p_io90_hv0, p_io90_one, p_io90_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io90_tie (.HI(p_io90_one), .LO(p_io90_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io90 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[90]), .IN(c_in[90]), .OUT(p_io90_o), .OE_N(p_io90_oe_n), .INP_DIS(c_dis[90]), .DM(p_io90_dm),
+        .PAD(io[90]), .IN(c_in[90]), .OUT(p_io90_o), .OE_N(p_io90_oe_n), .INP_DIS(p_io90_dis), .DM(p_io90_dm),
         .SLOW(c_slow[90]), .VTRIP_SEL(c_vtrip[90]), .IB_MODE_SEL(p_io90_zero), .HLD_OVR(p_io90_zero),
         .ANALOG_EN(p_io90_zero), .ANALOG_SEL(p_io90_zero), .ANALOG_POL(p_io90_zero), .ENABLE_VDDIO(p_io90_one),
         .TIE_HI_ESD(p_io90_hv1), .TIE_LO_ESD(p_io90_hv0),
@@ -1916,13 +2007,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io91_dm = c_oe[91] ? 3'b110 : p_io91_keep ? 3'b111 : c_pu[91] ? 3'b010 : c_pd[91] ? 3'b011 : 3'b001;
     wire p_io91_oe_n = ~(c_oe[91] | c_pu[91] | c_pd[91]);
     wire p_io91_o = c_oe[91] ? c_out[91] : p_io91_keep ? c_in[91] : c_pu[91];
+    wire p_io91_dis = c_dis[91] & ~p_io91_keep;   // a keeper senses through the input buffer
     wire p_io91_hv1, p_io91_hv0, p_io91_one, p_io91_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io91_tie (.HI(p_io91_one), .LO(p_io91_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io91 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[91]), .IN(c_in[91]), .OUT(p_io91_o), .OE_N(p_io91_oe_n), .INP_DIS(c_dis[91]), .DM(p_io91_dm),
+        .PAD(io[91]), .IN(c_in[91]), .OUT(p_io91_o), .OE_N(p_io91_oe_n), .INP_DIS(p_io91_dis), .DM(p_io91_dm),
         .SLOW(c_slow[91]), .VTRIP_SEL(c_vtrip[91]), .IB_MODE_SEL(p_io91_zero), .HLD_OVR(p_io91_zero),
         .ANALOG_EN(p_io91_zero), .ANALOG_SEL(p_io91_zero), .ANALOG_POL(p_io91_zero), .ENABLE_VDDIO(p_io91_one),
         .TIE_HI_ESD(p_io91_hv1), .TIE_LO_ESD(p_io91_hv0),
@@ -1935,13 +2027,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io92_dm = c_oe[92] ? 3'b110 : p_io92_keep ? 3'b111 : c_pu[92] ? 3'b010 : c_pd[92] ? 3'b011 : 3'b001;
     wire p_io92_oe_n = ~(c_oe[92] | c_pu[92] | c_pd[92]);
     wire p_io92_o = c_oe[92] ? c_out[92] : p_io92_keep ? c_in[92] : c_pu[92];
+    wire p_io92_dis = c_dis[92] & ~p_io92_keep;   // a keeper senses through the input buffer
     wire p_io92_hv1, p_io92_hv0, p_io92_one, p_io92_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io92_tie (.HI(p_io92_one), .LO(p_io92_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io92 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[92]), .IN(c_in[92]), .OUT(p_io92_o), .OE_N(p_io92_oe_n), .INP_DIS(c_dis[92]), .DM(p_io92_dm),
+        .PAD(io[92]), .IN(c_in[92]), .OUT(p_io92_o), .OE_N(p_io92_oe_n), .INP_DIS(p_io92_dis), .DM(p_io92_dm),
         .SLOW(c_slow[92]), .VTRIP_SEL(c_vtrip[92]), .IB_MODE_SEL(p_io92_zero), .HLD_OVR(p_io92_zero),
         .ANALOG_EN(p_io92_zero), .ANALOG_SEL(p_io92_zero), .ANALOG_POL(p_io92_zero), .ENABLE_VDDIO(p_io92_one),
         .TIE_HI_ESD(p_io92_hv1), .TIE_LO_ESD(p_io92_hv0),
@@ -1954,13 +2047,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io93_dm = c_oe[93] ? 3'b110 : p_io93_keep ? 3'b111 : c_pu[93] ? 3'b010 : c_pd[93] ? 3'b011 : 3'b001;
     wire p_io93_oe_n = ~(c_oe[93] | c_pu[93] | c_pd[93]);
     wire p_io93_o = c_oe[93] ? c_out[93] : p_io93_keep ? c_in[93] : c_pu[93];
+    wire p_io93_dis = c_dis[93] & ~p_io93_keep;   // a keeper senses through the input buffer
     wire p_io93_hv1, p_io93_hv0, p_io93_one, p_io93_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io93_tie (.HI(p_io93_one), .LO(p_io93_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io93 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[93]), .IN(c_in[93]), .OUT(p_io93_o), .OE_N(p_io93_oe_n), .INP_DIS(c_dis[93]), .DM(p_io93_dm),
+        .PAD(io[93]), .IN(c_in[93]), .OUT(p_io93_o), .OE_N(p_io93_oe_n), .INP_DIS(p_io93_dis), .DM(p_io93_dm),
         .SLOW(c_slow[93]), .VTRIP_SEL(c_vtrip[93]), .IB_MODE_SEL(p_io93_zero), .HLD_OVR(p_io93_zero),
         .ANALOG_EN(p_io93_zero), .ANALOG_SEL(p_io93_zero), .ANALOG_POL(p_io93_zero), .ENABLE_VDDIO(p_io93_one),
         .TIE_HI_ESD(p_io93_hv1), .TIE_LO_ESD(p_io93_hv0),
@@ -1973,13 +2067,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io94_dm = c_oe[94] ? 3'b110 : p_io94_keep ? 3'b111 : c_pu[94] ? 3'b010 : c_pd[94] ? 3'b011 : 3'b001;
     wire p_io94_oe_n = ~(c_oe[94] | c_pu[94] | c_pd[94]);
     wire p_io94_o = c_oe[94] ? c_out[94] : p_io94_keep ? c_in[94] : c_pu[94];
+    wire p_io94_dis = c_dis[94] & ~p_io94_keep;   // a keeper senses through the input buffer
     wire p_io94_hv1, p_io94_hv0, p_io94_one, p_io94_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io94_tie (.HI(p_io94_one), .LO(p_io94_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io94 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[94]), .IN(c_in[94]), .OUT(p_io94_o), .OE_N(p_io94_oe_n), .INP_DIS(c_dis[94]), .DM(p_io94_dm),
+        .PAD(io[94]), .IN(c_in[94]), .OUT(p_io94_o), .OE_N(p_io94_oe_n), .INP_DIS(p_io94_dis), .DM(p_io94_dm),
         .SLOW(c_slow[94]), .VTRIP_SEL(c_vtrip[94]), .IB_MODE_SEL(p_io94_zero), .HLD_OVR(p_io94_zero),
         .ANALOG_EN(p_io94_zero), .ANALOG_SEL(p_io94_zero), .ANALOG_POL(p_io94_zero), .ENABLE_VDDIO(p_io94_one),
         .TIE_HI_ESD(p_io94_hv1), .TIE_LO_ESD(p_io94_hv0),
@@ -1992,13 +2087,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io95_dm = c_oe[95] ? 3'b110 : p_io95_keep ? 3'b111 : c_pu[95] ? 3'b010 : c_pd[95] ? 3'b011 : 3'b001;
     wire p_io95_oe_n = ~(c_oe[95] | c_pu[95] | c_pd[95]);
     wire p_io95_o = c_oe[95] ? c_out[95] : p_io95_keep ? c_in[95] : c_pu[95];
+    wire p_io95_dis = c_dis[95] & ~p_io95_keep;   // a keeper senses through the input buffer
     wire p_io95_hv1, p_io95_hv0, p_io95_one, p_io95_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io95_tie (.HI(p_io95_one), .LO(p_io95_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io95 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[95]), .IN(c_in[95]), .OUT(p_io95_o), .OE_N(p_io95_oe_n), .INP_DIS(c_dis[95]), .DM(p_io95_dm),
+        .PAD(io[95]), .IN(c_in[95]), .OUT(p_io95_o), .OE_N(p_io95_oe_n), .INP_DIS(p_io95_dis), .DM(p_io95_dm),
         .SLOW(c_slow[95]), .VTRIP_SEL(c_vtrip[95]), .IB_MODE_SEL(p_io95_zero), .HLD_OVR(p_io95_zero),
         .ANALOG_EN(p_io95_zero), .ANALOG_SEL(p_io95_zero), .ANALOG_POL(p_io95_zero), .ENABLE_VDDIO(p_io95_one),
         .TIE_HI_ESD(p_io95_hv1), .TIE_LO_ESD(p_io95_hv0),
@@ -2011,13 +2107,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io96_dm = c_oe[96] ? 3'b110 : p_io96_keep ? 3'b111 : c_pu[96] ? 3'b010 : c_pd[96] ? 3'b011 : 3'b001;
     wire p_io96_oe_n = ~(c_oe[96] | c_pu[96] | c_pd[96]);
     wire p_io96_o = c_oe[96] ? c_out[96] : p_io96_keep ? c_in[96] : c_pu[96];
+    wire p_io96_dis = c_dis[96] & ~p_io96_keep;   // a keeper senses through the input buffer
     wire p_io96_hv1, p_io96_hv0, p_io96_one, p_io96_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io96_tie (.HI(p_io96_one), .LO(p_io96_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io96 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[96]), .IN(c_in[96]), .OUT(p_io96_o), .OE_N(p_io96_oe_n), .INP_DIS(c_dis[96]), .DM(p_io96_dm),
+        .PAD(io[96]), .IN(c_in[96]), .OUT(p_io96_o), .OE_N(p_io96_oe_n), .INP_DIS(p_io96_dis), .DM(p_io96_dm),
         .SLOW(c_slow[96]), .VTRIP_SEL(c_vtrip[96]), .IB_MODE_SEL(p_io96_zero), .HLD_OVR(p_io96_zero),
         .ANALOG_EN(p_io96_zero), .ANALOG_SEL(p_io96_zero), .ANALOG_POL(p_io96_zero), .ENABLE_VDDIO(p_io96_one),
         .TIE_HI_ESD(p_io96_hv1), .TIE_LO_ESD(p_io96_hv0),
@@ -2030,13 +2127,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io97_dm = c_oe[97] ? 3'b110 : p_io97_keep ? 3'b111 : c_pu[97] ? 3'b010 : c_pd[97] ? 3'b011 : 3'b001;
     wire p_io97_oe_n = ~(c_oe[97] | c_pu[97] | c_pd[97]);
     wire p_io97_o = c_oe[97] ? c_out[97] : p_io97_keep ? c_in[97] : c_pu[97];
+    wire p_io97_dis = c_dis[97] & ~p_io97_keep;   // a keeper senses through the input buffer
     wire p_io97_hv1, p_io97_hv0, p_io97_one, p_io97_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io97_tie (.HI(p_io97_one), .LO(p_io97_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io97 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[97]), .IN(c_in[97]), .OUT(p_io97_o), .OE_N(p_io97_oe_n), .INP_DIS(c_dis[97]), .DM(p_io97_dm),
+        .PAD(io[97]), .IN(c_in[97]), .OUT(p_io97_o), .OE_N(p_io97_oe_n), .INP_DIS(p_io97_dis), .DM(p_io97_dm),
         .SLOW(c_slow[97]), .VTRIP_SEL(c_vtrip[97]), .IB_MODE_SEL(p_io97_zero), .HLD_OVR(p_io97_zero),
         .ANALOG_EN(p_io97_zero), .ANALOG_SEL(p_io97_zero), .ANALOG_POL(p_io97_zero), .ENABLE_VDDIO(p_io97_one),
         .TIE_HI_ESD(p_io97_hv1), .TIE_LO_ESD(p_io97_hv0),
@@ -2049,13 +2147,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io98_dm = c_oe[98] ? 3'b110 : p_io98_keep ? 3'b111 : c_pu[98] ? 3'b010 : c_pd[98] ? 3'b011 : 3'b001;
     wire p_io98_oe_n = ~(c_oe[98] | c_pu[98] | c_pd[98]);
     wire p_io98_o = c_oe[98] ? c_out[98] : p_io98_keep ? c_in[98] : c_pu[98];
+    wire p_io98_dis = c_dis[98] & ~p_io98_keep;   // a keeper senses through the input buffer
     wire p_io98_hv1, p_io98_hv0, p_io98_one, p_io98_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io98_tie (.HI(p_io98_one), .LO(p_io98_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io98 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[98]), .IN(c_in[98]), .OUT(p_io98_o), .OE_N(p_io98_oe_n), .INP_DIS(c_dis[98]), .DM(p_io98_dm),
+        .PAD(io[98]), .IN(c_in[98]), .OUT(p_io98_o), .OE_N(p_io98_oe_n), .INP_DIS(p_io98_dis), .DM(p_io98_dm),
         .SLOW(c_slow[98]), .VTRIP_SEL(c_vtrip[98]), .IB_MODE_SEL(p_io98_zero), .HLD_OVR(p_io98_zero),
         .ANALOG_EN(p_io98_zero), .ANALOG_SEL(p_io98_zero), .ANALOG_POL(p_io98_zero), .ENABLE_VDDIO(p_io98_one),
         .TIE_HI_ESD(p_io98_hv1), .TIE_LO_ESD(p_io98_hv0),
@@ -2068,13 +2167,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io99_dm = c_oe[99] ? 3'b110 : p_io99_keep ? 3'b111 : c_pu[99] ? 3'b010 : c_pd[99] ? 3'b011 : 3'b001;
     wire p_io99_oe_n = ~(c_oe[99] | c_pu[99] | c_pd[99]);
     wire p_io99_o = c_oe[99] ? c_out[99] : p_io99_keep ? c_in[99] : c_pu[99];
+    wire p_io99_dis = c_dis[99] & ~p_io99_keep;   // a keeper senses through the input buffer
     wire p_io99_hv1, p_io99_hv0, p_io99_one, p_io99_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io99_tie (.HI(p_io99_one), .LO(p_io99_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io99 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[99]), .IN(c_in[99]), .OUT(p_io99_o), .OE_N(p_io99_oe_n), .INP_DIS(c_dis[99]), .DM(p_io99_dm),
+        .PAD(io[99]), .IN(c_in[99]), .OUT(p_io99_o), .OE_N(p_io99_oe_n), .INP_DIS(p_io99_dis), .DM(p_io99_dm),
         .SLOW(c_slow[99]), .VTRIP_SEL(c_vtrip[99]), .IB_MODE_SEL(p_io99_zero), .HLD_OVR(p_io99_zero),
         .ANALOG_EN(p_io99_zero), .ANALOG_SEL(p_io99_zero), .ANALOG_POL(p_io99_zero), .ENABLE_VDDIO(p_io99_one),
         .TIE_HI_ESD(p_io99_hv1), .TIE_LO_ESD(p_io99_hv0),
@@ -2087,13 +2187,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io100_dm = c_oe[100] ? 3'b110 : p_io100_keep ? 3'b111 : c_pu[100] ? 3'b010 : c_pd[100] ? 3'b011 : 3'b001;
     wire p_io100_oe_n = ~(c_oe[100] | c_pu[100] | c_pd[100]);
     wire p_io100_o = c_oe[100] ? c_out[100] : p_io100_keep ? c_in[100] : c_pu[100];
+    wire p_io100_dis = c_dis[100] & ~p_io100_keep;   // a keeper senses through the input buffer
     wire p_io100_hv1, p_io100_hv0, p_io100_one, p_io100_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io100_tie (.HI(p_io100_one), .LO(p_io100_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io100 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[100]), .IN(c_in[100]), .OUT(p_io100_o), .OE_N(p_io100_oe_n), .INP_DIS(c_dis[100]), .DM(p_io100_dm),
+        .PAD(io[100]), .IN(c_in[100]), .OUT(p_io100_o), .OE_N(p_io100_oe_n), .INP_DIS(p_io100_dis), .DM(p_io100_dm),
         .SLOW(c_slow[100]), .VTRIP_SEL(c_vtrip[100]), .IB_MODE_SEL(p_io100_zero), .HLD_OVR(p_io100_zero),
         .ANALOG_EN(p_io100_zero), .ANALOG_SEL(p_io100_zero), .ANALOG_POL(p_io100_zero), .ENABLE_VDDIO(p_io100_one),
         .TIE_HI_ESD(p_io100_hv1), .TIE_LO_ESD(p_io100_hv0),
@@ -2106,13 +2207,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io101_dm = c_oe[101] ? 3'b110 : p_io101_keep ? 3'b111 : c_pu[101] ? 3'b010 : c_pd[101] ? 3'b011 : 3'b001;
     wire p_io101_oe_n = ~(c_oe[101] | c_pu[101] | c_pd[101]);
     wire p_io101_o = c_oe[101] ? c_out[101] : p_io101_keep ? c_in[101] : c_pu[101];
+    wire p_io101_dis = c_dis[101] & ~p_io101_keep;   // a keeper senses through the input buffer
     wire p_io101_hv1, p_io101_hv0, p_io101_one, p_io101_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io101_tie (.HI(p_io101_one), .LO(p_io101_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io101 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[101]), .IN(c_in[101]), .OUT(p_io101_o), .OE_N(p_io101_oe_n), .INP_DIS(c_dis[101]), .DM(p_io101_dm),
+        .PAD(io[101]), .IN(c_in[101]), .OUT(p_io101_o), .OE_N(p_io101_oe_n), .INP_DIS(p_io101_dis), .DM(p_io101_dm),
         .SLOW(c_slow[101]), .VTRIP_SEL(c_vtrip[101]), .IB_MODE_SEL(p_io101_zero), .HLD_OVR(p_io101_zero),
         .ANALOG_EN(p_io101_zero), .ANALOG_SEL(p_io101_zero), .ANALOG_POL(p_io101_zero), .ENABLE_VDDIO(p_io101_one),
         .TIE_HI_ESD(p_io101_hv1), .TIE_LO_ESD(p_io101_hv0),
@@ -2125,13 +2227,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io102_dm = c_oe[102] ? 3'b110 : p_io102_keep ? 3'b111 : c_pu[102] ? 3'b010 : c_pd[102] ? 3'b011 : 3'b001;
     wire p_io102_oe_n = ~(c_oe[102] | c_pu[102] | c_pd[102]);
     wire p_io102_o = c_oe[102] ? c_out[102] : p_io102_keep ? c_in[102] : c_pu[102];
+    wire p_io102_dis = c_dis[102] & ~p_io102_keep;   // a keeper senses through the input buffer
     wire p_io102_hv1, p_io102_hv0, p_io102_one, p_io102_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io102_tie (.HI(p_io102_one), .LO(p_io102_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io102 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[102]), .IN(c_in[102]), .OUT(p_io102_o), .OE_N(p_io102_oe_n), .INP_DIS(c_dis[102]), .DM(p_io102_dm),
+        .PAD(io[102]), .IN(c_in[102]), .OUT(p_io102_o), .OE_N(p_io102_oe_n), .INP_DIS(p_io102_dis), .DM(p_io102_dm),
         .SLOW(c_slow[102]), .VTRIP_SEL(c_vtrip[102]), .IB_MODE_SEL(p_io102_zero), .HLD_OVR(p_io102_zero),
         .ANALOG_EN(p_io102_zero), .ANALOG_SEL(p_io102_zero), .ANALOG_POL(p_io102_zero), .ENABLE_VDDIO(p_io102_one),
         .TIE_HI_ESD(p_io102_hv1), .TIE_LO_ESD(p_io102_hv0),
@@ -2144,13 +2247,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io103_dm = c_oe[103] ? 3'b110 : p_io103_keep ? 3'b111 : c_pu[103] ? 3'b010 : c_pd[103] ? 3'b011 : 3'b001;
     wire p_io103_oe_n = ~(c_oe[103] | c_pu[103] | c_pd[103]);
     wire p_io103_o = c_oe[103] ? c_out[103] : p_io103_keep ? c_in[103] : c_pu[103];
+    wire p_io103_dis = c_dis[103] & ~p_io103_keep;   // a keeper senses through the input buffer
     wire p_io103_hv1, p_io103_hv0, p_io103_one, p_io103_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io103_tie (.HI(p_io103_one), .LO(p_io103_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io103 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[103]), .IN(c_in[103]), .OUT(p_io103_o), .OE_N(p_io103_oe_n), .INP_DIS(c_dis[103]), .DM(p_io103_dm),
+        .PAD(io[103]), .IN(c_in[103]), .OUT(p_io103_o), .OE_N(p_io103_oe_n), .INP_DIS(p_io103_dis), .DM(p_io103_dm),
         .SLOW(c_slow[103]), .VTRIP_SEL(c_vtrip[103]), .IB_MODE_SEL(p_io103_zero), .HLD_OVR(p_io103_zero),
         .ANALOG_EN(p_io103_zero), .ANALOG_SEL(p_io103_zero), .ANALOG_POL(p_io103_zero), .ENABLE_VDDIO(p_io103_one),
         .TIE_HI_ESD(p_io103_hv1), .TIE_LO_ESD(p_io103_hv0),
@@ -2163,13 +2267,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io104_dm = c_oe[104] ? 3'b110 : p_io104_keep ? 3'b111 : c_pu[104] ? 3'b010 : c_pd[104] ? 3'b011 : 3'b001;
     wire p_io104_oe_n = ~(c_oe[104] | c_pu[104] | c_pd[104]);
     wire p_io104_o = c_oe[104] ? c_out[104] : p_io104_keep ? c_in[104] : c_pu[104];
+    wire p_io104_dis = c_dis[104] & ~p_io104_keep;   // a keeper senses through the input buffer
     wire p_io104_hv1, p_io104_hv0, p_io104_one, p_io104_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io104_tie (.HI(p_io104_one), .LO(p_io104_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io104 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[104]), .IN(c_in[104]), .OUT(p_io104_o), .OE_N(p_io104_oe_n), .INP_DIS(c_dis[104]), .DM(p_io104_dm),
+        .PAD(io[104]), .IN(c_in[104]), .OUT(p_io104_o), .OE_N(p_io104_oe_n), .INP_DIS(p_io104_dis), .DM(p_io104_dm),
         .SLOW(c_slow[104]), .VTRIP_SEL(c_vtrip[104]), .IB_MODE_SEL(p_io104_zero), .HLD_OVR(p_io104_zero),
         .ANALOG_EN(p_io104_zero), .ANALOG_SEL(p_io104_zero), .ANALOG_POL(p_io104_zero), .ENABLE_VDDIO(p_io104_one),
         .TIE_HI_ESD(p_io104_hv1), .TIE_LO_ESD(p_io104_hv0),
@@ -2182,13 +2287,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io105_dm = c_oe[105] ? 3'b110 : p_io105_keep ? 3'b111 : c_pu[105] ? 3'b010 : c_pd[105] ? 3'b011 : 3'b001;
     wire p_io105_oe_n = ~(c_oe[105] | c_pu[105] | c_pd[105]);
     wire p_io105_o = c_oe[105] ? c_out[105] : p_io105_keep ? c_in[105] : c_pu[105];
+    wire p_io105_dis = c_dis[105] & ~p_io105_keep;   // a keeper senses through the input buffer
     wire p_io105_hv1, p_io105_hv0, p_io105_one, p_io105_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io105_tie (.HI(p_io105_one), .LO(p_io105_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io105 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[105]), .IN(c_in[105]), .OUT(p_io105_o), .OE_N(p_io105_oe_n), .INP_DIS(c_dis[105]), .DM(p_io105_dm),
+        .PAD(io[105]), .IN(c_in[105]), .OUT(p_io105_o), .OE_N(p_io105_oe_n), .INP_DIS(p_io105_dis), .DM(p_io105_dm),
         .SLOW(c_slow[105]), .VTRIP_SEL(c_vtrip[105]), .IB_MODE_SEL(p_io105_zero), .HLD_OVR(p_io105_zero),
         .ANALOG_EN(p_io105_zero), .ANALOG_SEL(p_io105_zero), .ANALOG_POL(p_io105_zero), .ENABLE_VDDIO(p_io105_one),
         .TIE_HI_ESD(p_io105_hv1), .TIE_LO_ESD(p_io105_hv0),
@@ -2201,13 +2307,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io106_dm = c_oe[106] ? 3'b110 : p_io106_keep ? 3'b111 : c_pu[106] ? 3'b010 : c_pd[106] ? 3'b011 : 3'b001;
     wire p_io106_oe_n = ~(c_oe[106] | c_pu[106] | c_pd[106]);
     wire p_io106_o = c_oe[106] ? c_out[106] : p_io106_keep ? c_in[106] : c_pu[106];
+    wire p_io106_dis = c_dis[106] & ~p_io106_keep;   // a keeper senses through the input buffer
     wire p_io106_hv1, p_io106_hv0, p_io106_one, p_io106_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io106_tie (.HI(p_io106_one), .LO(p_io106_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io106 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[106]), .IN(c_in[106]), .OUT(p_io106_o), .OE_N(p_io106_oe_n), .INP_DIS(c_dis[106]), .DM(p_io106_dm),
+        .PAD(io[106]), .IN(c_in[106]), .OUT(p_io106_o), .OE_N(p_io106_oe_n), .INP_DIS(p_io106_dis), .DM(p_io106_dm),
         .SLOW(c_slow[106]), .VTRIP_SEL(c_vtrip[106]), .IB_MODE_SEL(p_io106_zero), .HLD_OVR(p_io106_zero),
         .ANALOG_EN(p_io106_zero), .ANALOG_SEL(p_io106_zero), .ANALOG_POL(p_io106_zero), .ENABLE_VDDIO(p_io106_one),
         .TIE_HI_ESD(p_io106_hv1), .TIE_LO_ESD(p_io106_hv0),
@@ -2220,13 +2327,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io107_dm = c_oe[107] ? 3'b110 : p_io107_keep ? 3'b111 : c_pu[107] ? 3'b010 : c_pd[107] ? 3'b011 : 3'b001;
     wire p_io107_oe_n = ~(c_oe[107] | c_pu[107] | c_pd[107]);
     wire p_io107_o = c_oe[107] ? c_out[107] : p_io107_keep ? c_in[107] : c_pu[107];
+    wire p_io107_dis = c_dis[107] & ~p_io107_keep;   // a keeper senses through the input buffer
     wire p_io107_hv1, p_io107_hv0, p_io107_one, p_io107_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io107_tie (.HI(p_io107_one), .LO(p_io107_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io107 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[107]), .IN(c_in[107]), .OUT(p_io107_o), .OE_N(p_io107_oe_n), .INP_DIS(c_dis[107]), .DM(p_io107_dm),
+        .PAD(io[107]), .IN(c_in[107]), .OUT(p_io107_o), .OE_N(p_io107_oe_n), .INP_DIS(p_io107_dis), .DM(p_io107_dm),
         .SLOW(c_slow[107]), .VTRIP_SEL(c_vtrip[107]), .IB_MODE_SEL(p_io107_zero), .HLD_OVR(p_io107_zero),
         .ANALOG_EN(p_io107_zero), .ANALOG_SEL(p_io107_zero), .ANALOG_POL(p_io107_zero), .ENABLE_VDDIO(p_io107_one),
         .TIE_HI_ESD(p_io107_hv1), .TIE_LO_ESD(p_io107_hv0),
@@ -2239,13 +2347,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io108_dm = c_oe[108] ? 3'b110 : p_io108_keep ? 3'b111 : c_pu[108] ? 3'b010 : c_pd[108] ? 3'b011 : 3'b001;
     wire p_io108_oe_n = ~(c_oe[108] | c_pu[108] | c_pd[108]);
     wire p_io108_o = c_oe[108] ? c_out[108] : p_io108_keep ? c_in[108] : c_pu[108];
+    wire p_io108_dis = c_dis[108] & ~p_io108_keep;   // a keeper senses through the input buffer
     wire p_io108_hv1, p_io108_hv0, p_io108_one, p_io108_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io108_tie (.HI(p_io108_one), .LO(p_io108_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io108 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[108]), .IN(c_in[108]), .OUT(p_io108_o), .OE_N(p_io108_oe_n), .INP_DIS(c_dis[108]), .DM(p_io108_dm),
+        .PAD(io[108]), .IN(c_in[108]), .OUT(p_io108_o), .OE_N(p_io108_oe_n), .INP_DIS(p_io108_dis), .DM(p_io108_dm),
         .SLOW(c_slow[108]), .VTRIP_SEL(c_vtrip[108]), .IB_MODE_SEL(p_io108_zero), .HLD_OVR(p_io108_zero),
         .ANALOG_EN(p_io108_zero), .ANALOG_SEL(p_io108_zero), .ANALOG_POL(p_io108_zero), .ENABLE_VDDIO(p_io108_one),
         .TIE_HI_ESD(p_io108_hv1), .TIE_LO_ESD(p_io108_hv0),
@@ -2258,13 +2367,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io109_dm = c_oe[109] ? 3'b110 : p_io109_keep ? 3'b111 : c_pu[109] ? 3'b010 : c_pd[109] ? 3'b011 : 3'b001;
     wire p_io109_oe_n = ~(c_oe[109] | c_pu[109] | c_pd[109]);
     wire p_io109_o = c_oe[109] ? c_out[109] : p_io109_keep ? c_in[109] : c_pu[109];
+    wire p_io109_dis = c_dis[109] & ~p_io109_keep;   // a keeper senses through the input buffer
     wire p_io109_hv1, p_io109_hv0, p_io109_one, p_io109_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io109_tie (.HI(p_io109_one), .LO(p_io109_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io109 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[109]), .IN(c_in[109]), .OUT(p_io109_o), .OE_N(p_io109_oe_n), .INP_DIS(c_dis[109]), .DM(p_io109_dm),
+        .PAD(io[109]), .IN(c_in[109]), .OUT(p_io109_o), .OE_N(p_io109_oe_n), .INP_DIS(p_io109_dis), .DM(p_io109_dm),
         .SLOW(c_slow[109]), .VTRIP_SEL(c_vtrip[109]), .IB_MODE_SEL(p_io109_zero), .HLD_OVR(p_io109_zero),
         .ANALOG_EN(p_io109_zero), .ANALOG_SEL(p_io109_zero), .ANALOG_POL(p_io109_zero), .ENABLE_VDDIO(p_io109_one),
         .TIE_HI_ESD(p_io109_hv1), .TIE_LO_ESD(p_io109_hv0),
@@ -2277,13 +2387,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io110_dm = c_oe[110] ? 3'b110 : p_io110_keep ? 3'b111 : c_pu[110] ? 3'b010 : c_pd[110] ? 3'b011 : 3'b001;
     wire p_io110_oe_n = ~(c_oe[110] | c_pu[110] | c_pd[110]);
     wire p_io110_o = c_oe[110] ? c_out[110] : p_io110_keep ? c_in[110] : c_pu[110];
+    wire p_io110_dis = c_dis[110] & ~p_io110_keep;   // a keeper senses through the input buffer
     wire p_io110_hv1, p_io110_hv0, p_io110_one, p_io110_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io110_tie (.HI(p_io110_one), .LO(p_io110_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io110 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[110]), .IN(c_in[110]), .OUT(p_io110_o), .OE_N(p_io110_oe_n), .INP_DIS(c_dis[110]), .DM(p_io110_dm),
+        .PAD(io[110]), .IN(c_in[110]), .OUT(p_io110_o), .OE_N(p_io110_oe_n), .INP_DIS(p_io110_dis), .DM(p_io110_dm),
         .SLOW(c_slow[110]), .VTRIP_SEL(c_vtrip[110]), .IB_MODE_SEL(p_io110_zero), .HLD_OVR(p_io110_zero),
         .ANALOG_EN(p_io110_zero), .ANALOG_SEL(p_io110_zero), .ANALOG_POL(p_io110_zero), .ENABLE_VDDIO(p_io110_one),
         .TIE_HI_ESD(p_io110_hv1), .TIE_LO_ESD(p_io110_hv0),
@@ -2296,13 +2407,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io111_dm = c_oe[111] ? 3'b110 : p_io111_keep ? 3'b111 : c_pu[111] ? 3'b010 : c_pd[111] ? 3'b011 : 3'b001;
     wire p_io111_oe_n = ~(c_oe[111] | c_pu[111] | c_pd[111]);
     wire p_io111_o = c_oe[111] ? c_out[111] : p_io111_keep ? c_in[111] : c_pu[111];
+    wire p_io111_dis = c_dis[111] & ~p_io111_keep;   // a keeper senses through the input buffer
     wire p_io111_hv1, p_io111_hv0, p_io111_one, p_io111_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io111_tie (.HI(p_io111_one), .LO(p_io111_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io111 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[111]), .IN(c_in[111]), .OUT(p_io111_o), .OE_N(p_io111_oe_n), .INP_DIS(c_dis[111]), .DM(p_io111_dm),
+        .PAD(io[111]), .IN(c_in[111]), .OUT(p_io111_o), .OE_N(p_io111_oe_n), .INP_DIS(p_io111_dis), .DM(p_io111_dm),
         .SLOW(c_slow[111]), .VTRIP_SEL(c_vtrip[111]), .IB_MODE_SEL(p_io111_zero), .HLD_OVR(p_io111_zero),
         .ANALOG_EN(p_io111_zero), .ANALOG_SEL(p_io111_zero), .ANALOG_POL(p_io111_zero), .ENABLE_VDDIO(p_io111_one),
         .TIE_HI_ESD(p_io111_hv1), .TIE_LO_ESD(p_io111_hv0),
@@ -2315,13 +2427,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io112_dm = c_oe[112] ? 3'b110 : p_io112_keep ? 3'b111 : c_pu[112] ? 3'b010 : c_pd[112] ? 3'b011 : 3'b001;
     wire p_io112_oe_n = ~(c_oe[112] | c_pu[112] | c_pd[112]);
     wire p_io112_o = c_oe[112] ? c_out[112] : p_io112_keep ? c_in[112] : c_pu[112];
+    wire p_io112_dis = c_dis[112] & ~p_io112_keep;   // a keeper senses through the input buffer
     wire p_io112_hv1, p_io112_hv0, p_io112_one, p_io112_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io112_tie (.HI(p_io112_one), .LO(p_io112_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io112 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[112]), .IN(c_in[112]), .OUT(p_io112_o), .OE_N(p_io112_oe_n), .INP_DIS(c_dis[112]), .DM(p_io112_dm),
+        .PAD(io[112]), .IN(c_in[112]), .OUT(p_io112_o), .OE_N(p_io112_oe_n), .INP_DIS(p_io112_dis), .DM(p_io112_dm),
         .SLOW(c_slow[112]), .VTRIP_SEL(c_vtrip[112]), .IB_MODE_SEL(p_io112_zero), .HLD_OVR(p_io112_zero),
         .ANALOG_EN(p_io112_zero), .ANALOG_SEL(p_io112_zero), .ANALOG_POL(p_io112_zero), .ENABLE_VDDIO(p_io112_one),
         .TIE_HI_ESD(p_io112_hv1), .TIE_LO_ESD(p_io112_hv0),
@@ -2334,13 +2447,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io113_dm = c_oe[113] ? 3'b110 : p_io113_keep ? 3'b111 : c_pu[113] ? 3'b010 : c_pd[113] ? 3'b011 : 3'b001;
     wire p_io113_oe_n = ~(c_oe[113] | c_pu[113] | c_pd[113]);
     wire p_io113_o = c_oe[113] ? c_out[113] : p_io113_keep ? c_in[113] : c_pu[113];
+    wire p_io113_dis = c_dis[113] & ~p_io113_keep;   // a keeper senses through the input buffer
     wire p_io113_hv1, p_io113_hv0, p_io113_one, p_io113_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io113_tie (.HI(p_io113_one), .LO(p_io113_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io113 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[113]), .IN(c_in[113]), .OUT(p_io113_o), .OE_N(p_io113_oe_n), .INP_DIS(c_dis[113]), .DM(p_io113_dm),
+        .PAD(io[113]), .IN(c_in[113]), .OUT(p_io113_o), .OE_N(p_io113_oe_n), .INP_DIS(p_io113_dis), .DM(p_io113_dm),
         .SLOW(c_slow[113]), .VTRIP_SEL(c_vtrip[113]), .IB_MODE_SEL(p_io113_zero), .HLD_OVR(p_io113_zero),
         .ANALOG_EN(p_io113_zero), .ANALOG_SEL(p_io113_zero), .ANALOG_POL(p_io113_zero), .ENABLE_VDDIO(p_io113_one),
         .TIE_HI_ESD(p_io113_hv1), .TIE_LO_ESD(p_io113_hv0),
@@ -2353,13 +2467,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io114_dm = c_oe[114] ? 3'b110 : p_io114_keep ? 3'b111 : c_pu[114] ? 3'b010 : c_pd[114] ? 3'b011 : 3'b001;
     wire p_io114_oe_n = ~(c_oe[114] | c_pu[114] | c_pd[114]);
     wire p_io114_o = c_oe[114] ? c_out[114] : p_io114_keep ? c_in[114] : c_pu[114];
+    wire p_io114_dis = c_dis[114] & ~p_io114_keep;   // a keeper senses through the input buffer
     wire p_io114_hv1, p_io114_hv0, p_io114_one, p_io114_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io114_tie (.HI(p_io114_one), .LO(p_io114_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io114 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[114]), .IN(c_in[114]), .OUT(p_io114_o), .OE_N(p_io114_oe_n), .INP_DIS(c_dis[114]), .DM(p_io114_dm),
+        .PAD(io[114]), .IN(c_in[114]), .OUT(p_io114_o), .OE_N(p_io114_oe_n), .INP_DIS(p_io114_dis), .DM(p_io114_dm),
         .SLOW(c_slow[114]), .VTRIP_SEL(c_vtrip[114]), .IB_MODE_SEL(p_io114_zero), .HLD_OVR(p_io114_zero),
         .ANALOG_EN(p_io114_zero), .ANALOG_SEL(p_io114_zero), .ANALOG_POL(p_io114_zero), .ENABLE_VDDIO(p_io114_one),
         .TIE_HI_ESD(p_io114_hv1), .TIE_LO_ESD(p_io114_hv0),
@@ -2372,13 +2487,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io115_dm = c_oe[115] ? 3'b110 : p_io115_keep ? 3'b111 : c_pu[115] ? 3'b010 : c_pd[115] ? 3'b011 : 3'b001;
     wire p_io115_oe_n = ~(c_oe[115] | c_pu[115] | c_pd[115]);
     wire p_io115_o = c_oe[115] ? c_out[115] : p_io115_keep ? c_in[115] : c_pu[115];
+    wire p_io115_dis = c_dis[115] & ~p_io115_keep;   // a keeper senses through the input buffer
     wire p_io115_hv1, p_io115_hv0, p_io115_one, p_io115_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io115_tie (.HI(p_io115_one), .LO(p_io115_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io115 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[115]), .IN(c_in[115]), .OUT(p_io115_o), .OE_N(p_io115_oe_n), .INP_DIS(c_dis[115]), .DM(p_io115_dm),
+        .PAD(io[115]), .IN(c_in[115]), .OUT(p_io115_o), .OE_N(p_io115_oe_n), .INP_DIS(p_io115_dis), .DM(p_io115_dm),
         .SLOW(c_slow[115]), .VTRIP_SEL(c_vtrip[115]), .IB_MODE_SEL(p_io115_zero), .HLD_OVR(p_io115_zero),
         .ANALOG_EN(p_io115_zero), .ANALOG_SEL(p_io115_zero), .ANALOG_POL(p_io115_zero), .ENABLE_VDDIO(p_io115_one),
         .TIE_HI_ESD(p_io115_hv1), .TIE_LO_ESD(p_io115_hv0),
@@ -2391,13 +2507,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io116_dm = c_oe[116] ? 3'b110 : p_io116_keep ? 3'b111 : c_pu[116] ? 3'b010 : c_pd[116] ? 3'b011 : 3'b001;
     wire p_io116_oe_n = ~(c_oe[116] | c_pu[116] | c_pd[116]);
     wire p_io116_o = c_oe[116] ? c_out[116] : p_io116_keep ? c_in[116] : c_pu[116];
+    wire p_io116_dis = c_dis[116] & ~p_io116_keep;   // a keeper senses through the input buffer
     wire p_io116_hv1, p_io116_hv0, p_io116_one, p_io116_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io116_tie (.HI(p_io116_one), .LO(p_io116_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io116 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[116]), .IN(c_in[116]), .OUT(p_io116_o), .OE_N(p_io116_oe_n), .INP_DIS(c_dis[116]), .DM(p_io116_dm),
+        .PAD(io[116]), .IN(c_in[116]), .OUT(p_io116_o), .OE_N(p_io116_oe_n), .INP_DIS(p_io116_dis), .DM(p_io116_dm),
         .SLOW(c_slow[116]), .VTRIP_SEL(c_vtrip[116]), .IB_MODE_SEL(p_io116_zero), .HLD_OVR(p_io116_zero),
         .ANALOG_EN(p_io116_zero), .ANALOG_SEL(p_io116_zero), .ANALOG_POL(p_io116_zero), .ENABLE_VDDIO(p_io116_one),
         .TIE_HI_ESD(p_io116_hv1), .TIE_LO_ESD(p_io116_hv0),
@@ -2410,13 +2527,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io117_dm = c_oe[117] ? 3'b110 : p_io117_keep ? 3'b111 : c_pu[117] ? 3'b010 : c_pd[117] ? 3'b011 : 3'b001;
     wire p_io117_oe_n = ~(c_oe[117] | c_pu[117] | c_pd[117]);
     wire p_io117_o = c_oe[117] ? c_out[117] : p_io117_keep ? c_in[117] : c_pu[117];
+    wire p_io117_dis = c_dis[117] & ~p_io117_keep;   // a keeper senses through the input buffer
     wire p_io117_hv1, p_io117_hv0, p_io117_one, p_io117_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io117_tie (.HI(p_io117_one), .LO(p_io117_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io117 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[117]), .IN(c_in[117]), .OUT(p_io117_o), .OE_N(p_io117_oe_n), .INP_DIS(c_dis[117]), .DM(p_io117_dm),
+        .PAD(io[117]), .IN(c_in[117]), .OUT(p_io117_o), .OE_N(p_io117_oe_n), .INP_DIS(p_io117_dis), .DM(p_io117_dm),
         .SLOW(c_slow[117]), .VTRIP_SEL(c_vtrip[117]), .IB_MODE_SEL(p_io117_zero), .HLD_OVR(p_io117_zero),
         .ANALOG_EN(p_io117_zero), .ANALOG_SEL(p_io117_zero), .ANALOG_POL(p_io117_zero), .ENABLE_VDDIO(p_io117_one),
         .TIE_HI_ESD(p_io117_hv1), .TIE_LO_ESD(p_io117_hv0),
@@ -2429,13 +2547,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io118_dm = c_oe[118] ? 3'b110 : p_io118_keep ? 3'b111 : c_pu[118] ? 3'b010 : c_pd[118] ? 3'b011 : 3'b001;
     wire p_io118_oe_n = ~(c_oe[118] | c_pu[118] | c_pd[118]);
     wire p_io118_o = c_oe[118] ? c_out[118] : p_io118_keep ? c_in[118] : c_pu[118];
+    wire p_io118_dis = c_dis[118] & ~p_io118_keep;   // a keeper senses through the input buffer
     wire p_io118_hv1, p_io118_hv0, p_io118_one, p_io118_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io118_tie (.HI(p_io118_one), .LO(p_io118_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io118 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[118]), .IN(c_in[118]), .OUT(p_io118_o), .OE_N(p_io118_oe_n), .INP_DIS(c_dis[118]), .DM(p_io118_dm),
+        .PAD(io[118]), .IN(c_in[118]), .OUT(p_io118_o), .OE_N(p_io118_oe_n), .INP_DIS(p_io118_dis), .DM(p_io118_dm),
         .SLOW(c_slow[118]), .VTRIP_SEL(c_vtrip[118]), .IB_MODE_SEL(p_io118_zero), .HLD_OVR(p_io118_zero),
         .ANALOG_EN(p_io118_zero), .ANALOG_SEL(p_io118_zero), .ANALOG_POL(p_io118_zero), .ENABLE_VDDIO(p_io118_one),
         .TIE_HI_ESD(p_io118_hv1), .TIE_LO_ESD(p_io118_hv0),
@@ -2448,13 +2567,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io119_dm = c_oe[119] ? 3'b110 : p_io119_keep ? 3'b111 : c_pu[119] ? 3'b010 : c_pd[119] ? 3'b011 : 3'b001;
     wire p_io119_oe_n = ~(c_oe[119] | c_pu[119] | c_pd[119]);
     wire p_io119_o = c_oe[119] ? c_out[119] : p_io119_keep ? c_in[119] : c_pu[119];
+    wire p_io119_dis = c_dis[119] & ~p_io119_keep;   // a keeper senses through the input buffer
     wire p_io119_hv1, p_io119_hv0, p_io119_one, p_io119_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io119_tie (.HI(p_io119_one), .LO(p_io119_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io119 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[119]), .IN(c_in[119]), .OUT(p_io119_o), .OE_N(p_io119_oe_n), .INP_DIS(c_dis[119]), .DM(p_io119_dm),
+        .PAD(io[119]), .IN(c_in[119]), .OUT(p_io119_o), .OE_N(p_io119_oe_n), .INP_DIS(p_io119_dis), .DM(p_io119_dm),
         .SLOW(c_slow[119]), .VTRIP_SEL(c_vtrip[119]), .IB_MODE_SEL(p_io119_zero), .HLD_OVR(p_io119_zero),
         .ANALOG_EN(p_io119_zero), .ANALOG_SEL(p_io119_zero), .ANALOG_POL(p_io119_zero), .ENABLE_VDDIO(p_io119_one),
         .TIE_HI_ESD(p_io119_hv1), .TIE_LO_ESD(p_io119_hv0),
@@ -2467,13 +2587,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io120_dm = c_oe[120] ? 3'b110 : p_io120_keep ? 3'b111 : c_pu[120] ? 3'b010 : c_pd[120] ? 3'b011 : 3'b001;
     wire p_io120_oe_n = ~(c_oe[120] | c_pu[120] | c_pd[120]);
     wire p_io120_o = c_oe[120] ? c_out[120] : p_io120_keep ? c_in[120] : c_pu[120];
+    wire p_io120_dis = c_dis[120] & ~p_io120_keep;   // a keeper senses through the input buffer
     wire p_io120_hv1, p_io120_hv0, p_io120_one, p_io120_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io120_tie (.HI(p_io120_one), .LO(p_io120_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io120 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[120]), .IN(c_in[120]), .OUT(p_io120_o), .OE_N(p_io120_oe_n), .INP_DIS(c_dis[120]), .DM(p_io120_dm),
+        .PAD(io[120]), .IN(c_in[120]), .OUT(p_io120_o), .OE_N(p_io120_oe_n), .INP_DIS(p_io120_dis), .DM(p_io120_dm),
         .SLOW(c_slow[120]), .VTRIP_SEL(c_vtrip[120]), .IB_MODE_SEL(p_io120_zero), .HLD_OVR(p_io120_zero),
         .ANALOG_EN(p_io120_zero), .ANALOG_SEL(p_io120_zero), .ANALOG_POL(p_io120_zero), .ENABLE_VDDIO(p_io120_one),
         .TIE_HI_ESD(p_io120_hv1), .TIE_LO_ESD(p_io120_hv0),
@@ -2486,13 +2607,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io121_dm = c_oe[121] ? 3'b110 : p_io121_keep ? 3'b111 : c_pu[121] ? 3'b010 : c_pd[121] ? 3'b011 : 3'b001;
     wire p_io121_oe_n = ~(c_oe[121] | c_pu[121] | c_pd[121]);
     wire p_io121_o = c_oe[121] ? c_out[121] : p_io121_keep ? c_in[121] : c_pu[121];
+    wire p_io121_dis = c_dis[121] & ~p_io121_keep;   // a keeper senses through the input buffer
     wire p_io121_hv1, p_io121_hv0, p_io121_one, p_io121_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io121_tie (.HI(p_io121_one), .LO(p_io121_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io121 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[121]), .IN(c_in[121]), .OUT(p_io121_o), .OE_N(p_io121_oe_n), .INP_DIS(c_dis[121]), .DM(p_io121_dm),
+        .PAD(io[121]), .IN(c_in[121]), .OUT(p_io121_o), .OE_N(p_io121_oe_n), .INP_DIS(p_io121_dis), .DM(p_io121_dm),
         .SLOW(c_slow[121]), .VTRIP_SEL(c_vtrip[121]), .IB_MODE_SEL(p_io121_zero), .HLD_OVR(p_io121_zero),
         .ANALOG_EN(p_io121_zero), .ANALOG_SEL(p_io121_zero), .ANALOG_POL(p_io121_zero), .ENABLE_VDDIO(p_io121_one),
         .TIE_HI_ESD(p_io121_hv1), .TIE_LO_ESD(p_io121_hv0),
@@ -2505,13 +2627,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io122_dm = c_oe[122] ? 3'b110 : p_io122_keep ? 3'b111 : c_pu[122] ? 3'b010 : c_pd[122] ? 3'b011 : 3'b001;
     wire p_io122_oe_n = ~(c_oe[122] | c_pu[122] | c_pd[122]);
     wire p_io122_o = c_oe[122] ? c_out[122] : p_io122_keep ? c_in[122] : c_pu[122];
+    wire p_io122_dis = c_dis[122] & ~p_io122_keep;   // a keeper senses through the input buffer
     wire p_io122_hv1, p_io122_hv0, p_io122_one, p_io122_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io122_tie (.HI(p_io122_one), .LO(p_io122_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io122 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[122]), .IN(c_in[122]), .OUT(p_io122_o), .OE_N(p_io122_oe_n), .INP_DIS(c_dis[122]), .DM(p_io122_dm),
+        .PAD(io[122]), .IN(c_in[122]), .OUT(p_io122_o), .OE_N(p_io122_oe_n), .INP_DIS(p_io122_dis), .DM(p_io122_dm),
         .SLOW(c_slow[122]), .VTRIP_SEL(c_vtrip[122]), .IB_MODE_SEL(p_io122_zero), .HLD_OVR(p_io122_zero),
         .ANALOG_EN(p_io122_zero), .ANALOG_SEL(p_io122_zero), .ANALOG_POL(p_io122_zero), .ENABLE_VDDIO(p_io122_one),
         .TIE_HI_ESD(p_io122_hv1), .TIE_LO_ESD(p_io122_hv0),
@@ -2524,13 +2647,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io123_dm = c_oe[123] ? 3'b110 : p_io123_keep ? 3'b111 : c_pu[123] ? 3'b010 : c_pd[123] ? 3'b011 : 3'b001;
     wire p_io123_oe_n = ~(c_oe[123] | c_pu[123] | c_pd[123]);
     wire p_io123_o = c_oe[123] ? c_out[123] : p_io123_keep ? c_in[123] : c_pu[123];
+    wire p_io123_dis = c_dis[123] & ~p_io123_keep;   // a keeper senses through the input buffer
     wire p_io123_hv1, p_io123_hv0, p_io123_one, p_io123_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io123_tie (.HI(p_io123_one), .LO(p_io123_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io123 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[123]), .IN(c_in[123]), .OUT(p_io123_o), .OE_N(p_io123_oe_n), .INP_DIS(c_dis[123]), .DM(p_io123_dm),
+        .PAD(io[123]), .IN(c_in[123]), .OUT(p_io123_o), .OE_N(p_io123_oe_n), .INP_DIS(p_io123_dis), .DM(p_io123_dm),
         .SLOW(c_slow[123]), .VTRIP_SEL(c_vtrip[123]), .IB_MODE_SEL(p_io123_zero), .HLD_OVR(p_io123_zero),
         .ANALOG_EN(p_io123_zero), .ANALOG_SEL(p_io123_zero), .ANALOG_POL(p_io123_zero), .ENABLE_VDDIO(p_io123_one),
         .TIE_HI_ESD(p_io123_hv1), .TIE_LO_ESD(p_io123_hv0),
@@ -2543,13 +2667,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io124_dm = c_oe[124] ? 3'b110 : p_io124_keep ? 3'b111 : c_pu[124] ? 3'b010 : c_pd[124] ? 3'b011 : 3'b001;
     wire p_io124_oe_n = ~(c_oe[124] | c_pu[124] | c_pd[124]);
     wire p_io124_o = c_oe[124] ? c_out[124] : p_io124_keep ? c_in[124] : c_pu[124];
+    wire p_io124_dis = c_dis[124] & ~p_io124_keep;   // a keeper senses through the input buffer
     wire p_io124_hv1, p_io124_hv0, p_io124_one, p_io124_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io124_tie (.HI(p_io124_one), .LO(p_io124_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io124 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[124]), .IN(c_in[124]), .OUT(p_io124_o), .OE_N(p_io124_oe_n), .INP_DIS(c_dis[124]), .DM(p_io124_dm),
+        .PAD(io[124]), .IN(c_in[124]), .OUT(p_io124_o), .OE_N(p_io124_oe_n), .INP_DIS(p_io124_dis), .DM(p_io124_dm),
         .SLOW(c_slow[124]), .VTRIP_SEL(c_vtrip[124]), .IB_MODE_SEL(p_io124_zero), .HLD_OVR(p_io124_zero),
         .ANALOG_EN(p_io124_zero), .ANALOG_SEL(p_io124_zero), .ANALOG_POL(p_io124_zero), .ENABLE_VDDIO(p_io124_one),
         .TIE_HI_ESD(p_io124_hv1), .TIE_LO_ESD(p_io124_hv0),
@@ -2562,13 +2687,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io125_dm = c_oe[125] ? 3'b110 : p_io125_keep ? 3'b111 : c_pu[125] ? 3'b010 : c_pd[125] ? 3'b011 : 3'b001;
     wire p_io125_oe_n = ~(c_oe[125] | c_pu[125] | c_pd[125]);
     wire p_io125_o = c_oe[125] ? c_out[125] : p_io125_keep ? c_in[125] : c_pu[125];
+    wire p_io125_dis = c_dis[125] & ~p_io125_keep;   // a keeper senses through the input buffer
     wire p_io125_hv1, p_io125_hv0, p_io125_one, p_io125_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io125_tie (.HI(p_io125_one), .LO(p_io125_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io125 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[125]), .IN(c_in[125]), .OUT(p_io125_o), .OE_N(p_io125_oe_n), .INP_DIS(c_dis[125]), .DM(p_io125_dm),
+        .PAD(io[125]), .IN(c_in[125]), .OUT(p_io125_o), .OE_N(p_io125_oe_n), .INP_DIS(p_io125_dis), .DM(p_io125_dm),
         .SLOW(c_slow[125]), .VTRIP_SEL(c_vtrip[125]), .IB_MODE_SEL(p_io125_zero), .HLD_OVR(p_io125_zero),
         .ANALOG_EN(p_io125_zero), .ANALOG_SEL(p_io125_zero), .ANALOG_POL(p_io125_zero), .ENABLE_VDDIO(p_io125_one),
         .TIE_HI_ESD(p_io125_hv1), .TIE_LO_ESD(p_io125_hv0),
@@ -2581,13 +2707,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io126_dm = c_oe[126] ? 3'b110 : p_io126_keep ? 3'b111 : c_pu[126] ? 3'b010 : c_pd[126] ? 3'b011 : 3'b001;
     wire p_io126_oe_n = ~(c_oe[126] | c_pu[126] | c_pd[126]);
     wire p_io126_o = c_oe[126] ? c_out[126] : p_io126_keep ? c_in[126] : c_pu[126];
+    wire p_io126_dis = c_dis[126] & ~p_io126_keep;   // a keeper senses through the input buffer
     wire p_io126_hv1, p_io126_hv0, p_io126_one, p_io126_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io126_tie (.HI(p_io126_one), .LO(p_io126_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io126 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[126]), .IN(c_in[126]), .OUT(p_io126_o), .OE_N(p_io126_oe_n), .INP_DIS(c_dis[126]), .DM(p_io126_dm),
+        .PAD(io[126]), .IN(c_in[126]), .OUT(p_io126_o), .OE_N(p_io126_oe_n), .INP_DIS(p_io126_dis), .DM(p_io126_dm),
         .SLOW(c_slow[126]), .VTRIP_SEL(c_vtrip[126]), .IB_MODE_SEL(p_io126_zero), .HLD_OVR(p_io126_zero),
         .ANALOG_EN(p_io126_zero), .ANALOG_SEL(p_io126_zero), .ANALOG_POL(p_io126_zero), .ENABLE_VDDIO(p_io126_one),
         .TIE_HI_ESD(p_io126_hv1), .TIE_LO_ESD(p_io126_hv0),
@@ -2600,13 +2727,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io127_dm = c_oe[127] ? 3'b110 : p_io127_keep ? 3'b111 : c_pu[127] ? 3'b010 : c_pd[127] ? 3'b011 : 3'b001;
     wire p_io127_oe_n = ~(c_oe[127] | c_pu[127] | c_pd[127]);
     wire p_io127_o = c_oe[127] ? c_out[127] : p_io127_keep ? c_in[127] : c_pu[127];
+    wire p_io127_dis = c_dis[127] & ~p_io127_keep;   // a keeper senses through the input buffer
     wire p_io127_hv1, p_io127_hv0, p_io127_one, p_io127_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io127_tie (.HI(p_io127_one), .LO(p_io127_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io127 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[127]), .IN(c_in[127]), .OUT(p_io127_o), .OE_N(p_io127_oe_n), .INP_DIS(c_dis[127]), .DM(p_io127_dm),
+        .PAD(io[127]), .IN(c_in[127]), .OUT(p_io127_o), .OE_N(p_io127_oe_n), .INP_DIS(p_io127_dis), .DM(p_io127_dm),
         .SLOW(c_slow[127]), .VTRIP_SEL(c_vtrip[127]), .IB_MODE_SEL(p_io127_zero), .HLD_OVR(p_io127_zero),
         .ANALOG_EN(p_io127_zero), .ANALOG_SEL(p_io127_zero), .ANALOG_POL(p_io127_zero), .ENABLE_VDDIO(p_io127_one),
         .TIE_HI_ESD(p_io127_hv1), .TIE_LO_ESD(p_io127_hv0),
@@ -2619,13 +2747,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io128_dm = c_oe[128] ? 3'b110 : p_io128_keep ? 3'b111 : c_pu[128] ? 3'b010 : c_pd[128] ? 3'b011 : 3'b001;
     wire p_io128_oe_n = ~(c_oe[128] | c_pu[128] | c_pd[128]);
     wire p_io128_o = c_oe[128] ? c_out[128] : p_io128_keep ? c_in[128] : c_pu[128];
+    wire p_io128_dis = c_dis[128] & ~p_io128_keep;   // a keeper senses through the input buffer
     wire p_io128_hv1, p_io128_hv0, p_io128_one, p_io128_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io128_tie (.HI(p_io128_one), .LO(p_io128_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io128 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[128]), .IN(c_in[128]), .OUT(p_io128_o), .OE_N(p_io128_oe_n), .INP_DIS(c_dis[128]), .DM(p_io128_dm),
+        .PAD(io[128]), .IN(c_in[128]), .OUT(p_io128_o), .OE_N(p_io128_oe_n), .INP_DIS(p_io128_dis), .DM(p_io128_dm),
         .SLOW(c_slow[128]), .VTRIP_SEL(c_vtrip[128]), .IB_MODE_SEL(p_io128_zero), .HLD_OVR(p_io128_zero),
         .ANALOG_EN(p_io128_zero), .ANALOG_SEL(p_io128_zero), .ANALOG_POL(p_io128_zero), .ENABLE_VDDIO(p_io128_one),
         .TIE_HI_ESD(p_io128_hv1), .TIE_LO_ESD(p_io128_hv0),
@@ -2638,13 +2767,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io129_dm = c_oe[129] ? 3'b110 : p_io129_keep ? 3'b111 : c_pu[129] ? 3'b010 : c_pd[129] ? 3'b011 : 3'b001;
     wire p_io129_oe_n = ~(c_oe[129] | c_pu[129] | c_pd[129]);
     wire p_io129_o = c_oe[129] ? c_out[129] : p_io129_keep ? c_in[129] : c_pu[129];
+    wire p_io129_dis = c_dis[129] & ~p_io129_keep;   // a keeper senses through the input buffer
     wire p_io129_hv1, p_io129_hv0, p_io129_one, p_io129_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io129_tie (.HI(p_io129_one), .LO(p_io129_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io129 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[129]), .IN(c_in[129]), .OUT(p_io129_o), .OE_N(p_io129_oe_n), .INP_DIS(c_dis[129]), .DM(p_io129_dm),
+        .PAD(io[129]), .IN(c_in[129]), .OUT(p_io129_o), .OE_N(p_io129_oe_n), .INP_DIS(p_io129_dis), .DM(p_io129_dm),
         .SLOW(c_slow[129]), .VTRIP_SEL(c_vtrip[129]), .IB_MODE_SEL(p_io129_zero), .HLD_OVR(p_io129_zero),
         .ANALOG_EN(p_io129_zero), .ANALOG_SEL(p_io129_zero), .ANALOG_POL(p_io129_zero), .ENABLE_VDDIO(p_io129_one),
         .TIE_HI_ESD(p_io129_hv1), .TIE_LO_ESD(p_io129_hv0),
@@ -2657,13 +2787,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io130_dm = c_oe[130] ? 3'b110 : p_io130_keep ? 3'b111 : c_pu[130] ? 3'b010 : c_pd[130] ? 3'b011 : 3'b001;
     wire p_io130_oe_n = ~(c_oe[130] | c_pu[130] | c_pd[130]);
     wire p_io130_o = c_oe[130] ? c_out[130] : p_io130_keep ? c_in[130] : c_pu[130];
+    wire p_io130_dis = c_dis[130] & ~p_io130_keep;   // a keeper senses through the input buffer
     wire p_io130_hv1, p_io130_hv0, p_io130_one, p_io130_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io130_tie (.HI(p_io130_one), .LO(p_io130_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io130 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[130]), .IN(c_in[130]), .OUT(p_io130_o), .OE_N(p_io130_oe_n), .INP_DIS(c_dis[130]), .DM(p_io130_dm),
+        .PAD(io[130]), .IN(c_in[130]), .OUT(p_io130_o), .OE_N(p_io130_oe_n), .INP_DIS(p_io130_dis), .DM(p_io130_dm),
         .SLOW(c_slow[130]), .VTRIP_SEL(c_vtrip[130]), .IB_MODE_SEL(p_io130_zero), .HLD_OVR(p_io130_zero),
         .ANALOG_EN(p_io130_zero), .ANALOG_SEL(p_io130_zero), .ANALOG_POL(p_io130_zero), .ENABLE_VDDIO(p_io130_one),
         .TIE_HI_ESD(p_io130_hv1), .TIE_LO_ESD(p_io130_hv0),
@@ -2676,13 +2807,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io131_dm = c_oe[131] ? 3'b110 : p_io131_keep ? 3'b111 : c_pu[131] ? 3'b010 : c_pd[131] ? 3'b011 : 3'b001;
     wire p_io131_oe_n = ~(c_oe[131] | c_pu[131] | c_pd[131]);
     wire p_io131_o = c_oe[131] ? c_out[131] : p_io131_keep ? c_in[131] : c_pu[131];
+    wire p_io131_dis = c_dis[131] & ~p_io131_keep;   // a keeper senses through the input buffer
     wire p_io131_hv1, p_io131_hv0, p_io131_one, p_io131_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io131_tie (.HI(p_io131_one), .LO(p_io131_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io131 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[131]), .IN(c_in[131]), .OUT(p_io131_o), .OE_N(p_io131_oe_n), .INP_DIS(c_dis[131]), .DM(p_io131_dm),
+        .PAD(io[131]), .IN(c_in[131]), .OUT(p_io131_o), .OE_N(p_io131_oe_n), .INP_DIS(p_io131_dis), .DM(p_io131_dm),
         .SLOW(c_slow[131]), .VTRIP_SEL(c_vtrip[131]), .IB_MODE_SEL(p_io131_zero), .HLD_OVR(p_io131_zero),
         .ANALOG_EN(p_io131_zero), .ANALOG_SEL(p_io131_zero), .ANALOG_POL(p_io131_zero), .ENABLE_VDDIO(p_io131_one),
         .TIE_HI_ESD(p_io131_hv1), .TIE_LO_ESD(p_io131_hv0),
@@ -2695,13 +2827,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io132_dm = c_oe[132] ? 3'b110 : p_io132_keep ? 3'b111 : c_pu[132] ? 3'b010 : c_pd[132] ? 3'b011 : 3'b001;
     wire p_io132_oe_n = ~(c_oe[132] | c_pu[132] | c_pd[132]);
     wire p_io132_o = c_oe[132] ? c_out[132] : p_io132_keep ? c_in[132] : c_pu[132];
+    wire p_io132_dis = c_dis[132] & ~p_io132_keep;   // a keeper senses through the input buffer
     wire p_io132_hv1, p_io132_hv0, p_io132_one, p_io132_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io132_tie (.HI(p_io132_one), .LO(p_io132_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io132 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[132]), .IN(c_in[132]), .OUT(p_io132_o), .OE_N(p_io132_oe_n), .INP_DIS(c_dis[132]), .DM(p_io132_dm),
+        .PAD(io[132]), .IN(c_in[132]), .OUT(p_io132_o), .OE_N(p_io132_oe_n), .INP_DIS(p_io132_dis), .DM(p_io132_dm),
         .SLOW(c_slow[132]), .VTRIP_SEL(c_vtrip[132]), .IB_MODE_SEL(p_io132_zero), .HLD_OVR(p_io132_zero),
         .ANALOG_EN(p_io132_zero), .ANALOG_SEL(p_io132_zero), .ANALOG_POL(p_io132_zero), .ENABLE_VDDIO(p_io132_one),
         .TIE_HI_ESD(p_io132_hv1), .TIE_LO_ESD(p_io132_hv0),
@@ -2714,13 +2847,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io133_dm = c_oe[133] ? 3'b110 : p_io133_keep ? 3'b111 : c_pu[133] ? 3'b010 : c_pd[133] ? 3'b011 : 3'b001;
     wire p_io133_oe_n = ~(c_oe[133] | c_pu[133] | c_pd[133]);
     wire p_io133_o = c_oe[133] ? c_out[133] : p_io133_keep ? c_in[133] : c_pu[133];
+    wire p_io133_dis = c_dis[133] & ~p_io133_keep;   // a keeper senses through the input buffer
     wire p_io133_hv1, p_io133_hv0, p_io133_one, p_io133_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io133_tie (.HI(p_io133_one), .LO(p_io133_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io133 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[133]), .IN(c_in[133]), .OUT(p_io133_o), .OE_N(p_io133_oe_n), .INP_DIS(c_dis[133]), .DM(p_io133_dm),
+        .PAD(io[133]), .IN(c_in[133]), .OUT(p_io133_o), .OE_N(p_io133_oe_n), .INP_DIS(p_io133_dis), .DM(p_io133_dm),
         .SLOW(c_slow[133]), .VTRIP_SEL(c_vtrip[133]), .IB_MODE_SEL(p_io133_zero), .HLD_OVR(p_io133_zero),
         .ANALOG_EN(p_io133_zero), .ANALOG_SEL(p_io133_zero), .ANALOG_POL(p_io133_zero), .ENABLE_VDDIO(p_io133_one),
         .TIE_HI_ESD(p_io133_hv1), .TIE_LO_ESD(p_io133_hv0),
@@ -2733,13 +2867,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io134_dm = c_oe[134] ? 3'b110 : p_io134_keep ? 3'b111 : c_pu[134] ? 3'b010 : c_pd[134] ? 3'b011 : 3'b001;
     wire p_io134_oe_n = ~(c_oe[134] | c_pu[134] | c_pd[134]);
     wire p_io134_o = c_oe[134] ? c_out[134] : p_io134_keep ? c_in[134] : c_pu[134];
+    wire p_io134_dis = c_dis[134] & ~p_io134_keep;   // a keeper senses through the input buffer
     wire p_io134_hv1, p_io134_hv0, p_io134_one, p_io134_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io134_tie (.HI(p_io134_one), .LO(p_io134_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io134 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[134]), .IN(c_in[134]), .OUT(p_io134_o), .OE_N(p_io134_oe_n), .INP_DIS(c_dis[134]), .DM(p_io134_dm),
+        .PAD(io[134]), .IN(c_in[134]), .OUT(p_io134_o), .OE_N(p_io134_oe_n), .INP_DIS(p_io134_dis), .DM(p_io134_dm),
         .SLOW(c_slow[134]), .VTRIP_SEL(c_vtrip[134]), .IB_MODE_SEL(p_io134_zero), .HLD_OVR(p_io134_zero),
         .ANALOG_EN(p_io134_zero), .ANALOG_SEL(p_io134_zero), .ANALOG_POL(p_io134_zero), .ENABLE_VDDIO(p_io134_one),
         .TIE_HI_ESD(p_io134_hv1), .TIE_LO_ESD(p_io134_hv0),
@@ -2752,13 +2887,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io135_dm = c_oe[135] ? 3'b110 : p_io135_keep ? 3'b111 : c_pu[135] ? 3'b010 : c_pd[135] ? 3'b011 : 3'b001;
     wire p_io135_oe_n = ~(c_oe[135] | c_pu[135] | c_pd[135]);
     wire p_io135_o = c_oe[135] ? c_out[135] : p_io135_keep ? c_in[135] : c_pu[135];
+    wire p_io135_dis = c_dis[135] & ~p_io135_keep;   // a keeper senses through the input buffer
     wire p_io135_hv1, p_io135_hv0, p_io135_one, p_io135_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io135_tie (.HI(p_io135_one), .LO(p_io135_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io135 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[135]), .IN(c_in[135]), .OUT(p_io135_o), .OE_N(p_io135_oe_n), .INP_DIS(c_dis[135]), .DM(p_io135_dm),
+        .PAD(io[135]), .IN(c_in[135]), .OUT(p_io135_o), .OE_N(p_io135_oe_n), .INP_DIS(p_io135_dis), .DM(p_io135_dm),
         .SLOW(c_slow[135]), .VTRIP_SEL(c_vtrip[135]), .IB_MODE_SEL(p_io135_zero), .HLD_OVR(p_io135_zero),
         .ANALOG_EN(p_io135_zero), .ANALOG_SEL(p_io135_zero), .ANALOG_POL(p_io135_zero), .ENABLE_VDDIO(p_io135_one),
         .TIE_HI_ESD(p_io135_hv1), .TIE_LO_ESD(p_io135_hv0),
@@ -2771,13 +2907,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io136_dm = c_oe[136] ? 3'b110 : p_io136_keep ? 3'b111 : c_pu[136] ? 3'b010 : c_pd[136] ? 3'b011 : 3'b001;
     wire p_io136_oe_n = ~(c_oe[136] | c_pu[136] | c_pd[136]);
     wire p_io136_o = c_oe[136] ? c_out[136] : p_io136_keep ? c_in[136] : c_pu[136];
+    wire p_io136_dis = c_dis[136] & ~p_io136_keep;   // a keeper senses through the input buffer
     wire p_io136_hv1, p_io136_hv0, p_io136_one, p_io136_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io136_tie (.HI(p_io136_one), .LO(p_io136_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io136 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[136]), .IN(c_in[136]), .OUT(p_io136_o), .OE_N(p_io136_oe_n), .INP_DIS(c_dis[136]), .DM(p_io136_dm),
+        .PAD(io[136]), .IN(c_in[136]), .OUT(p_io136_o), .OE_N(p_io136_oe_n), .INP_DIS(p_io136_dis), .DM(p_io136_dm),
         .SLOW(c_slow[136]), .VTRIP_SEL(c_vtrip[136]), .IB_MODE_SEL(p_io136_zero), .HLD_OVR(p_io136_zero),
         .ANALOG_EN(p_io136_zero), .ANALOG_SEL(p_io136_zero), .ANALOG_POL(p_io136_zero), .ENABLE_VDDIO(p_io136_one),
         .TIE_HI_ESD(p_io136_hv1), .TIE_LO_ESD(p_io136_hv0),
@@ -2790,13 +2927,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io137_dm = c_oe[137] ? 3'b110 : p_io137_keep ? 3'b111 : c_pu[137] ? 3'b010 : c_pd[137] ? 3'b011 : 3'b001;
     wire p_io137_oe_n = ~(c_oe[137] | c_pu[137] | c_pd[137]);
     wire p_io137_o = c_oe[137] ? c_out[137] : p_io137_keep ? c_in[137] : c_pu[137];
+    wire p_io137_dis = c_dis[137] & ~p_io137_keep;   // a keeper senses through the input buffer
     wire p_io137_hv1, p_io137_hv0, p_io137_one, p_io137_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io137_tie (.HI(p_io137_one), .LO(p_io137_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io137 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[137]), .IN(c_in[137]), .OUT(p_io137_o), .OE_N(p_io137_oe_n), .INP_DIS(c_dis[137]), .DM(p_io137_dm),
+        .PAD(io[137]), .IN(c_in[137]), .OUT(p_io137_o), .OE_N(p_io137_oe_n), .INP_DIS(p_io137_dis), .DM(p_io137_dm),
         .SLOW(c_slow[137]), .VTRIP_SEL(c_vtrip[137]), .IB_MODE_SEL(p_io137_zero), .HLD_OVR(p_io137_zero),
         .ANALOG_EN(p_io137_zero), .ANALOG_SEL(p_io137_zero), .ANALOG_POL(p_io137_zero), .ENABLE_VDDIO(p_io137_one),
         .TIE_HI_ESD(p_io137_hv1), .TIE_LO_ESD(p_io137_hv0),
@@ -2809,13 +2947,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io138_dm = c_oe[138] ? 3'b110 : p_io138_keep ? 3'b111 : c_pu[138] ? 3'b010 : c_pd[138] ? 3'b011 : 3'b001;
     wire p_io138_oe_n = ~(c_oe[138] | c_pu[138] | c_pd[138]);
     wire p_io138_o = c_oe[138] ? c_out[138] : p_io138_keep ? c_in[138] : c_pu[138];
+    wire p_io138_dis = c_dis[138] & ~p_io138_keep;   // a keeper senses through the input buffer
     wire p_io138_hv1, p_io138_hv0, p_io138_one, p_io138_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io138_tie (.HI(p_io138_one), .LO(p_io138_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io138 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[138]), .IN(c_in[138]), .OUT(p_io138_o), .OE_N(p_io138_oe_n), .INP_DIS(c_dis[138]), .DM(p_io138_dm),
+        .PAD(io[138]), .IN(c_in[138]), .OUT(p_io138_o), .OE_N(p_io138_oe_n), .INP_DIS(p_io138_dis), .DM(p_io138_dm),
         .SLOW(c_slow[138]), .VTRIP_SEL(c_vtrip[138]), .IB_MODE_SEL(p_io138_zero), .HLD_OVR(p_io138_zero),
         .ANALOG_EN(p_io138_zero), .ANALOG_SEL(p_io138_zero), .ANALOG_POL(p_io138_zero), .ENABLE_VDDIO(p_io138_one),
         .TIE_HI_ESD(p_io138_hv1), .TIE_LO_ESD(p_io138_hv0),
@@ -2828,13 +2967,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io139_dm = c_oe[139] ? 3'b110 : p_io139_keep ? 3'b111 : c_pu[139] ? 3'b010 : c_pd[139] ? 3'b011 : 3'b001;
     wire p_io139_oe_n = ~(c_oe[139] | c_pu[139] | c_pd[139]);
     wire p_io139_o = c_oe[139] ? c_out[139] : p_io139_keep ? c_in[139] : c_pu[139];
+    wire p_io139_dis = c_dis[139] & ~p_io139_keep;   // a keeper senses through the input buffer
     wire p_io139_hv1, p_io139_hv0, p_io139_one, p_io139_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io139_tie (.HI(p_io139_one), .LO(p_io139_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io139 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[139]), .IN(c_in[139]), .OUT(p_io139_o), .OE_N(p_io139_oe_n), .INP_DIS(c_dis[139]), .DM(p_io139_dm),
+        .PAD(io[139]), .IN(c_in[139]), .OUT(p_io139_o), .OE_N(p_io139_oe_n), .INP_DIS(p_io139_dis), .DM(p_io139_dm),
         .SLOW(c_slow[139]), .VTRIP_SEL(c_vtrip[139]), .IB_MODE_SEL(p_io139_zero), .HLD_OVR(p_io139_zero),
         .ANALOG_EN(p_io139_zero), .ANALOG_SEL(p_io139_zero), .ANALOG_POL(p_io139_zero), .ENABLE_VDDIO(p_io139_one),
         .TIE_HI_ESD(p_io139_hv1), .TIE_LO_ESD(p_io139_hv0),
@@ -2847,13 +2987,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io140_dm = c_oe[140] ? 3'b110 : p_io140_keep ? 3'b111 : c_pu[140] ? 3'b010 : c_pd[140] ? 3'b011 : 3'b001;
     wire p_io140_oe_n = ~(c_oe[140] | c_pu[140] | c_pd[140]);
     wire p_io140_o = c_oe[140] ? c_out[140] : p_io140_keep ? c_in[140] : c_pu[140];
+    wire p_io140_dis = c_dis[140] & ~p_io140_keep;   // a keeper senses through the input buffer
     wire p_io140_hv1, p_io140_hv0, p_io140_one, p_io140_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io140_tie (.HI(p_io140_one), .LO(p_io140_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io140 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[140]), .IN(c_in[140]), .OUT(p_io140_o), .OE_N(p_io140_oe_n), .INP_DIS(c_dis[140]), .DM(p_io140_dm),
+        .PAD(io[140]), .IN(c_in[140]), .OUT(p_io140_o), .OE_N(p_io140_oe_n), .INP_DIS(p_io140_dis), .DM(p_io140_dm),
         .SLOW(c_slow[140]), .VTRIP_SEL(c_vtrip[140]), .IB_MODE_SEL(p_io140_zero), .HLD_OVR(p_io140_zero),
         .ANALOG_EN(p_io140_zero), .ANALOG_SEL(p_io140_zero), .ANALOG_POL(p_io140_zero), .ENABLE_VDDIO(p_io140_one),
         .TIE_HI_ESD(p_io140_hv1), .TIE_LO_ESD(p_io140_hv0),
@@ -2866,13 +3007,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io141_dm = c_oe[141] ? 3'b110 : p_io141_keep ? 3'b111 : c_pu[141] ? 3'b010 : c_pd[141] ? 3'b011 : 3'b001;
     wire p_io141_oe_n = ~(c_oe[141] | c_pu[141] | c_pd[141]);
     wire p_io141_o = c_oe[141] ? c_out[141] : p_io141_keep ? c_in[141] : c_pu[141];
+    wire p_io141_dis = c_dis[141] & ~p_io141_keep;   // a keeper senses through the input buffer
     wire p_io141_hv1, p_io141_hv0, p_io141_one, p_io141_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io141_tie (.HI(p_io141_one), .LO(p_io141_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io141 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[141]), .IN(c_in[141]), .OUT(p_io141_o), .OE_N(p_io141_oe_n), .INP_DIS(c_dis[141]), .DM(p_io141_dm),
+        .PAD(io[141]), .IN(c_in[141]), .OUT(p_io141_o), .OE_N(p_io141_oe_n), .INP_DIS(p_io141_dis), .DM(p_io141_dm),
         .SLOW(c_slow[141]), .VTRIP_SEL(c_vtrip[141]), .IB_MODE_SEL(p_io141_zero), .HLD_OVR(p_io141_zero),
         .ANALOG_EN(p_io141_zero), .ANALOG_SEL(p_io141_zero), .ANALOG_POL(p_io141_zero), .ENABLE_VDDIO(p_io141_one),
         .TIE_HI_ESD(p_io141_hv1), .TIE_LO_ESD(p_io141_hv0),
@@ -2885,13 +3027,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io142_dm = c_oe[142] ? 3'b110 : p_io142_keep ? 3'b111 : c_pu[142] ? 3'b010 : c_pd[142] ? 3'b011 : 3'b001;
     wire p_io142_oe_n = ~(c_oe[142] | c_pu[142] | c_pd[142]);
     wire p_io142_o = c_oe[142] ? c_out[142] : p_io142_keep ? c_in[142] : c_pu[142];
+    wire p_io142_dis = c_dis[142] & ~p_io142_keep;   // a keeper senses through the input buffer
     wire p_io142_hv1, p_io142_hv0, p_io142_one, p_io142_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io142_tie (.HI(p_io142_one), .LO(p_io142_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io142 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[142]), .IN(c_in[142]), .OUT(p_io142_o), .OE_N(p_io142_oe_n), .INP_DIS(c_dis[142]), .DM(p_io142_dm),
+        .PAD(io[142]), .IN(c_in[142]), .OUT(p_io142_o), .OE_N(p_io142_oe_n), .INP_DIS(p_io142_dis), .DM(p_io142_dm),
         .SLOW(c_slow[142]), .VTRIP_SEL(c_vtrip[142]), .IB_MODE_SEL(p_io142_zero), .HLD_OVR(p_io142_zero),
         .ANALOG_EN(p_io142_zero), .ANALOG_SEL(p_io142_zero), .ANALOG_POL(p_io142_zero), .ENABLE_VDDIO(p_io142_one),
         .TIE_HI_ESD(p_io142_hv1), .TIE_LO_ESD(p_io142_hv0),
@@ -2904,13 +3047,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io143_dm = c_oe[143] ? 3'b110 : p_io143_keep ? 3'b111 : c_pu[143] ? 3'b010 : c_pd[143] ? 3'b011 : 3'b001;
     wire p_io143_oe_n = ~(c_oe[143] | c_pu[143] | c_pd[143]);
     wire p_io143_o = c_oe[143] ? c_out[143] : p_io143_keep ? c_in[143] : c_pu[143];
+    wire p_io143_dis = c_dis[143] & ~p_io143_keep;   // a keeper senses through the input buffer
     wire p_io143_hv1, p_io143_hv0, p_io143_one, p_io143_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io143_tie (.HI(p_io143_one), .LO(p_io143_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io143 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[143]), .IN(c_in[143]), .OUT(p_io143_o), .OE_N(p_io143_oe_n), .INP_DIS(c_dis[143]), .DM(p_io143_dm),
+        .PAD(io[143]), .IN(c_in[143]), .OUT(p_io143_o), .OE_N(p_io143_oe_n), .INP_DIS(p_io143_dis), .DM(p_io143_dm),
         .SLOW(c_slow[143]), .VTRIP_SEL(c_vtrip[143]), .IB_MODE_SEL(p_io143_zero), .HLD_OVR(p_io143_zero),
         .ANALOG_EN(p_io143_zero), .ANALOG_SEL(p_io143_zero), .ANALOG_POL(p_io143_zero), .ENABLE_VDDIO(p_io143_one),
         .TIE_HI_ESD(p_io143_hv1), .TIE_LO_ESD(p_io143_hv0),
@@ -2923,13 +3067,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io144_dm = c_oe[144] ? 3'b110 : p_io144_keep ? 3'b111 : c_pu[144] ? 3'b010 : c_pd[144] ? 3'b011 : 3'b001;
     wire p_io144_oe_n = ~(c_oe[144] | c_pu[144] | c_pd[144]);
     wire p_io144_o = c_oe[144] ? c_out[144] : p_io144_keep ? c_in[144] : c_pu[144];
+    wire p_io144_dis = c_dis[144] & ~p_io144_keep;   // a keeper senses through the input buffer
     wire p_io144_hv1, p_io144_hv0, p_io144_one, p_io144_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io144_tie (.HI(p_io144_one), .LO(p_io144_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io144 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[144]), .IN(c_in[144]), .OUT(p_io144_o), .OE_N(p_io144_oe_n), .INP_DIS(c_dis[144]), .DM(p_io144_dm),
+        .PAD(io[144]), .IN(c_in[144]), .OUT(p_io144_o), .OE_N(p_io144_oe_n), .INP_DIS(p_io144_dis), .DM(p_io144_dm),
         .SLOW(c_slow[144]), .VTRIP_SEL(c_vtrip[144]), .IB_MODE_SEL(p_io144_zero), .HLD_OVR(p_io144_zero),
         .ANALOG_EN(p_io144_zero), .ANALOG_SEL(p_io144_zero), .ANALOG_POL(p_io144_zero), .ENABLE_VDDIO(p_io144_one),
         .TIE_HI_ESD(p_io144_hv1), .TIE_LO_ESD(p_io144_hv0),
@@ -2942,13 +3087,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io145_dm = c_oe[145] ? 3'b110 : p_io145_keep ? 3'b111 : c_pu[145] ? 3'b010 : c_pd[145] ? 3'b011 : 3'b001;
     wire p_io145_oe_n = ~(c_oe[145] | c_pu[145] | c_pd[145]);
     wire p_io145_o = c_oe[145] ? c_out[145] : p_io145_keep ? c_in[145] : c_pu[145];
+    wire p_io145_dis = c_dis[145] & ~p_io145_keep;   // a keeper senses through the input buffer
     wire p_io145_hv1, p_io145_hv0, p_io145_one, p_io145_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io145_tie (.HI(p_io145_one), .LO(p_io145_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io145 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[145]), .IN(c_in[145]), .OUT(p_io145_o), .OE_N(p_io145_oe_n), .INP_DIS(c_dis[145]), .DM(p_io145_dm),
+        .PAD(io[145]), .IN(c_in[145]), .OUT(p_io145_o), .OE_N(p_io145_oe_n), .INP_DIS(p_io145_dis), .DM(p_io145_dm),
         .SLOW(c_slow[145]), .VTRIP_SEL(c_vtrip[145]), .IB_MODE_SEL(p_io145_zero), .HLD_OVR(p_io145_zero),
         .ANALOG_EN(p_io145_zero), .ANALOG_SEL(p_io145_zero), .ANALOG_POL(p_io145_zero), .ENABLE_VDDIO(p_io145_one),
         .TIE_HI_ESD(p_io145_hv1), .TIE_LO_ESD(p_io145_hv0),
@@ -2961,13 +3107,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io146_dm = c_oe[146] ? 3'b110 : p_io146_keep ? 3'b111 : c_pu[146] ? 3'b010 : c_pd[146] ? 3'b011 : 3'b001;
     wire p_io146_oe_n = ~(c_oe[146] | c_pu[146] | c_pd[146]);
     wire p_io146_o = c_oe[146] ? c_out[146] : p_io146_keep ? c_in[146] : c_pu[146];
+    wire p_io146_dis = c_dis[146] & ~p_io146_keep;   // a keeper senses through the input buffer
     wire p_io146_hv1, p_io146_hv0, p_io146_one, p_io146_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io146_tie (.HI(p_io146_one), .LO(p_io146_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io146 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[146]), .IN(c_in[146]), .OUT(p_io146_o), .OE_N(p_io146_oe_n), .INP_DIS(c_dis[146]), .DM(p_io146_dm),
+        .PAD(io[146]), .IN(c_in[146]), .OUT(p_io146_o), .OE_N(p_io146_oe_n), .INP_DIS(p_io146_dis), .DM(p_io146_dm),
         .SLOW(c_slow[146]), .VTRIP_SEL(c_vtrip[146]), .IB_MODE_SEL(p_io146_zero), .HLD_OVR(p_io146_zero),
         .ANALOG_EN(p_io146_zero), .ANALOG_SEL(p_io146_zero), .ANALOG_POL(p_io146_zero), .ENABLE_VDDIO(p_io146_one),
         .TIE_HI_ESD(p_io146_hv1), .TIE_LO_ESD(p_io146_hv0),
@@ -2980,13 +3127,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io147_dm = c_oe[147] ? 3'b110 : p_io147_keep ? 3'b111 : c_pu[147] ? 3'b010 : c_pd[147] ? 3'b011 : 3'b001;
     wire p_io147_oe_n = ~(c_oe[147] | c_pu[147] | c_pd[147]);
     wire p_io147_o = c_oe[147] ? c_out[147] : p_io147_keep ? c_in[147] : c_pu[147];
+    wire p_io147_dis = c_dis[147] & ~p_io147_keep;   // a keeper senses through the input buffer
     wire p_io147_hv1, p_io147_hv0, p_io147_one, p_io147_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io147_tie (.HI(p_io147_one), .LO(p_io147_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io147 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[147]), .IN(c_in[147]), .OUT(p_io147_o), .OE_N(p_io147_oe_n), .INP_DIS(c_dis[147]), .DM(p_io147_dm),
+        .PAD(io[147]), .IN(c_in[147]), .OUT(p_io147_o), .OE_N(p_io147_oe_n), .INP_DIS(p_io147_dis), .DM(p_io147_dm),
         .SLOW(c_slow[147]), .VTRIP_SEL(c_vtrip[147]), .IB_MODE_SEL(p_io147_zero), .HLD_OVR(p_io147_zero),
         .ANALOG_EN(p_io147_zero), .ANALOG_SEL(p_io147_zero), .ANALOG_POL(p_io147_zero), .ENABLE_VDDIO(p_io147_one),
         .TIE_HI_ESD(p_io147_hv1), .TIE_LO_ESD(p_io147_hv0),
@@ -2999,13 +3147,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io148_dm = c_oe[148] ? 3'b110 : p_io148_keep ? 3'b111 : c_pu[148] ? 3'b010 : c_pd[148] ? 3'b011 : 3'b001;
     wire p_io148_oe_n = ~(c_oe[148] | c_pu[148] | c_pd[148]);
     wire p_io148_o = c_oe[148] ? c_out[148] : p_io148_keep ? c_in[148] : c_pu[148];
+    wire p_io148_dis = c_dis[148] & ~p_io148_keep;   // a keeper senses through the input buffer
     wire p_io148_hv1, p_io148_hv0, p_io148_one, p_io148_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io148_tie (.HI(p_io148_one), .LO(p_io148_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io148 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[148]), .IN(c_in[148]), .OUT(p_io148_o), .OE_N(p_io148_oe_n), .INP_DIS(c_dis[148]), .DM(p_io148_dm),
+        .PAD(io[148]), .IN(c_in[148]), .OUT(p_io148_o), .OE_N(p_io148_oe_n), .INP_DIS(p_io148_dis), .DM(p_io148_dm),
         .SLOW(c_slow[148]), .VTRIP_SEL(c_vtrip[148]), .IB_MODE_SEL(p_io148_zero), .HLD_OVR(p_io148_zero),
         .ANALOG_EN(p_io148_zero), .ANALOG_SEL(p_io148_zero), .ANALOG_POL(p_io148_zero), .ENABLE_VDDIO(p_io148_one),
         .TIE_HI_ESD(p_io148_hv1), .TIE_LO_ESD(p_io148_hv0),
@@ -3018,13 +3167,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io149_dm = c_oe[149] ? 3'b110 : p_io149_keep ? 3'b111 : c_pu[149] ? 3'b010 : c_pd[149] ? 3'b011 : 3'b001;
     wire p_io149_oe_n = ~(c_oe[149] | c_pu[149] | c_pd[149]);
     wire p_io149_o = c_oe[149] ? c_out[149] : p_io149_keep ? c_in[149] : c_pu[149];
+    wire p_io149_dis = c_dis[149] & ~p_io149_keep;   // a keeper senses through the input buffer
     wire p_io149_hv1, p_io149_hv0, p_io149_one, p_io149_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io149_tie (.HI(p_io149_one), .LO(p_io149_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io149 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[149]), .IN(c_in[149]), .OUT(p_io149_o), .OE_N(p_io149_oe_n), .INP_DIS(c_dis[149]), .DM(p_io149_dm),
+        .PAD(io[149]), .IN(c_in[149]), .OUT(p_io149_o), .OE_N(p_io149_oe_n), .INP_DIS(p_io149_dis), .DM(p_io149_dm),
         .SLOW(c_slow[149]), .VTRIP_SEL(c_vtrip[149]), .IB_MODE_SEL(p_io149_zero), .HLD_OVR(p_io149_zero),
         .ANALOG_EN(p_io149_zero), .ANALOG_SEL(p_io149_zero), .ANALOG_POL(p_io149_zero), .ENABLE_VDDIO(p_io149_one),
         .TIE_HI_ESD(p_io149_hv1), .TIE_LO_ESD(p_io149_hv0),
@@ -3037,13 +3187,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io150_dm = c_oe[150] ? 3'b110 : p_io150_keep ? 3'b111 : c_pu[150] ? 3'b010 : c_pd[150] ? 3'b011 : 3'b001;
     wire p_io150_oe_n = ~(c_oe[150] | c_pu[150] | c_pd[150]);
     wire p_io150_o = c_oe[150] ? c_out[150] : p_io150_keep ? c_in[150] : c_pu[150];
+    wire p_io150_dis = c_dis[150] & ~p_io150_keep;   // a keeper senses through the input buffer
     wire p_io150_hv1, p_io150_hv0, p_io150_one, p_io150_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io150_tie (.HI(p_io150_one), .LO(p_io150_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io150 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[150]), .IN(c_in[150]), .OUT(p_io150_o), .OE_N(p_io150_oe_n), .INP_DIS(c_dis[150]), .DM(p_io150_dm),
+        .PAD(io[150]), .IN(c_in[150]), .OUT(p_io150_o), .OE_N(p_io150_oe_n), .INP_DIS(p_io150_dis), .DM(p_io150_dm),
         .SLOW(c_slow[150]), .VTRIP_SEL(c_vtrip[150]), .IB_MODE_SEL(p_io150_zero), .HLD_OVR(p_io150_zero),
         .ANALOG_EN(p_io150_zero), .ANALOG_SEL(p_io150_zero), .ANALOG_POL(p_io150_zero), .ENABLE_VDDIO(p_io150_one),
         .TIE_HI_ESD(p_io150_hv1), .TIE_LO_ESD(p_io150_hv0),
@@ -3056,13 +3207,14 @@ module of130_chip_64x12 (
     wire [2:0] p_io151_dm = c_oe[151] ? 3'b110 : p_io151_keep ? 3'b111 : c_pu[151] ? 3'b010 : c_pd[151] ? 3'b011 : 3'b001;
     wire p_io151_oe_n = ~(c_oe[151] | c_pu[151] | c_pd[151]);
     wire p_io151_o = c_oe[151] ? c_out[151] : p_io151_keep ? c_in[151] : c_pu[151];
+    wire p_io151_dis = c_dis[151] & ~p_io151_keep;   // a keeper senses through the input buffer
     wire p_io151_hv1, p_io151_hv0, p_io151_one, p_io151_zero;
     (* keep *) sky130_fd_sc_hd__conb_1 p_io151_tie (.HI(p_io151_one), .LO(p_io151_zero));
     sky130_ef_io__gpiov2_pad_wrapped p_io151 (
 `ifdef USE_POWER_PINS
         `OF130_RING_BUSES,
 `endif
-        .PAD(io[151]), .IN(c_in[151]), .OUT(p_io151_o), .OE_N(p_io151_oe_n), .INP_DIS(c_dis[151]), .DM(p_io151_dm),
+        .PAD(io[151]), .IN(c_in[151]), .OUT(p_io151_o), .OE_N(p_io151_oe_n), .INP_DIS(p_io151_dis), .DM(p_io151_dm),
         .SLOW(c_slow[151]), .VTRIP_SEL(c_vtrip[151]), .IB_MODE_SEL(p_io151_zero), .HLD_OVR(p_io151_zero),
         .ANALOG_EN(p_io151_zero), .ANALOG_SEL(p_io151_zero), .ANALOG_POL(p_io151_zero), .ENABLE_VDDIO(p_io151_one),
         .TIE_HI_ESD(p_io151_hv1), .TIE_LO_ESD(p_io151_hv0),
