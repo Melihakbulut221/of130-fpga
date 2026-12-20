@@ -26968,8 +26968,6 @@
   "version": 2,
   "flow": "Chip",
   "substituting_steps": {
-   "Magic.WriteLEF": null,
-   "Odb.CheckDesignAntennaProperties": null,
    "Magic.DRC": null,
    "KLayout.DRC": null,
    "Checker.MagicDRC": null,

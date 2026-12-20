@@ -163,7 +163,10 @@ cfg.update({
     "MAGIC_EXT_ABSTRACT_CELLS": ["of130_tile", "sky130_ef_io__.*", "sky130_fd_io__.*"],
     "ERROR_ON_ILLEGAL_OVERLAPS": False, "MAGIC_CAPTURE_ERRORS": False,
 })
-cfg["meta"] = dict(cfg["meta"], flow="Chip")
+# the Chip flow has no Magic.WriteLEF and no Odb.CheckDesignAntennaProperties (no core LEF is written), and adds the
+# seal ring, metal fill and density check in KLayout
+cfg["meta"] = dict(cfg["meta"], flow="Chip", substituting_steps={
+    k: v for k, v in SUBST.items() if k not in ("Magic.WriteLEF", "Odb.CheckDesignAntennaProperties")})
 cfg.pop("IO_PIN_ORDER_CFG", None)
 print("chip", D, "die", DW, "x", DH, "um", "core area", CA,
       "pads", {s: len(ring[s][1]) for s in "SNWE"})
