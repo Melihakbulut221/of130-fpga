@@ -1,0 +1,38 @@
+{
+ "die_um": [
+  12276.8,
+  2984.8
+ ],
+ "blocks": {
+  "Ring corner / filler": {
+   "cells": 1031,
+   "area_um2": 2858295.5,
+   "color": "#c9ced6"
+  },
+  "Sequencer": {
+   "cells": 5227,
+   "area_um2": 61441.4,
+   "color": "#ff7f0e"
+  },
+  "Clock tree / buffers": {
+   "cells": 25231,
+   "area_um2": 182488.8,
+   "color": "#bcbd22"
+  },
+  "Registers / glue": {
+   "cells": 2988,
+   "area_um2": 11215.8,
+   "color": "#7f7f7f"
+  },
+  "Signal pad": {
+   "cells": 163,
+   "area_um2": 2750983.6,
+   "color": "#4a6fa5"
+  },
+  "Power pad": {
+   "cells": 30,
+   "area_um2": 445421.2,
+   "color": "#b5651d"
+  }
+ }
+}

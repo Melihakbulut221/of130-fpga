@@ -1,0 +1,22 @@
+files in the extraction step that mention "illegal overlap": 2
+
+== feedback.txt: 92
+92	feedback add "Illegal overlap between obsm# and metal# (types do not connect)" medium
+--- around the first one
+box 493772 30753 494201 30801
+feedback add "Illegal overlap between obsm4 and metal4 (types do not connect)" medium
+box 494199 30753 495601 30801
+feedback add "Illegal overlap between obsm4 and metal4 (types do not connect)" medium
+box 495599 30753 496000 30801
+feedback add "Illegal overlap between obsm4 and metal4 (types do not connect)" medium
+box 674772 30753 674801 30801
+feedback add "Illegal overlap between obsm4 and metal4 (types do not connect)" medium
+box 674799 30753 676201 30801
+feedback add "Illegal overlap between obsm4 and metal4 (types do not connect)" medium
+box 676199 30753 676600 30801
+
+== feedback.xml: 1
+1	<report#database><cells><cell><name>of#_chip_#x#</name></cell></cells><categories><category><name>obsm#metal#ILLEGAL_OVERLAP</name><description>Illegal overlap between obsm# and metal# (types do not c
+--- around the first one
+<?xml version='1.0' encoding='utf8'?>
+<report-database><cells><cell><name>of130_chip_64x12</name></cell></cells><categories><category><name>obsm4-metal4.ILLEGAL_OVERLAP</name><description>Illegal overlap between obsm4 and metal4 (types do not connect)</description></category></categories><items><item><cell>of130_chip_64x12</cell><catego

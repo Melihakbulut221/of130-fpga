@@ -1,0 +1,201 @@
+13:Cell pin lists are equivalent.
+14:Device classes sky130_fd_sc_hd__tapvpwrvgnd_1 and sky130_fd_sc_hd__tapvpwrvgnd_1 are equivalent.
+29:Cell pin lists are equivalent.
+30:Device classes sky130_fd_sc_hd__decap_3 and sky130_fd_sc_hd__decap_3 are equivalent.
+49:Cell pin lists are equivalent.
+50:Device classes sky130_fd_sc_hd__fill_1 and sky130_fd_sc_hd__fill_1 are equivalent.
+69:Cell pin lists are equivalent.
+70:Device classes sky130_fd_sc_hd__clkbuf_2 and sky130_fd_sc_hd__clkbuf_2 are equivalent.
+89:Cell pin lists are equivalent.
+90:Device classes sky130_fd_sc_hd__fill_2 and sky130_fd_sc_hd__fill_2 are equivalent.
+113:Cell pin lists are equivalent.
+114:Device classes sky130_fd_sc_hd__a21boi_2 and sky130_fd_sc_hd__a21boi_2 are equivalent.
+145:Cell pin lists are equivalent.
+146:Device classes sky130_ef_io__com_bus_slice_1um and sky130_ef_io__com_bus_slice_1um are equivalent.
+167:Cell pin lists are equivalent.
+168:Device classes sky130_fd_sc_hd__dfxtp_4 and sky130_fd_sc_hd__dfxtp_4 are equivalent.
+191:Cell pin lists are equivalent.
+192:Device classes sky130_fd_sc_hd__a21o_2 and sky130_fd_sc_hd__a21o_2 are equivalent.
+223:Cell pin lists are equivalent.
+224:Device classes sky130_ef_io__com_bus_slice_5um and sky130_ef_io__com_bus_slice_5um are equivalent.
+245:Cell pin lists are equivalent.
+246:Device classes sky130_fd_sc_hd__dfxtp_2 and sky130_fd_sc_hd__dfxtp_2 are equivalent.
+269:Cell pin lists are equivalent.
+270:Device classes sky130_fd_sc_hd__o21a_4 and sky130_fd_sc_hd__o21a_4 are equivalent.
+291:Cell pin lists are equivalent.
+292:Device classes sky130_fd_sc_hd__or2_2 and sky130_fd_sc_hd__or2_2 are equivalent.
+315:Cell pin lists are equivalent.
+316:Device classes sky130_fd_sc_hd__a21oi_2 and sky130_fd_sc_hd__a21oi_2 are equivalent.
+339:Cell pin lists are equivalent.
+340:Device classes sky130_fd_sc_hd__mux2_1 and sky130_fd_sc_hd__mux2_1 are equivalent.
+371:Cell pin lists are equivalent.
+372:Device classes sky130_ef_io__com_bus_slice_20um and sky130_ef_io__com_bus_slice_20um are equivalent.
+765:Cell pin lists are equivalent.
+766:Device classes of130_tile and of130_tile are equivalent.
+791:Cell pin lists are equivalent.
+792:Device classes sky130_fd_sc_hd__a22oi_4 and sky130_fd_sc_hd__a22oi_4 are equivalent.
+815:Cell pin lists are equivalent.
+816:Device classes sky130_fd_sc_hd__nor3_4 and sky130_fd_sc_hd__nor3_4 are equivalent.
+839:Cell pin lists are equivalent.
+840:Device classes sky130_fd_sc_hd__a21oi_4 and sky130_fd_sc_hd__a21oi_4 are equivalent.
+859:Cell pin lists are equivalent.
+860:Device classes sky130_fd_sc_hd__clkbuf_4 and sky130_fd_sc_hd__clkbuf_4 are equivalent.
+879:Cell pin lists are equivalent.
+880:Device classes sky130_fd_sc_hd__buf_6 and sky130_fd_sc_hd__buf_6 are equivalent.
+911:Cell pin lists are equivalent.
+912:Device classes sky130_ef_io__com_bus_slice_10um and sky130_ef_io__com_bus_slice_10um are equivalent.
+933:Cell pin lists are equivalent.
+934:Device classes sky130_fd_sc_hd__conb_1 and sky130_fd_sc_hd__conb_1 are equivalent.
+954:Cell pin lists are equivalent.
+955:Device classes sky130_fd_sc_hd__diode_2 and sky130_fd_sc_hd__diode_2 are equivalent.
+974:Cell pin lists are equivalent.
+975:Device classes sky130_fd_sc_hd__buf_2 and sky130_fd_sc_hd__buf_2 are equivalent.
+994:Cell pin lists are equivalent.
+995:Device classes sky130_fd_sc_hd__buf_4 and sky130_fd_sc_hd__buf_4 are equivalent.
+1014:Cell pin lists are equivalent.
+1015:Device classes sky130_fd_sc_hd__inv_2 and sky130_fd_sc_hd__inv_2 are equivalent.
+1036:Cell pin lists are equivalent.
+1037:Device classes sky130_fd_sc_hd__nand2_2 and sky130_fd_sc_hd__nand2_2 are equivalent.
+1064:Cell pin lists are equivalent.
+1065:Device classes sky130_fd_sc_hd__a311oi_4 and sky130_fd_sc_hd__a311oi_4 are equivalent.
+1084:Cell pin lists are equivalent.
+1085:Device classes sky130_fd_sc_hd__clkbuf_8 and sky130_fd_sc_hd__clkbuf_8 are equivalent.
+1104:Cell pin lists are equivalent.
+1105:Device classes sky130_fd_sc_hd__buf_8 and sky130_fd_sc_hd__buf_8 are equivalent.
+1130:Cell pin lists are equivalent.
+1131:Device classes sky130_fd_sc_hd__o211a_2 and sky130_fd_sc_hd__o211a_2 are equivalent.
+1216:Cell pin lists are equivalent.
+1217:Device classes sky130_ef_io__gpiov2_pad_wrapped and sky130_ef_io__gpiov2_pad_wrapped are equivalent.
+1240:Cell pin lists are equivalent.
+1241:Device classes sky130_fd_sc_hd__a21boi_4 and sky130_fd_sc_hd__a21boi_4 are equivalent.
+1260:Cell pin lists are equivalent.
+1261:Device classes sky130_fd_sc_hd__buf_12 and sky130_fd_sc_hd__buf_12 are equivalent.
+1284:Cell pin lists are equivalent.
+1285:Device classes sky130_fd_sc_hd__dfrtp_2 and sky130_fd_sc_hd__dfrtp_2 are equivalent.
+1308:Cell pin lists are equivalent.
+1309:Device classes sky130_fd_sc_hd__o21a_2 and sky130_fd_sc_hd__o21a_2 are equivalent.
+1342:Cell pin lists are equivalent.
+1343:Device classes sky130_ef_io__vssd_lvc_clamped_pad and sky130_ef_io__vssd_lvc_clamped_pad are equivalent.
+1362:Cell pin lists are equivalent.
+1363:Device classes sky130_fd_sc_hd__clkbuf_16 and sky130_fd_sc_hd__clkbuf_16 are equivalent.
+...
+io[80]                                     |io[80]                                     
+io[82]                                     |io[82]                                     
+io[84]                                     |io[84]                                     
+io[85]                                     |io[85]                                     
+io[87]                                     |io[87]                                     
+io[88]                                     |io[88]                                     
+io[89]                                     |io[89]                                     
+io[92]                                     |io[92]                                     
+io[93]                                     |io[93]                                     
+io[96]                                     |io[96]                                     
+io[97]                                     |io[97]                                     
+io[98]                                     |io[98]                                     
+io[99]                                     |io[99]                                     
+io[105]                                    |io[105]                                    
+io[114]                                    |io[114]                                    
+io[25]                                     |io[25]                                     
+io[71]                                     |io[71]                                     
+io[75]                                     |io[75]                                     
+io[79]                                     |io[79]                                     
+io[83]                                     |io[83]                                     
+io[86]                                     |io[86]                                     
+io[90]                                     |io[90]                                     
+io[101]                                    |io[101]                                    
+io[91]                                     |io[91]                                     
+io[1]                                      |io[1]                                      
+io[106]                                    |io[106]                                    
+io[12]                                     |io[12]                                     
+io[120]                                    |io[120]                                    
+io[125]                                    |io[125]                                    
+io[13]                                     |io[13]                                     
+io[15]                                     |io[15]                                     
+io[16]                                     |io[16]                                     
+io[2]                                      |io[2]                                      
+io[20]                                     |io[20]                                     
+io[23]                                     |io[23]                                     
+io[24]                                     |io[24]                                     
+io[27]                                     |io[27]                                     
+io[28]                                     |io[28]                                     
+io[3]                                      |io[3]                                      
+io[31]                                     |io[31]                                     
+io[32]                                     |io[32]                                     
+io[36]                                     |io[36]                                     
+io[38]                                     |io[38]                                     
+io[4]                                      |io[4]                                      
+io[40]                                     |io[40]                                     
+io[41]                                     |io[41]                                     
+io[45]                                     |io[45]                                     
+io[46]                                     |io[46]                                     
+io[18]                                     |io[18]                                     
+io[48]                                     |io[48]                                     
+io[49]                                     |io[49]                                     
+io[5]                                      |io[5]                                      
+io[50]                                     |io[50]                                     
+io[53]                                     |io[53]                                     
+io[44]                                     |io[44]                                     
+io[54]                                     |io[54]                                     
+io[55]                                     |io[55]                                     
+io[56]                                     |io[56]                                     
+io[58]                                     |io[58]                                     
+io[59]                                     |io[59]                                     
+io[6]                                      |io[6]                                      
+io[60]                                     |io[60]                                     
+io[69]                                     |io[69]                                     
+io[7]                                      |io[7]                                      
+io[73]                                     |io[73]                                     
+io[77]                                     |io[77]                                     
+io[8]                                      |io[8]                                      
+io[81]                                     |io[81]                                     
+io[9]                                      |io[9]                                      
+io[94]                                     |io[94]                                     
+io[0]                                      |io[0]                                      
+io[128]                                    |io[128]                                    
+io[140]                                    |io[140]                                    
+gpad[0]                                    |gpad[0]                                    
+gpad[3]                                    |gpad[3]                                    
+gpad[4]                                    |gpad[4]                                    
+gpad[1]                                    |gpad[1]                                    
+gpad[2]                                    |gpad[2]                                    
+gpad[5]                                    |gpad[5]                                    
+tck                                        |tck                                        
+tdi                                        |tdi                                        
+tdo                                        |tdo                                        
+tms                                        |tms                                        
+trst_n                                     |trst_n                                     
+vccd_n6                                    |vccd_n6                                    
+vccd_n2                                    |vccd_n2                                    
+vccd_s6                                    |vccd_s6                                    
+vccd_s2                                    |vccd_s2                                    
+vccd_w0                                    |vccd_w0                                    
+vdda_n12                                   |vdda_n12                                   
+vddio_n4                                   |vddio_n4                                   
+vddio_s8                                   |vddio_s8                                   
+vddio_n0                                   |vddio_n0                                   
+vddio_s4                                   |vddio_s4                                   
+vddio_s0                                   |vddio_s0                                   
+vddio_s10                                  |vddio_s10                                  
+vddio_n10                                  |vddio_n10                                  
+vddio_e0                                   |vddio_e0                                   
+vddio_n8                                   |vddio_n8                                   
+vssa_s12                                   |vssa_s12                                   
+vssd_n3                                    |vssd_n3                                    
+vssd_s7                                    |vssd_s7                                    
+vssd_s3                                    |vssd_s3                                    
+vssd_w1                                    |vssd_w1                                    
+vssd_n7                                    |vssd_n7                                    
+vssio_e1                                   |vssio_e1                                   
+vssio_n9                                   |vssio_n9                                   
+vssio_n5                                   |vssio_n5                                   
+vssio_s9                                   |vssio_s9                                   
+vssio_s11                                  |vssio_s11                                  
+vssio_n1                                   |vssio_n1                                   
+vssio_s5                                   |vssio_s5                                   
+vssio_s1                                   |vssio_s1                                   
+vssio_n11                                  |vssio_n11                                  
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes of130_chip_64x12 and of130_chip_64x12 are equivalent.
+
+Final result: Circuits match uniquely.
+.

@@ -1,0 +1,2362 @@
+3380 Lint warnings found.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[IFP-0028] Core area lower left (299.400, 299.400) snapped to (299.460, 301.920).
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[PDN-1024] -power_pads has been deprecated, use -connect_to_pads instead.
+[PDN-1024] -ground_pads has been deprecated, use -connect_to_pads instead.
+[PDN-0110] No via inserted between met3 and met4 at (6135.2100, 281.9200) - (6135.2400, 295.9200) on vccd
+[PDN-0110] No via inserted between met3 and met4 at (6135.2100, 2690.6400) - (6135.2400, 2704.6400) on vccd
+[PDN-0110] No via inserted between met4 and met5 at (388.6600, 565.8600) - (390.2600, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (2198.7600, 565.8600) - (2200.3600, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (2379.5400, 565.8600) - (2381.1400, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (2560.7800, 565.8600) - (2562.3800, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (2741.5600, 565.8600) - (2743.1600, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (2922.8000, 565.8600) - (2924.4000, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (3103.5800, 565.8600) - (3105.1800, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (3284.8200, 565.8600) - (3286.4200, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (3465.6000, 565.8600) - (3467.2000, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (3646.8400, 565.8600) - (3648.4400, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (3827.6200, 565.8600) - (3829.2200, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (569.9000, 565.8600) - (571.5000, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (4008.8600, 565.8600) - (4010.4600, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (4189.6400, 565.8600) - (4191.2400, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (4370.8800, 565.8600) - (4372.4800, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (4551.6600, 565.8600) - (4553.2600, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (4732.9000, 565.8600) - (4734.5000, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (4913.6800, 565.8600) - (4915.2800, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (5094.9200, 565.8600) - (5096.5200, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (5275.7000, 565.8600) - (5277.3000, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (5456.9400, 565.8600) - (5458.5400, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (5637.7200, 565.8600) - (5639.3200, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (750.6800, 565.8600) - (752.2800, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (5818.9600, 565.8600) - (5820.5600, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (5999.7400, 565.8600) - (6001.3400, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (6180.5200, 565.8600) - (6182.1200, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (6361.7600, 565.8600) - (6363.3600, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (6542.5400, 565.8600) - (6544.1400, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (6723.7800, 565.8600) - (6725.3800, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (6904.5600, 565.8600) - (6906.1600, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (7085.8000, 565.8600) - (7087.4000, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (7266.5800, 565.8600) - (7268.1800, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (7447.8200, 565.8600) - (7449.4200, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (931.9200, 565.8600) - (933.5200, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (7628.6000, 565.8600) - (7630.2000, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (7809.8400, 565.8600) - (7811.4400, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (7990.6200, 565.8600) - (7992.2200, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (8171.8600, 565.8600) - (8173.4600, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (8352.6400, 565.8600) - (8354.2400, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (8533.8800, 565.8600) - (8535.4800, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (8714.6600, 565.8600) - (8716.2600, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (8895.9000, 565.8600) - (8897.5000, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (9076.6800, 565.8600) - (9078.2800, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (9257.9200, 565.8600) - (9259.5200, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (1112.7000, 565.8600) - (1114.3000, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (9438.7000, 565.8600) - (9440.3000, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (9619.9400, 565.8600) - (9621.5400, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (9800.7200, 565.8600) - (9802.3200, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (9981.9600, 565.8600) - (9983.5600, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (10162.7400, 565.8600) - (10164.3400, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (10343.5200, 565.8600) - (10345.1200, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (10524.7600, 565.8600) - (10526.3600, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (10705.5400, 565.8600) - (10707.1400, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (10886.7800, 565.8600) - (10888.3800, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (11067.5600, 565.8600) - (11069.1600, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (1293.9400, 565.8600) - (1295.5400, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (11248.8000, 565.8600) - (11250.4000, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (11429.5800, 565.8600) - (11431.1800, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (11610.8200, 565.8600) - (11612.4200, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (11791.6000, 565.8600) - (11793.2000, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (1474.7200, 565.8600) - (1476.3200, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (1655.9600, 565.8600) - (1657.5600, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (1836.7400, 565.8600) - (1838.3400, 566.0200) on vssd
+[PDN-0110] No via inserted between met4 and met5 at (2017.5200, 565.8600) - (2019.1200, 566.0200) on vssd
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[GRT-0281] Net _02236_ has a large fanout of 1229 terminals.
+[GRT-0281] Net c_tck has a large fanout of 2044 terminals.
+[GRT-0281] Net IO_CORNER_NORTH_WEST_INST.AMUXBUS_A_RING has a large fanout of 1224 terminals.
+[GRT-0281] Net IO_CORNER_NORTH_WEST_INST.AMUXBUS_B_RING has a large fanout of 1224 terminals.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_ss_ss_100C_1v60_3v00.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_ff_ff_n40C_1v95_5v50.lib line 33, default_fanout_load is 0.0.
+[STA-1111] cell sky130_ef_io__gpiov2_pad_wrapped_ss_ss_100C_1v60_3v00/sky130_ef_io__gpiov2_pad_wrapped OUT -> PAD timing group combinational not found in cell sky130_ef_io__gpiov2_pad_wrapped_ff_ff_n40C_1v95_5v50/sky130_ef_io__gpiov2_pad_wrapped.
+[STA-1111] cell sky130_ef_io__gpiov2_pad_wrapped_ss_ss_100C_1v60_3v00/sky130_ef_io__gpiov2_pad_wrapped OUT -> PAD timing group combinational not found in cell sky130_ef_io__gpiov2_pad_wrapped_ff_ff_n40C_1v95_5v50/sky130_ef_io__gpiov2_pad_wrapped.
+[STA-1111] cell sky130_ef_io__gpiov2_pad_wrapped_ss_ss_100C_1v60_3v00/sky130_ef_io__gpiov2_pad_wrapped OUT -> PAD timing group combinational not found in cell sky130_ef_io__gpiov2_pad_wrapped_ff_ff_n40C_1v95_5v50/sky130_ef_io__gpiov2_pad_wrapped.
+[STA-1111] cell sky130_ef_io__gpiov2_pad_wrapped_ss_ss_100C_1v60_3v00/sky130_ef_io__gpiov2_pad_wrapped OUT -> PAD timing group combinational not found in cell sky130_ef_io__gpiov2_pad_wrapped_ff_ff_n40C_1v95_5v50/sky130_ef_io__gpiov2_pad_wrapped.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+[STA-1140] /work/flow/chip/of130_tile__ff_n40C_1v95.noloop.lib line 1, library of130_tile already exists.
+[RSZ-0065] max wire length less than 6111u increases wire delays.
+[RSZ-0020] found 2 floating nets.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_ff_ff_n40C_1v95_5v50.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+[STA-1140] /work/flow/chip/of130_tile__ff_n40C_1v95.noloop.lib line 1, library of130_tile already exists.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_ss_ss_100C_1v60_3v00.lib line 33, default_fanout_load is 0.0.
+[STA-1111] cell sky130_ef_io__gpiov2_pad_wrapped_ss_ss_100C_1v60_3v00/sky130_ef_io__gpiov2_pad_wrapped OUT -> PAD timing group combinational not found in cell sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30/sky130_ef_io__gpiov2_pad_wrapped.
+[STA-1111] cell sky130_ef_io__gpiov2_pad_wrapped_ss_ss_100C_1v60_3v00/sky130_ef_io__gpiov2_pad_wrapped OUT -> PAD timing group combinational not found in cell sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30/sky130_ef_io__gpiov2_pad_wrapped.
+[STA-1111] cell sky130_ef_io__gpiov2_pad_wrapped_ss_ss_100C_1v60_3v00/sky130_ef_io__gpiov2_pad_wrapped OUT -> PAD timing group combinational not found in cell sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30/sky130_ef_io__gpiov2_pad_wrapped.
+[STA-1111] cell sky130_ef_io__gpiov2_pad_wrapped_ss_ss_100C_1v60_3v00/sky130_ef_io__gpiov2_pad_wrapped OUT -> PAD timing group combinational not found in cell sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30/sky130_ef_io__gpiov2_pad_wrapped.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+[STA-1140] /work/flow/chip/of130_tile__ss_100C_1v60.noloop.lib line 1, library of130_tile already exists.
+[RSZ-0065] max wire length less than 6113u increases wire delays.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_ss_ss_100C_1v60_3v00.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_ff_ff_n40C_1v95_5v50.lib line 33, default_fanout_load is 0.0.
+[STA-1111] cell sky130_ef_io__gpiov2_pad_wrapped_ss_ss_100C_1v60_3v00/sky130_ef_io__gpiov2_pad_wrapped OUT -> PAD timing group combinational not found in cell sky130_ef_io__gpiov2_pad_wrapped_ff_ff_n40C_1v95_5v50/sky130_ef_io__gpiov2_pad_wrapped.
+[STA-1111] cell sky130_ef_io__gpiov2_pad_wrapped_ss_ss_100C_1v60_3v00/sky130_ef_io__gpiov2_pad_wrapped OUT -> PAD timing group combinational not found in cell sky130_ef_io__gpiov2_pad_wrapped_ff_ff_n40C_1v95_5v50/sky130_ef_io__gpiov2_pad_wrapped.
+[STA-1111] cell sky130_ef_io__gpiov2_pad_wrapped_ss_ss_100C_1v60_3v00/sky130_ef_io__gpiov2_pad_wrapped OUT -> PAD timing group combinational not found in cell sky130_ef_io__gpiov2_pad_wrapped_ff_ff_n40C_1v95_5v50/sky130_ef_io__gpiov2_pad_wrapped.
+[STA-1111] cell sky130_ef_io__gpiov2_pad_wrapped_ss_ss_100C_1v60_3v00/sky130_ef_io__gpiov2_pad_wrapped OUT -> PAD timing group combinational not found in cell sky130_ef_io__gpiov2_pad_wrapped_ff_ff_n40C_1v95_5v50/sky130_ef_io__gpiov2_pad_wrapped.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+[STA-1140] /work/flow/chip/of130_tile__ff_n40C_1v95.noloop.lib line 1, library of130_tile already exists.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[GRT-0281] Net IO_CORNER_NORTH_WEST_INST.AMUXBUS_A_RING has a large fanout of 1224 terminals.
+[GRT-0281] Net IO_CORNER_NORTH_WEST_INST.AMUXBUS_B_RING has a large fanout of 1224 terminals.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_ss_ss_100C_1v60_3v00.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_ff_ff_n40C_1v95_5v50.lib line 33, default_fanout_load is 0.0.
+[STA-1111] cell sky130_ef_io__gpiov2_pad_wrapped_ss_ss_100C_1v60_3v00/sky130_ef_io__gpiov2_pad_wrapped OUT -> PAD timing group combinational not found in cell sky130_ef_io__gpiov2_pad_wrapped_ff_ff_n40C_1v95_5v50/sky130_ef_io__gpiov2_pad_wrapped.
+[STA-1111] cell sky130_ef_io__gpiov2_pad_wrapped_ss_ss_100C_1v60_3v00/sky130_ef_io__gpiov2_pad_wrapped OUT -> PAD timing group combinational not found in cell sky130_ef_io__gpiov2_pad_wrapped_ff_ff_n40C_1v95_5v50/sky130_ef_io__gpiov2_pad_wrapped.
+[STA-1111] cell sky130_ef_io__gpiov2_pad_wrapped_ss_ss_100C_1v60_3v00/sky130_ef_io__gpiov2_pad_wrapped OUT -> PAD timing group combinational not found in cell sky130_ef_io__gpiov2_pad_wrapped_ff_ff_n40C_1v95_5v50/sky130_ef_io__gpiov2_pad_wrapped.
+[STA-1111] cell sky130_ef_io__gpiov2_pad_wrapped_ss_ss_100C_1v60_3v00/sky130_ef_io__gpiov2_pad_wrapped OUT -> PAD timing group combinational not found in cell sky130_ef_io__gpiov2_pad_wrapped_ff_ff_n40C_1v95_5v50/sky130_ef_io__gpiov2_pad_wrapped.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+[STA-1140] /work/flow/chip/of130_tile__ff_n40C_1v95.noloop.lib line 1, library of130_tile already exists.
+[GRT-0281] Net IO_CORNER_NORTH_WEST_INST.AMUXBUS_A_RING has a large fanout of 1224 terminals.
+[GRT-0281] Net IO_CORNER_NORTH_WEST_INST.AMUXBUS_B_RING has a large fanout of 1224 terminals.
+[RSZ-0065] max wire length less than 6111u increases wire delays.
+[GRT-0281] Net IO_CORNER_NORTH_WEST_INST.AMUXBUS_A_RING has a large fanout of 1224 terminals.
+[GRT-0281] Net IO_CORNER_NORTH_WEST_INST.AMUXBUS_B_RING has a large fanout of 1224 terminals.
+[EST-0026] Missing route to pin _09883_/D in net _00000_.
+[EST-0026] Missing route to pin _06053_/X in net _00000_.
+[EST-0026] Missing route to pin _09883_/D in net _00000_.
+[EST-0026] Missing route to pin _06053_/X in net _00000_.
+[EST-0026] Missing route to pin clkbuf_0_c_tck_regs/A in net c_tck_regs.
+[EST-0026] Missing route to pin clkbuf_regs_0_tck/X in net c_tck_regs.
+[EST-0026] Missing route to pin clkbuf_0_c_tck_regs/A in net c_tck_regs.
+[EST-0026] Missing route to pin clkbuf_regs_0_tck/X in net c_tck_regs.
+[EST-0026] Missing route to pin hold17560/A in net _00002_.
+[EST-0026] Missing route to pin _07303_/X in net _00002_.
+[EST-0026] Missing route to pin hold17560/A in net _00002_.
+[EST-0026] Missing route to pin _07303_/X in net _00002_.
+[EST-0026] Missing route to pin hold16854/A in net _00004_.
+[EST-0026] Missing route to pin _07305_/X in net _00004_.
+[EST-0026] Missing route to pin hold16854/A in net _00004_.
+[EST-0026] Missing route to pin _07305_/X in net _00004_.
+[EST-0026] Missing route to pin hold17548/A in net _00005_.
+[EST-0026] Missing route to pin _07306_/X in net _00005_.
+[EST-0026] Missing route to pin hold17548/A in net _00005_.
+[EST-0026] Missing route to pin _07306_/X in net _00005_.
+[EST-0026] Missing route to pin hold17760/A in net _00006_.
+[EST-0026] Missing route to pin _07307_/X in net _00006_.
+[EST-0026] Missing route to pin hold17760/A in net _00006_.
+[EST-0026] Missing route to pin _07307_/X in net _00006_.
+[EST-0026] Missing route to pin hold23347/A in net _00007_.
+[EST-0026] Missing route to pin _07308_/X in net _00007_.
+[EST-0026] Missing route to pin hold23347/A in net _00007_.
+[EST-0026] Missing route to pin _07308_/X in net _00007_.
+[EST-0026] Missing route to pin hold22199/A in net _00008_.
+[EST-0026] Missing route to pin _07309_/X in net _00008_.
+[EST-0026] Missing route to pin hold22199/A in net _00008_.
+[EST-0026] Missing route to pin _07309_/X in net _00008_.
+[EST-0026] Missing route to pin hold14590/A in net _00009_.
+[EST-0026] Missing route to pin _07310_/X in net _00009_.
+[EST-0026] Missing route to pin hold14590/A in net _00009_.
+[EST-0026] Missing route to pin _07310_/X in net _00009_.
+[EST-0026] Missing route to pin hold14920/A in net _00010_.
+[EST-0026] Missing route to pin _07311_/X in net _00010_.
+[EST-0026] Missing route to pin hold14920/A in net _00010_.
+[EST-0026] Missing route to pin _07311_/X in net _00010_.
+[EST-0026] Missing route to pin hold15384/A in net _00011_.
+[EST-0026] Missing route to pin _07312_/X in net _00011_.
+[EST-0026] Missing route to pin hold15384/A in net _00011_.
+[EST-0026] Missing route to pin _07312_/X in net _00011_.
+[EST-0026] Missing route to pin hold16029/A in net _00012_.
+[EST-0026] Missing route to pin _07313_/X in net _00012_.
+[EST-0026] Missing route to pin hold16029/A in net _00012_.
+[EST-0026] Missing route to pin _07313_/X in net _00012_.
+[EST-0026] Missing route to pin hold17246/A in net _00013_.
+[EST-0026] Missing route to pin _07314_/X in net _00013_.
+[EST-0026] Missing route to pin hold17246/A in net _00013_.
+[EST-0026] Missing route to pin _07314_/X in net _00013_.
+[EST-0026] Missing route to pin hold17436/A in net _00014_.
+[EST-0026] Missing route to pin _07315_/X in net _00014_.
+[EST-0026] Missing route to pin hold17436/A in net _00014_.
+[EST-0026] Missing route to pin _07315_/X in net _00014_.
+[EST-0026] Missing route to pin hold23434/A in net _00015_.
+[EST-0026] Missing route to pin _07316_/X in net _00015_.
+[EST-0026] Missing route to pin hold23434/A in net _00015_.
+[EST-0026] Missing route to pin _07316_/X in net _00015_.
+[EST-0026] Missing route to pin hold21893/A in net _00016_.
+[EST-0026] Missing route to pin _07317_/X in net _00016_.
+[EST-0026] Missing route to pin hold21893/A in net _00016_.
+[EST-0026] Missing route to pin _07317_/X in net _00016_.
+[EST-0026] Missing route to pin hold14004/A in net _00017_.
+[EST-0026] Missing route to pin _07318_/X in net _00017_.
+[EST-0026] Missing route to pin hold14004/A in net _00017_.
+[EST-0026] Missing route to pin _07318_/X in net _00017_.
+[EST-0026] Missing route to pin hold16382/A in net _00020_.
+[EST-0026] Missing route to pin _07321_/X in net _00020_.
+[EST-0026] Missing route to pin hold16382/A in net _00020_.
+[EST-0026] Missing route to pin _07321_/X in net _00020_.
+[EST-0026] Missing route to pin hold18324/A in net _00021_.
+[EST-0026] Missing route to pin _07322_/X in net _00021_.
+[EST-0026] Missing route to pin hold18324/A in net _00021_.
+[EST-0026] Missing route to pin _07322_/X in net _00021_.
+[EST-0026] Missing route to pin hold17852/A in net _00022_.
+[EST-0026] Missing route to pin _07323_/X in net _00022_.
+[EST-0026] Missing route to pin hold17852/A in net _00022_.
+[EST-0026] Missing route to pin _07323_/X in net _00022_.
+[EST-0026] Missing route to pin hold22977/A in net _00023_.
+[EST-0026] Missing route to pin _07324_/X in net _00023_.
+[EST-0026] Missing route to pin hold22977/A in net _00023_.
+[EST-0026] Missing route to pin _07324_/X in net _00023_.
+[EST-0026] Missing route to pin hold21887/A in net _00024_.
+[EST-0026] Missing route to pin _07325_/X in net _00024_.
+[EST-0026] Missing route to pin hold21887/A in net _00024_.
+[EST-0026] Missing route to pin _07325_/X in net _00024_.
+[EST-0026] Missing route to pin hold15786/A in net _00027_.
+[EST-0026] Missing route to pin _07328_/X in net _00027_.
+[EST-0026] Missing route to pin hold15786/A in net _00027_.
+[EST-0026] Missing route to pin _07328_/X in net _00027_.
+[EST-0026] Missing route to pin hold17658/A in net _00030_.
+[EST-0026] Missing route to pin _07331_/X in net _00030_.
+[EST-0026] Missing route to pin hold17658/A in net _00030_.
+[EST-0026] Missing route to pin _07331_/X in net _00030_.
+[EST-0026] Missing route to pin hold22637/A in net _00031_.
+[EST-0026] Missing route to pin _07332_/X in net _00031_.
+[EST-0026] Missing route to pin hold22637/A in net _00031_.
+[EST-0026] Missing route to pin _07332_/X in net _00031_.
+[EST-0026] Missing route to pin hold22010/A in net _00032_.
+[EST-0026] Missing route to pin _07333_/X in net _00032_.
+[EST-0026] Missing route to pin hold22010/A in net _00032_.
+[EST-0026] Missing route to pin _07333_/X in net _00032_.
+[EST-0026] Missing route to pin hold14283/A in net _00033_.
+[EST-0026] Missing route to pin _07334_/X in net _00033_.
+[EST-0026] Missing route to pin hold14283/A in net _00033_.
+[EST-0026] Missing route to pin _07334_/X in net _00033_.
+[EST-0026] Missing route to pin hold15759/A in net _00035_.
+[EST-0026] Missing route to pin _07336_/X in net _00035_.
+[EST-0026] Missing route to pin hold15759/A in net _00035_.
+[EST-0026] Missing route to pin _07336_/X in net _00035_.
+[EST-0026] Missing route to pin hold17484/A in net _00037_.
+[EST-0026] Missing route to pin _07338_/X in net _00037_.
+[EST-0026] Missing route to pin hold17484/A in net _00037_.
+[EST-0026] Missing route to pin _07338_/X in net _00037_.
+[EST-0026] Missing route to pin hold22924/A in net _00039_.
+[EST-0026] Missing route to pin _07340_/X in net _00039_.
+[EST-0026] Missing route to pin hold22924/A in net _00039_.
+[EST-0026] Missing route to pin _07340_/X in net _00039_.
+[EST-0026] Missing route to pin hold23896/A in net _00045_.
+[EST-0026] Missing route to pin _07346_/X in net _00045_.
+[EST-0026] Missing route to pin hold23896/A in net _00045_.
+[EST-0026] Missing route to pin _07346_/X in net _00045_.
+[EST-0026] Missing route to pin hold17786/A in net _00046_.
+[EST-0026] Missing route to pin _07347_/X in net _00046_.
+[EST-0026] Missing route to pin hold17786/A in net _00046_.
+[EST-0026] Missing route to pin _07347_/X in net _00046_.
+[EST-0026] Missing route to pin hold23061/A in net _00047_.
+[EST-0026] Missing route to pin _07348_/X in net _00047_.
+[EST-0026] Missing route to pin hold23061/A in net _00047_.
+[EST-0026] Missing route to pin _07348_/X in net _00047_.
+[EST-0026] Missing route to pin hold14736/A in net _00048_.
+[EST-0026] Missing route to pin _07349_/X in net _00048_.
+[EST-0026] Missing route to pin hold14736/A in net _00048_.
+[EST-0026] Missing route to pin _07349_/X in net _00048_.
+[EST-0026] Missing route to pin hold20387/A in net _00050_.
+[EST-0026] Missing route to pin _07351_/X in net _00050_.
+[EST-0026] Missing route to pin hold20387/A in net _00050_.
+[EST-0026] Missing route to pin _07351_/X in net _00050_.
+[EST-0026] Missing route to pin hold20680/A in net _00051_.
+[EST-0026] Missing route to pin _07352_/X in net _00051_.
+[EST-0026] Missing route to pin hold20680/A in net _00051_.
+[EST-0026] Missing route to pin _07352_/X in net _00051_.
+[EST-0026] Missing route to pin hold21074/A in net _00052_.
+[EST-0026] Missing route to pin _07353_/X in net _00052_.
+[EST-0026] Missing route to pin hold21074/A in net _00052_.
+[EST-0026] Missing route to pin _07353_/X in net _00052_.
+[EST-0026] Missing route to pin hold21244/A in net _00053_.
+[EST-0026] Missing route to pin _07354_/X in net _00053_.
+[EST-0026] Missing route to pin hold21244/A in net _00053_.
+[EST-0026] Missing route to pin _07354_/X in net _00053_.
+[EST-0026] Missing route to pin hold17460/A in net _00054_.
+[EST-0026] Missing route to pin _07355_/X in net _00054_.
+[EST-0026] Missing route to pin hold17460/A in net _00054_.
+[EST-0026] Missing route to pin _07355_/X in net _00054_.
+[EST-0026] Missing route to pin hold23241/A in net _00055_.
+[EST-0026] Missing route to pin _07356_/X in net _00055_.
+[EST-0026] Missing route to pin hold23241/A in net _00055_.
+[EST-0026] Missing route to pin _07356_/X in net _00055_.
+[EST-0026] Missing route to pin hold22330/A in net _00056_.
+[EST-0026] Missing route to pin _07357_/X in net _00056_.
+[EST-0026] Missing route to pin hold22330/A in net _00056_.
+[EST-0026] Missing route to pin _07357_/X in net _00056_.
+[EST-0026] Missing route to pin hold14718/A in net _00057_.
+[EST-0026] Missing route to pin _07358_/X in net _00057_.
+[EST-0026] Missing route to pin hold14718/A in net _00057_.
+[EST-0026] Missing route to pin _07358_/X in net _00057_.
+[EST-0026] Missing route to pin hold14890/A in net _00058_.
+[EST-0026] Missing route to pin _07359_/X in net _00058_.
+[EST-0026] Missing route to pin hold14890/A in net _00058_.
+[EST-0026] Missing route to pin _07359_/X in net _00058_.
+[EST-0026] Missing route to pin hold15500/A in net _00059_.
+[EST-0026] Missing route to pin _07360_/X in net _00059_.
+[EST-0026] Missing route to pin hold15500/A in net _00059_.
+[EST-0026] Missing route to pin _07360_/X in net _00059_.
+[EST-0026] Missing route to pin hold17532/A in net _00061_.
+[EST-0026] Missing route to pin _07362_/X in net _00061_.
+[EST-0026] Missing route to pin hold17532/A in net _00061_.
+[EST-0026] Missing route to pin _07362_/X in net _00061_.
+[EST-0026] Missing route to pin hold23492/A in net _00063_.
+[EST-0026] Missing route to pin _07364_/X in net _00063_.
+[EST-0026] Missing route to pin hold23492/A in net _00063_.
+[EST-0026] Missing route to pin _07364_/X in net _00063_.
+[EST-0026] Missing route to pin hold16476/A in net _00064_.
+[EST-0026] Missing route to pin _07365_/X in net _00064_.
+[EST-0026] Missing route to pin hold16476/A in net _00064_.
+[EST-0026] Missing route to pin _07365_/X in net _00064_.
+[EST-0026] Missing route to pin hold20571/A in net _00066_.
+[EST-0026] Missing route to pin _07367_/X in net _00066_.
+[EST-0026] Missing route to pin hold20571/A in net _00066_.
+[EST-0026] Missing route to pin _07367_/X in net _00066_.
+[EST-0026] Missing route to pin hold20717/A in net _00067_.
+[EST-0026] Missing route to pin _07368_/X in net _00067_.
+[EST-0026] Missing route to pin hold20717/A in net _00067_.
+[EST-0026] Missing route to pin _07368_/X in net _00067_.
+[EST-0026] Missing route to pin hold21029/A in net _00068_.
+[EST-0026] Missing route to pin _07369_/X in net _00068_.
+[EST-0026] Missing route to pin hold21029/A in net _00068_.
+[EST-0026] Missing route to pin _07369_/X in net _00068_.
+[EST-0026] Missing route to pin hold21184/A in net _00069_.
+[EST-0026] Missing route to pin _07370_/X in net _00069_.
+[EST-0026] Missing route to pin hold21184/A in net _00069_.
+[EST-0026] Missing route to pin _07370_/X in net _00069_.
+[EST-0026] Missing route to pin hold17250/A in net _00070_.
+[EST-0026] Missing route to pin _07371_/X in net _00070_.
+[EST-0026] Missing route to pin hold17250/A in net _00070_.
+[EST-0026] Missing route to pin _07371_/X in net _00070_.
+[EST-0026] Missing route to pin hold23499/A in net _00071_.
+[EST-0026] Missing route to pin _07372_/X in net _00071_.
+[EST-0026] Missing route to pin hold23499/A in net _00071_.
+[EST-0026] Missing route to pin _07372_/X in net _00071_.
+[EST-0026] Missing route to pin hold21998/A in net _00072_.
+[EST-0026] Missing route to pin _07373_/X in net _00072_.
+[EST-0026] Missing route to pin hold21998/A in net _00072_.
+[EST-0026] Missing route to pin _07373_/X in net _00072_.
+[EST-0026] Missing route to pin hold14108/A in net _00073_.
+[EST-0026] Missing route to pin _07374_/X in net _00073_.
+[EST-0026] Missing route to pin hold14108/A in net _00073_.
+[EST-0026] Missing route to pin _07374_/X in net _00073_.
+[EST-0026] Missing route to pin hold17168/A in net _00077_.
+[EST-0026] Missing route to pin _07378_/X in net _00077_.
+[EST-0026] Missing route to pin hold17168/A in net _00077_.
+[EST-0026] Missing route to pin _07378_/X in net _00077_.
+[EST-0026] Missing route to pin hold17318/A in net _00078_.
+[EST-0026] Missing route to pin _07379_/X in net _00078_.
+[EST-0026] Missing route to pin hold17318/A in net _00078_.
+[EST-0026] Missing route to pin _07379_/X in net _00078_.
+[EST-0026] Missing route to pin hold23455/A in net _00079_.
+[EST-0026] Missing route to pin _07380_/X in net _00079_.
+[EST-0026] Missing route to pin hold23455/A in net _00079_.
+[EST-0026] Missing route to pin _07380_/X in net _00079_.
+[EST-0026] Missing route to pin hold21977/A in net _00080_.
+[EST-0026] Missing route to pin _07381_/X in net _00080_.
+[EST-0026] Missing route to pin hold21977/A in net _00080_.
+[EST-0026] Missing route to pin _07381_/X in net _00080_.
+[EST-0026] Missing route to pin hold16447/A in net _00084_.
+[EST-0026] Missing route to pin _07385_/X in net _00084_.
+[EST-0026] Missing route to pin hold16447/A in net _00084_.
+[EST-0026] Missing route to pin _07385_/X in net _00084_.
+[EST-0026] Missing route to pin hold17898/A in net _00086_.
+[EST-0026] Missing route to pin _07387_/X in net _00086_.
+[EST-0026] Missing route to pin hold17898/A in net _00086_.
+[EST-0026] Missing route to pin _07387_/X in net _00086_.
+[EST-0026] Missing route to pin hold22811/A in net _00087_.
+[EST-0026] Missing route to pin _07388_/X in net _00087_.
+[EST-0026] Missing route to pin hold22811/A in net _00087_.
+[EST-0026] Missing route to pin _07388_/X in net _00087_.
+[EST-0026] Missing route to pin hold14052/A in net _00089_.
+[EST-0026] Missing route to pin _07390_/X in net _00089_.
+[EST-0026] Missing route to pin hold14052/A in net _00089_.
+[EST-0026] Missing route to pin _07390_/X in net _00089_.
+[EST-0026] Missing route to pin hold21125/A in net _00093_.
+[EST-0026] Missing route to pin _07394_/X in net _00093_.
+[EST-0026] Missing route to pin hold21125/A in net _00093_.
+[EST-0026] Missing route to pin _07394_/X in net _00093_.
+[EST-0026] Missing route to pin hold17834/A in net _00094_.
+[EST-0026] Missing route to pin _07395_/X in net _00094_.
+[EST-0026] Missing route to pin hold17834/A in net _00094_.
+[EST-0026] Missing route to pin _07395_/X in net _00094_.
+[EST-0026] Missing route to pin hold22861/A in net _00095_.
+[EST-0026] Missing route to pin _07396_/X in net _00095_.
+[EST-0026] Missing route to pin hold22861/A in net _00095_.
+[EST-0026] Missing route to pin _07396_/X in net _00095_.
+[EST-0026] Missing route to pin hold15812/A in net _00096_.
+[EST-0026] Missing route to pin _07397_/X in net _00096_.
+[EST-0026] Missing route to pin hold15812/A in net _00096_.
+[EST-0026] Missing route to pin _07397_/X in net _00096_.
+[EST-0026] Missing route to pin hold16656/A in net _00097_.
+[EST-0026] Missing route to pin _07398_/X in net _00097_.
+[EST-0026] Missing route to pin hold16656/A in net _00097_.
+[EST-0026] Missing route to pin _07398_/X in net _00097_.
+[EST-0026] Missing route to pin hold21157/A in net _00101_.
+[EST-0026] Missing route to pin _07402_/X in net _00101_.
+[EST-0026] Missing route to pin hold21157/A in net _00101_.
+[EST-0026] Missing route to pin _07402_/X in net _00101_.
+[EST-0026] Missing route to pin hold17634/A in net _00102_.
+[EST-0026] Missing route to pin _07403_/X in net _00102_.
+[EST-0026] Missing route to pin hold17634/A in net _00102_.
+[EST-0026] Missing route to pin _07403_/X in net _00102_.
+[EST-0026] Missing route to pin hold22936/A in net _00103_.
+[EST-0026] Missing route to pin _07404_/X in net _00103_.
+[EST-0026] Missing route to pin hold22936/A in net _00103_.
+[EST-0026] Missing route to pin _07404_/X in net _00103_.
+[EST-0026] Missing route to pin hold15748/A in net _00107_.
+[EST-0026] Missing route to pin _07408_/X in net _00107_.
+[EST-0026] Missing route to pin hold15748/A in net _00107_.
+[EST-0026] Missing route to pin _07408_/X in net _00107_.
+[EST-0026] Missing route to pin hold16521/A in net _00108_.
+[EST-0026] Missing route to pin _07409_/X in net _00108_.
+[EST-0026] Missing route to pin hold16521/A in net _00108_.
+[EST-0026] Missing route to pin _07409_/X in net _00108_.
+[EST-0026] Missing route to pin hold17404/A in net _00109_.
+[EST-0026] Missing route to pin _07410_/X in net _00109_.
+[EST-0026] Missing route to pin hold17404/A in net _00109_.
+[EST-0026] Missing route to pin _07410_/X in net _00109_.
+[EST-0026] Missing route to pin hold17488/A in net _00110_.
+[EST-0026] Missing route to pin _07411_/X in net _00110_.
+[EST-0026] Missing route to pin hold17488/A in net _00110_.
+[EST-0026] Missing route to pin _07411_/X in net _00110_.
+[EST-0026] Missing route to pin hold23197/A in net _00111_.
+[EST-0026] Missing route to pin _07412_/X in net _00111_.
+[EST-0026] Missing route to pin hold23197/A in net _00111_.
+[EST-0026] Missing route to pin _07412_/X in net _00111_.
+[EST-0026] Missing route to pin hold16539/A in net _00112_.
+[EST-0026] Missing route to pin _07413_/X in net _00112_.
+[EST-0026] Missing route to pin hold16539/A in net _00112_.
+[EST-0026] Missing route to pin _07413_/X in net _00112_.
+[EST-0026] Missing route to pin hold20740/A in net _00115_.
+[EST-0026] Missing route to pin _07416_/X in net _00115_.
+[EST-0026] Missing route to pin hold20740/A in net _00115_.
+[EST-0026] Missing route to pin _07416_/X in net _00115_.
+[EST-0026] Missing route to pin hold20982/A in net _00116_.
+[EST-0026] Missing route to pin _07417_/X in net _00116_.
+[EST-0026] Missing route to pin hold20982/A in net _00116_.
+[EST-0026] Missing route to pin _07417_/X in net _00116_.
+[EST-0026] Missing route to pin hold21117/A in net _00117_.
+[EST-0026] Missing route to pin _07418_/X in net _00117_.
+[EST-0026] Missing route to pin hold21117/A in net _00117_.
+[EST-0026] Missing route to pin _07418_/X in net _00117_.
+[EST-0026] Missing route to pin hold17650/A in net _00118_.
+[EST-0026] Missing route to pin _07419_/X in net _00118_.
+[EST-0026] Missing route to pin hold17650/A in net _00118_.
+[EST-0026] Missing route to pin _07419_/X in net _00118_.
+[EST-0026] Missing route to pin hold16762/A in net _00119_.
+[EST-0026] Missing route to pin _07420_/X in net _00119_.
+[EST-0026] Missing route to pin hold16762/A in net _00119_.
+[EST-0026] Missing route to pin _07420_/X in net _00119_.
+[EST-0026] Missing route to pin hold22079/A in net _00120_.
+[EST-0026] Missing route to pin _07421_/X in net _00120_.
+[EST-0026] Missing route to pin hold22079/A in net _00120_.
+[EST-0026] Missing route to pin _07421_/X in net _00120_.
+[EST-0026] Missing route to pin hold14076/A in net _00121_.
+[EST-0026] Missing route to pin _07422_/X in net _00121_.
+[EST-0026] Missing route to pin hold14076/A in net _00121_.
+[EST-0026] Missing route to pin _07422_/X in net _00121_.
+[EST-0026] Missing route to pin hold20703/A in net _00123_.
+[EST-0026] Missing route to pin _07424_/X in net _00123_.
+[EST-0026] Missing route to pin hold20703/A in net _00123_.
+[EST-0026] Missing route to pin _07424_/X in net _00123_.
+[EST-0026] Missing route to pin hold17268/A in net _00126_.
+[EST-0026] Missing route to pin _07427_/X in net _00126_.
+[EST-0026] Missing route to pin hold17268/A in net _00126_.
+[EST-0026] Missing route to pin _07427_/X in net _00126_.
+[EST-0026] Missing route to pin hold23521/A in net _00127_.
+[EST-0026] Missing route to pin _07428_/X in net _00127_.
+[EST-0026] Missing route to pin hold23521/A in net _00127_.
+[EST-0026] Missing route to pin _07428_/X in net _00127_.
+[EST-0026] Missing route to pin hold16525/A in net _00128_.
+[EST-0026] Missing route to pin _07429_/X in net _00128_.
+[EST-0026] Missing route to pin hold16525/A in net _00128_.
+[EST-0026] Missing route to pin _07429_/X in net _00128_.
+[EST-0026] Missing route to pin hold16351/A in net _00129_.
+[EST-0026] Missing route to pin _07430_/X in net _00129_.
+[EST-0026] Missing route to pin hold16351/A in net _00129_.
+[EST-0026] Missing route to pin _07430_/X in net _00129_.
+[EST-0026] Missing route to pin hold19932/A in net _00130_.
+[EST-0026] Missing route to pin _07431_/X in net _00130_.
+[EST-0026] Missing route to pin hold19932/A in net _00130_.
+[EST-0026] Missing route to pin _07431_/X in net _00130_.
+[EST-0026] Missing route to pin hold20712/A in net _00131_.
+[EST-0026] Missing route to pin _07432_/X in net _00131_.
+[EST-0026] Missing route to pin hold20712/A in net _00131_.
+[EST-0026] Missing route to pin _07432_/X in net _00131_.
+[EST-0026] Missing route to pin hold20987/A in net _00132_.
+[EST-0026] Missing route to pin _07433_/X in net _00132_.
+[EST-0026] Missing route to pin hold20987/A in net _00132_.
+[EST-0026] Missing route to pin _07433_/X in net _00132_.
+[EST-0026] Missing route to pin hold21133/A in net _00133_.
+[EST-0026] Missing route to pin _07434_/X in net _00133_.
+[EST-0026] Missing route to pin hold21133/A in net _00133_.
+[EST-0026] Missing route to pin _07434_/X in net _00133_.
+[EST-0026] Missing route to pin hold17464/A in net _00134_.
+[EST-0026] Missing route to pin _07435_/X in net _00134_.
+[EST-0026] Missing route to pin hold17464/A in net _00134_.
+[EST-0026] Missing route to pin _07435_/X in net _00134_.
+[EST-0026] Missing route to pin hold23460/A in net _00135_.
+[EST-0026] Missing route to pin _07436_/X in net _00135_.
+[EST-0026] Missing route to pin hold23460/A in net _00135_.
+[EST-0026] Missing route to pin _07436_/X in net _00135_.
+[EST-0026] Missing route to pin hold22025/A in net _00136_.
+[EST-0026] Missing route to pin _07437_/X in net _00136_.
+[EST-0026] Missing route to pin hold22025/A in net _00136_.
+[EST-0026] Missing route to pin _07437_/X in net _00136_.
+[EST-0026] Missing route to pin hold14134/A in net _00137_.
+[EST-0026] Missing route to pin _07438_/X in net _00137_.
+[EST-0026] Missing route to pin hold14134/A in net _00137_.
+[EST-0026] Missing route to pin _07438_/X in net _00137_.
+[EST-0026] Missing route to pin hold14904/A in net _00138_.
+[EST-0026] Missing route to pin _07439_/X in net _00138_.
+[EST-0026] Missing route to pin hold14904/A in net _00138_.
+[EST-0026] Missing route to pin _07439_/X in net _00138_.
+[EST-0026] Missing route to pin hold15663/A in net _00139_.
+[EST-0026] Missing route to pin _07440_/X in net _00139_.
+[EST-0026] Missing route to pin hold15663/A in net _00139_.
+[EST-0026] Missing route to pin _07440_/X in net _00139_.
+[EST-0026] Missing route to pin hold18314/A in net _00141_.
+[EST-0026] Missing route to pin _07442_/X in net _00141_.
+[EST-0026] Missing route to pin hold18314/A in net _00141_.
+[EST-0026] Missing route to pin _07442_/X in net _00141_.
+[EST-0026] Missing route to pin hold17848/A in net _00142_.
+[EST-0026] Missing route to pin _07443_/X in net _00142_.
+[EST-0026] Missing route to pin hold17848/A in net _00142_.
+[EST-0026] Missing route to pin _07443_/X in net _00142_.
+[EST-0026] Missing route to pin hold22961/A in net _00143_.
+[EST-0026] Missing route to pin _07444_/X in net _00143_.
+[EST-0026] Missing route to pin hold22961/A in net _00143_.
+[EST-0026] Missing route to pin _07444_/X in net _00143_.
+[EST-0026] Missing route to pin hold21835/A in net _00144_.
+[EST-0026] Missing route to pin _07445_/X in net _00144_.
+[EST-0026] Missing route to pin hold21835/A in net _00144_.
+[EST-0026] Missing route to pin _07445_/X in net _00144_.
+[EST-0026] Missing route to pin hold17826/A in net _00150_.
+[EST-0026] Missing route to pin _07451_/X in net _00150_.
+[EST-0026] Missing route to pin hold17826/A in net _00150_.
+[EST-0026] Missing route to pin _07451_/X in net _00150_.
+[EST-0026] Missing route to pin hold22657/A in net _00151_.
+[EST-0026] Missing route to pin _07452_/X in net _00151_.
+[EST-0026] Missing route to pin hold22657/A in net _00151_.
+[EST-0026] Missing route to pin _07452_/X in net _00151_.
+[EST-0026] Missing route to pin hold21956/A in net _00152_.
+[EST-0026] Missing route to pin _07453_/X in net _00152_.
+[EST-0026] Missing route to pin hold21956/A in net _00152_.
+[EST-0026] Missing route to pin _07453_/X in net _00152_.
+[EST-0026] Missing route to pin hold17492/A in net _00157_.
+[EST-0026] Missing route to pin _07458_/X in net _00157_.
+[EST-0026] Missing route to pin hold17492/A in net _00157_.
+[EST-0026] Missing route to pin _07458_/X in net _00157_.
+[EST-0026] Missing route to pin hold17712/A in net _00158_.
+[EST-0026] Missing route to pin _07459_/X in net _00158_.
+[EST-0026] Missing route to pin hold17712/A in net _00158_.
+[EST-0026] Missing route to pin _07459_/X in net _00158_.
+[EST-0026] Missing route to pin hold22982/A in net _00159_.
+[EST-0026] Missing route to pin _07460_/X in net _00159_.
+[EST-0026] Missing route to pin hold22982/A in net _00159_.
+[EST-0026] Missing route to pin _07460_/X in net _00159_.
+[EST-0026] Missing route to pin hold21784/A in net _00160_.
+[EST-0026] Missing route to pin _07461_/X in net _00160_.
+[EST-0026] Missing route to pin hold21784/A in net _00160_.
+[EST-0026] Missing route to pin _07461_/X in net _00160_.
+[EST-0026] Missing route to pin hold14602/A in net _00161_.
+[EST-0026] Missing route to pin _07462_/X in net _00161_.
+[EST-0026] Missing route to pin hold14602/A in net _00161_.
+[EST-0026] Missing route to pin _07462_/X in net _00161_.
+[EST-0026] Missing route to pin hold16254/A in net _00164_.
+[EST-0026] Missing route to pin _07465_/X in net _00164_.
+[EST-0026] Missing route to pin hold16254/A in net _00164_.
+[EST-0026] Missing route to pin _07465_/X in net _00164_.
+[EST-0026] Missing route to pin hold23051/A in net _00167_.
+[EST-0026] Missing route to pin _07468_/X in net _00167_.
+[EST-0026] Missing route to pin hold23051/A in net _00167_.
+[EST-0026] Missing route to pin _07468_/X in net _00167_.
+[EST-0026] Missing route to pin hold14740/A in net _00168_.
+[EST-0026] Missing route to pin _07469_/X in net _00168_.
+[EST-0026] Missing route to pin hold14740/A in net _00168_.
+[EST-0026] Missing route to pin _07469_/X in net _00168_.
+[EST-0026] Missing route to pin hold14764/A in net _00169_.
+[EST-0026] Missing route to pin _07470_/X in net _00169_.
+[EST-0026] Missing route to pin hold14764/A in net _00169_.
+[EST-0026] Missing route to pin _07470_/X in net _00169_.
+[EST-0026] Missing route to pin hold20539/A in net _00170_.
+[EST-0026] Missing route to pin _07471_/X in net _00170_.
+[EST-0026] Missing route to pin hold20539/A in net _00170_.
+[EST-0026] Missing route to pin _07471_/X in net _00170_.
+[EST-0026] Missing route to pin hold20959/A in net _00172_.
+[EST-0026] Missing route to pin _07473_/X in net _00172_.
+[EST-0026] Missing route to pin hold20959/A in net _00172_.
+[EST-0026] Missing route to pin _07473_/X in net _00172_.
+[EST-0026] Missing route to pin hold21057/A in net _00173_.
+[EST-0026] Missing route to pin _07474_/X in net _00173_.
+[EST-0026] Missing route to pin hold21057/A in net _00173_.
+[EST-0026] Missing route to pin _07474_/X in net _00173_.
+[EST-0026] Missing route to pin hold23516/A in net _00175_.
+[EST-0026] Missing route to pin _07476_/X in net _00175_.
+[EST-0026] Missing route to pin hold23516/A in net _00175_.
+[EST-0026] Missing route to pin _07476_/X in net _00175_.
+[EST-0026] Missing route to pin hold21778/A in net _00176_.
+[EST-0026] Missing route to pin _07477_/X in net _00176_.
+[EST-0026] Missing route to pin hold21778/A in net _00176_.
+[EST-0026] Missing route to pin _07477_/X in net _00176_.
+[EST-0026] Missing route to pin hold14092/A in net _00177_.
+[EST-0026] Missing route to pin _07478_/X in net _00177_.
+[EST-0026] Missing route to pin hold14092/A in net _00177_.
+[EST-0026] Missing route to pin _07478_/X in net _00177_.
+[EST-0026] Missing route to pin hold15319/A in net _00179_.
+[EST-0026] Missing route to pin _07480_/X in net _00179_.
+[EST-0026] Missing route to pin hold15319/A in net _00179_.
+[EST-0026] Missing route to pin _07480_/X in net _00179_.
+[EST-0026] Missing route to pin hold15816/A in net _00180_.
+[EST-0026] Missing route to pin _07481_/X in net _00180_.
+[EST-0026] Missing route to pin hold15816/A in net _00180_.
+[EST-0026] Missing route to pin _07481_/X in net _00180_.
+[EST-0026] Missing route to pin hold17428/A in net _00181_.
+[EST-0026] Missing route to pin _07482_/X in net _00181_.
+[EST-0026] Missing route to pin hold17428/A in net _00181_.
+[EST-0026] Missing route to pin _07482_/X in net _00181_.
+[EST-0026] Missing route to pin hold18453/A in net _00182_.
+[EST-0026] Missing route to pin _07483_/X in net _00182_.
+[EST-0026] Missing route to pin hold18453/A in net _00182_.
+[EST-0026] Missing route to pin _07483_/X in net _00182_.
+[EST-0026] Missing route to pin hold20183/A in net _00183_.
+[EST-0026] Missing route to pin _07484_/X in net _00183_.
+[EST-0026] Missing route to pin hold20183/A in net _00183_.
+[EST-0026] Missing route to pin _07484_/X in net _00183_.
+[EST-0026] Missing route to pin hold14249/A in net _00185_.
+[EST-0026] Missing route to pin _07486_/X in net _00185_.
+[EST-0026] Missing route to pin hold14249/A in net _00185_.
+[EST-0026] Missing route to pin _07486_/X in net _00185_.
+[EST-0026] Missing route to pin hold18006/A in net _00187_.
+[EST-0026] Missing route to pin _07488_/X in net _00187_.
+[EST-0026] Missing route to pin hold18006/A in net _00187_.
+[EST-0026] Missing route to pin _07488_/X in net _00187_.
+[EST-0026] Missing route to pin hold21216/A in net _00188_.
+[EST-0026] Missing route to pin _07489_/X in net _00188_.
+[EST-0026] Missing route to pin hold21216/A in net _00188_.
+[EST-0026] Missing route to pin _07489_/X in net _00188_.
+[EST-0026] Missing route to pin hold23631/A in net _00191_.
+[EST-0026] Missing route to pin _07492_/X in net _00191_.
+[EST-0026] Missing route to pin hold23631/A in net _00191_.
+[EST-0026] Missing route to pin _07492_/X in net _00191_.
+[EST-0026] Missing route to pin hold22211/A in net _00192_.
+[EST-0026] Missing route to pin _07493_/X in net _00192_.
+[EST-0026] Missing route to pin hold22211/A in net _00192_.
+[EST-0026] Missing route to pin _07493_/X in net _00192_.
+[EST-0026] Missing route to pin hold14401/A in net _00193_.
+[EST-0026] Missing route to pin _07494_/X in net _00193_.
+[EST-0026] Missing route to pin hold14401/A in net _00193_.
+[EST-0026] Missing route to pin _07494_/X in net _00193_.
+[EST-0026] Missing route to pin hold15429/A in net _00194_.
+[EST-0026] Missing route to pin _07495_/X in net _00194_.
+[EST-0026] Missing route to pin hold15429/A in net _00194_.
+[EST-0026] Missing route to pin _07495_/X in net _00194_.
+[EST-0026] Missing route to pin hold18095/A in net _00195_.
+[EST-0026] Missing route to pin _07496_/X in net _00195_.
+[EST-0026] Missing route to pin hold18095/A in net _00195_.
+[EST-0026] Missing route to pin _07496_/X in net _00195_.
+[EST-0026] Missing route to pin hold21137/A in net _00196_.
+[EST-0026] Missing route to pin _07497_/X in net _00196_.
+[EST-0026] Missing route to pin hold21137/A in net _00196_.
+[EST-0026] Missing route to pin _07497_/X in net _00196_.
+[EST-0026] Missing route to pin hold21268/A in net _00197_.
+[EST-0026] Missing route to pin _07498_/X in net _00197_.
+[EST-0026] Missing route to pin hold21268/A in net _00197_.
+[EST-0026] Missing route to pin _07498_/X in net _00197_.
+[EST-0026] Missing route to pin hold17540/A in net _00198_.
+[EST-0026] Missing route to pin _07499_/X in net _00198_.
+[EST-0026] Missing route to pin hold17540/A in net _00198_.
+[EST-0026] Missing route to pin _07499_/X in net _00198_.
+[EST-0026] Missing route to pin hold23581/A in net _00199_.
+[EST-0026] Missing route to pin _07500_/X in net _00199_.
+[EST-0026] Missing route to pin hold23581/A in net _00199_.
+[EST-0026] Missing route to pin _07500_/X in net _00199_.
+[EST-0026] Missing route to pin hold14138/A in net _00200_.
+[EST-0026] Missing route to pin _07501_/X in net _00200_.
+[EST-0026] Missing route to pin hold14138/A in net _00200_.
+[EST-0026] Missing route to pin _07501_/X in net _00200_.
+[EST-0026] Missing route to pin hold14438/A in net _00201_.
+[EST-0026] Missing route to pin _07502_/X in net _00201_.
+[EST-0026] Missing route to pin hold14438/A in net _00201_.
+[EST-0026] Missing route to pin _07502_/X in net _00201_.
+[EST-0026] Missing route to pin hold19903/A in net _00203_.
+[EST-0026] Missing route to pin _07504_/X in net _00203_.
+[EST-0026] Missing route to pin hold19903/A in net _00203_.
+[EST-0026] Missing route to pin _07504_/X in net _00203_.
+[EST-0026] Missing route to pin hold20565/A in net _00207_.
+[EST-0026] Missing route to pin _07508_/X in net _00207_.
+[EST-0026] Missing route to pin hold20565/A in net _00207_.
+[EST-0026] Missing route to pin _07508_/X in net _00207_.
+[EST-0026] Missing route to pin hold24044/A in net _00213_.
+[EST-0026] Missing route to pin _07514_/X in net _00213_.
+[EST-0026] Missing route to pin hold24044/A in net _00213_.
+[EST-0026] Missing route to pin _07514_/X in net _00213_.
+[EST-0026] Missing route to pin hold17838/A in net _00214_.
+[EST-0026] Missing route to pin _07515_/X in net _00214_.
+[EST-0026] Missing route to pin hold17838/A in net _00214_.
+[EST-0026] Missing route to pin _07515_/X in net _00214_.
+[EST-0026] Missing route to pin hold23010/A in net _00215_.
+[EST-0026] Missing route to pin _07516_/X in net _00215_.
+[EST-0026] Missing route to pin hold23010/A in net _00215_.
+[EST-0026] Missing route to pin _07516_/X in net _00215_.
+[EST-0026] Missing route to pin hold14432/A in net _00216_.
+[EST-0026] Missing route to pin _07517_/X in net _00216_.
+[EST-0026] Missing route to pin hold14432/A in net _00216_.
+[EST-0026] Missing route to pin _07517_/X in net _00216_.
+[EST-0026] Missing route to pin hold19839/A in net _00221_.
+[EST-0026] Missing route to pin _07522_/X in net _00221_.
+[EST-0026] Missing route to pin hold19839/A in net _00221_.
+[EST-0026] Missing route to pin _07522_/X in net _00221_.
+[EST-0026] Missing route to pin hold20469/A in net _00222_.
+[EST-0026] Missing route to pin _07523_/X in net _00222_.
+[EST-0026] Missing route to pin hold20469/A in net _00222_.
+[EST-0026] Missing route to pin _07523_/X in net _00222_.
+[EST-0026] Missing route to pin hold20514/A in net _00223_.
+[EST-0026] Missing route to pin _07524_/X in net _00223_.
+[EST-0026] Missing route to pin hold20514/A in net _00223_.
+[EST-0026] Missing route to pin _07524_/X in net _00223_.
+[EST-0026] Missing route to pin hold22366/A in net _00224_.
+[EST-0026] Missing route to pin _07525_/X in net _00224_.
+[EST-0026] Missing route to pin hold22366/A in net _00224_.
+[EST-0026] Missing route to pin _07525_/X in net _00224_.
+[EST-0026] Missing route to pin hold14794/A in net _00225_.
+[EST-0026] Missing route to pin _07526_/X in net _00225_.
+[EST-0026] Missing route to pin hold14794/A in net _00225_.
+[EST-0026] Missing route to pin _07526_/X in net _00225_.
+[EST-0026] Missing route to pin hold21366/A in net _00229_.
+[EST-0026] Missing route to pin _07530_/X in net _00229_.
+[EST-0026] Missing route to pin hold21366/A in net _00229_.
+[EST-0026] Missing route to pin _07530_/X in net _00229_.
+[EST-0026] Missing route to pin hold17684/A in net _00230_.
+[EST-0026] Missing route to pin _07531_/X in net _00230_.
+[EST-0026] Missing route to pin hold17684/A in net _00230_.
+[EST-0026] Missing route to pin _07531_/X in net _00230_.
+[EST-0026] Missing route to pin hold23441/A in net _00231_.
+[EST-0026] Missing route to pin _07532_/X in net _00231_.
+[EST-0026] Missing route to pin hold23441/A in net _00231_.
+[EST-0026] Missing route to pin _07532_/X in net _00231_.
+[EST-0026] Missing route to pin hold22205/A in net _00232_.
+[EST-0026] Missing route to pin _07533_/X in net _00232_.
+[EST-0026] Missing route to pin hold22205/A in net _00232_.
+[EST-0026] Missing route to pin _07533_/X in net _00232_.
+[EST-0026] Missing route to pin hold15840/A in net _00234_.
+[EST-0026] Missing route to pin _07535_/X in net _00234_.
+[EST-0026] Missing route to pin hold15840/A in net _00234_.
+[EST-0026] Missing route to pin _07535_/X in net _00234_.
+[EST-0026] Missing route to pin hold12263/A in net _00237_.
+[EST-0026] Missing route to pin _07538_/X in net _00237_.
+[EST-0026] Missing route to pin hold12263/A in net _00237_.
+[EST-0026] Missing route to pin _07538_/X in net _00237_.
+[EST-0026] Missing route to pin hold21758/A in net _00239_.
+[EST-0026] Missing route to pin _07540_/X in net _00239_.
+[EST-0026] Missing route to pin hold21758/A in net _00239_.
+[EST-0026] Missing route to pin _07540_/X in net _00239_.
+[EST-0026] Missing route to pin hold14478/A in net _00240_.
+[EST-0026] Missing route to pin _07541_/X in net _00240_.
+[EST-0026] Missing route to pin hold14478/A in net _00240_.
+[EST-0026] Missing route to pin _07541_/X in net _00240_.
+[EST-0026] Missing route to pin hold18018/A in net _00243_.
+[EST-0026] Missing route to pin _07544_/X in net _00243_.
+[EST-0026] Missing route to pin hold18018/A in net _00243_.
+[EST-0026] Missing route to pin _07544_/X in net _00243_.
+[EST-0026] Missing route to pin hold21264/A in net _00244_.
+[EST-0026] Missing route to pin _07545_/X in net _00244_.
+[EST-0026] Missing route to pin hold21264/A in net _00244_.
+[EST-0026] Missing route to pin _07545_/X in net _00244_.
+[EST-0026] Missing route to pin hold21351/A in net _00245_.
+[EST-0026] Missing route to pin _07546_/X in net _00245_.
+[EST-0026] Missing route to pin hold21351/A in net _00245_.
+[EST-0026] Missing route to pin _07546_/X in net _00245_.
+[EST-0026] Missing route to pin hold17564/A in net _00246_.
+[EST-0026] Missing route to pin _07547_/X in net _00246_.
+[EST-0026] Missing route to pin hold17564/A in net _00246_.
+[EST-0026] Missing route to pin _07547_/X in net _00246_.
+[EST-0026] Missing route to pin hold23600/A in net _00247_.
+[EST-0026] Missing route to pin _07548_/X in net _00247_.
+[EST-0026] Missing route to pin hold23600/A in net _00247_.
+[EST-0026] Missing route to pin _07548_/X in net _00247_.
+[EST-0026] Missing route to pin hold14267/A in net _00249_.
+[EST-0026] Missing route to pin _07550_/X in net _00249_.
+[EST-0026] Missing route to pin hold14267/A in net _00249_.
+[EST-0026] Missing route to pin _07550_/X in net _00249_.
+[EST-0026] Missing route to pin hold20136/A in net _00251_.
+[EST-0026] Missing route to pin _07552_/X in net _00251_.
+[EST-0026] Missing route to pin hold20136/A in net _00251_.
+[EST-0026] Missing route to pin _07552_/X in net _00251_.
+[EST-0026] Missing route to pin hold20206/A in net _00252_.
+[EST-0026] Missing route to pin _07553_/X in net _00252_.
+[EST-0026] Missing route to pin hold20206/A in net _00252_.
+[EST-0026] Missing route to pin _07553_/X in net _00252_.
+[EST-0026] Missing route to pin hold21145/A in net _00253_.
+[EST-0026] Missing route to pin _07554_/X in net _00253_.
+[EST-0026] Missing route to pin hold21145/A in net _00253_.
+[EST-0026] Missing route to pin _07554_/X in net _00253_.
+[EST-0026] Missing route to pin hold23480/A in net _00255_.
+[EST-0026] Missing route to pin _07556_/X in net _00255_.
+[EST-0026] Missing route to pin hold23480/A in net _00255_.
+[EST-0026] Missing route to pin _07556_/X in net _00255_.
+[EST-0026] Missing route to pin hold21944/A in net _00256_.
+[EST-0026] Missing route to pin _07557_/X in net _00256_.
+[EST-0026] Missing route to pin hold21944/A in net _00256_.
+[EST-0026] Missing route to pin _07557_/X in net _00256_.
+[EST-0026] Missing route to pin hold13992/A in net _00257_.
+[EST-0026] Missing route to pin _07558_/X in net _00257_.
+[EST-0026] Missing route to pin hold13992/A in net _00257_.
+[EST-0026] Missing route to pin _07558_/X in net _00257_.
+[EST-0026] Missing route to pin hold15055/A in net _00258_.
+[EST-0026] Missing route to pin _07559_/X in net _00258_.
+[EST-0026] Missing route to pin hold15055/A in net _00258_.
+[EST-0026] Missing route to pin _07559_/X in net _00258_.
+[EST-0026] Missing route to pin hold15619/A in net _00259_.
+[EST-0026] Missing route to pin _07560_/X in net _00259_.
+[EST-0026] Missing route to pin hold15619/A in net _00259_.
+[EST-0026] Missing route to pin _07560_/X in net _00259_.
+[EST-0026] Missing route to pin hold17180/A in net _00261_.
+[EST-0026] Missing route to pin _07562_/X in net _00261_.
+[EST-0026] Missing route to pin hold17180/A in net _00261_.
+[EST-0026] Missing route to pin _07562_/X in net _00261_.
+[EST-0026] Missing route to pin hold23511/A in net _00263_.
+[EST-0026] Missing route to pin _07564_/X in net _00263_.
+[EST-0026] Missing route to pin hold23511/A in net _00263_.
+[EST-0026] Missing route to pin _07564_/X in net _00263_.
+[EST-0026] Missing route to pin hold13980/A in net _00265_.
+[EST-0026] Missing route to pin _07566_/X in net _00265_.
+[EST-0026] Missing route to pin hold13980/A in net _00265_.
+[EST-0026] Missing route to pin _07566_/X in net _00265_.
+[EST-0026] Missing route to pin hold18000/A in net _00266_.
+[EST-0026] Missing route to pin _07567_/X in net _00266_.
+[EST-0026] Missing route to pin hold18000/A in net _00266_.
+[EST-0026] Missing route to pin _07567_/X in net _00266_.
+[EST-0026] Missing route to pin hold20147/A in net _00268_.
+[EST-0026] Missing route to pin _07569_/X in net _00268_.
+[EST-0026] Missing route to pin hold20147/A in net _00268_.
+[EST-0026] Missing route to pin _07569_/X in net _00268_.
+[EST-0026] Missing route to pin hold23916/A in net _00270_.
+[EST-0026] Missing route to pin _07571_/X in net _00270_.
+[EST-0026] Missing route to pin hold23916/A in net _00270_.
+[EST-0026] Missing route to pin _07571_/X in net _00270_.
+[EST-0026] Missing route to pin hold23081/A in net _00271_.
+[EST-0026] Missing route to pin _07572_/X in net _00271_.
+[EST-0026] Missing route to pin hold23081/A in net _00271_.
+[EST-0026] Missing route to pin _07572_/X in net _00271_.
+[EST-0026] Missing route to pin hold21725/A in net _00272_.
+[EST-0026] Missing route to pin _07573_/X in net _00272_.
+[EST-0026] Missing route to pin hold21725/A in net _00272_.
+[EST-0026] Missing route to pin _07573_/X in net _00272_.
+[EST-0026] Missing route to pin hold14142/A in net _00273_.
+[EST-0026] Missing route to pin _07574_/X in net _00273_.
+[EST-0026] Missing route to pin hold14142/A in net _00273_.
+[EST-0026] Missing route to pin _07574_/X in net _00273_.
+[EST-0026] Missing route to pin hold15532/A in net _00275_.
+[EST-0026] Missing route to pin _07576_/X in net _00275_.
+[EST-0026] Missing route to pin hold15532/A in net _00275_.
+[EST-0026] Missing route to pin _07576_/X in net _00275_.
+[EST-0026] Missing route to pin hold16172/A in net _00276_.
+[EST-0026] Missing route to pin _07577_/X in net _00276_.
+[EST-0026] Missing route to pin hold16172/A in net _00276_.
+[EST-0026] Missing route to pin _07577_/X in net _00276_.
+[EST-0026] Missing route to pin hold17768/A in net _00277_.
+[EST-0026] Missing route to pin _07578_/X in net _00277_.
+[EST-0026] Missing route to pin hold17768/A in net _00277_.
+[EST-0026] Missing route to pin _07578_/X in net _00277_.
+[EST-0026] Missing route to pin hold17806/A in net _00278_.
+[EST-0026] Missing route to pin _07579_/X in net _00278_.
+[EST-0026] Missing route to pin hold17806/A in net _00278_.
+[EST-0026] Missing route to pin _07579_/X in net _00278_.
+[EST-0026] Missing route to pin hold23216/A in net _00279_.
+[EST-0026] Missing route to pin _07580_/X in net _00279_.
+[EST-0026] Missing route to pin hold23216/A in net _00279_.
+[EST-0026] Missing route to pin _07580_/X in net _00279_.
+[EST-0026] Missing route to pin hold21790/A in net _00280_.
+[EST-0026] Missing route to pin _07581_/X in net _00280_.
+[EST-0026] Missing route to pin hold21790/A in net _00280_.
+[EST-0026] Missing route to pin _07581_/X in net _00280_.
+[EST-0026] Missing route to pin hold15350/A in net _00282_.
+[EST-0026] Missing route to pin _07583_/X in net _00282_.
+[EST-0026] Missing route to pin hold15350/A in net _00282_.
+[EST-0026] Missing route to pin _07583_/X in net _00282_.
+[EST-0026] Missing route to pin hold16513/A in net _00283_.
+[EST-0026] Missing route to pin _07584_/X in net _00283_.
+[EST-0026] Missing route to pin hold16513/A in net _00283_.
+[EST-0026] Missing route to pin _07584_/X in net _00283_.
+[EST-0026] Missing route to pin hold17334/A in net _00285_.
+[EST-0026] Missing route to pin _07586_/X in net _00285_.
+[EST-0026] Missing route to pin hold17334/A in net _00285_.
+[EST-0026] Missing route to pin _07586_/X in net _00285_.
+[EST-0026] Missing route to pin hold17536/A in net _00286_.
+[EST-0026] Missing route to pin _07587_/X in net _00286_.
+[EST-0026] Missing route to pin hold17536/A in net _00286_.
+[EST-0026] Missing route to pin _07587_/X in net _00286_.
+[EST-0026] Missing route to pin hold22848/A in net _00287_.
+[EST-0026] Missing route to pin _07588_/X in net _00287_.
+[EST-0026] Missing route to pin hold22848/A in net _00287_.
+[EST-0026] Missing route to pin _07588_/X in net _00287_.
+[EST-0026] Missing route to pin hold21872/A in net _00288_.
+[EST-0026] Missing route to pin _07589_/X in net _00288_.
+[EST-0026] Missing route to pin hold21872/A in net _00288_.
+[EST-0026] Missing route to pin _07589_/X in net _00288_.
+[EST-0026] Missing route to pin hold14610/A in net _00289_.
+[EST-0026] Missing route to pin _07590_/X in net _00289_.
+[EST-0026] Missing route to pin hold14610/A in net _00289_.
+[EST-0026] Missing route to pin _07590_/X in net _00289_.
+[EST-0026] Missing route to pin hold15167/A in net _00290_.
+[EST-0026] Missing route to pin _07591_/X in net _00290_.
+[EST-0026] Missing route to pin hold15167/A in net _00290_.
+[EST-0026] Missing route to pin _07591_/X in net _00290_.
+[EST-0026] Missing route to pin hold16451/A in net _00291_.
+[EST-0026] Missing route to pin _07592_/X in net _00291_.
+[EST-0026] Missing route to pin hold16451/A in net _00291_.
+[EST-0026] Missing route to pin _07592_/X in net _00291_.
+[EST-0026] Missing route to pin hold17440/A in net _00294_.
+[EST-0026] Missing route to pin _07595_/X in net _00294_.
+[EST-0026] Missing route to pin hold17440/A in net _00294_.
+[EST-0026] Missing route to pin _07595_/X in net _00294_.
+[EST-0026] Missing route to pin hold22841/A in net _00295_.
+[EST-0026] Missing route to pin _07596_/X in net _00295_.
+[EST-0026] Missing route to pin hold22841/A in net _00295_.
+[EST-0026] Missing route to pin _07596_/X in net _00295_.
+[EST-0026] Missing route to pin hold21671/A in net _00296_.
+[EST-0026] Missing route to pin _07597_/X in net _00296_.
+[EST-0026] Missing route to pin hold21671/A in net _00296_.
+[EST-0026] Missing route to pin _07597_/X in net _00296_.
+[EST-0026] Missing route to pin hold16025/A in net _00299_.
+[EST-0026] Missing route to pin _07600_/X in net _00299_.
+[EST-0026] Missing route to pin hold16025/A in net _00299_.
+[EST-0026] Missing route to pin _07600_/X in net _00299_.
+[EST-0026] Missing route to pin hold17444/A in net _00301_.
+[EST-0026] Missing route to pin _07602_/X in net _00301_.
+[EST-0026] Missing route to pin hold17444/A in net _00301_.
+[EST-0026] Missing route to pin _07602_/X in net _00301_.
+[EST-0026] Missing route to pin hold17608/A in net _00302_.
+[EST-0026] Missing route to pin _07603_/X in net _00302_.
+[EST-0026] Missing route to pin hold17608/A in net _00302_.
+[EST-0026] Missing route to pin _07603_/X in net _00302_.
+[EST-0026] Missing route to pin hold23398/A in net _00303_.
+[EST-0026] Missing route to pin _07604_/X in net _00303_.
+[EST-0026] Missing route to pin hold23398/A in net _00303_.
+[EST-0026] Missing route to pin _07604_/X in net _00303_.
+[EST-0026] Missing route to pin hold22303/A in net _00304_.
+[EST-0026] Missing route to pin _07605_/X in net _00304_.
+[EST-0026] Missing route to pin hold22303/A in net _00304_.
+[EST-0026] Missing route to pin _07605_/X in net _00304_.
+[EST-0026] Missing route to pin hold14582/A in net _00305_.
+[EST-0026] Missing route to pin _07606_/X in net _00305_.
+[EST-0026] Missing route to pin hold14582/A in net _00305_.
+[EST-0026] Missing route to pin _07606_/X in net _00305_.
+[EST-0026] Missing route to pin hold15028/A in net _00306_.
+[EST-0026] Missing route to pin _07607_/X in net _00306_.
+[EST-0026] Missing route to pin hold15028/A in net _00306_.
+[EST-0026] Missing route to pin _07607_/X in net _00306_.
+[EST-0026] Missing route to pin hold17198/A in net _00307_.
+[EST-0026] Missing route to pin _07608_/X in net _00307_.
+[EST-0026] Missing route to pin hold17198/A in net _00307_.
+[EST-0026] Missing route to pin _07608_/X in net _00307_.
+[EST-0026] Missing route to pin hold16484/A in net _00309_.
+[EST-0026] Missing route to pin _07610_/X in net _00309_.
+[EST-0026] Missing route to pin hold16484/A in net _00309_.
+[EST-0026] Missing route to pin _07610_/X in net _00309_.
+[EST-0026] Missing route to pin hold17888/A in net _00310_.
+[EST-0026] Missing route to pin _07611_/X in net _00310_.
+[EST-0026] Missing route to pin hold17888/A in net _00310_.
+[EST-0026] Missing route to pin _07611_/X in net _00310_.
+[EST-0026] Missing route to pin hold23040/A in net _00311_.
+[EST-0026] Missing route to pin _07612_/X in net _00311_.
+[EST-0026] Missing route to pin hold23040/A in net _00311_.
+[EST-0026] Missing route to pin _07612_/X in net _00311_.
+[EST-0026] Missing route to pin hold20332/A in net _00313_.
+[EST-0026] Missing route to pin _07614_/X in net _00313_.
+[EST-0026] Missing route to pin hold20332/A in net _00313_.
+[EST-0026] Missing route to pin _07614_/X in net _00313_.
+[EST-0026] Missing route to pin hold17083/A in net _00317_.
+[EST-0026] Missing route to pin _07618_/X in net _00317_.
+[EST-0026] Missing route to pin hold17083/A in net _00317_.
+[EST-0026] Missing route to pin _07618_/X in net _00317_.
+[EST-0026] Missing route to pin hold17234/A in net _00318_.
+[EST-0026] Missing route to pin _07619_/X in net _00318_.
+[EST-0026] Missing route to pin hold17234/A in net _00318_.
+[EST-0026] Missing route to pin _07619_/X in net _00318_.
+[EST-0026] Missing route to pin hold22872/A in net _00319_.
+[EST-0026] Missing route to pin _07620_/X in net _00319_.
+[EST-0026] Missing route to pin hold22872/A in net _00319_.
+[EST-0026] Missing route to pin _07620_/X in net _00319_.
+[EST-0026] Missing route to pin hold21752/A in net _00320_.
+[EST-0026] Missing route to pin _07621_/X in net _00320_.
+[EST-0026] Missing route to pin hold21752/A in net _00320_.
+[EST-0026] Missing route to pin _07621_/X in net _00320_.
+[EST-0026] Missing route to pin hold14177/A in net _00321_.
+[EST-0026] Missing route to pin _07622_/X in net _00321_.
+[EST-0026] Missing route to pin hold14177/A in net _00321_.
+[EST-0026] Missing route to pin _07622_/X in net _00321_.
+[EST-0026] Missing route to pin hold15504/A in net _00322_.
+[EST-0026] Missing route to pin _07623_/X in net _00322_.
+[EST-0026] Missing route to pin hold15504/A in net _00322_.
+[EST-0026] Missing route to pin _07623_/X in net _00322_.
+[EST-0026] Missing route to pin hold17416/A in net _00325_.
+[EST-0026] Missing route to pin _07626_/X in net _00325_.
+[EST-0026] Missing route to pin hold17416/A in net _00325_.
+[EST-0026] Missing route to pin _07626_/X in net _00325_.
+[EST-0026] Missing route to pin hold17584/A in net _00326_.
+[EST-0026] Missing route to pin _07627_/X in net _00326_.
+[EST-0026] Missing route to pin hold17584/A in net _00326_.
+[EST-0026] Missing route to pin _07627_/X in net _00326_.
+[EST-0026] Missing route to pin hold23365/A in net _00327_.
+[EST-0026] Missing route to pin _07628_/X in net _00327_.
+[EST-0026] Missing route to pin hold23365/A in net _00327_.
+[EST-0026] Missing route to pin _07628_/X in net _00327_.
+[EST-0026] Missing route to pin hold21965/A in net _00328_.
+[EST-0026] Missing route to pin _07629_/X in net _00328_.
+[EST-0026] Missing route to pin hold21965/A in net _00328_.
+[EST-0026] Missing route to pin _07629_/X in net _00328_.
+[EST-0026] Missing route to pin hold14416/A in net _00329_.
+[EST-0026] Missing route to pin _07630_/X in net _00329_.
+[EST-0026] Missing route to pin hold14416/A in net _00329_.
+[EST-0026] Missing route to pin _07630_/X in net _00329_.
+[EST-0026] Missing route to pin hold15806/A in net _00330_.
+[EST-0026] Missing route to pin _07631_/X in net _00330_.
+[EST-0026] Missing route to pin hold15806/A in net _00330_.
+[EST-0026] Missing route to pin _07631_/X in net _00330_.
+[EST-0026] Missing route to pin hold16119/A in net _00331_.
+[EST-0026] Missing route to pin _07632_/X in net _00331_.
+[EST-0026] Missing route to pin hold16119/A in net _00331_.
+[EST-0026] Missing route to pin _07632_/X in net _00331_.
+[EST-0026] Missing route to pin hold16640/A in net _00332_.
+[EST-0026] Missing route to pin _07633_/X in net _00332_.
+[EST-0026] Missing route to pin hold16640/A in net _00332_.
+[EST-0026] Missing route to pin _07633_/X in net _00332_.
+[EST-0026] Missing route to pin hold17954/A in net _00334_.
+[EST-0026] Missing route to pin _07635_/X in net _00334_.
+[EST-0026] Missing route to pin hold17954/A in net _00334_.
+[EST-0026] Missing route to pin _07635_/X in net _00334_.
+[EST-0026] Missing route to pin hold22617/A in net _00335_.
+[EST-0026] Missing route to pin _07636_/X in net _00335_.
+[EST-0026] Missing route to pin hold22617/A in net _00335_.
+[EST-0026] Missing route to pin _07636_/X in net _00335_.
+[EST-0026] Missing route to pin hold21923/A in net _00336_.
+[EST-0026] Missing route to pin _07637_/X in net _00336_.
+[EST-0026] Missing route to pin hold21923/A in net _00336_.
+[EST-0026] Missing route to pin _07637_/X in net _00336_.
+[EST-0026] Missing route to pin hold14287/A in net _00337_.
+[EST-0026] Missing route to pin _07638_/X in net _00337_.
+[EST-0026] Missing route to pin hold14287/A in net _00337_.
+[EST-0026] Missing route to pin _07638_/X in net _00337_.
+[EST-0026] Missing route to pin hold20216/A in net _00340_.
+[EST-0026] Missing route to pin _07641_/X in net _00340_.
+[EST-0026] Missing route to pin hold20216/A in net _00340_.
+[EST-0026] Missing route to pin _07641_/X in net _00340_.
+[EST-0026] Missing route to pin hold21240/A in net _00341_.
+[EST-0026] Missing route to pin _07642_/X in net _00341_.
+[EST-0026] Missing route to pin hold21240/A in net _00341_.
+[EST-0026] Missing route to pin _07642_/X in net _00341_.
+[EST-0026] Missing route to pin hold17810/A in net _00342_.
+[EST-0026] Missing route to pin _07643_/X in net _00342_.
+[EST-0026] Missing route to pin hold17810/A in net _00342_.
+[EST-0026] Missing route to pin _07643_/X in net _00342_.
+[EST-0026] Missing route to pin hold22911/A in net _00343_.
+[EST-0026] Missing route to pin _07644_/X in net _00343_.
+[EST-0026] Missing route to pin hold22911/A in net _00343_.
+[EST-0026] Missing route to pin _07644_/X in net _00343_.
+[EST-0026] Missing route to pin hold22121/A in net _00344_.
+[EST-0026] Missing route to pin _07645_/X in net _00344_.
+[EST-0026] Missing route to pin hold22121/A in net _00344_.
+[EST-0026] Missing route to pin _07645_/X in net _00344_.
+[EST-0026] Missing route to pin hold15975/A in net _00346_.
+[EST-0026] Missing route to pin _07647_/X in net _00346_.
+[EST-0026] Missing route to pin hold15975/A in net _00346_.
+[EST-0026] Missing route to pin _07647_/X in net _00346_.
+[EST-0026] Missing route to pin hold16607/A in net _00347_.
+[EST-0026] Missing route to pin _07648_/X in net _00347_.
+[EST-0026] Missing route to pin hold16607/A in net _00347_.
+[EST-0026] Missing route to pin _07648_/X in net _00347_.
+[EST-0026] Missing route to pin hold16798/A in net _00348_.
+[EST-0026] Missing route to pin _07649_/X in net _00348_.
+[EST-0026] Missing route to pin hold16798/A in net _00348_.
+[EST-0026] Missing route to pin _07649_/X in net _00348_.
+[EST-0026] Missing route to pin hold17408/A in net _00349_.
+[EST-0026] Missing route to pin _07650_/X in net _00349_.
+[EST-0026] Missing route to pin hold17408/A in net _00349_.
+[EST-0026] Missing route to pin _07650_/X in net _00349_.
+[EST-0026] Missing route to pin hold17630/A in net _00350_.
+[EST-0026] Missing route to pin _07651_/X in net _00350_.
+[EST-0026] Missing route to pin hold17630/A in net _00350_.
+[EST-0026] Missing route to pin _07651_/X in net _00350_.
+[EST-0026] Missing route to pin hold22887/A in net _00351_.
+[EST-0026] Missing route to pin _07652_/X in net _00351_.
+[EST-0026] Missing route to pin hold22887/A in net _00351_.
+[EST-0026] Missing route to pin _07652_/X in net _00351_.
+[EST-0026] Missing route to pin hold21841/A in net _00352_.
+[EST-0026] Missing route to pin _07653_/X in net _00352_.
+[EST-0026] Missing route to pin hold21841/A in net _00352_.
+[EST-0026] Missing route to pin _07653_/X in net _00352_.
+[EST-0026] Missing route to pin hold14295/A in net _00353_.
+[EST-0026] Missing route to pin _07654_/X in net _00353_.
+[EST-0026] Missing route to pin hold14295/A in net _00353_.
+[EST-0026] Missing route to pin _07654_/X in net _00353_.
+[EST-0026] Missing route to pin hold15185/A in net _00354_.
+[EST-0026] Missing route to pin _07655_/X in net _00354_.
+[EST-0026] Missing route to pin hold15185/A in net _00354_.
+[EST-0026] Missing route to pin _07655_/X in net _00354_.
+[EST-0026] Missing route to pin hold15869/A in net _00355_.
+[EST-0026] Missing route to pin _07656_/X in net _00355_.
+[EST-0026] Missing route to pin hold15869/A in net _00355_.
+[EST-0026] Missing route to pin _07656_/X in net _00355_.
+[EST-0026] Missing route to pin hold16597/A in net _00356_.
+[EST-0026] Missing route to pin _07657_/X in net _00356_.
+[EST-0026] Missing route to pin hold16597/A in net _00356_.
+[EST-0026] Missing route to pin _07657_/X in net _00356_.
+[EST-0026] Missing route to pin hold17350/A in net _00357_.
+[EST-0026] Missing route to pin _07658_/X in net _00357_.
+[EST-0026] Missing route to pin hold17350/A in net _00357_.
+[EST-0026] Missing route to pin _07658_/X in net _00357_.
+[EST-0026] Missing route to pin hold17600/A in net _00358_.
+[EST-0026] Missing route to pin _07659_/X in net _00358_.
+[EST-0026] Missing route to pin hold17600/A in net _00358_.
+[EST-0026] Missing route to pin _07659_/X in net _00358_.
+[EST-0026] Missing route to pin hold22690/A in net _00359_.
+[EST-0026] Missing route to pin _07660_/X in net _00359_.
+[EST-0026] Missing route to pin hold22690/A in net _00359_.
+[EST-0026] Missing route to pin _07660_/X in net _00359_.
+[EST-0026] Missing route to pin hold14504/A in net _00360_.
+[EST-0026] Missing route to pin _07661_/X in net _00360_.
+[EST-0026] Missing route to pin hold14504/A in net _00360_.
+[EST-0026] Missing route to pin _07661_/X in net _00360_.
+[EST-0026] message limit (1000) reached. This message will no longer print.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[GRT-0281] Net IO_CORNER_NORTH_WEST_INST.AMUXBUS_A_RING has a large fanout of 1224 terminals.
+[GRT-0281] Net IO_CORNER_NORTH_WEST_INST.AMUXBUS_B_RING has a large fanout of 1224 terminals.
+[GRT-0281] Net IO_CORNER_NORTH_WEST_INST.AMUXBUS_A_RING has a large fanout of 1224 terminals.
+[GRT-0281] Net IO_CORNER_NORTH_WEST_INST.AMUXBUS_B_RING has a large fanout of 1224 terminals.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[GRT-0281] Net IO_CORNER_NORTH_WEST_INST.AMUXBUS_A_RING has a large fanout of 1224 terminals.
+[GRT-0281] Net IO_CORNER_NORTH_WEST_INST.AMUXBUS_B_RING has a large fanout of 1224 terminals.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[DRT-0418] Term u_core.u_fabric.t_11_1/cfg_in has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/e_in[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/f_w has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/nb[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_1/w_out[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/cfg_in has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/e_in[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/f_w has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/nb[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_11_10/w_out[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/cfg_out has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/e_out[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/f_e has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/nb[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_1/w_in[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/cfg_out has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/e_out[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/f_e has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/nb[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_18_10/w_in[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/cfg_in has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/e_in[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/f_w has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/nb[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_1/w_out[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/cfg_in has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/e_in[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/f_w has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/nb[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_20_10/w_out[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/cfg_out has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/e_out[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/f_e has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/nb[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_1/w_in[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/cfg_out has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/e_out[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/f_e has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/nb[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_25_10/w_in[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/cfg_in has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/e_in[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/f_w has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/nb[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_1/w_out[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/cfg_in has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/e_in[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/f_w has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/nb[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_27_10/w_out[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/cfg_out has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/e_out[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/f_e has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/nb[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_1/w_in[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/cfg_out has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/e_out[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/f_e has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/nb[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_32_10/w_in[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/cfg_in has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/e_in[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/f_w has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/nb[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_1/w_out[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/cfg_in has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/e_in[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/f_w has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/nb[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_34_10/w_out[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/cfg_in has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/e_in[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/f_w has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/nb[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_1/w_out[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/cfg_in has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/e_in[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/f_w has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/nb[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_4_10/w_out[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/cfg_out has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/e_out[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/f_e has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/nb[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_1/w_in[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/cfg_out has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/e_out[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/f_e has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/nb[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_51_10/w_in[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/cfg_in has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/e_in[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/f_w has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/nb[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_1/w_out[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/cfg_in has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/e_in[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/f_w has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/nb[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[5] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[6] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[7] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[8] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_53_10/w_out[9] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_58_1/cfg_out has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_58_1/e_out[0] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_58_1/e_out[10] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_58_1/e_out[11] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_58_1/e_out[12] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_58_1/e_out[13] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_58_1/e_out[14] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_58_1/e_out[15] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_58_1/e_out[16] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_58_1/e_out[17] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_58_1/e_out[18] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_58_1/e_out[19] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_58_1/e_out[1] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_58_1/e_out[20] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_58_1/e_out[21] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_58_1/e_out[22] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_58_1/e_out[2] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_58_1/e_out[3] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_58_1/e_out[4] has no pins on routing grid
+[DRT-0418] Term u_core.u_fabric.t_58_1/e_out[5] has no pins on routing grid
+[DRT-0418] message limit (1000) reached. This message will no longer print.
+[GRT-0281] Net IO_CORNER_NORTH_WEST_INST.AMUXBUS_A_RING has a large fanout of 1224 terminals.
+[GRT-0281] Net IO_CORNER_NORTH_WEST_INST.AMUXBUS_B_RING has a large fanout of 1224 terminals.
+[GRT-0281] Net IO_CORNER_NORTH_WEST_INST.AMUXBUS_A_RING has a large fanout of 1224 terminals.
+[GRT-0281] Net IO_CORNER_NORTH_WEST_INST.AMUXBUS_B_RING has a large fanout of 1224 terminals.
+[GRT-0243] Unable to repair antennas on net with diodes.
+[GRT-0281] Net IO_CORNER_NORTH_WEST_INST.AMUXBUS_A_RING has a large fanout of 1224 terminals.
+[GRT-0281] Net IO_CORNER_NORTH_WEST_INST.AMUXBUS_B_RING has a large fanout of 1224 terminals.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+Threshold for Threshold-surpassing long wires is not set. The checker will be skipped.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vdda_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssa_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+4 XOR differences found.
+KLAYOUT_ANTENNA_RUNSET is unset. KLayout.Antenna may not be supported for the sky130A PDK. This step will be skipped.
+The KLayout antenna errors metric was not found. Are you sure the relevant step was run?
+KLAYOUT_SEALRING_SCRIPT is unset. KLayout.SealRing may not be supported for the sky130A PDK. This step will be skipped.
+KLAYOUT_FILLER_SCRIPT is unset. KLayout.Filler may not be supported for the sky130A PDK. This step will be skipped.
+KLAYOUT_DENSITY_RUNSET is unset. KLayout.Density may not be supported for the sky130A PDK. This step will be skipped.
+The KLayout density errors metric was not found. Are you sure the relevant step was run?
+92 Magic Illegal Overlap errors found.
+Max Slew violations found in the following corners:
+* nom_ff_n40C_1v95
+* nom_ss_100C_1v60
+* nom_tt_025C_1v80
+klayout__drc_error__count not reported. KLayout.DRC may have been skipped.
+magic__drc_error__count not reported. Magic.DRC may have been skipped.

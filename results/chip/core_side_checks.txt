@@ -1,0 +1,6 @@
+nom_ff_n40C_1v95  core side: slew 0, cap 0, fanout 1   pad ring (excluded): slew 306, cap 0, fanout 386
+  max fanout  max_length8486/X                         10     12     -2 (VIOLATED)
+nom_ss_100C_1v60  core side: slew 0, cap 0, fanout 1   pad ring (excluded): slew 306, cap 0, fanout 386
+  max fanout  max_length8486/X                         10     12     -2 (VIOLATED)
+nom_tt_025C_1v80  core side: slew 0, cap 0, fanout 1   pad ring (excluded): slew 306, cap 0, fanout 386
+  max fanout  max_length8486/X                         10     12     -2 (VIOLATED)
